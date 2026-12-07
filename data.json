@@ -1,1159 +1,52 @@
 {
- "generado": "2026-12-06T20:10:03+00:00",
+ "generado": "2026-12-07T07:19:41+00:00",
  "pais": "ES",
  "items": [
   {
-   "id": "23910766",
-   "titulo": "The Essex Murders: Who Killed Goldfinger?",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-06",
-   "genero": "Crimen",
-   "generos": [
-    "Crimen",
-    "Documental"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 temporada, 3 episodios",
-   "sinopsis": "El asesinato sin resolver de John Goldfinger Palmer, uno de los gánsteres más ricos y temidos de Gran Bretaña, tras su vínculo con el robo de Brinks-Mat.",
-   "poster": "https://image.tmdb.org/t/p/w342/2i5oKuELbM3TQLB6B2kXNsR2LGz.jpg",
-   "reparto": [],
-   "trailer": "https://www.youtube.com/watch?v=sJkcI7MK01Q",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2025-10-04"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2025-10-11"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2025-10-18"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "6756939",
-   "titulo": "Super/Man: La historia de Christopher Reeve",
+   "id": "12609",
+   "titulo": "Historias de la cripta: Caballero del diablo",
    "tipo": "p",
    "plataforma": "prime",
    "estado": "expiring",
-   "fecha": "2026-12-06",
-   "genero": "Documental",
+   "fecha": "2026-12-07",
+   "genero": "Terror",
    "generos": [
-    "Documental"
-   ],
-   "imdb": 6.9,
-   "rt": null,
-   "duracion": "1 h 44 min",
-   "sinopsis": "Christopher Reeve era una estrella de cine mundial, pero en 1995 sufrió un accidente casi mortal motando a caballo que le dejó paralizado del cuello para abajo. Después se convirtió en activista en favor de los tratamientos para las lesiones medulares y los derechos de las personas con discapacidad.",
-   "poster": "https://image.tmdb.org/t/p/w342/rP0Lxg8p1FDLUKoO28MTGDdwpP0.jpg",
-   "reparto": [
-    {
-     "nombre": "Christopher Reeve",
-     "foto": "https://image.tmdb.org/t/p/w185/vAGrPf3ajy6OVE3FhgABynZfybP.jpg"
-    },
-    {
-     "nombre": "Will Reeve",
-     "foto": "https://image.tmdb.org/t/p/w185/fhWnC3r2vyHzyw4XlRjjW2tFPIf.jpg"
-    },
-    {
-     "nombre": "Alexandra Reeve Givens",
-     "foto": null
-    },
-    {
-     "nombre": "Gae Exton",
-     "foto": "https://image.tmdb.org/t/p/w185/kMEvQronLMGjziRJ8ykhAVlgTKK.jpg"
-    },
-    {
-     "nombre": "Glenn Close",
-     "foto": "https://image.tmdb.org/t/p/w185/4VHZ1GfLwN7MUgApy0LCBzdDF9L.jpg"
-    },
-    {
-     "nombre": "Jeff Daniels",
-     "foto": "https://image.tmdb.org/t/p/w185/r0mkZJZnTSJO3HJRsMW5HtszxE8.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=gX-B3HMlMfY",
-   "temporadas_det": []
-  },
-  {
-   "id": "6756939",
-   "titulo": "Super/Man: La historia de Christopher Reeve",
-   "tipo": "p",
-   "plataforma": "hbo",
-   "estado": "expiring",
-   "fecha": "2026-12-06",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": 6.9,
-   "rt": null,
-   "duracion": "1 h 44 min",
-   "sinopsis": "Christopher Reeve era una estrella de cine mundial, pero en 1995 sufrió un accidente casi mortal motando a caballo que le dejó paralizado del cuello para abajo. Después se convirtió en activista en favor de los tratamientos para las lesiones medulares y los derechos de las personas con discapacidad.",
-   "poster": "https://image.tmdb.org/t/p/w342/rP0Lxg8p1FDLUKoO28MTGDdwpP0.jpg",
-   "reparto": [
-    {
-     "nombre": "Christopher Reeve",
-     "foto": "https://image.tmdb.org/t/p/w185/vAGrPf3ajy6OVE3FhgABynZfybP.jpg"
-    },
-    {
-     "nombre": "Will Reeve",
-     "foto": "https://image.tmdb.org/t/p/w185/fhWnC3r2vyHzyw4XlRjjW2tFPIf.jpg"
-    },
-    {
-     "nombre": "Alexandra Reeve Givens",
-     "foto": null
-    },
-    {
-     "nombre": "Gae Exton",
-     "foto": "https://image.tmdb.org/t/p/w185/kMEvQronLMGjziRJ8ykhAVlgTKK.jpg"
-    },
-    {
-     "nombre": "Glenn Close",
-     "foto": "https://image.tmdb.org/t/p/w185/4VHZ1GfLwN7MUgApy0LCBzdDF9L.jpg"
-    },
-    {
-     "nombre": "Jeff Daniels",
-     "foto": "https://image.tmdb.org/t/p/w185/r0mkZJZnTSJO3HJRsMW5HtszxE8.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=gX-B3HMlMfY",
-   "temporadas_det": []
-  },
-  {
-   "id": "43962",
-   "titulo": "La fiesta de Navidad",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-06",
-   "genero": "Película de TV",
-   "generos": [
-    "Película de TV",
-    "Romance"
-   ],
-   "imdb": 5.9,
-   "rt": null,
-   "duracion": "1 h 30 min",
-   "sinopsis": "Heidi, quien abandonó su pequeña ciudad de Pleasant Valley para convertirse en pintora, es ahora una curadora de éxito. Una semana antes de la gran fiesta de Navidad de la galería, debe regresar a casa para cuidar a sus sobrinos. Allí se encuentra cara a cara con su amor del instituto, Chris, que trabaja como maestro y está en una situación desesperada: encontrar un sitio para celebrar el baile de Navidad del colegio. Heidi se ofrece a ayudarlo y ambos descubren el lugar perfecto: Wonderland Farms. A medida que Heidi pasa más tiempo decorando, recupera su deseo de pintar de nuevo.",
-   "poster": "https://image.tmdb.org/t/p/w342/3QwvhdOZSNJdHbHcL9aIwp3l9mD.jpg",
-   "reparto": [
-    {
-     "nombre": "Emily Osment",
-     "foto": "https://image.tmdb.org/t/p/w185/bRqBSRe5t1FjMUEb3XgiKbpCy30.jpg"
-    },
-    {
-     "nombre": "Ryan Rottman",
-     "foto": "https://image.tmdb.org/t/p/w185/k7GqWaMPd9AUzRQzy2VmWfTuTyj.jpg"
-    },
-    {
-     "nombre": "Kelly Hu",
-     "foto": "https://image.tmdb.org/t/p/w185/jLhnDPiUIrIcdKJYnnVSZ4nbgyh.jpg"
-    },
-    {
-     "nombre": "Jacob Buster",
-     "foto": "https://image.tmdb.org/t/p/w185/edViASYRJwGdGnLZSV5ejEUFA5Q.jpg"
-    },
-    {
-     "nombre": "Trinity Roberts",
-     "foto": null
-    },
-    {
-     "nombre": "Sarah Jackson",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=c70gg1xBHnU",
-   "temporadas_det": []
-  },
-  {
-   "id": "49576",
-   "titulo": "La casa de Navidad de Thomas Kinkade",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-06",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Romance",
-    "Familia"
-   ],
-   "imdb": 6.0,
-   "rt": null,
-   "duracion": "1 h 36 min",
-   "sinopsis": "Una mirada a la inspiración detrás de la pintura de Thomas Kinkade, The Christmas Cottage, y cómo el artista se sintió motivado para comenzar su carrera después de descubrir que su madre temía perder su hogar familiar.",
-   "poster": "https://image.tmdb.org/t/p/w342/xgVxmbD4mLtvelP8U5jbT7Rxjiv.jpg",
-   "reparto": [
-    {
-     "nombre": "Jared Padalecki",
-     "foto": "https://image.tmdb.org/t/p/w185/dTV5ImKP5uIdFShiG3VFbbjLFWo.jpg"
-    },
-    {
-     "nombre": "Marcia Gay Harden",
-     "foto": "https://image.tmdb.org/t/p/w185/5vxcHIHABJxqhweAsTiXVOhT4SE.jpg"
-    },
-    {
-     "nombre": "Peter O'Toole",
-     "foto": "https://image.tmdb.org/t/p/w185/fElkV2pyiPfmvyhLUllKpyhG7L3.jpg"
-    },
-    {
-     "nombre": "Chris Elliott",
-     "foto": "https://image.tmdb.org/t/p/w185/oZFGgyDCZaanGfco1UdfxM4rHAJ.jpg"
-    },
-    {
-     "nombre": "Charlotte Rae",
-     "foto": "https://image.tmdb.org/t/p/w185/9ZM9GjGHd8JuPH3l8SJn6w3jUnE.jpg"
-    },
-    {
-     "nombre": "Ed Asner",
-     "foto": "https://image.tmdb.org/t/p/w185/AeVizz1AfAB2TbsfyzgBvqeSR3G.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "33762",
-   "titulo": "12 regalos de Navidad",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-06",
-   "genero": "Familia",
-   "generos": [
-    "Familia",
-    "Película de TV",
+    "Terror",
     "Comedia",
-    "Romance"
-   ],
-   "imdb": 6.2,
-   "rt": null,
-   "duracion": "1 h 27 min",
-   "sinopsis": "Cuando Anna Parisi, una pintora de bellas artes desempleada, no puede llegar a fin de mes, la contratan para convertirse en una compradora de Navidad personal para Marc, un ejecutivo corporativo tenso. Cuando comienzan a trabajar juntos, Marc descubre que las fiestas navideñas tienen menos que ver con la cantidad de dinero gastada y más que ver con la importancia del regalo, mientras que Anna descubre que puede encontrar el éxito como artista de una manera que nunca esperó. El mejor regalo de todos, por supuesto, es el amor que descubren el uno con el otro",
-   "poster": "https://image.tmdb.org/t/p/w342/2gBuhcMRL03OLd5IOD5cVFe8gBv.jpg",
-   "reparto": [
-    {
-     "nombre": "Katrina Law",
-     "foto": "https://image.tmdb.org/t/p/w185/y7LzCN8BaoPPSXDBo0UwPQ4UwSB.jpg"
-    },
-    {
-     "nombre": "Aaron O'Connell",
-     "foto": "https://image.tmdb.org/t/p/w185/quD4wRw5kXmqsAxZM854928NS2z.jpg"
-    },
-    {
-     "nombre": "Donna Mills",
-     "foto": "https://image.tmdb.org/t/p/w185/h7vD4z6cj9KN9eXwz2PzVBZt9Os.jpg"
-    },
-    {
-     "nombre": "Melanie Nelson",
-     "foto": "https://image.tmdb.org/t/p/w185/bbO2KCwJzRrE5rgkzghKW870Pt3.jpg"
-    },
-    {
-     "nombre": "Ali Durham",
-     "foto": "https://image.tmdb.org/t/p/w185/4pnNvZYbPXNCfGSOHvntAUMuEm8.jpg"
-    },
-    {
-     "nombre": "Jill Adler",
-     "foto": "https://image.tmdb.org/t/p/w185/jcaiWuIFVFftcnIbl9yL2lVuPEB.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=TLwh4vgAyy8",
-   "temporadas_det": []
-  },
-  {
-   "id": "59031",
-   "titulo": "Milagro en Navidad",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-06",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia",
-    "Fantasía"
-   ],
-   "imdb": 5.4,
-   "rt": null,
-   "duracion": "1 h 32 min",
-   "sinopsis": "Santa Claus tiene amnesia después de que cae accidentalmente de su trineo y sólo la inocencia de un niño puede salvarlo. Mientras tanto, Santa tiene que luchar contra la incredulidad de un periodista.",
-   "poster": "https://image.tmdb.org/t/p/w342/5qOwQ76sVubcbvS0CcD4gp1rJzI.jpg",
-   "reparto": [
-    {
-     "nombre": "Leslie Nielsen",
-     "foto": "https://image.tmdb.org/t/p/w185/rMz3ZUmFE7lQCP51Ql7IcMHJIUZ.jpg"
-    },
-    {
-     "nombre": "Steven Eckholdt",
-     "foto": "https://image.tmdb.org/t/p/w185/c92K97FmnuVIGqIoKD6v6yH0w4Y.jpg"
-    },
-    {
-     "nombre": "Robyn Lively",
-     "foto": "https://image.tmdb.org/t/p/w185/tz4oKXOkJhHZezaQUTgo66gPn77.jpg"
-    },
-    {
-     "nombre": "Max Morrow",
-     "foto": "https://image.tmdb.org/t/p/w185/5GaDPIM6ryLfr0lyMCG3Mm0hoBp.jpg"
-    },
-    {
-     "nombre": "Tommy Davidson",
-     "foto": "https://image.tmdb.org/t/p/w185/p4v6LGzFkQPT4qhJ5dI2ZhPPTqM.jpg"
-    },
-    {
-     "nombre": "Darren Frost",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=r62xeFzH7a4",
-   "temporadas_det": []
-  },
-  {
-   "id": "3907",
-   "titulo": "Pacific Rim: Insurrección",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "expiring",
-   "fecha": "2026-12-06",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Fantasía",
-    "Ciencia ficción"
-   ],
-   "imdb": 5.7,
-   "rt": null,
-   "duracion": "2 h 00 min",
-   "sinopsis": "Un futuro cercano. Después de la primera invasión que sufrió la humanidad, la lucha aun no ha terminado. El planeta vuelve a ser asediado por los Kaiju, una raza de alienígenas colosales que emergen desde un portal interdimensional, con el objetivo de destruir a la raza humana.  Ante esta nueva amenaza para la cual los humanos no están preparados, los Jaegers, robots gigantes de guerra pilotados por dos personas para sobrellevar la inmensa carga neural que conlleva manipularlos, ya no están a la altura de lo que se les viene encima. Será entonces cuando los supervivientes de la primera invasión, además de nuevos personajes como el hijo de Pentecost (John Boyega), tendrán que idear la manera de sorprender al enorme enemigo, apostando por nuevas estrategias defensivas y de ataque. Con la Tierra en ruinas e intentando reconstruirse, esta nueva batalla puede ser decisiva para el futuro.",
-   "poster": "https://image.tmdb.org/t/p/w342/cAQRgMxyuy3qhjCitR0hHJhEPAI.jpg",
-   "reparto": [
-    {
-     "nombre": "John Boyega",
-     "foto": "https://image.tmdb.org/t/p/w185/3153CfpgZQXTzCY0i74WpJumMQe.jpg"
-    },
-    {
-     "nombre": "Scott Eastwood",
-     "foto": "https://image.tmdb.org/t/p/w185/tKJEy1bFNxvIj7sivsB7Us2ThmY.jpg"
-    },
-    {
-     "nombre": "Cailee Spaeny",
-     "foto": "https://image.tmdb.org/t/p/w185/iHC2aQL4aRNVvgAbxnpbVtBPQBp.jpg"
-    },
-    {
-     "nombre": "Jing Tian",
-     "foto": "https://image.tmdb.org/t/p/w185/7jP3VMJOMjx90EalALHnlWKU36n.jpg"
-    },
-    {
-     "nombre": "Rinko Kikuchi",
-     "foto": "https://image.tmdb.org/t/p/w185/lv4UuorZtC37VaFAHO205u4lS73.jpg"
-    },
-    {
-     "nombre": "Burn Gorman",
-     "foto": "https://image.tmdb.org/t/p/w185/hGmVCoFhe6FfOEvOQdQFuvEQibg.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=8BAhwgjMvnM",
-   "temporadas_det": []
-  },
-  {
-   "id": "5461092",
-   "titulo": "Six in the City",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "expiring",
-   "fecha": "2026-12-06",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 30 min",
-   "sinopsis": "After a man's promising romance ends in disaster, his five buddies come to cheer him up, only for past gripes to foul up their good intentions.",
-   "poster": "https://image.tmdb.org/t/p/w342/12M1e5ija5MDBe5e3EkINTZ4lYU.jpg",
-   "reparto": [
-    {
-     "nombre": "Xolani Mayekiso",
-     "foto": null
-    },
-    {
-     "nombre": "Anton David Jeftha",
-     "foto": "https://image.tmdb.org/t/p/w185/6SFEb4aj6fSCVo03r2bYsdwThPA.jpg"
-    },
-    {
-     "nombre": "Armand Aucamp",
-     "foto": "https://image.tmdb.org/t/p/w185/6scoxV13sTnnXFLqVNiHnJU53Yh.jpg"
-    },
-    {
-     "nombre": "Kagiso Modupe",
-     "foto": null
-    },
-    {
-     "nombre": "Carpo",
-     "foto": null
-    },
-    {
-     "nombre": "Nia Brown",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=0NEoY0SPyF4",
-   "temporadas_det": []
-  },
-  {
-   "id": "27050",
-   "titulo": "Karakuri Circus",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-07",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Misterio",
-    "Crimen",
-    "Animación",
-    "Drama"
-   ],
-   "imdb": 5.4,
-   "rt": null,
-   "duracion": "1 temporada, 36 episodios",
-   "sinopsis": "Masaru Saiga es un niño de quinto grado que aspira a convertirse en titiritero. Después de que Sadayoshi Saiga, el CEO de Saiga, el gigante fabricante de teléfonos domésticos, y el padre de Masaru fallece, Masaru hereda 18 mil millones de yenes. Masaru es blanco de su riqueza y es salvado por dos personas. Narumi Katō es un hombre que ha estudiado Kung-Fu y tiene una extraña enfermedad llamada \"síndrome de Zonapha\", y Shirogane es una mujer de cabello plateado que controla el títere \"Arurukan\" (Arlequín). Juntos, Masaru, Narumi y Shirogane son arrojados a varias conspiraciones por aquellos que intentan robarle la fortuna a Masaru.",
-   "poster": "https://image.tmdb.org/t/p/w342/5n4QAkGDDpujWlHNDU9nDDbLMBn.jpg",
-   "reparto": [
-    {
-     "nombre": "Chihiro Ueda",
-     "foto": "https://image.tmdb.org/t/p/w185/vPVTSLPEHb9qkbNq6uDWAKYY39q.jpg"
-    },
-    {
-     "nombre": "Rikiya Koyama",
-     "foto": "https://image.tmdb.org/t/p/w185/hsZm87BORLpzhaycBaWOD5xpjVC.jpg"
-    },
-    {
-     "nombre": "Megumi Hayashibara",
-     "foto": "https://image.tmdb.org/t/p/w185/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg"
-    },
-    {
-     "nombre": "Romi Park",
-     "foto": "https://image.tmdb.org/t/p/w185/fl9vyA3HEkOyTiZBJBhAR3OSmrO.jpg"
-    },
-    {
-     "nombre": "Masahiko Tanaka",
-     "foto": "https://image.tmdb.org/t/p/w185/ozi2h5bDv82EkYLJYSazrO3dzjh.jpg"
-    },
-    {
-     "nombre": "Akio Otsuka",
-     "foto": "https://image.tmdb.org/t/p/w185/uH9oiqOOgrsz2zNnouVZ1qPzDyb.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "El Telón Se Levanta",
-       "f": "2018-10-11"
-      },
-      {
-       "n": 2,
-       "t": "Promesa",
-       "f": "2018-10-19"
-      },
-      {
-       "n": 3,
-       "t": "Abismo",
-       "f": "2018-10-26"
-      },
-      {
-       "n": 4,
-       "t": "Tigre giratorio",
-       "f": "2018-11-01"
-      },
-      {
-       "n": 5,
-       "t": "Circo - Salida",
-       "f": "2018-11-08"
-      },
-      {
-       "n": 6,
-       "t": "Infierno",
-       "f": "2018-11-15"
-      },
-      {
-       "n": 7,
-       "t": "Demoníaco",
-       "f": "2018-11-22"
-      },
-      {
-       "n": 8,
-       "t": "Momento de Inicio, Momento de Fin",
-       "f": "2018-11-29"
-      },
-      {
-       "n": 9,
-       "t": "Memorias",
-       "f": "2018-12-06"
-      },
-      {
-       "n": 10,
-       "t": "Francine",
-       "f": "2018-12-13"
-      },
-      {
-       "n": 11,
-       "t": "Trompeteo",
-       "f": "2018-12-20"
-      },
-      {
-       "n": 12,
-       "t": "El comandante sin rostro",
-       "f": "2018-12-27"
-      },
-      {
-       "n": 13,
-       "t": "Lucila",
-       "f": "2019-01-10"
-      },
-      {
-       "n": 14,
-       "t": "Junto al mar, en la oscuridad de la noche",
-       "f": "2019-01-17"
-      },
-      {
-       "n": 15,
-       "t": "De vuelta al punto de partida",
-       "f": "2019-01-24"
-      },
-      {
-       "n": 16,
-       "t": "Encuentro",
-       "f": "2019-02-07"
-      },
-      {
-       "n": 17,
-       "t": "Visitante",
-       "f": "2019-02-14"
-      },
-      {
-       "n": 18,
-       "t": "Una sonrisa",
-       "f": "2019-02-21"
-      },
-      {
-       "n": 19,
-       "t": "La verdad detrás de la sombra",
-       "f": "2019-02-28"
-      },
-      {
-       "n": 20,
-       "t": "Negro sol",
-       "f": "2019-03-07"
-      },
-      {
-       "n": 21,
-       "t": "Diosa de plata",
-       "f": "2019-03-14"
-      },
-      {
-       "n": 22,
-       "t": "¡Dirígete a Harry!",
-       "f": "2019-03-21"
-      },
-      {
-       "n": 23,
-       "t": "El regreso del demonio",
-       "f": "2019-03-28"
-      },
-      {
-       "n": 24,
-       "t": "Escapar",
-       "f": "2019-04-04"
-      },
-      {
-       "n": 25,
-       "t": "En el Monte Saint-Michel",
-       "f": "2019-04-11"
-      },
-      {
-       "n": 26,
-       "t": "Espectáculo de animales",
-       "f": "2019-04-18"
-      },
-      {
-       "n": 27,
-       "t": "Descargar",
-       "f": "2019-04-25"
-      },
-      {
-       "n": 28,
-       "t": "Pig-chan se había ido",
-       "f": "2019-05-02"
-      },
-      {
-       "n": 29,
-       "t": "Lo que hizo Shirogane",
-       "f": "2019-05-09"
-      },
-      {
-       "n": 30,
-       "t": "Piedad",
-       "f": "2019-05-16"
-      },
-      {
-       "n": 31,
-       "t": "Meteorito negro",
-       "f": "2019-05-23"
-      },
-      {
-       "n": 32,
-       "t": "Despedida",
-       "f": "2019-05-30"
-      },
-      {
-       "n": 33,
-       "t": "El trío Nakamachi contra Lady Spider",
-       "f": "2019-06-06"
-      },
-      {
-       "n": 34,
-       "t": "Retaguardia",
-       "f": "2019-06-13"
-      },
-      {
-       "n": 35,
-       "t": "Abarcar",
-       "f": "2019-06-20"
-      },
-      {
-       "n": 36,
-       "t": "Cae el telón",
-       "f": "2019-06-27"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "4519",
-   "titulo": "Pesadilla en Elm Street: El origen",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-07",
-   "genero": "Terror",
-   "generos": [
-    "Terror",
-    "Misterio",
     "Suspense"
-   ],
-   "imdb": 5.2,
-   "rt": null,
-   "duracion": "1 h 35 min",
-   "sinopsis": "Versión contemporánea del clásico del cine de terror. Un grupo de adolescentes de los suburbios empiezan a ser perseguidos por Freddy Krueger, un asesino de aspecto terrible y con el rostro quemado que trata de acabar con ellos mientras duermen. Necesitan, pues, permanecer despiertos para protegerse mutuamente. Pero, si duermen, no hay escapatoria.",
-   "poster": "https://image.tmdb.org/t/p/w342/bvMPNFBUQMwqOYETldWDvrYe5sh.jpg",
-   "reparto": [
-    {
-     "nombre": "Rooney Mara",
-     "foto": "https://image.tmdb.org/t/p/w185/zT6UyHFHEQ9RcKykplWCycKBnoS.jpg"
-    },
-    {
-     "nombre": "Kyle Gallner",
-     "foto": "https://image.tmdb.org/t/p/w185/wfdywrw6K3ti1uW1IYDWbUtU8se.jpg"
-    },
-    {
-     "nombre": "Jackie Earle Haley",
-     "foto": "https://image.tmdb.org/t/p/w185/xDPeiyklN8f9Ilowsti4lGVbioj.jpg"
-    },
-    {
-     "nombre": "Katie Cassidy",
-     "foto": "https://image.tmdb.org/t/p/w185/v7cs7RFcfoiL8W1YRkZK5lBc57H.jpg"
-    },
-    {
-     "nombre": "Thomas Dekker",
-     "foto": "https://image.tmdb.org/t/p/w185/vO72HH4PfesrCwEioBJn2gR6ebC.jpg"
-    },
-    {
-     "nombre": "Kellan Lutz",
-     "foto": "https://image.tmdb.org/t/p/w185/pLzdFABlU6oS2BvlHlAN990woY1.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=aNWZVIYGapI",
-   "temporadas_det": []
-  },
-  {
-   "id": "7210",
-   "titulo": "Pesadilla en Elm Street 4 El amo del sueño",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-07",
-   "genero": "Terror",
-   "generos": [
-    "Terror",
-    "Suspense"
-   ],
-   "imdb": 5.6,
-   "rt": 59,
-   "duracion": "1 h 33 min",
-   "sinopsis": "Freddy Krueger vuelve a la vida después de su aparente muerte en la entrega anterior y comienza a matar a los chicos que viven en Elm Street. Pero, Kristen, capaz de atraer a los demás dentro de sus sueños, le concede este poder especial a su amiga Alice. Sin embargo, ésta se da cuenta de que Freddy está sacando partido a este extraño poder.",
-   "poster": "https://image.tmdb.org/t/p/w342/waLzjguZwn83nCtSuG22l87eHZx.jpg",
-   "reparto": [
-    {
-     "nombre": "Lisa Wilcox",
-     "foto": "https://image.tmdb.org/t/p/w185/hmYgN7mygzXMwO0cxOGsst4oSLB.jpg"
-    },
-    {
-     "nombre": "Robert Englund",
-     "foto": "https://image.tmdb.org/t/p/w185/cjGEkiavinHa1dnetDvnEhlD2Wm.jpg"
-    },
-    {
-     "nombre": "Rodney Eastman",
-     "foto": "https://image.tmdb.org/t/p/w185/orGHxNB2n9ZZ0QHHMohyvWiNKec.jpg"
-    },
-    {
-     "nombre": "Danny Hassel",
-     "foto": "https://image.tmdb.org/t/p/w185/6JVIfjmN0qoMtBlbIIX4FpWSA4l.jpg"
-    },
-    {
-     "nombre": "Andras Jones",
-     "foto": "https://image.tmdb.org/t/p/w185/ryhm1qk50QBILHE2zOXYzhCgSTd.jpg"
-    },
-    {
-     "nombre": "Tuesday Knight",
-     "foto": "https://image.tmdb.org/t/p/w185/9dWhs1E4emCHrfNRANupI18y39t.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=8MAAASH1n9M",
-   "temporadas_det": []
-  },
-  {
-   "id": "6917",
-   "titulo": "La nueva pesadilla de Wes Craven",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-07",
-   "genero": "Terror",
-   "generos": [
-    "Terror",
-    "Misterio",
-    "Fantasía"
-   ],
-   "imdb": 6.4,
-   "rt": 74,
-   "duracion": "1 h 52 min",
-   "sinopsis": "La actriz que protagonizó la primera «Pesadilla en Elm Street» se empieza a obsesionar con su personaje y con la presencia de Freddy Kruger. A la vez, recibe una oferta para hacer una nueva secuela de la serie, escrita por el propio Craven, que se inspira en los sueños de la chica.",
-   "poster": "https://image.tmdb.org/t/p/w342/sLLYfNEruiG8OTdF4MOKHfU7udi.jpg",
-   "reparto": [
-    {
-     "nombre": "Heather Langenkamp",
-     "foto": "https://image.tmdb.org/t/p/w185/1v3qxca6jvgTAo0T1CqC64DDpbK.jpg"
-    },
-    {
-     "nombre": "Robert Englund",
-     "foto": "https://image.tmdb.org/t/p/w185/cjGEkiavinHa1dnetDvnEhlD2Wm.jpg"
-    },
-    {
-     "nombre": "Miko Hughes",
-     "foto": "https://image.tmdb.org/t/p/w185/6oBM2RVDryymOi966ZkCNEDEsws.jpg"
-    },
-    {
-     "nombre": "Wes Craven",
-     "foto": "https://image.tmdb.org/t/p/w185/eqwl6owrYykeTGTpKxwcAkbEJmg.jpg"
-    },
-    {
-     "nombre": "David Newsom",
-     "foto": "https://image.tmdb.org/t/p/w185/mI2K8fYOgpPSO61idEN6aWS4nrc.jpg"
-    },
-    {
-     "nombre": "Tracy Middendorf",
-     "foto": "https://image.tmdb.org/t/p/w185/afoRivgnNmoKhfM6zaBIVCdSxB7.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=GRlKEpNCiF0",
-   "temporadas_det": []
-  },
-  {
-   "id": "8233",
-   "titulo": "Pesadilla final: La muerte de Freddy",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-07",
-   "genero": "Terror",
-   "generos": [
-    "Terror",
-    "Fantasía"
-   ],
-   "imdb": 4.8,
-   "rt": 24,
-   "duracion": "1 h 29 min",
-   "sinopsis": "Después de diez años, Freddy Krueger vuelve a sembrar el pánico entre los adolescentes de Springswood. Utiliza para su venganza a un joven amnésico que le servirá para revitalizar sus poderes y localizar a su propia hija.",
-   "poster": "https://image.tmdb.org/t/p/w342/dq8Q4SwqIvu2lBPxzMxRu5E6IA1.jpg",
-   "reparto": [
-    {
-     "nombre": "Lisa Zane",
-     "foto": "https://image.tmdb.org/t/p/w185/g4Q4T0masimLt6qWw2ZdPuSxMhR.jpg"
-    },
-    {
-     "nombre": "Robert Englund",
-     "foto": "https://image.tmdb.org/t/p/w185/cjGEkiavinHa1dnetDvnEhlD2Wm.jpg"
-    },
-    {
-     "nombre": "Shon Greenblatt",
-     "foto": "https://image.tmdb.org/t/p/w185/9HqYm3tmfCmNI0FOcRVOGTvOvU2.jpg"
-    },
-    {
-     "nombre": "Lezlie Deane",
-     "foto": "https://image.tmdb.org/t/p/w185/5W2Eq48gn8hTPGr2FLGrMGOieS8.jpg"
-    },
-    {
-     "nombre": "Yaphet Kotto",
-     "foto": "https://image.tmdb.org/t/p/w185/f0jquWLj22hvYf6PTIggdolhiDx.jpg"
-    },
-    {
-     "nombre": "Breckin Meyer",
-     "foto": "https://image.tmdb.org/t/p/w185/lKzhwW7qqQF4ZMGtRqakqrKrxzm.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=wgfsfDcnmIk",
-   "temporadas_det": []
-  },
-  {
-   "id": "6095",
-   "titulo": "Pesadilla en Elm Street 2: La venganza de Freddy",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-07",
-   "genero": "Terror",
-   "generos": [
-    "Terror"
-   ],
-   "imdb": 5.5,
-   "rt": 46,
-   "duracion": "1 h 25 min",
-   "sinopsis": "Una nueva familia se ha trasladado a Elm Street, a una casa que llevaba un buen tiempo deshabitada. Pasado poco tiempo allí, los jóvenes comienzan a tener extrañas pesadillas, tal y como ocurriese años atrás. Uno de ellos consigue darse cuenta de que Freddy intenta poseerle desde el mundo de los sueños, para pasar su obra al mundo real. Aunque intenta resistirse, no puede evitar que el asesino le obligue a realizar terribles acciones. Sólo la novia del joven puede hacer algo por salvar a su compañero, y acabar con Krueger.",
-   "poster": "https://image.tmdb.org/t/p/w342/54JsC5uy6l9HTeDmW1DGQ76dsc4.jpg",
-   "reparto": [
-    {
-     "nombre": "Mark Patton",
-     "foto": "https://image.tmdb.org/t/p/w185/5v6dcMn2WXYPJRqHrIkOzwoxW7M.jpg"
-    },
-    {
-     "nombre": "Robert Englund",
-     "foto": "https://image.tmdb.org/t/p/w185/cjGEkiavinHa1dnetDvnEhlD2Wm.jpg"
-    },
-    {
-     "nombre": "Kim Myers",
-     "foto": "https://image.tmdb.org/t/p/w185/2OG4T9eycO57rZn7tLDWcTOW3Nw.jpg"
-    },
-    {
-     "nombre": "Robert Rusler",
-     "foto": "https://image.tmdb.org/t/p/w185/dZ9ZU5afsftWHThl3YmoekhzJNA.jpg"
-    },
-    {
-     "nombre": "Clu Gulager",
-     "foto": "https://image.tmdb.org/t/p/w185/yknfEYk9ate8XdG3XnPr6WAEgwX.jpg"
-    },
-    {
-     "nombre": "Hope Lange",
-     "foto": "https://image.tmdb.org/t/p/w185/tSI2AeouDffP0V3Qb5nd1cmN83X.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=DHjt3H43dNI",
-   "temporadas_det": []
-  },
-  {
-   "id": "8290",
-   "titulo": "Pesadilla en Elm Street 5: El niño de los sueños",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-07",
-   "genero": "Terror",
-   "generos": [
-    "Terror",
-    "Suspense"
-   ],
-   "imdb": 5.1,
-   "rt": 32,
-   "duracion": "1 h 29 min",
-   "sinopsis": "Alice y Dan viven felices tras haber acabado con Freddy. Las pesadillas han terminado y Alice espera plácidamente que nazca su bebé. Ssin embargo, Freddy planea apoderarse del alma del hijo que espera Alice.",
-   "poster": "https://image.tmdb.org/t/p/w342/vUEPnN7ZkW3buaTDmosFubwC7ZH.jpg",
-   "reparto": [
-    {
-     "nombre": "Lisa Wilcox",
-     "foto": "https://image.tmdb.org/t/p/w185/hmYgN7mygzXMwO0cxOGsst4oSLB.jpg"
-    },
-    {
-     "nombre": "Robert Englund",
-     "foto": "https://image.tmdb.org/t/p/w185/cjGEkiavinHa1dnetDvnEhlD2Wm.jpg"
-    },
-    {
-     "nombre": "Danny Hassel",
-     "foto": "https://image.tmdb.org/t/p/w185/6JVIfjmN0qoMtBlbIIX4FpWSA4l.jpg"
-    },
-    {
-     "nombre": "Kelly Jo Minter",
-     "foto": "https://image.tmdb.org/t/p/w185/zVRys4W5kzkWefva3LvkF2bHMV3.jpg"
-    },
-    {
-     "nombre": "Erika Anderson",
-     "foto": "https://image.tmdb.org/t/p/w185/nMczWkfooECK0dCAhvMoej4Vjmy.jpg"
-    },
-    {
-     "nombre": "Nicholas Mele",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=xChllge8r7s",
-   "temporadas_det": []
-  },
-  {
-   "id": "1743",
-   "titulo": "Pesadilla en Elm Street",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-07",
-   "genero": "Terror",
-   "generos": [
-    "Terror"
-   ],
-   "imdb": 7.3,
-   "rt": 93,
-   "duracion": "1 h 31 min",
-   "sinopsis": "Varios jóvenes de una pequeña localidad tienen habitualmente pesadillas en las que son perseguidos por un hombre deformado por el fuego y que usa un guante terminado en afiladas cuchillas. Algunos de ellos comienzan a ser asesinados mientras duermen por este ser, que resulta ser un asesino al que los padres de estos jóvenes quemaron vivo hace varios años tras descubrir que había asesinado a varios niños.",
-   "poster": "https://image.tmdb.org/t/p/w342/qDmeYxsfNA68Bn7aW8HSkAuVmWf.jpg",
-   "reparto": [
-    {
-     "nombre": "Heather Langenkamp",
-     "foto": "https://image.tmdb.org/t/p/w185/1v3qxca6jvgTAo0T1CqC64DDpbK.jpg"
-    },
-    {
-     "nombre": "Robert Englund",
-     "foto": "https://image.tmdb.org/t/p/w185/cjGEkiavinHa1dnetDvnEhlD2Wm.jpg"
-    },
-    {
-     "nombre": "Johnny Depp",
-     "foto": "https://image.tmdb.org/t/p/w185/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg"
-    },
-    {
-     "nombre": "Amanda Wyss",
-     "foto": "https://image.tmdb.org/t/p/w185/9vSHplyPkPVyBo7OjdWTOVgYumn.jpg"
-    },
-    {
-     "nombre": "Jsu Garcia",
-     "foto": "https://image.tmdb.org/t/p/w185/fXbhpqgxV5a2mnZykuwxc6ecGyF.jpg"
-    },
-    {
-     "nombre": "John Saxon",
-     "foto": "https://image.tmdb.org/t/p/w185/rQh2ddJYtP3x2g1mnlFBQz547FO.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=CBcVZcornjI",
-   "temporadas_det": []
-  },
-  {
-   "id": "5355",
-   "titulo": "Pesadilla en Elm Street 3: Los guerreros del sueño",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-07",
-   "genero": "Terror",
-   "generos": [
-    "Terror",
-    "Suspense",
-    "Fantasía"
    ],
    "imdb": 6.7,
-   "rt": 69,
-   "duracion": "1 h 36 min",
-   "sinopsis": "Años después de los incidentes, Nancy se ha convertido en una psiquiatra especializado en terapia del sueño, pero Freddy también sigue en activo, y comienza a parecerse en los sueños de varios de los pacientes. Nancy los reúne a todos en busca de una forma de parar al monstruo.",
-   "poster": "https://image.tmdb.org/t/p/w342/ekWAcoQLZuXKh96tDJTQe5SFBsd.jpg",
-   "reparto": [
-    {
-     "nombre": "Patricia Arquette",
-     "foto": "https://image.tmdb.org/t/p/w185/jeThSouMatiuRiLkjDvSBLHpmq0.jpg"
-    },
-    {
-     "nombre": "Robert Englund",
-     "foto": "https://image.tmdb.org/t/p/w185/cjGEkiavinHa1dnetDvnEhlD2Wm.jpg"
-    },
-    {
-     "nombre": "Heather Langenkamp",
-     "foto": "https://image.tmdb.org/t/p/w185/1v3qxca6jvgTAo0T1CqC64DDpbK.jpg"
-    },
-    {
-     "nombre": "Craig Wasson",
-     "foto": "https://image.tmdb.org/t/p/w185/TIiSZkgapbFAHtJjWednWnTjOK.jpg"
-    },
-    {
-     "nombre": "Ken Sagoes",
-     "foto": "https://image.tmdb.org/t/p/w185/lPFKjzCKtPApH3djcwZ9rHous86.jpg"
-    },
-    {
-     "nombre": "Rodney Eastman",
-     "foto": "https://image.tmdb.org/t/p/w185/orGHxNB2n9ZZ0QHHMohyvWiNKec.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=POfLbCv-co8",
-   "temporadas_det": []
-  },
-  {
-   "id": "3837",
-   "titulo": "Freddy contra Jason",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-07",
-   "genero": "Terror",
-   "generos": [
-    "Terror"
-   ],
-   "imdb": 5.8,
-   "rt": 42,
-   "duracion": "1 h 37 min",
-   "sinopsis": "Freddy Krueger necesita el miedo de la gente para regresar, por lo que decide resucitar al temible Jason. Pero el protagonista de \"Viernes 13\" no está dispuesto a dejarle el camino libre.  Este formato que enfrenta a dos personajes míticos del celuloide no es nada nuevo en el cine: Frankenstein ya se encaró al hombre lobo en 1943 y 28 años más tarde resucitó para luchar contra Drácula. También, a lo largo del siglo XX, llegó el gigantesco Godzilla dispuesto a terminar con King Kong y una serie de mutantes que iban sembrando el pánico por Japón. En esta ocasión, fueron dos de los asesinos estrella de las películas de la década de 1980 los que se unieron. El resultado, el esperado: muertes, descuartizamientos y chicas ligeras de ropa.",
-   "poster": "https://image.tmdb.org/t/p/w342/yrLcECj5TI7AADVO33d7EG1Kk7t.jpg",
-   "reparto": [
-    {
-     "nombre": "Robert Englund",
-     "foto": "https://image.tmdb.org/t/p/w185/cjGEkiavinHa1dnetDvnEhlD2Wm.jpg"
-    },
-    {
-     "nombre": "Ken Kirzinger",
-     "foto": "https://image.tmdb.org/t/p/w185/h9PfH9SP4gO7H7RPEpLvQWLY3zW.jpg"
-    },
-    {
-     "nombre": "Monica Keena",
-     "foto": "https://image.tmdb.org/t/p/w185/kdtbk4jZxLAROwE2fd3Qwj7DQtL.jpg"
-    },
-    {
-     "nombre": "Jason Ritter",
-     "foto": "https://image.tmdb.org/t/p/w185/9i4YvUpSlQDzH0U8y5FWXQkaAGf.jpg"
-    },
-    {
-     "nombre": "Kelly Rowland",
-     "foto": "https://image.tmdb.org/t/p/w185/kos2E1Ecv6aH66UJYJT04VqEAYX.jpg"
-    },
-    {
-     "nombre": "Katharine Isabelle",
-     "foto": "https://image.tmdb.org/t/p/w185/hX6i25ieoEJEZ1jV81qob2Na0su.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Z3_UqWIAJck",
-   "temporadas_det": []
-  },
-  {
-   "id": "8731",
-   "titulo": "Carretera al infierno",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-07",
-   "genero": "Crimen",
-   "generos": [
-    "Crimen",
-    "Terror",
-    "Suspense"
-   ],
-   "imdb": 5.6,
    "rt": null,
-   "duracion": "1 h 30 min",
-   "sinopsis": "Un joven que viaja en su coche a través del estado de Texas recoge a un autoestopista que no tarda en confesarle que es un asesino. El joven asustado consigue deshacerse de él pensando que ha pasado el peligro. Sin embargo, el psicópata continua matando y deja pistas para que la policía inculpe al joven conductor.",
-   "poster": "https://image.tmdb.org/t/p/w342/aQmedYF5DK93E5wiGmetLFwU83S.jpg",
+   "duracion": "1 h 32 min",
+   "sinopsis": "Un misterioso renegado llamado Brayker se ve obligado a defender de un ejército de demonios insaciables, a un variopinto grupo de huéspedes en una pensión. Al frente de dicho ejército está el Recolector, un carismático ladrón de almas.",
+   "poster": "https://image.tmdb.org/t/p/w342/5TWaD9Fh8K2rk70aPn8BKlrlUk5.jpg",
    "reparto": [
     {
-     "nombre": "Sean Bean",
-     "foto": "https://image.tmdb.org/t/p/w185/kTjiABk3TJ3yI0Cto5RsvyT6V3o.jpg"
+     "nombre": "Billy Zane",
+     "foto": "https://image.tmdb.org/t/p/w185/wr4fuwLzQvW1G0MS7cmQ3ObFjvL.jpg"
     },
     {
-     "nombre": "Sophia Bush",
-     "foto": "https://image.tmdb.org/t/p/w185/dm4s2L4bChDZFIpjV01ELeNl05W.jpg"
+     "nombre": "William Sadler",
+     "foto": "https://image.tmdb.org/t/p/w185/rWeb2kjYCA7V9MC9kRwRpm57YoY.jpg"
     },
     {
-     "nombre": "Zachary Knighton",
-     "foto": "https://image.tmdb.org/t/p/w185/dtpt1IvPKHaEQmakARofIGhrJOL.jpg"
+     "nombre": "Jada Pinkett Smith",
+     "foto": "https://image.tmdb.org/t/p/w185/3RyvVVSlgRbZANDFkYiAsRMaHW.jpg"
     },
     {
-     "nombre": "Neal McDonough",
-     "foto": "https://image.tmdb.org/t/p/w185/3mI3i1CpjATSCta1Tb2qsyl1KCh.jpg"
+     "nombre": "CCH Pounder",
+     "foto": "https://image.tmdb.org/t/p/w185/yLOU0qA5MwJyoKMc0e4HyZz4oFV.jpg"
     },
     {
-     "nombre": "Kyle Davis",
-     "foto": "https://image.tmdb.org/t/p/w185/g2Y5tZEuRgGcj3IcknAK8Rj38SM.jpg"
+     "nombre": "Brenda Bakke",
+     "foto": "https://image.tmdb.org/t/p/w185/nCef3oKQVRsCi95s8fpUH9IXRsx.jpg"
     },
     {
-     "nombre": "Danny Bolero",
-     "foto": "https://image.tmdb.org/t/p/w185/sq57meg3Mz5cXcL1LAmFICClpj1.jpg"
+     "nombre": "Dick Miller",
+     "foto": "https://image.tmdb.org/t/p/w185/zyQXh8BkLg0DDo23pxJN2dy6Bqj.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=3_1aXWVl6DE",
-   "temporadas_det": []
-  },
-  {
-   "id": "30280",
-   "titulo": "La tutora",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-07",
-   "genero": "Terror",
-   "generos": [
-    "Terror",
-    "Suspense"
-   ],
-   "imdb": 5.4,
-   "rt": 25,
-   "duracion": "1 h 28 min",
-   "sinopsis": "Una joven pareja, que acaba de instalarse en la ciudad con su bebé, necesita una niñera que cuide de su hijo mientras ellos estén ausentes. Se ponen en contacto con la agencia \"El ángel guardián\", que les envía a tres candidatas. Aunque seleccionan a la primera de ellas, se tendrán que conformar con la segunda, ya que la elegida ha sufrido un inoportuno accidente. En cualquier caso, Camilla, la nueva niñera, parece un ser angelical capaz de cautivar a cualquiera. Pero las apariencias, a veces, engañan",
-   "poster": "https://image.tmdb.org/t/p/w342/5cBNRaWOXnyDSHLkMK5ZnoPzsYX.jpg",
-   "reparto": [
-    {
-     "nombre": "Jenny Seagrove",
-     "foto": "https://image.tmdb.org/t/p/w185/ihbxiN3aWehDcF5RZB3gGVsiTjN.jpg"
-    },
-    {
-     "nombre": "Dwier Brown",
-     "foto": "https://image.tmdb.org/t/p/w185/qaZRslaXk46RAPig6PDASf5msJu.jpg"
-    },
-    {
-     "nombre": "Carey Lowell",
-     "foto": "https://image.tmdb.org/t/p/w185/rTxHayWsDJQbVqR1sKjDghXZNUl.jpg"
-    },
-    {
-     "nombre": "Brad Hall",
-     "foto": "https://image.tmdb.org/t/p/w185/lh1iZA0lR5UpZAhaUaAIMswrIQg.jpg"
-    },
-    {
-     "nombre": "Miguel Ferrer",
-     "foto": "https://image.tmdb.org/t/p/w185/n6VZ8OQmozHmnJQRwR55gBH8Tl0.jpg"
-    },
-    {
-     "nombre": "Natalija Nogulich",
-     "foto": "https://image.tmdb.org/t/p/w185/axKrCucnVBd3Jdgrmse0GNlbaeC.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Uy6a-nfmdKg",
+   "trailer": "https://www.youtube.com/watch?v=2cT5Cg8H7ec",
    "temporadas_det": []
   },
   {
@@ -1292,6 +185,99 @@
    ]
   },
   {
+   "id": "8731",
+   "titulo": "Carretera al infierno",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-07",
+   "genero": "Crimen",
+   "generos": [
+    "Crimen",
+    "Terror",
+    "Suspense"
+   ],
+   "imdb": 5.6,
+   "rt": null,
+   "duracion": "1 h 30 min",
+   "sinopsis": "Un joven que viaja en su coche a través del estado de Texas recoge a un autoestopista que no tarda en confesarle que es un asesino. El joven asustado consigue deshacerse de él pensando que ha pasado el peligro. Sin embargo, el psicópata continua matando y deja pistas para que la policía inculpe al joven conductor.",
+   "poster": "https://image.tmdb.org/t/p/w342/aQmedYF5DK93E5wiGmetLFwU83S.jpg",
+   "reparto": [
+    {
+     "nombre": "Sean Bean",
+     "foto": "https://image.tmdb.org/t/p/w185/kTjiABk3TJ3yI0Cto5RsvyT6V3o.jpg"
+    },
+    {
+     "nombre": "Sophia Bush",
+     "foto": "https://image.tmdb.org/t/p/w185/dm4s2L4bChDZFIpjV01ELeNl05W.jpg"
+    },
+    {
+     "nombre": "Zachary Knighton",
+     "foto": "https://image.tmdb.org/t/p/w185/dtpt1IvPKHaEQmakARofIGhrJOL.jpg"
+    },
+    {
+     "nombre": "Neal McDonough",
+     "foto": "https://image.tmdb.org/t/p/w185/3mI3i1CpjATSCta1Tb2qsyl1KCh.jpg"
+    },
+    {
+     "nombre": "Kyle Davis",
+     "foto": "https://image.tmdb.org/t/p/w185/g2Y5tZEuRgGcj3IcknAK8Rj38SM.jpg"
+    },
+    {
+     "nombre": "Danny Bolero",
+     "foto": "https://image.tmdb.org/t/p/w185/sq57meg3Mz5cXcL1LAmFICClpj1.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=3_1aXWVl6DE",
+   "temporadas_det": []
+  },
+  {
+   "id": "30280",
+   "titulo": "La tutora",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-07",
+   "genero": "Terror",
+   "generos": [
+    "Terror",
+    "Suspense"
+   ],
+   "imdb": 5.4,
+   "rt": 25,
+   "duracion": "1 h 28 min",
+   "sinopsis": "Una joven pareja, que acaba de instalarse en la ciudad con su bebé, necesita una niñera que cuide de su hijo mientras ellos estén ausentes. Se ponen en contacto con la agencia \"El ángel guardián\", que les envía a tres candidatas. Aunque seleccionan a la primera de ellas, se tendrán que conformar con la segunda, ya que la elegida ha sufrido un inoportuno accidente. En cualquier caso, Camilla, la nueva niñera, parece un ser angelical capaz de cautivar a cualquiera. Pero las apariencias, a veces, engañan",
+   "poster": "https://image.tmdb.org/t/p/w342/5cBNRaWOXnyDSHLkMK5ZnoPzsYX.jpg",
+   "reparto": [
+    {
+     "nombre": "Jenny Seagrove",
+     "foto": "https://image.tmdb.org/t/p/w185/ihbxiN3aWehDcF5RZB3gGVsiTjN.jpg"
+    },
+    {
+     "nombre": "Dwier Brown",
+     "foto": "https://image.tmdb.org/t/p/w185/qaZRslaXk46RAPig6PDASf5msJu.jpg"
+    },
+    {
+     "nombre": "Carey Lowell",
+     "foto": "https://image.tmdb.org/t/p/w185/rTxHayWsDJQbVqR1sKjDghXZNUl.jpg"
+    },
+    {
+     "nombre": "Brad Hall",
+     "foto": "https://image.tmdb.org/t/p/w185/lh1iZA0lR5UpZAhaUaAIMswrIQg.jpg"
+    },
+    {
+     "nombre": "Miguel Ferrer",
+     "foto": "https://image.tmdb.org/t/p/w185/n6VZ8OQmozHmnJQRwR55gBH8Tl0.jpg"
+    },
+    {
+     "nombre": "Natalija Nogulich",
+     "foto": "https://image.tmdb.org/t/p/w185/axKrCucnVBd3Jdgrmse0GNlbaeC.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=Uy6a-nfmdKg",
+   "temporadas_det": []
+  },
+  {
    "id": "23294",
    "titulo": "In the Earth",
    "tipo": "p",
@@ -1335,53 +321,6 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=3Lqkfo7IymU",
-   "temporadas_det": []
-  },
-  {
-   "id": "12609",
-   "titulo": "Historias de la cripta: Caballero del diablo",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-07",
-   "genero": "Terror",
-   "generos": [
-    "Terror",
-    "Comedia",
-    "Suspense"
-   ],
-   "imdb": 6.7,
-   "rt": null,
-   "duracion": "1 h 32 min",
-   "sinopsis": "Un misterioso renegado llamado Brayker se ve obligado a defender de un ejército de demonios insaciables, a un variopinto grupo de huéspedes en una pensión. Al frente de dicho ejército está el Recolector, un carismático ladrón de almas.",
-   "poster": "https://image.tmdb.org/t/p/w342/5TWaD9Fh8K2rk70aPn8BKlrlUk5.jpg",
-   "reparto": [
-    {
-     "nombre": "Billy Zane",
-     "foto": "https://image.tmdb.org/t/p/w185/wr4fuwLzQvW1G0MS7cmQ3ObFjvL.jpg"
-    },
-    {
-     "nombre": "William Sadler",
-     "foto": "https://image.tmdb.org/t/p/w185/rWeb2kjYCA7V9MC9kRwRpm57YoY.jpg"
-    },
-    {
-     "nombre": "Jada Pinkett Smith",
-     "foto": "https://image.tmdb.org/t/p/w185/3RyvVVSlgRbZANDFkYiAsRMaHW.jpg"
-    },
-    {
-     "nombre": "CCH Pounder",
-     "foto": "https://image.tmdb.org/t/p/w185/yLOU0qA5MwJyoKMc0e4HyZz4oFV.jpg"
-    },
-    {
-     "nombre": "Brenda Bakke",
-     "foto": "https://image.tmdb.org/t/p/w185/nCef3oKQVRsCi95s8fpUH9IXRsx.jpg"
-    },
-    {
-     "nombre": "Dick Miller",
-     "foto": "https://image.tmdb.org/t/p/w185/zyQXh8BkLg0DDo23pxJN2dy6Bqj.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=2cT5Cg8H7ec",
    "temporadas_det": []
   },
   {
@@ -1614,6 +553,242 @@
    "temporadas_det": []
   },
   {
+   "id": "27050",
+   "titulo": "Karakuri Circus",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-08",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Misterio",
+    "Crimen",
+    "Animación",
+    "Drama"
+   ],
+   "imdb": 5.4,
+   "rt": null,
+   "duracion": "1 temporada, 36 episodios",
+   "sinopsis": "Masaru Saiga es un niño de quinto grado que aspira a convertirse en titiritero. Después de que Sadayoshi Saiga, el CEO de Saiga, el gigante fabricante de teléfonos domésticos, y el padre de Masaru fallece, Masaru hereda 18 mil millones de yenes. Masaru es blanco de su riqueza y es salvado por dos personas. Narumi Katō es un hombre que ha estudiado Kung-Fu y tiene una extraña enfermedad llamada \"síndrome de Zonapha\", y Shirogane es una mujer de cabello plateado que controla el títere \"Arurukan\" (Arlequín). Juntos, Masaru, Narumi y Shirogane son arrojados a varias conspiraciones por aquellos que intentan robarle la fortuna a Masaru.",
+   "poster": "https://image.tmdb.org/t/p/w342/5n4QAkGDDpujWlHNDU9nDDbLMBn.jpg",
+   "reparto": [
+    {
+     "nombre": "Chihiro Ueda",
+     "foto": "https://image.tmdb.org/t/p/w185/vPVTSLPEHb9qkbNq6uDWAKYY39q.jpg"
+    },
+    {
+     "nombre": "Rikiya Koyama",
+     "foto": "https://image.tmdb.org/t/p/w185/hsZm87BORLpzhaycBaWOD5xpjVC.jpg"
+    },
+    {
+     "nombre": "Megumi Hayashibara",
+     "foto": "https://image.tmdb.org/t/p/w185/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg"
+    },
+    {
+     "nombre": "Romi Park",
+     "foto": "https://image.tmdb.org/t/p/w185/fl9vyA3HEkOyTiZBJBhAR3OSmrO.jpg"
+    },
+    {
+     "nombre": "Masahiko Tanaka",
+     "foto": "https://image.tmdb.org/t/p/w185/ozi2h5bDv82EkYLJYSazrO3dzjh.jpg"
+    },
+    {
+     "nombre": "Akio Otsuka",
+     "foto": "https://image.tmdb.org/t/p/w185/uH9oiqOOgrsz2zNnouVZ1qPzDyb.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "El Telón Se Levanta",
+       "f": "2018-10-11"
+      },
+      {
+       "n": 2,
+       "t": "Promesa",
+       "f": "2018-10-19"
+      },
+      {
+       "n": 3,
+       "t": "Abismo",
+       "f": "2018-10-26"
+      },
+      {
+       "n": 4,
+       "t": "Tigre giratorio",
+       "f": "2018-11-01"
+      },
+      {
+       "n": 5,
+       "t": "Circo - Salida",
+       "f": "2018-11-08"
+      },
+      {
+       "n": 6,
+       "t": "Infierno",
+       "f": "2018-11-15"
+      },
+      {
+       "n": 7,
+       "t": "Demoníaco",
+       "f": "2018-11-22"
+      },
+      {
+       "n": 8,
+       "t": "Momento de Inicio, Momento de Fin",
+       "f": "2018-11-29"
+      },
+      {
+       "n": 9,
+       "t": "Memorias",
+       "f": "2018-12-06"
+      },
+      {
+       "n": 10,
+       "t": "Francine",
+       "f": "2018-12-13"
+      },
+      {
+       "n": 11,
+       "t": "Trompeteo",
+       "f": "2018-12-20"
+      },
+      {
+       "n": 12,
+       "t": "El comandante sin rostro",
+       "f": "2018-12-27"
+      },
+      {
+       "n": 13,
+       "t": "Lucila",
+       "f": "2019-01-10"
+      },
+      {
+       "n": 14,
+       "t": "Junto al mar, en la oscuridad de la noche",
+       "f": "2019-01-17"
+      },
+      {
+       "n": 15,
+       "t": "De vuelta al punto de partida",
+       "f": "2019-01-24"
+      },
+      {
+       "n": 16,
+       "t": "Encuentro",
+       "f": "2019-02-07"
+      },
+      {
+       "n": 17,
+       "t": "Visitante",
+       "f": "2019-02-14"
+      },
+      {
+       "n": 18,
+       "t": "Una sonrisa",
+       "f": "2019-02-21"
+      },
+      {
+       "n": 19,
+       "t": "La verdad detrás de la sombra",
+       "f": "2019-02-28"
+      },
+      {
+       "n": 20,
+       "t": "Negro sol",
+       "f": "2019-03-07"
+      },
+      {
+       "n": 21,
+       "t": "Diosa de plata",
+       "f": "2019-03-14"
+      },
+      {
+       "n": 22,
+       "t": "¡Dirígete a Harry!",
+       "f": "2019-03-21"
+      },
+      {
+       "n": 23,
+       "t": "El regreso del demonio",
+       "f": "2019-03-28"
+      },
+      {
+       "n": 24,
+       "t": "Escapar",
+       "f": "2019-04-04"
+      },
+      {
+       "n": 25,
+       "t": "En el Monte Saint-Michel",
+       "f": "2019-04-11"
+      },
+      {
+       "n": 26,
+       "t": "Espectáculo de animales",
+       "f": "2019-04-18"
+      },
+      {
+       "n": 27,
+       "t": "Descargar",
+       "f": "2019-04-25"
+      },
+      {
+       "n": 28,
+       "t": "Pig-chan se había ido",
+       "f": "2019-05-02"
+      },
+      {
+       "n": 29,
+       "t": "Lo que hizo Shirogane",
+       "f": "2019-05-09"
+      },
+      {
+       "n": 30,
+       "t": "Piedad",
+       "f": "2019-05-16"
+      },
+      {
+       "n": 31,
+       "t": "Meteorito negro",
+       "f": "2019-05-23"
+      },
+      {
+       "n": 32,
+       "t": "Despedida",
+       "f": "2019-05-30"
+      },
+      {
+       "n": 33,
+       "t": "El trío Nakamachi contra Lady Spider",
+       "f": "2019-06-06"
+      },
+      {
+       "n": 34,
+       "t": "Retaguardia",
+       "f": "2019-06-13"
+      },
+      {
+       "n": 35,
+       "t": "Abarcar",
+       "f": "2019-06-20"
+      },
+      {
+       "n": 36,
+       "t": "Cae el telón",
+       "f": "2019-06-27"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "4857",
    "titulo": "El círculo",
    "tipo": "p",
@@ -1707,6 +882,263 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=_Yk-8doDiA0",
    "temporadas_det": []
+  },
+  {
+   "id": "159421",
+   "titulo": "La maternal",
+   "tipo": "p",
+   "plataforma": "hbo",
+   "estado": "expiring",
+   "fecha": "2026-12-09",
+   "genero": "Drama",
+   "generos": [
+    "Drama"
+   ],
+   "imdb": 5.6,
+   "rt": 93,
+   "duracion": "2 h 02 min",
+   "sinopsis": "Contará la difícil y casi tóxica relación entre una madre y su hija Carla. Forzada a ir a un hogar de acogida por los servicios sociales tras quedarse embarazada, Carla dará a luz allí y tendrá que enfrentarse a un mundo de perplejidades, decisiones y situaciones complicadas junto con otras jóvenes madres del centro.",
+   "poster": "https://image.tmdb.org/t/p/w342/3MSSx8RAkBIUPlZa4DpiDq2mxyH.jpg",
+   "reparto": [
+    {
+     "nombre": "Carla Quílez",
+     "foto": "https://image.tmdb.org/t/p/w185/3GjVdHqn9JJQtcE8EOWuVHmiTgo.jpg"
+    },
+    {
+     "nombre": "Ángela Cervantes",
+     "foto": "https://image.tmdb.org/t/p/w185/6xuqdztAtOPVVyE2DRpcotN7iUJ.jpg"
+    },
+    {
+     "nombre": "Jordan Cornejo",
+     "foto": null
+    },
+    {
+     "nombre": "Clàudia Dalmau",
+     "foto": "https://image.tmdb.org/t/p/w185/62nvSKBtbdxMmaMyxqDDql421Cf.jpg"
+    },
+    {
+     "nombre": "Estel Collado",
+     "foto": null
+    },
+    {
+     "nombre": "Claudia Medina",
+     "foto": null
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=qNVFApRpT_s",
+   "temporadas_det": []
+  },
+  {
+   "id": "84059",
+   "titulo": "Ismael",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-09",
+   "genero": "Drama",
+   "generos": [
+    "Drama"
+   ],
+   "imdb": 5.7,
+   "rt": null,
+   "duracion": "1 h 46 min",
+   "sinopsis": "Ismael Tchou, un niño mulato de 8 años, se fuga en el AVE rumbo a Barcelona para conocer a su padre. Su única pista es la dirección de un apartamento, escrita en el remite de una carta dirigida a su madre. Cuando encuentra el edificio, en el apartamento sólo está Nora, una elegante mujer de unos 50 años.",
+   "poster": "https://image.tmdb.org/t/p/w342/rSBDObfZLedaoxpJy8LYuCroD6F.jpg",
+   "reparto": [
+    {
+     "nombre": "Mario Casas",
+     "foto": "https://image.tmdb.org/t/p/w185/y0H8jDiOZqYKZkamv2z4cV9FLsl.jpg"
+    },
+    {
+     "nombre": "Belén Rueda",
+     "foto": "https://image.tmdb.org/t/p/w185/aDsAbbf492dFKBuZ9Bd7sWo2Hfl.jpg"
+    },
+    {
+     "nombre": "Juan Diego Botto",
+     "foto": "https://image.tmdb.org/t/p/w185/6iu1uNMl511ZmEn0y828ZeLiuox.jpg"
+    },
+    {
+     "nombre": "Sergi López",
+     "foto": "https://image.tmdb.org/t/p/w185/n3HcmUflYYaHUiQmzaayi0yqcRf.jpg"
+    },
+    {
+     "nombre": "Ella Kweku",
+     "foto": "https://image.tmdb.org/t/p/w185/uLWH0LStLcIIrJHbWs0gU6w9d7i.jpg"
+    },
+    {
+     "nombre": "Larsson do Amaral",
+     "foto": null
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=0VtgHqGmCGo",
+   "temporadas_det": []
+  },
+  {
+   "id": "35148",
+   "titulo": "Dos",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-09",
+   "genero": "Suspense",
+   "generos": [
+    "Suspense",
+    "Terror"
+   ],
+   "imdb": 4.5,
+   "rt": 50,
+   "duracion": "1 h 10 min",
+   "sinopsis": "Un hombre y una mujer se despiertan pegados por el abdomen. David y Sara no se conocen. Ambos están desnudos. Ambos rondan los 35 años. Están en un lugar misterioso que no reconocen. Por el aspecto del lugar, parece una habitación de hotel. Tras el susto inicial, tratan de mantener la calma e intentar pensar porqué están ahí. No recuerdan cómo han llegado hasta la misteriosa habitación, ni qué hicieron las horas antes. David sugiere la posibilidad de que hayan sido drogados y secuestrados. Ambos deben confiar en el otro para desvelar el misterio, pero Sara sospecha de David. Mientras intentan atar cabos, descubren que estar pegados dificulta en extremo hasta las actividades más mundanas (además de hacer que aflore una inevitable atracción mutua a pesar de las circunstancias). Ambos se ven obligados a compartir con un desconocido sus secretos más íntimos y vergonzosos para poder descifrar el misterio.",
+   "poster": "https://image.tmdb.org/t/p/w342/v23nJWsYGaI3ysikMBWJgIjcGwL.jpg",
+   "reparto": [
+    {
+     "nombre": "Pablo Derqui",
+     "foto": "https://image.tmdb.org/t/p/w185/aqwJOsmnqbigPR5tZ6QFp4Q25XM.jpg"
+    },
+    {
+     "nombre": "Marina Gatell",
+     "foto": "https://image.tmdb.org/t/p/w185/t3yeuxuE3X2JmB8uAw63hIxOW7h.jpg"
+    },
+    {
+     "nombre": "Kandido Uranga",
+     "foto": "https://image.tmdb.org/t/p/w185/wbI5XwwzaqxcxctuqNMHG3Qecmr.jpg"
+    },
+    {
+     "nombre": "Anna Chincho Serrano",
+     "foto": null
+    },
+    {
+     "nombre": "Esteban Galilea",
+     "foto": null
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=xhbuapz54Is",
+   "temporadas_det": []
+  },
+  {
+   "id": "6636",
+   "titulo": "Cigüeñas",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-09",
+   "genero": "Aventura",
+   "generos": [
+    "Aventura",
+    "Animación",
+    "Comedia",
+    "Familia"
+   ],
+   "imdb": 6.7,
+   "rt": 65,
+   "duracion": "1 h 29 min",
+   "sinopsis": "En Montaña Cigüeña, viven las cigüeñas que hace tiempo enviaban bebés a los padres de todo el mundo. Ahora distribuyen los paquetes de una compañía mundial de Internet. Junior, la mejor cigüeña repartidora de la compañía, está a punto de conseguir un ascenso, pero accidentalemete activa la Máquina de Producción de Bebés y el resultado es una adorable niña ilegal. Para evitar que su jefe se entere, Junior y su amiga Tulip, el único ser humano de Montaña Cigüeña, se apresuran a entregar el bebé en un viaje salvaje que podría afectar a la integridad de más de una familia y restablecer la verdadera misión de las cigüeñas en el mundo. Debut en el largometraje de Doug Sweetland, responsable del corto de Pixar \"Presto\" (2008).",
+   "poster": "https://image.tmdb.org/t/p/w342/eEyLLrcUAvmAn6OoZwEvzCUG6Z6.jpg",
+   "reparto": [
+    {
+     "nombre": "Andy Samberg",
+     "foto": "https://image.tmdb.org/t/p/w185/jMXU5oG3i93SH1yhkpbBGskFiJl.jpg"
+    },
+    {
+     "nombre": "Katie Crown",
+     "foto": "https://image.tmdb.org/t/p/w185/mpkqHBsRDs4EAbmWCD0xswicruI.jpg"
+    },
+    {
+     "nombre": "Kelsey Grammer",
+     "foto": "https://image.tmdb.org/t/p/w185/qn38jJHEqRBsj50Gqo2uM38fgJx.jpg"
+    },
+    {
+     "nombre": "Jennifer Aniston",
+     "foto": "https://image.tmdb.org/t/p/w185/PBSCmHDFdCMBhjx0EbXpTw4Z94.jpg"
+    },
+    {
+     "nombre": "Ty Burrell",
+     "foto": "https://image.tmdb.org/t/p/w185/4dwlnG1dcEPAf2cjNsYbYJn5E8Y.jpg"
+    },
+    {
+     "nombre": "Anton Starkman",
+     "foto": "https://image.tmdb.org/t/p/w185/xE02bcv2kB6aOZusT1JXSeilDWS.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=O3W90X_O3JE",
+   "temporadas_det": []
+  },
+  {
+   "id": "25369065",
+   "titulo": "The F Ward",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "new",
+   "fecha": "2026-12-07",
+   "genero": "Drama",
+   "generos": [
+    "Drama"
+   ],
+   "imdb": 5.6,
+   "rt": null,
+   "duracion": "1 temporada, 6 episodios",
+   "sinopsis": "Los internos con problemas tienen su última oportunidad en el Hospital Pines de Sídney, donde luchan contra demonios personales y fracasos del pasado mientras tratan a pacientes en situaciones de vida o muerte.",
+   "poster": "https://image.tmdb.org/t/p/w342/7OGSrmR4U1cRwj9rNYVac8qVg5C.jpg",
+   "reparto": [
+    {
+     "nombre": "Anna Friel",
+     "foto": "https://image.tmdb.org/t/p/w185/uY9ugiMtyvNp8cN7jvNZfin7sud.jpg"
+    },
+    {
+     "nombre": "Ioane Sa'ula",
+     "foto": "https://image.tmdb.org/t/p/w185/bW1Uf7t2JlMbmTk2NPm3KsLdQzQ.jpg"
+    },
+    {
+     "nombre": "Alex Fitzalan",
+     "foto": "https://image.tmdb.org/t/p/w185/c14nf6t9bBWoyShL2zAsBPtok02.jpg"
+    },
+    {
+     "nombre": "Dan Wyllie",
+     "foto": "https://image.tmdb.org/t/p/w185/87jbUjYxj1hoTAIZOLz0VpXs81A.jpg"
+    },
+    {
+     "nombre": "Lola Bond",
+     "foto": "https://image.tmdb.org/t/p/w185/bw2wRTutvnkp7hKWLgVfJUZjI3U.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=1z_UcqJIfPo",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2026-07-17"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2026-07-17"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2026-07-17"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2026-07-17"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2026-07-17"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2026-07-17"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "24859073",
@@ -3450,6 +2882,41 @@
       {
        "n": 1,
        "t": "Episodio 1",
+       "f": "2026-12-17"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2026-12-17"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2026-12-17"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2026-12-17"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2026-12-17"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2026-12-17"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2026-12-17"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
        "f": "2026-12-17"
       }
      ]
