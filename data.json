@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T01:40:04+00:00",
+ "generado": "2026-12-08T17:56:45+00:00",
  "pais": "ES",
  "items": [
   {
@@ -1589,81 +1589,51 @@
    "temporadas_det": []
   },
   {
-   "id": "25369065",
-   "titulo": "The F Ward",
-   "tipo": "s",
-   "plataforma": "prime",
+   "id": "3139",
+   "titulo": "La historia interminable",
+   "tipo": "p",
+   "plataforma": "hbo",
    "estado": "new",
-   "fecha": "2026-12-07",
-   "genero": "Drama",
+   "fecha": "2026-12-08",
+   "genero": "Aventura",
    "generos": [
-    "Drama"
+    "Aventura",
+    "Fantasía",
+    "Familia"
    ],
-   "imdb": 5.6,
-   "rt": null,
-   "duracion": "1 temporada, 6 episodios",
-   "sinopsis": "Los internos con problemas tienen su última oportunidad en el Hospital Pines de Sídney, donde luchan contra demonios personales y fracasos del pasado mientras tratan a pacientes en situaciones de vida o muerte.",
-   "poster": "https://image.tmdb.org/t/p/w342/7OGSrmR4U1cRwj9rNYVac8qVg5C.jpg",
+   "imdb": 7.2,
+   "rt": 83,
+   "duracion": "1 h 35 min",
+   "sinopsis": "Bastián Baltasar Bux es un niño de once años que descubre en una antigua librería un libro titulado “La historia interminable”, el cual posee poderes mágicos. Esa magia hace que el mismo Bastián se convierta en un héroe de esa historia que parece no terminarse nunca, en la que se unirá a Atreyu, otro niño, con el objetivo de salvar al mundo de fantasía.Escondido en el desván de su colegio, Bastián devora durante las horas de clase este enigmático libro, que relata la destrucción de todo un mundo lleno de fantasía. Una especie de \"Nada\" misteriosa destruye todo el país y a todas las criaturas que lo habitan. A medida que avanza en su lectura, Bastián se da cuenta de que la salvación de Fantasía depende de él; de que consiga entrar en el libro.",
+   "poster": "https://image.tmdb.org/t/p/w342/rXAJUv3QfGxIEo8pVAjRPS58paB.jpg",
    "reparto": [
     {
-     "nombre": "Anna Friel",
-     "foto": "https://image.tmdb.org/t/p/w185/uY9ugiMtyvNp8cN7jvNZfin7sud.jpg"
+     "nombre": "Noah Hathaway",
+     "foto": "https://image.tmdb.org/t/p/w185/ceJroN6JLOKOJUC4AOXq0yKHAXO.jpg"
     },
     {
-     "nombre": "Ioane Sa'ula",
-     "foto": "https://image.tmdb.org/t/p/w185/bW1Uf7t2JlMbmTk2NPm3KsLdQzQ.jpg"
+     "nombre": "Barret Oliver",
+     "foto": "https://image.tmdb.org/t/p/w185/1qf7uNR1rIp7wGAJTnlcMVCK3e3.jpg"
     },
     {
-     "nombre": "Alex Fitzalan",
-     "foto": "https://image.tmdb.org/t/p/w185/c14nf6t9bBWoyShL2zAsBPtok02.jpg"
+     "nombre": "Tami Stronach",
+     "foto": "https://image.tmdb.org/t/p/w185/hxekEPKrKNlNAiS16n3wPI4asOf.jpg"
     },
     {
-     "nombre": "Dan Wyllie",
-     "foto": "https://image.tmdb.org/t/p/w185/87jbUjYxj1hoTAIZOLz0VpXs81A.jpg"
+     "nombre": "Alan Oppenheimer",
+     "foto": "https://image.tmdb.org/t/p/w185/5UAa7wSnoh6JwiAKciCCKB9dnro.jpg"
     },
     {
-     "nombre": "Lola Bond",
-     "foto": "https://image.tmdb.org/t/p/w185/bw2wRTutvnkp7hKWLgVfJUZjI3U.jpg"
+     "nombre": "Sydney Bromley",
+     "foto": "https://image.tmdb.org/t/p/w185/tVm0ayO46JYkILUheGJalNUSJWe.jpg"
+    },
+    {
+     "nombre": "Patricia Hayes",
+     "foto": "https://image.tmdb.org/t/p/w185/osNIQPTHJ9e5ct7r1Q1G4tzRceu.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=1z_UcqJIfPo",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2026-07-17"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2026-07-17"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2026-07-17"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2026-07-17"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2026-07-17"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2026-07-17"
-      }
-     ]
-    }
-   ]
+   "trailer": "https://www.youtube.com/watch?v=ToUgsvlsemo",
+   "temporadas_det": []
   },
   {
    "id": "237765",
@@ -5249,7 +5219,7 @@
     "Familia",
     "Película de TV"
    ],
-   "imdb": 5.8,
+   "imdb": 5.7,
    "rt": null,
    "duracion": "1 h 36 min",
    "sinopsis": "Santa Claus se ha jubilado y este año será su hijo Nick (Steve Guttenberg) quien se encargue de hacer felices a todos los niños del mundo. Pero para esta labor necesita casarse con su actual novia, Beth (Crystal Bernard), ya que hay tareas que sólo puede desempeñar la Señora Claus. La madre de la novia, una millonaria cursi y estirada, no imagina la identidad de su futuro yerno, y su hija no encuentra el momento de desvelarle el secreto.",
@@ -5467,31 +5437,6 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=ThMZMdH3gVA",
-   "temporadas_det": []
-  },
-  {
-   "id": "24859073",
-   "titulo": "The Baddest Speechwriter of All",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-08",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "29 min",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/4rkG2U0OOauyiYLYsBdfuikLlWY.jpg",
-   "reparto": [
-    {
-     "nombre": "Clarence B. Jones",
-     "foto": "https://image.tmdb.org/t/p/w185/9nUf8mHAVEiQcdbDTMJ5pXebEz.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=gHV06F8JJKQ",
    "temporadas_det": []
   },
   {
@@ -6275,35 +6220,6 @@
      ]
     }
    ]
-  },
-  {
-   "id": "27915161",
-   "titulo": "Recep İvedik 8: Veresiye",
-   "tipo": "p",
-   "plataforma": "disney",
-   "estado": "upcoming",
-   "fecha": "2026-12-11",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/mpdCEMQwFn9Oq5sjix5EMc4mZQf.jpg",
-   "reparto": [
-    {
-     "nombre": "Şahan Gökbakar",
-     "foto": "https://image.tmdb.org/t/p/w185/gCNAAe0irKuZpbI1yfEbbWMJteE.jpg"
-    },
-    {
-     "nombre": "Nurullah Çelebi",
-     "foto": "https://image.tmdb.org/t/p/w185/9q9wQnAuGfjTqOm80Sb68bE6c06.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
   },
   {
    "id": "16820500",
@@ -8110,6 +8026,166 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=fJH-wfSXnWg",
+   "temporadas_det": []
+  },
+  {
+   "id": "24974430",
+   "titulo": "Harry Potter",
+   "tipo": "s",
+   "plataforma": "hbo",
+   "estado": "upcoming",
+   "fecha": "2026-12-25",
+   "genero": "Ciencia ficción",
+   "generos": [
+    "Ciencia ficción",
+    "Fantasía",
+    "Acción",
+    "Aventura"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 temporada, 8 episodios",
+   "sinopsis": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado.",
+   "poster": "https://image.tmdb.org/t/p/w342/a2GxWR4986mkv2xBsl4xrf85eHj.jpg",
+   "reparto": [
+    {
+     "nombre": "Dominic McLaughlin",
+     "foto": "https://image.tmdb.org/t/p/w185/bwowrScWZtW7L3gDMFHxdOPEcsc.jpg"
+    },
+    {
+     "nombre": "Arabella Stanton",
+     "foto": "https://image.tmdb.org/t/p/w185/xbX7L0K6tRMoJmUx7Bbk6ffpGSH.jpg"
+    },
+    {
+     "nombre": "Alastair Stout",
+     "foto": "https://image.tmdb.org/t/p/w185/TLQVKkAn0IqCow3zrIccDhF4kB.jpg"
+    },
+    {
+     "nombre": "John Lithgow",
+     "foto": "https://image.tmdb.org/t/p/w185/ajfuBSm1HuVqFJlbTmAlza62Xxr.jpg"
+    },
+    {
+     "nombre": "Janet McTeer",
+     "foto": "https://image.tmdb.org/t/p/w185/qOKAI6aunD4J5MXiwwomAhI3jI2.jpg"
+    },
+    {
+     "nombre": "Paapa Essiedu",
+     "foto": "https://image.tmdb.org/t/p/w185/qOPbY9zD3DHXzLnu0U9aNKT6Y7t.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=SJVmeJaS44s",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2026-12-25"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2026-12-25"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2027-01-03"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2027-01-10"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2027-01-17"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2027-01-24"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2027-01-31"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2027-02-07"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "27886560",
+   "titulo": "크로스 2",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "upcoming",
+   "fecha": "2026-12-25",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Comedia"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 h 53 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/ym2DZMaUA9slGG18LGN7OfvbXeV.jpg",
+   "reparto": [
+    {
+     "nombre": "황정민",
+     "foto": "https://image.tmdb.org/t/p/w185/hKF1uh0iEfuZlBE79CXPw415qyn.jpg"
+    },
+    {
+     "nombre": "염정아",
+     "foto": "https://image.tmdb.org/t/p/w185/5qIkgP0VcfF0YhO3bixzBtA1jH2.jpg"
+    },
+    {
+     "nombre": "정만식",
+     "foto": "https://image.tmdb.org/t/p/w185/uW7hAs6t6ucVNpTBE5skFVHCoqx.jpg"
+    },
+    {
+     "nombre": "윤경호",
+     "foto": "https://image.tmdb.org/t/p/w185/217cVZqyvJypi4OR1uvxoaJxvLm.jpg"
+    },
+    {
+     "nombre": "임성재",
+     "foto": "https://image.tmdb.org/t/p/w185/ncRZs8msrPP3oS8KbZsvsXeq4VJ.jpg"
+    },
+    {
+     "nombre": "차인표",
+     "foto": "https://image.tmdb.org/t/p/w185/6jEKHfZLxB0KWur27iDZ7O1TQVK.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27897608",
+   "titulo": "NFL Netflix Gameday: Thanksgiving Eve, Packers vs. Rams",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "upcoming",
+   "fecha": "2026-12-25",
+   "genero": "Familia",
+   "generos": [
+    "Familia"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "6 h 19 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/2lbMJUln8u3z3CBBkmVxZ9Eh7u6.jpg",
+   "reparto": [],
+   "trailer": null,
    "temporadas_det": []
   }
  ]
