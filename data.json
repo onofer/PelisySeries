@@ -1,109 +1,51 @@
 {
- "generado": "2026-12-09T03:34:12+00:00",
+ "generado": "2026-12-09T20:20:33+00:00",
  "pais": "ES",
  "items": [
   {
-   "id": "7259",
-   "titulo": "Déjame entrar",
-   "tipo": "s",
+   "id": "159421",
+   "titulo": "La maternal",
+   "tipo": "p",
    "plataforma": "prime",
    "estado": "expiring",
    "fecha": "2026-12-09",
    "genero": "Drama",
    "generos": [
-    "Drama",
-    "Ciencia ficción",
-    "Fantasía"
+    "Drama"
    ],
-   "imdb": 6.6,
-   "rt": null,
-   "duracion": "1 temporada, 10 episodios",
-   "sinopsis": "Las vidas de Mark y su hija de 12 años cambiaron para siempre 10 años antes cuando ella se convirtió en vampiro. Encerrada a los 12 años, quizás para siempre, Eleanor vive una vida cerrada, solo puede salir de noche, mientras que su padre hace todo lo posible para proporcionarle la cantidad mínima de sangre humana que necesita para mantenerse con vida.",
-   "poster": "https://image.tmdb.org/t/p/w342/e7ytS9Gf6dObAqAuBtG6gvky8iC.jpg",
+   "imdb": 5.6,
+   "rt": 93,
+   "duracion": "2 h 02 min",
+   "sinopsis": "Contará la difícil y casi tóxica relación entre una madre y su hija Carla. Forzada a ir a un hogar de acogida por los servicios sociales tras quedarse embarazada, Carla dará a luz allí y tendrá que enfrentarse a un mundo de perplejidades, decisiones y situaciones complicadas junto con otras jóvenes madres del centro.",
+   "poster": "https://image.tmdb.org/t/p/w342/3MSSx8RAkBIUPlZa4DpiDq2mxyH.jpg",
    "reparto": [
     {
-     "nombre": "Madison Taylor Baez",
-     "foto": "https://image.tmdb.org/t/p/w185/A89xgB4GcOCvj5JmC431TnyKqT4.jpg"
+     "nombre": "Carla Quílez",
+     "foto": "https://image.tmdb.org/t/p/w185/3GjVdHqn9JJQtcE8EOWuVHmiTgo.jpg"
     },
     {
-     "nombre": "Ian Foreman",
-     "foto": "https://image.tmdb.org/t/p/w185/jemjGege3JFSQR38KArIBAC2tap.jpg"
+     "nombre": "Ángela Cervantes",
+     "foto": "https://image.tmdb.org/t/p/w185/6xuqdztAtOPVVyE2DRpcotN7iUJ.jpg"
     },
     {
-     "nombre": "Demián Bichir",
-     "foto": "https://image.tmdb.org/t/p/w185/pnp0AGmWu9yaT8HSyYG9VFhYw45.jpg"
+     "nombre": "Jordan Cornejo",
+     "foto": null
     },
     {
-     "nombre": "Anika Noni Rose",
-     "foto": "https://image.tmdb.org/t/p/w185/d7aLtuNXBqVtqNnZl8wXsFV4ML5.jpg"
+     "nombre": "Clàudia Dalmau",
+     "foto": "https://image.tmdb.org/t/p/w185/62nvSKBtbdxMmaMyxqDDql421Cf.jpg"
     },
     {
-     "nombre": "Grace Gummer",
-     "foto": "https://image.tmdb.org/t/p/w185/z9MiGb1QdivKRYCgxcbcPALOkI4.jpg"
+     "nombre": "Estel Collado",
+     "foto": null
     },
     {
-     "nombre": "Jacob Buster",
-     "foto": "https://image.tmdb.org/t/p/w185/edViASYRJwGdGnLZSV5ejEUFA5Q.jpg"
+     "nombre": "Claudia Medina",
+     "foto": null
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=cQBVE08gb1g",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Cualquier cosa por sangre",
-       "f": "2022-10-09"
-      },
-      {
-       "n": 2,
-       "t": "Intercesores",
-       "f": "2022-10-16"
-      },
-      {
-       "n": 3,
-       "t": "Vidrio roto",
-       "f": "2022-10-23"
-      },
-      {
-       "n": 4,
-       "t": "Salidas",
-       "f": "2022-10-30"
-      },
-      {
-       "n": 5,
-       "t": "Quoquo Modo Necessarium",
-       "f": "2022-11-06"
-      },
-      {
-       "n": 6,
-       "t": "Astrónomos",
-       "f": "2022-11-13"
-      },
-      {
-       "n": 7,
-       "t": "Más de lo que sabrás jamás",
-       "f": "2022-11-20"
-      },
-      {
-       "n": 8,
-       "t": "O quedarse y morir",
-       "f": "2022-11-27"
-      },
-      {
-       "n": 9,
-       "t": "Monstruo",
-       "f": "2022-12-04"
-      },
-      {
-       "n": 10,
-       "t": "¿Qué se hace en la oscuridad?",
-       "f": "2022-12-11"
-      }
-     ]
-    }
-   ]
+   "trailer": "https://www.youtube.com/watch?v=qNVFApRpT_s",
+   "temporadas_det": []
   },
   {
    "id": "15792544",
@@ -156,51 +98,6 @@
    "id": "159421",
    "titulo": "La maternal",
    "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-09",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": 5.6,
-   "rt": 93,
-   "duracion": "2 h 02 min",
-   "sinopsis": "Contará la difícil y casi tóxica relación entre una madre y su hija Carla. Forzada a ir a un hogar de acogida por los servicios sociales tras quedarse embarazada, Carla dará a luz allí y tendrá que enfrentarse a un mundo de perplejidades, decisiones y situaciones complicadas junto con otras jóvenes madres del centro.",
-   "poster": "https://image.tmdb.org/t/p/w342/3MSSx8RAkBIUPlZa4DpiDq2mxyH.jpg",
-   "reparto": [
-    {
-     "nombre": "Carla Quílez",
-     "foto": "https://image.tmdb.org/t/p/w185/3GjVdHqn9JJQtcE8EOWuVHmiTgo.jpg"
-    },
-    {
-     "nombre": "Ángela Cervantes",
-     "foto": "https://image.tmdb.org/t/p/w185/6xuqdztAtOPVVyE2DRpcotN7iUJ.jpg"
-    },
-    {
-     "nombre": "Jordan Cornejo",
-     "foto": null
-    },
-    {
-     "nombre": "Clàudia Dalmau",
-     "foto": "https://image.tmdb.org/t/p/w185/62nvSKBtbdxMmaMyxqDDql421Cf.jpg"
-    },
-    {
-     "nombre": "Estel Collado",
-     "foto": null
-    },
-    {
-     "nombre": "Claudia Medina",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=qNVFApRpT_s",
-   "temporadas_det": []
-  },
-  {
-   "id": "159421",
-   "titulo": "La maternal",
-   "tipo": "p",
    "plataforma": "hbo",
    "estado": "expiring",
    "fecha": "2026-12-09",
@@ -240,52 +137,6 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=qNVFApRpT_s",
-   "temporadas_det": []
-  },
-  {
-   "id": "17246",
-   "titulo": "Otra vuelta de tuerca",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-09",
-   "genero": "Terror",
-   "generos": [
-    "Terror",
-    "Suspense"
-   ],
-   "imdb": 4.3,
-   "rt": 12,
-   "duracion": "1 h 34 min",
-   "sinopsis": "Una joven institutriz es contratada por un hombre que se ha convertido en el tutor de sus sobrinos tras las muerte de sus padres. Pronto descubrirá que tanto los niños como la casa esconden oscuros secretos y las cosas no son lo que aparentan. Adaptación moderna de la obra de Henry james, \"The Turn of the Screw\".",
-   "poster": "https://image.tmdb.org/t/p/w342/uYI3bLanhEHj8Z4nFeE5EJyQGM4.jpg",
-   "reparto": [
-    {
-     "nombre": "Mackenzie Davis",
-     "foto": "https://image.tmdb.org/t/p/w185/ekQbEIKh26jbz17P0wwLbo6uNs9.jpg"
-    },
-    {
-     "nombre": "Finn Wolfhard",
-     "foto": "https://image.tmdb.org/t/p/w185/3lJmesUtNURlKu2wvS2YbVYTEiw.jpg"
-    },
-    {
-     "nombre": "Brooklynn Prince",
-     "foto": "https://image.tmdb.org/t/p/w185/k9oSIk7V8Sbgs0Dw8tX71f9YeXi.jpg"
-    },
-    {
-     "nombre": "Mark Huberman",
-     "foto": null
-    },
-    {
-     "nombre": "Niall Greig Fulton",
-     "foto": "https://image.tmdb.org/t/p/w185/gYAcBElSb8e4xSE69AvPp0kFgci.jpg"
-    },
-    {
-     "nombre": "Kim Adis",
-     "foto": "https://image.tmdb.org/t/p/w185/1tT9HYwy0lTw4UWtTJC0RexcKgo.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=EJ51w6lAvjk",
    "temporadas_det": []
   },
   {
@@ -336,6 +187,97 @@
    "temporadas_det": []
   },
   {
+   "id": "90312",
+   "titulo": "La Dama Gris",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-09",
+   "genero": "Suspense",
+   "generos": [
+    "Suspense"
+   ],
+   "imdb": 4.5,
+   "rt": null,
+   "duracion": "1 h 47 min",
+   "sinopsis": "Doyle es un detective de policía que pierde a su hermana y a su compañera y pareja, víctimas de un mismo asesino. Está tan afectado como obsesionado por encontrar al culpable, pero dado su grado de implicación, es apartado del caso. Incapaz de quedar al margen de la investigación, Doyle se establece temporalmente en una isla llevando consigo los archivos del caso.",
+   "poster": "https://image.tmdb.org/t/p/w342/tYJEVvk5PfaeQMCnZfl3JAuicmo.jpg",
+   "reparto": [
+    {
+     "nombre": "Eric Dane",
+     "foto": "https://image.tmdb.org/t/p/w185/cfDkMvxAdSjOdBZbd00sks4gg8z.jpg"
+    },
+    {
+     "nombre": "Natalie Zea",
+     "foto": "https://image.tmdb.org/t/p/w185/rSRaRXvTtTBNMKb5vZpGPztf1UM.jpg"
+    },
+    {
+     "nombre": "Amy Madigan",
+     "foto": "https://image.tmdb.org/t/p/w185/xgtQOuPAmQZXWUO2PXetNpXm08A.jpg"
+    },
+    {
+     "nombre": "Adrian Lester",
+     "foto": "https://image.tmdb.org/t/p/w185/xyRB9aykTFtI42Ce8xFKZDCsHYd.jpg"
+    },
+    {
+     "nombre": "Carolyn Stotesbery",
+     "foto": "https://image.tmdb.org/t/p/w185/zLuktfCSGMB3WBLUCaz8RgILbbb.jpg"
+    },
+    {
+     "nombre": "Chris Meyer",
+     "foto": "https://image.tmdb.org/t/p/w185/uiVPQ3f3a4XhQp4H194dyoczGo2.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=FCMRSRu0ibo",
+   "temporadas_det": []
+  },
+  {
+   "id": "17246",
+   "titulo": "Otra vuelta de tuerca",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-09",
+   "genero": "Terror",
+   "generos": [
+    "Terror",
+    "Suspense"
+   ],
+   "imdb": 4.3,
+   "rt": 12,
+   "duracion": "1 h 34 min",
+   "sinopsis": "Una joven institutriz es contratada por un hombre que se ha convertido en el tutor de sus sobrinos tras las muerte de sus padres. Pronto descubrirá que tanto los niños como la casa esconden oscuros secretos y las cosas no son lo que aparentan. Adaptación moderna de la obra de Henry james, \"The Turn of the Screw\".",
+   "poster": "https://image.tmdb.org/t/p/w342/uYI3bLanhEHj8Z4nFeE5EJyQGM4.jpg",
+   "reparto": [
+    {
+     "nombre": "Mackenzie Davis",
+     "foto": "https://image.tmdb.org/t/p/w185/ekQbEIKh26jbz17P0wwLbo6uNs9.jpg"
+    },
+    {
+     "nombre": "Finn Wolfhard",
+     "foto": "https://image.tmdb.org/t/p/w185/3lJmesUtNURlKu2wvS2YbVYTEiw.jpg"
+    },
+    {
+     "nombre": "Brooklynn Prince",
+     "foto": "https://image.tmdb.org/t/p/w185/k9oSIk7V8Sbgs0Dw8tX71f9YeXi.jpg"
+    },
+    {
+     "nombre": "Mark Huberman",
+     "foto": null
+    },
+    {
+     "nombre": "Niall Greig Fulton",
+     "foto": "https://image.tmdb.org/t/p/w185/gYAcBElSb8e4xSE69AvPp0kFgci.jpg"
+    },
+    {
+     "nombre": "Kim Adis",
+     "foto": "https://image.tmdb.org/t/p/w185/1tT9HYwy0lTw4UWtTJC0RexcKgo.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=EJ51w6lAvjk",
+   "temporadas_det": []
+  },
+  {
    "id": "111408",
    "titulo": "Testigo silencioso",
    "tipo": "p",
@@ -383,96 +325,6 @@
    "temporadas_det": []
   },
   {
-   "id": "17277",
-   "titulo": "Tío Drew",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-09",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia"
-   ],
-   "imdb": 6.0,
-   "rt": 62,
-   "duracion": "1 h 43 min",
-   "sinopsis": "Dax ha gastado los ahorros de toda una vida para competir en el Rucker Classic street ball Tournament de Harlem. Por desgracia, una serie de desafortunados acontecimientos acaban con casi todas las esperanzas de Dax. Pero hay una última oportunidad de ganar el premio: ¡Uncle Drew! El mito y leyenda interpretado por la estrella de la NBA Kyrie Irving. Sin embargo, es un anciano que lleva mucho tiempo sin competir y será difícil rendir a gran nivel, pero las apariencias engañan... Juntos se embarcarán en un viaje para reunir al viejo equipo e intentar ganar el gran torneo.  Largometraje que toma como referencia la serie creada por Pepsi en la que superestrellas de la NBA se caracterizan como ancianos para sorprender a los jóvenes que juegan en las canchas.",
-   "poster": "https://image.tmdb.org/t/p/w342/gqOBVx7WyGjeM7q37r9Vio4JPyI.jpg",
-   "reparto": [
-    {
-     "nombre": "Kyrie Irving",
-     "foto": "https://image.tmdb.org/t/p/w185/gdynMdBqJVBMdGWYlTg0ui56tKE.jpg"
-    },
-    {
-     "nombre": "Lil Rel Howery",
-     "foto": "https://image.tmdb.org/t/p/w185/9MDi35Fy6ym7SYbO3B04vf1vBnm.jpg"
-    },
-    {
-     "nombre": "Shaquille O'Neal",
-     "foto": "https://image.tmdb.org/t/p/w185/dPpPU1y7JEOQHVGv6vNLcCDJhLP.jpg"
-    },
-    {
-     "nombre": "Chris Webber",
-     "foto": "https://image.tmdb.org/t/p/w185/qUvIiiDn59Bi6p1wtOriKyQhUnr.jpg"
-    },
-    {
-     "nombre": "Reggie Miller",
-     "foto": "https://image.tmdb.org/t/p/w185/7g3w5TVKlxVbBRtNEXLgJdxIrZb.jpg"
-    },
-    {
-     "nombre": "Nate Robinson",
-     "foto": "https://image.tmdb.org/t/p/w185/2SZmDst86rEHr5IMxjeGTst4E0Q.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=9H2SSvQ8ihA",
-   "temporadas_det": []
-  },
-  {
-   "id": "90312",
-   "titulo": "La Dama Gris",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-09",
-   "genero": "Suspense",
-   "generos": [
-    "Suspense"
-   ],
-   "imdb": 4.5,
-   "rt": null,
-   "duracion": "1 h 47 min",
-   "sinopsis": "Doyle es un detective de policía que pierde a su hermana y a su compañera y pareja, víctimas de un mismo asesino. Está tan afectado como obsesionado por encontrar al culpable, pero dado su grado de implicación, es apartado del caso. Incapaz de quedar al margen de la investigación, Doyle se establece temporalmente en una isla llevando consigo los archivos del caso.",
-   "poster": "https://image.tmdb.org/t/p/w342/tYJEVvk5PfaeQMCnZfl3JAuicmo.jpg",
-   "reparto": [
-    {
-     "nombre": "Eric Dane",
-     "foto": "https://image.tmdb.org/t/p/w185/cfDkMvxAdSjOdBZbd00sks4gg8z.jpg"
-    },
-    {
-     "nombre": "Natalie Zea",
-     "foto": "https://image.tmdb.org/t/p/w185/rSRaRXvTtTBNMKb5vZpGPztf1UM.jpg"
-    },
-    {
-     "nombre": "Amy Madigan",
-     "foto": "https://image.tmdb.org/t/p/w185/xgtQOuPAmQZXWUO2PXetNpXm08A.jpg"
-    },
-    {
-     "nombre": "Adrian Lester",
-     "foto": "https://image.tmdb.org/t/p/w185/xyRB9aykTFtI42Ce8xFKZDCsHYd.jpg"
-    },
-    {
-     "nombre": "Carolyn Stotesbery",
-     "foto": "https://image.tmdb.org/t/p/w185/zLuktfCSGMB3WBLUCaz8RgILbbb.jpg"
-    },
-    {
-     "nombre": "Chris Meyer",
-     "foto": "https://image.tmdb.org/t/p/w185/uiVPQ3f3a4XhQp4H194dyoczGo2.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=FCMRSRu0ibo",
-   "temporadas_det": []
-  },
-  {
    "id": "32706",
    "titulo": "Eiffel",
    "tipo": "p",
@@ -516,6 +368,51 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=STXwmr01J0o",
+   "temporadas_det": []
+  },
+  {
+   "id": "17277",
+   "titulo": "Tío Drew",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-09",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia"
+   ],
+   "imdb": 6.0,
+   "rt": 62,
+   "duracion": "1 h 43 min",
+   "sinopsis": "Dax ha gastado los ahorros de toda una vida para competir en el Rucker Classic street ball Tournament de Harlem. Por desgracia, una serie de desafortunados acontecimientos acaban con casi todas las esperanzas de Dax. Pero hay una última oportunidad de ganar el premio: ¡Uncle Drew! El mito y leyenda interpretado por la estrella de la NBA Kyrie Irving. Sin embargo, es un anciano que lleva mucho tiempo sin competir y será difícil rendir a gran nivel, pero las apariencias engañan... Juntos se embarcarán en un viaje para reunir al viejo equipo e intentar ganar el gran torneo.  Largometraje que toma como referencia la serie creada por Pepsi en la que superestrellas de la NBA se caracterizan como ancianos para sorprender a los jóvenes que juegan en las canchas.",
+   "poster": "https://image.tmdb.org/t/p/w342/gqOBVx7WyGjeM7q37r9Vio4JPyI.jpg",
+   "reparto": [
+    {
+     "nombre": "Kyrie Irving",
+     "foto": "https://image.tmdb.org/t/p/w185/gdynMdBqJVBMdGWYlTg0ui56tKE.jpg"
+    },
+    {
+     "nombre": "Lil Rel Howery",
+     "foto": "https://image.tmdb.org/t/p/w185/9MDi35Fy6ym7SYbO3B04vf1vBnm.jpg"
+    },
+    {
+     "nombre": "Shaquille O'Neal",
+     "foto": "https://image.tmdb.org/t/p/w185/dPpPU1y7JEOQHVGv6vNLcCDJhLP.jpg"
+    },
+    {
+     "nombre": "Chris Webber",
+     "foto": "https://image.tmdb.org/t/p/w185/qUvIiiDn59Bi6p1wtOriKyQhUnr.jpg"
+    },
+    {
+     "nombre": "Reggie Miller",
+     "foto": "https://image.tmdb.org/t/p/w185/7g3w5TVKlxVbBRtNEXLgJdxIrZb.jpg"
+    },
+    {
+     "nombre": "Nate Robinson",
+     "foto": "https://image.tmdb.org/t/p/w185/2SZmDst86rEHr5IMxjeGTst4E0Q.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=9H2SSvQ8ihA",
    "temporadas_det": []
   },
   {
@@ -1513,6 +1410,53 @@
    "temporadas_det": []
   },
   {
+   "id": "2784",
+   "titulo": "Pokémon Detective Pikachu",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-10",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Fantasía"
+   ],
+   "imdb": 6.5,
+   "rt": 68,
+   "duracion": "1 h 45 min",
+   "sinopsis": "Ryme City, una metrópoli futurista en la que los humanos y los Pokémon conviven en armonía. Tras la misteriosa desaparición de su padre, toda una leyenda en la ciudad, el joven Tim Goodman (Justice Smith) comienza una investigación para buscarle y averiguar lo que le ha sucedido. En esta misión le ayudará el adorable súper-detective Pikachu, un inteligente Pokémon que habla, aunque curiosamente el chico es el único que puede entenderle. Ambos unirán sus fuerzas y trabajarán juntos para resolver este gran misterio, con la ayuda de Lucy (Kathryn Newton), una reportera que trabaja en su primera gran historia. Será una aventura en la que descubrirán a entrañables personajes del universo Pokémon, además de una trama espeluznante que podría amenazar la convivencia pacífica de todo este universo.",
+   "poster": "https://image.tmdb.org/t/p/w342/ttTX80AzrOlLIpwPiW1DsYHqWWA.jpg",
+   "reparto": [
+    {
+     "nombre": "Ryan Reynolds",
+     "foto": "https://image.tmdb.org/t/p/w185/trzgptffGvAlAT6MEu01fz47cLW.jpg"
+    },
+    {
+     "nombre": "Justice Smith",
+     "foto": "https://image.tmdb.org/t/p/w185/htJrcOzYkLVcnF4ExT4O1bDN5e5.jpg"
+    },
+    {
+     "nombre": "Kathryn Newton",
+     "foto": "https://image.tmdb.org/t/p/w185/3mos4oK6bps0uhQzW1L7nj5O0Gd.jpg"
+    },
+    {
+     "nombre": "Bill Nighy",
+     "foto": "https://image.tmdb.org/t/p/w185/ixFI2YCGNGJfwlpI8iyhvVZRg8C.jpg"
+    },
+    {
+     "nombre": "Ken Watanabe",
+     "foto": "https://image.tmdb.org/t/p/w185/AqK1DSCibb8VuMO6t5qH1LVMIYG.jpg"
+    },
+    {
+     "nombre": "Chris Geere",
+     "foto": "https://image.tmdb.org/t/p/w185/y5Ti23z47KY0XG7lzSLxffB0QKn.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=S_uE8kX0CkY",
+   "temporadas_det": []
+  },
+  {
    "id": "3139",
    "titulo": "La historia interminable",
    "tipo": "p",
@@ -1606,1069 +1550,47 @@
    "temporadas_det": []
   },
   {
-   "id": "25879629",
-   "titulo": "Meet the Batwheels",
+   "id": "27718799",
+   "titulo": "Bunt",
    "tipo": "s",
-   "plataforma": "prime",
+   "plataforma": "netflix",
    "estado": "new",
-   "fecha": "2026-12-08",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Acción",
-    "Aventura",
-    "Infantil"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 temporada, 24 episodios",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/wJR3vTAT66p4xpFjlIFHzn5Mess.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2022-09-12"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2022-09-19"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2022-09-26"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2022-10-03"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2022-10-10"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2022-10-17"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2022-10-24"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2022-10-31"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2022-11-07"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2022-11-14"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2022-11-21"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2022-11-28"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2022-12-05"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2022-12-12"
-      },
-      {
-       "n": 15,
-       "t": "Episodio 15",
-       "f": "2022-12-19"
-      },
-      {
-       "n": 16,
-       "t": "Episodio 16",
-       "f": "2022-12-26"
-      },
-      {
-       "n": 17,
-       "t": "Episodio 17",
-       "f": "2023-01-02"
-      },
-      {
-       "n": 18,
-       "t": "Episodio 18",
-       "f": "2023-01-09"
-      },
-      {
-       "n": 19,
-       "t": "Episodio 19",
-       "f": "2023-01-16"
-      },
-      {
-       "n": 20,
-       "t": "Episodio 20",
-       "f": "2023-01-23"
-      },
-      {
-       "n": 21,
-       "t": "Episodio 21",
-       "f": "2023-01-30"
-      },
-      {
-       "n": 22,
-       "t": "Episodio 22",
-       "f": "2023-02-06"
-      },
-      {
-       "n": 23,
-       "t": "Episodio 23",
-       "f": "2023-02-13"
-      },
-      {
-       "n": 24,
-       "t": "Episodio 24",
-       "f": "2023-02-20"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "25897398",
-   "titulo": "Ghost Adventures: Devil Island",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-08",
-   "genero": "Historia",
-   "generos": [
-    "Historia",
-    "Documental"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 24 min",
-   "sinopsis": "Chaos follows Zak and the crew as they cross San Francisco Bay to investigate the deceptively named Angel Island.",
-   "poster": "https://image.tmdb.org/t/p/w342/2NeLTBH0wjelmQK7cwbfxymOAYG.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "20850",
-   "titulo": "Painting With John",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-08",
-   "genero": "Documental",
-   "generos": [
-    "Documental",
-    "Comedia",
-    "Reality"
-   ],
-   "imdb": 5.7,
-   "rt": null,
-   "duracion": "3 temporadas, 18 episodios",
-   "sinopsis": "En parte un tutorial de meditación y en parte una charla junto al fuego, cada episodio encuentra al artista John Lurie instalado en su mesa de trabajo, donde perfecciona sus intrincadas técnicas de acuarela y comparte sus reflexiones sobre lo que ha aprendido sobre la vida.",
-   "poster": "https://image.tmdb.org/t/p/w342/g142eT0rWlKw7NRMfS0zbBlorCm.jpg",
-   "reparto": [
-    {
-     "nombre": "John Lurie",
-     "foto": "https://image.tmdb.org/t/p/w185/ocxaaEEcdtKgQTIkkN55L7K1YGh.jpg"
-    },
-    {
-     "nombre": "Nesrin Wolf",
-     "foto": null
-    },
-    {
-     "nombre": "Ann Mary Gludd James",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=BEo0Slg5R-Y",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2021-01-22"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2021-01-29"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2021-02-05"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2021-02-12"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2021-02-19"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2021-02-26"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2022-02-18"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2022-02-25"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2022-03-04"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2022-03-11"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2022-03-18"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2022-03-25"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2023-06-02"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2023-06-09"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2023-06-16"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2023-06-23"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2023-06-30"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2023-07-07"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "113615",
-   "titulo": "El último día de los dinosaurios",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-08",
-   "genero": "Documental",
-   "generos": [
-    "Documental",
-    "Animación",
-    "Película de TV"
-   ],
-   "imdb": 6.3,
-   "rt": null,
-   "duracion": "1 h 06 min",
-   "sinopsis": "Los dinosaurios dominaban la Tierra hace más de 160 millones de años. ¿Qué causó su extinción? que podría haber aniquilado criaturas tan poderosas y fuertes? Este increíble documental lleva al público al corazón del acontecimiento más dramático de la historia de la Tierra: una inmersión total y emocionante, mega tsunamis, terroríficos meteoritos, frente a los terremotos, erupciones volcánicas, tormentas de fuego, lluvia ácida y un invierno nuclear escalofriante.",
-   "poster": "https://image.tmdb.org/t/p/w342/ijZ45QBl9WPINT1NVYldUUEZ6eE.jpg",
-   "reparto": [
-    {
-     "nombre": "Bill Mondy",
-     "foto": "https://image.tmdb.org/t/p/w185/whkOSQgB1RkxGpYo4IO6WKhXL98.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=j5I1p605498",
-   "temporadas_det": []
-  },
-  {
-   "id": "139530",
-   "titulo": "El maestro jardinero",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-08",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Romance"
-   ],
-   "imdb": 6.0,
-   "rt": null,
-   "duracion": "1 h 51 min",
-   "sinopsis": "Narvel Roth (Joel Edgerton) es el meticuloso horticultor de Gracewood Gardens. Está tan dedicado a cuidar los jardines de esta maravillosa e histórica finca como a complacer a su jefa, la rica viuda Sra. Havernhill (Sigourney Weaver). Pero el caos se apodera de la ordenada existencia de Narvel cuando la Sra. Haverhill le exige que tome como aprendiz a su rebelde y problemática sobrina nieta Maya (Quintessa Swindell). Esta nueva situación va a sacar a la luz oscuros secretos de un pasado violento que también es una amenaza para todos.",
-   "poster": "https://image.tmdb.org/t/p/w342/rLzoUtTN1yf2RZkA7NiZTjvKI4B.jpg",
-   "reparto": [
-    {
-     "nombre": "Joel Edgerton",
-     "foto": "https://image.tmdb.org/t/p/w185/r2TTDZ8cG5wrZqx7Drz1M95S9z3.jpg"
-    },
-    {
-     "nombre": "Sigourney Weaver",
-     "foto": "https://image.tmdb.org/t/p/w185/wTSnfktNBLd6kwQxgvkqYw6vEon.jpg"
-    },
-    {
-     "nombre": "Quintessa Swindell",
-     "foto": "https://image.tmdb.org/t/p/w185/5lJWfIg1fCAKHv7uCooFuWr3D9V.jpg"
-    },
-    {
-     "nombre": "Esai Morales",
-     "foto": "https://image.tmdb.org/t/p/w185/cNYciYzUzxraGlw0BPql1QePi5H.jpg"
-    },
-    {
-     "nombre": "Eduardo Losan",
-     "foto": "https://image.tmdb.org/t/p/w185/rOFU8hOLkIc4KAltBVYEFKJDT7a.jpg"
-    },
-    {
-     "nombre": "Victoria Hill",
-     "foto": "https://image.tmdb.org/t/p/w185/vXFx0i9tlqUTTkqaqGzse7oaXtJ.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=nUf0bX2OJzs",
-   "temporadas_det": []
-  },
-  {
-   "id": "4794557",
-   "titulo": "Los buenos modales",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-08",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Comedia"
-   ],
-   "imdb": 5.4,
-   "rt": null,
-   "duracion": "1 h 30 min",
-   "sinopsis": "Manuela y Rosario son dos hermanas que, tras años sin hablarse a causa de un secreto familiar, se reencuentran inesperadamente en el cumpleaños de sus nietos. Los niños se han conocido gracias a sus cuidadoras, Trini y Milagros, amigas inseparables, vecinas de toda la vida y limpiadoras. Cuando descubren la situación familiar intentarán con mucho amor, torpeza y un poco de disparate, reconciliar a las dos familias.",
-   "poster": "https://image.tmdb.org/t/p/w342/k7fAmDcHwfru0dQdJOVF2RzOEvN.jpg",
-   "reparto": [
-    {
-     "nombre": "Elena Irureta",
-     "foto": "https://image.tmdb.org/t/p/w185/gJWLhfOXFoYTTVjh5Q9GlxLSsEE.jpg"
-    },
-    {
-     "nombre": "Gloria Muñoz",
-     "foto": "https://image.tmdb.org/t/p/w185/welTISMFpKiNvgPIz5NiViUMVzr.jpg"
-    },
-    {
-     "nombre": "Carmen Flores Sandoval",
-     "foto": "https://image.tmdb.org/t/p/w185/geVHwjv5ke2ySrkVoOFaSYZ5SSa.jpg"
-    },
-    {
-     "nombre": "Pepa Aniorte",
-     "foto": "https://image.tmdb.org/t/p/w185/hWuJNXMlZnWTOKVyHatiWRR6jR8.jpg"
-    },
-    {
-     "nombre": "Bárbara Santa-Cruz",
-     "foto": "https://image.tmdb.org/t/p/w185/3d9MH5ZAfS8HHY4zSLL8y6XU4Du.jpg"
-    },
-    {
-     "nombre": "Ricard Farré",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=EdEC2AUXRpY",
-   "temporadas_det": []
-  },
-  {
-   "id": "10923",
-   "titulo": "Giro inesperado",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-08",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Comedia",
-    "Suspense"
-   ],
-   "imdb": 6.4,
-   "rt": 88,
-   "duracion": "1 h 34 min",
-   "sinopsis": "Comedia de acción centrada en un chófer (Patrick Wilson, 'Watchmen') que, debido a su obsesiva afición por el juego, se ve amenazado por un peligroso corredor de apuestas al que le debe una cuantiosa suma de dinero. Con el fin de saldarlas, acepta un extraño trabajo que consiste en llevar en limusina a un multimillonario cliente para que venda su agenda de contactos criminales. El conductor, desesperado por ganar dinero, hará todo lo que su viajero le mande en lo que será una de las noches más raras de su vida.",
-   "poster": "https://image.tmdb.org/t/p/w342/8NCrOJLIYsNTSZbswDQNu2QucW6.jpg",
-   "reparto": [
-    {
-     "nombre": "Patrick Wilson",
-     "foto": "https://image.tmdb.org/t/p/w185/tc1ezEfIY8BhCy85svOUDtpBFPt.jpg"
-    },
-    {
-     "nombre": "Kevin Bigley",
-     "foto": "https://image.tmdb.org/t/p/w185/AwG0kWnJ4rbPapAEq2OLqnBGVr3.jpg"
-    },
-    {
-     "nombre": "Chris Pine",
-     "foto": "https://image.tmdb.org/t/p/w185/mi00EsvrAebidnEYK7LZxgbKYyH.jpg"
-    },
-    {
-     "nombre": "Jessica Alba",
-     "foto": "https://image.tmdb.org/t/p/w185/hPoy6FRfiCIxguX3w2CoBbDoaEV.jpg"
-    },
-    {
-     "nombre": "Ray Liotta",
-     "foto": "https://image.tmdb.org/t/p/w185/ve9sB0o1MYTaL2SXEisVW2RMkD5.jpg"
-    },
-    {
-     "nombre": "Brooklyn Decker",
-     "foto": "https://image.tmdb.org/t/p/w185/x3JWepaXTopE9k0g87Q9diRM5Nc.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=0UHYYo2QALo",
-   "temporadas_det": []
-  },
-  {
-   "id": "1961",
-   "titulo": "Wynonna Earp",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-08",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Ciencia ficción",
-    "Fantasía",
-    "Western"
-   ],
-   "imdb": 7.0,
-   "rt": null,
-   "duracion": "4 temporadas, 49 episodios",
-   "sinopsis": "Basado en el cómic de IDW, Wynonna Earp bisnieta de Wyatt Earp sigue los pasos de su bisabuelo,  luchando contra demonios y otras criaturas. Con sus habilidades únicas, y una puñado de aliados disfuncionales, ella es la única que puede traer la justicia en lo paranormal.",
-   "poster": "https://image.tmdb.org/t/p/w342/qnIaDelA81dmFaXrhpz6M6dpGSD.jpg",
-   "reparto": [
-    {
-     "nombre": "Melanie Scrofano",
-     "foto": "https://image.tmdb.org/t/p/w185/qEb6GF67ZGuxwq3FWfjJLqz32ep.jpg"
-    },
-    {
-     "nombre": "Tim Rozon",
-     "foto": "https://image.tmdb.org/t/p/w185/c7r0ahbhIimXSgJkqUTUjVuKM2m.jpg"
-    },
-    {
-     "nombre": "Dominique Provost-Chalkley",
-     "foto": "https://image.tmdb.org/t/p/w185/mRMwo1izH6NQMPoohsuHtXzySFW.jpg"
-    },
-    {
-     "nombre": "Katherine Barrell",
-     "foto": "https://image.tmdb.org/t/p/w185/o59OzBD1nBDYM5r3mUpBOIdJmBe.jpg"
-    },
-    {
-     "nombre": "Varun Saranga",
-     "foto": "https://image.tmdb.org/t/p/w185/qnb3hzLlBbvI3Ja9fBDwFyXnlUN.jpg"
-    },
-    {
-     "nombre": "Greg Lawson",
-     "foto": "https://image.tmdb.org/t/p/w185/7JzK4hRLX29FJRkHwP2OFGgVxqS.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Ehg2LZw3FcU",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Purgatorio",
-       "f": "2016-04-01"
-      },
-      {
-       "n": 2,
-       "t": "Deja el fuego encendido",
-       "f": "2016-04-08"
-      },
-      {
-       "n": 3,
-       "t": "Grabándolo en tu mente",
-       "f": "2016-04-15"
-      },
-      {
-       "n": 4,
-       "t": "La espada",
-       "f": "2016-04-22"
-      },
-      {
-       "n": 5,
-       "t": "Desenterrando huesos",
-       "f": "2016-04-29"
-      },
-      {
-       "n": 6,
-       "t": "Un deseo constante",
-       "f": "2016-05-06"
-      },
-      {
-       "n": 7,
-       "t": "Caminando después de medianoche",
-       "f": "2016-05-13"
-      },
-      {
-       "n": 8,
-       "t": "Las dos caras de Jack",
-       "f": "2016-05-20"
-      },
-      {
-       "n": 9,
-       "t": "Entiérrame con mis armas",
-       "f": "2016-05-27"
-      },
-      {
-       "n": 10,
-       "t": "Ella no desaparecerá",
-       "f": "2016-06-03"
-      },
-      {
-       "n": 11,
-       "t": "Deslizamiento de tierras",
-       "f": "2016-06-10"
-      },
-      {
-       "n": 12,
-       "t": "Casa de recuerdos",
-       "f": "2016-06-17"
-      },
-      {
-       "n": 13,
-       "t": "Caminando por la línea",
-       "f": "2016-06-24"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Barras de acero y muros de piedra",
-       "f": "2017-06-09"
-      },
-      {
-       "n": 2,
-       "t": "Cambiar de piel",
-       "f": "2017-06-16"
-      },
-      {
-       "n": 3,
-       "t": "Va a ser bueno",
-       "f": "2017-06-23"
-      },
-      {
-       "n": 4,
-       "t": "No tiene razon",
-       "f": "2017-06-30"
-      },
-      {
-       "n": 5,
-       "t": "Pretendamos no conocernos",
-       "f": "2017-07-07"
-      },
-      {
-       "n": 6,
-       "t": "Canción de cuna de whiskey",
-       "f": "2017-07-14"
-      },
-      {
-       "n": 7,
-       "t": "Todo el mundo sabe",
-       "f": "2017-07-21"
-      },
-      {
-       "n": 8,
-       "t": "No hay futuro en el pasado",
-       "f": "2017-07-28"
-      },
-      {
-       "n": 9,
-       "t": "Para siempre no importa",
-       "f": "2017-08-04"
-      },
-      {
-       "n": 10,
-       "t": "Veo una oscuridad",
-       "f": "2017-08-11"
-      },
-      {
-       "n": 11,
-       "t": "Irse como solo una chica puede",
-       "f": "2017-08-18"
-      },
-      {
-       "n": 12,
-       "t": "Espero que bailes",
-       "f": "2017-08-25"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Rojo sangre y para abajo",
-       "f": "2018-07-20"
-      },
-      {
-       "n": 2,
-       "t": "Cuando dices mi nombre",
-       "f": "2018-07-27"
-      },
-      {
-       "n": 3,
-       "t": "Tiempo más frío",
-       "f": "2018-08-03"
-      },
-      {
-       "n": 4,
-       "t": "No hay cura para la locura",
-       "f": "2018-08-10"
-      },
-      {
-       "n": 5,
-       "t": "Jolene",
-       "f": "2018-08-17"
-      },
-      {
-       "n": 6,
-       "t": "Si lo hacemos hasta diciembre",
-       "f": "2018-08-24"
-      },
-      {
-       "n": 7,
-       "t": "Roto en pedazos",
-       "f": "2018-08-31"
-      },
-      {
-       "n": 8,
-       "t": "Esperándote siempre",
-       "f": "2018-09-07"
-      },
-      {
-       "n": 9,
-       "t": "Deshazlo",
-       "f": "2018-09-14"
-      },
-      {
-       "n": 10,
-       "t": "La otra mujer",
-       "f": "2018-09-21"
-      },
-      {
-       "n": 11,
-       "t": "Lo que me enseñó papá",
-       "f": "2018-09-28"
-      },
-      {
-       "n": 12,
-       "t": "Pintura de guerra",
-       "f": "2018-09-28"
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Otra vez de gira",
-       "f": "2020-07-26"
-      },
-      {
-       "n": 2,
-       "t": "Amigos en tugurios",
-       "f": "2020-08-02"
-      },
-      {
-       "n": 3,
-       "t": "Mira qué de alubias",
-       "f": "2020-08-09"
-      },
-      {
-       "n": 4,
-       "t": "Miedo",
-       "f": "2020-08-16"
-      },
-      {
-       "n": 5,
-       "t": "Guerra Santa (1)",
-       "f": "2020-08-23"
-      },
-      {
-       "n": 6,
-       "t": "Guerra Santa (2)",
-       "f": "2020-08-30"
-      },
-      {
-       "n": 7,
-       "t": "El amor está por todas partes",
-       "f": "2021-03-05"
-      },
-      {
-       "n": 8,
-       "t": "Una fiesta de mil demonios",
-       "f": "2021-03-12"
-      },
-      {
-       "n": 9,
-       "t": "Loco",
-       "f": "2021-03-19"
-      },
-      {
-       "n": 10,
-       "t": "El mundo la hizo así",
-       "f": "2021-03-26"
-      },
-      {
-       "n": 11,
-       "t": "Mejor cava dos",
-       "f": "2021-04-02"
-      },
-      {
-       "n": 12,
-       "t": "Antiguas almas",
-       "f": "2021-04-09"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "79376",
-   "titulo": "Vínculos de sangre",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-08",
-   "genero": "Romance",
-   "generos": [
-    "Romance",
-    "Suspense",
-    "Crimen",
-    "Misterio",
-    "Drama"
-   ],
-   "imdb": 4.9,
-   "rt": null,
-   "duracion": "1 h 43 min",
-   "sinopsis": "Michael Pace, un joven párroco de la catedral St. Patrick's de Nueva York cuyo padre, Carlo Pace, es un importante capo de la mafia de la ciudad, utiliza la iglesia para proteger a una bailarina mexicana, la amante de un mafioso que ha sido asesinado perseguida por un grupo mafioso.",
-   "poster": "https://image.tmdb.org/t/p/w342/7bnmtc9TIdibB6hUsDSKpRHve2M.jpg",
-   "reparto": [
-    {
-     "nombre": "Tom Berenger",
-     "foto": "https://image.tmdb.org/t/p/w185/8PSsSsFI1EpEvxifq8rPe3412iv.jpg"
-    },
-    {
-     "nombre": "Daphne Zuniga",
-     "foto": "https://image.tmdb.org/t/p/w185/jzxXGApvXYqYJKFpSH1WUnr8qCa.jpg"
-    },
-    {
-     "nombre": "Chick Vennera",
-     "foto": "https://image.tmdb.org/t/p/w185/fTuY5IhTGVEYES6LFZhbuRgZwVW.jpg"
-    },
-    {
-     "nombre": "Anne Twomey",
-     "foto": "https://image.tmdb.org/t/p/w185/wevkf8lFam2ADjZlN4ySe13t3jO.jpg"
-    },
-    {
-     "nombre": "Dane Clark",
-     "foto": "https://image.tmdb.org/t/p/w185/SJ5xuhll3lGfSRZaB8ZdLSmPvs.jpg"
-    },
-    {
-     "nombre": "Paul Dooley",
-     "foto": "https://image.tmdb.org/t/p/w185/7nTdbpU4wIsSDZ8WCPXNJOG9KPI.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=aEMw99SxjJE",
-   "temporadas_det": []
-  },
-  {
-   "id": "208871",
-   "titulo": "Hold My Hand",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-08",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": 4.6,
-   "rt": null,
-   "duracion": "12 min",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/70sNQ8y9bezTf8aGYjSUSaLZvRm.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "40299",
-   "titulo": "Winter House",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-08",
-   "genero": "Reality",
-   "generos": [
-    "Reality"
-   ],
-   "imdb": 5.4,
-   "rt": null,
-   "duracion": "3 temporadas, 25 episodios",
-   "sinopsis": "Stars from Bravo shows including \"Summer House,\" \"Southern Charm,\" \"Vanderpump Rules,\" \"Summer House: Martha's Vineyard,\" \"Family Karma\" and the \"Below Deck\" franchise, as well as new cast members, vacation in various wintry locations.",
-   "poster": "https://image.tmdb.org/t/p/w342/5TXlsjNe9xrhezDWkVsOq7toLS6.jpg",
-   "reparto": [
-    {
-     "nombre": "Kyle Cooke",
-     "foto": "https://image.tmdb.org/t/p/w185/aoZExCRZr5xndh1QrZ8PsQuyTYQ.jpg"
-    },
-    {
-     "nombre": "Amanda Batula",
-     "foto": "https://image.tmdb.org/t/p/w185/yhPxs2Ezpvv8Ib3L5BXro3GFduE.jpg"
-    },
-    {
-     "nombre": "Kory Keefer",
-     "foto": "https://image.tmdb.org/t/p/w185/nS9VDaFZukLbPSSRmVw3kuTgT0J.jpg"
-    },
-    {
-     "nombre": "Malia White",
-     "foto": "https://image.tmdb.org/t/p/w185/gVM2tj187Qy78Iy8hl4b0e0LRhT.jpg"
-    },
-    {
-     "nombre": "Katie Flood",
-     "foto": null
-    },
-    {
-     "nombre": "Alex Propson",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=HwTPQa4v4LM",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2021-10-20"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2021-10-27"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2021-11-03"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2021-11-10"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2021-11-17"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2021-11-24"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2022-10-13"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2022-10-20"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2022-10-27"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2022-11-03"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2022-11-10"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2022-11-17"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2022-12-01"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2022-12-08"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2022-12-15"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2023-10-24"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2023-10-31"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2023-11-07"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2023-11-14"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2023-11-21"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2023-11-28"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2023-12-05"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2023-12-12"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2023-12-19"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2023-12-19"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "27904535",
-   "titulo": "Angel Dust",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-08",
+   "fecha": "2026-12-09",
    "genero": "Drama",
    "generos": [
     "Drama"
    ],
    "imdb": null,
    "rt": null,
-   "duracion": "1 temporada, 2 episodios",
-   "sinopsis": "",
-   "poster": "https://cdn.movieofthenight.com/show/27904535/poster/vertical/en/240.jpg?Expires=1828212282&Signature=MTwwkndgpcCVBCcwHFIJa-eGBWEOPP1WMuQymIC62uj1aaxH~hQfF7wJxyAxYUC2c5dMwHmZXGYjwNTNEx6Mw2JYnQcLPiag-S5Tc0XToDM9UKjsTEOr-QWZI1ydQwo~GYQZXyDZItMpxH6dVuH5cjB3cAbAKPdfHWF-ZR8C6DkgaZ5bbP1yn2NK8O01eI9do6YEXmjVLOpm9H-awTXxDdKXYaXvNX4iIZpe4XxIaKbg5xM~iuILEiV3fxiGj1x2TWILZ4xdCt1Jquj338kS226102eLXXZY-gjBlEoQRgKD95eYgtgxteYKOzI4wacK3tNpcTlAv7loQt~8Hwo2pg__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "reparto": [],
+   "duracion": "1 temporada, 6 episodios",
+   "sinopsis": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
+   "poster": "https://image.tmdb.org/t/p/w342/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
+   "reparto": [
+    {
+     "nombre": "Borys Szyc",
+     "foto": "https://image.tmdb.org/t/p/w185/6QhzSLWevLMRckCtXDNMcpHfPeH.jpg"
+    },
+    {
+     "nombre": "Filip Pławiak",
+     "foto": "https://image.tmdb.org/t/p/w185/pJCpBzyQExOPT4OTaghy86Zez3C.jpg"
+    },
+    {
+     "nombre": "Anita Szepelska",
+     "foto": "https://image.tmdb.org/t/p/w185/1aJdROd0sA39pVzdpPY5TmFVnIx.jpg"
+    },
+    {
+     "nombre": "Artur Kujawa",
+     "foto": null
+    },
+    {
+     "nombre": "Ryszard Kakietek",
+     "foto": null
+    },
+    {
+     "nombre": "Michał Pietrzak",
+     "foto": null
+    }
+   ],
    "trailer": null,
    "temporadas_det": [
     {
@@ -2677,1529 +1599,32 @@
       {
        "n": 1,
        "t": "Episodio 1",
-       "f": "2022-10-17"
+       "f": "2026-12-09"
       },
       {
        "n": 2,
        "t": "Episodio 2",
-       "f": "2022-10-17"
+       "f": "2026-12-09"
       },
       {
        "n": 3,
        "t": "Episodio 3",
-       "f": "2022-10-17"
+       "f": "2026-12-09"
       },
       {
        "n": 4,
        "t": "Episodio 4",
-       "f": "2022-10-17"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2078",
-   "titulo": "Boruto: Naruto Next Generations",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-08",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Acción",
-    "Aventura",
-    "Comedia"
-   ],
-   "imdb": 6.6,
-   "rt": null,
-   "duracion": "1 temporada, 293 episodios",
-   "sinopsis": "En Konoha han entrado en una era de paz y modernidad. Los altos edificios despuntan en las calles, las pantallas gigantes muestran imágenes de todo tipo y los medios de transporte conectan los vairos distritos. Pese a que sigue siendo una aldea ninja, el número de civiles ha aumentado y la vida de los ninja ha cambiado. Boruto Uzumaki es hijo del Séptimo Hokage, Naruto Uzumaki, y se ha unido a la Academia Ninja para aprender. Otros estudiantes lo menosprecian de inmediato y consideran que solo está ahí por ser \"hijo del Hokage\", pero pronto Boruto disipará todas esas dudas sobre él.",
-   "poster": "https://image.tmdb.org/t/p/w342/qlJS7iG25kzrlX8Bn13kfn1Qay4.jpg",
-   "reparto": [
-    {
-     "nombre": "Yuko Sanpei",
-     "foto": "https://image.tmdb.org/t/p/w185/gms4G7ZRIQYXI9zsorkQr8aHnOU.jpg"
-    },
-    {
-     "nombre": "Cocoro Kikuchi",
-     "foto": "https://image.tmdb.org/t/p/w185/3YEvGi9jimIf0FM2bctMrZsGxaZ.jpg"
-    },
-    {
-     "nombre": "Ryuichi Kijima",
-     "foto": "https://image.tmdb.org/t/p/w185/kiVkYXJbVVycMfqghyhzGloPUsY.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=nQeIObeB--8",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "¡Boruto Uzumaki!",
-       "f": "2017-04-05"
-      },
-      {
-       "n": 2,
-       "t": "¡El hijo del Hokage!",
-       "f": "2017-04-12"
-      },
-      {
-       "n": 3,
-       "t": "¡Metal Lee desencadenado!",
-       "f": "2017-04-19"
-      },
-      {
-       "n": 4,
-       "t": "¡Guerra de sexos ninja!",
-       "f": "2017-04-26"
+       "f": "2026-12-09"
       },
       {
        "n": 5,
-       "t": "¡El misterioso recién llegado!",
-       "f": "2017-05-03"
+       "t": "Episodio 5",
+       "f": "2026-12-09"
       },
       {
        "n": 6,
-       "t": "¡La última lección!",
-       "f": "2017-05-10"
-      },
-      {
-       "n": 7,
-       "t": "¡Amor y papas fritas!",
-       "f": "2017-05-17"
-      },
-      {
-       "n": 8,
-       "t": "El oráculo del sueño",
-       "f": "2017-05-24"
-      },
-      {
-       "n": 9,
-       "t": "La prueba",
-       "f": "2017-05-31"
-      },
-      {
-       "n": 10,
-       "t": "¡Comienza la investigación, el caso del ghost!",
-       "f": "2017-06-07"
-      },
-      {
-       "n": 11,
-       "t": "La sombra del responsable",
-       "f": "2017-06-14"
-      },
-      {
-       "n": 12,
-       "t": "Boruto y Mitsuki",
-       "f": "2017-06-21"
-      },
-      {
-       "n": 13,
-       "t": "¡Aparece la Majū!",
-       "f": "2017-06-28"
-      },
-      {
-       "n": 14,
-       "t": "El camino que Boruto ve",
-       "f": "2017-07-05"
-      },
-      {
-       "n": 15,
-       "t": "Un nuevo camino",
-       "f": "2017-07-12"
-      },
-      {
-       "n": 16,
-       "t": "La crisis de repetir",
-       "f": "2017-07-19"
-      },
-      {
-       "n": 17,
-       "t": "¡Corre, Sarada!",
-       "f": "2017-07-26"
-      },
-      {
-       "n": 18,
-       "t": "Un día en la familia Uzumaki",
-       "f": "2017-08-02"
-      },
-      {
-       "n": 19,
-       "t": "Sarada Uchiha",
-       "f": "2017-08-09"
-      },
-      {
-       "n": 20,
-       "t": "El chico del Sharingan",
-       "f": "2017-08-16"
-      },
-      {
-       "n": 21,
-       "t": "Sasuke y Sarada",
-       "f": "2017-08-23"
-      },
-      {
-       "n": 22,
-       "t": "Sentimientos que unen",
-       "f": "2017-08-30"
-      },
-      {
-       "n": 23,
-       "t": "La forma de conectarnos",
-       "f": "2017-09-06"
-      },
-      {
-       "n": 24,
-       "t": "Boruto y Sarada",
-       "f": "2017-09-13"
-      },
-      {
-       "n": 25,
-       "t": "Excursión tormentosa",
-       "f": "2017-09-20"
-      },
-      {
-       "n": 26,
-       "t": "Sucesor del Mizukage",
-       "f": "2017-09-27"
-      },
-      {
-       "n": 27,
-       "t": "Shinobi Bout de la amistad",
-       "f": "2017-10-04"
-      },
-      {
-       "n": 28,
-       "t": "Declaración de guerra",
-       "f": "2017-10-11"
-      },
-      {
-       "n": 29,
-       "t": "¡Los nuevos Siete Espadachines de la Niebla!",
-       "f": "2017-10-18"
-      },
-      {
-       "n": 30,
-       "t": "Sharingan contra Kiba, las espadas del rayo",
-       "f": "2017-10-25"
-      },
-      {
-       "n": 31,
-       "t": "Boruto y Kagura",
-       "f": "2017-11-01"
-      },
-      {
-       "n": 32,
-       "t": "Búsqueda de recuerdos",
-       "f": "2017-11-08"
-      },
-      {
-       "n": 33,
-       "t": "¡El mal momento del Choju Giga!",
-       "f": "2017-11-15"
-      },
-      {
-       "n": 34,
-       "t": "Noche de estrellas fugaces",
-       "f": "2017-11-22"
-      },
-      {
-       "n": 35,
-       "t": "Entrevista triangular",
-       "f": "2017-11-29"
-      },
-      {
-       "n": 36,
-       "t": "¡Comienza el examen de graduación!",
-       "f": "2017-12-06"
-      },
-      {
-       "n": 37,
-       "t": "La determinación del ninja",
-       "f": "2017-12-13"
-      },
-      {
-       "n": 38,
-       "t": "¿Formando equipo de tres…?",
-       "f": "2017-12-20"
-      },
-      {
-       "n": 39,
-       "t": "El camino iluminado por la luna",
-       "f": "2017-12-27"
-      },
-      {
-       "n": 40,
-       "t": "¡La primera misión del Equipo 7!",
-       "f": "2018-01-10"
-      },
-      {
-       "n": 41,
-       "t": "La fuerza de la unión",
-       "f": "2018-01-17"
-      },
-      {
-       "n": 42,
-       "t": "Trabajo de ninja",
-       "f": "2018-01-24"
-      },
-      {
-       "n": 43,
-       "t": "Noche Blanca",
-       "f": "2018-01-31"
-      },
-      {
-       "n": 44,
-       "t": "Las dudas de Shikadai",
-       "f": "2018-02-07"
-      },
-      {
-       "n": 45,
-       "t": "Recuerdos de un día nevado",
-       "f": "2018-02-14"
-      },
-      {
-       "n": 46,
-       "t": "Comienza la Operación Noche Polar",
-       "f": "2018-02-21"
-      },
-      {
-       "n": 47,
-       "t": "La pieza que quieres ser",
-       "f": "2018-02-28"
-      },
-      {
-       "n": 48,
-       "t": "¡El documental de los genin!",
-       "f": "2018-03-07"
-      },
-      {
-       "n": 49,
-       "t": "Wasabi, Namida y lágrimas",
-       "f": "2018-03-14"
-      },
-      {
-       "n": 50,
-       "t": "Recomendaciones del examen de selección de chuunin",
-       "f": "2018-03-21"
-      },
-      {
-       "n": 51,
-       "t": "El cumpleaños de Boruto",
-       "f": "2018-03-28"
-      },
-      {
-       "n": 52,
-       "t": "La sombra de Sasuke",
-       "f": "2018-04-04"
-      },
-      {
-       "n": 53,
-       "t": "El cumpleaños de Himawari",
-       "f": "2018-04-11"
-      },
-      {
-       "n": 54,
-       "t": "Sasuke y Boruto",
-       "f": "2018-04-18"
-      },
-      {
-       "n": 55,
-       "t": "Herramientas Científicas Ninja",
-       "f": "2018-04-25"
-      },
-      {
-       "n": 56,
-       "t": "¡¡Se reúnen los rivales!!",
-       "f": "2018-05-03"
-      },
-      {
-       "n": 57,
-       "t": "La razón para no rendirme",
-       "f": "2018-05-10"
-      },
-      {
-       "n": 58,
-       "t": "¡Comienza el torneo!",
-       "f": "2018-05-17"
-      },
-      {
-       "n": 59,
-       "t": "Boruto contra Shikadai",
-       "f": "2018-05-24"
-      },
-      {
-       "n": 60,
-       "t": "Konoha contra la Arena",
-       "f": "2018-05-31"
-      },
-      {
-       "n": 61,
-       "t": "Shinki, el de la arena de hierro",
-       "f": "2018-06-07"
-      },
-      {
-       "n": 62,
-       "t": "¡El ataque de los Ootsutsuki!",
-       "f": "2018-06-14"
-      },
-      {
-       "n": 63,
-       "t": "El as de Sasuke",
-       "f": "2018-06-28"
-      },
-      {
-       "n": 64,
-       "t": "¡El rescate de Naruto!",
-       "f": "2018-07-05"
-      },
-      {
-       "n": 65,
-       "t": "Padre e hijo",
-       "f": "2018-07-19"
-      },
-      {
-       "n": 66,
-       "t": "Mi historia",
-       "f": "2018-07-26"
-      },
-      {
-       "n": 67,
-       "t": "Super Chouchou: modo mariposa",
-       "f": "2018-08-02"
-      },
-      {
-       "n": 68,
-       "t": "¡Super Chouchou: modo beso!",
-       "f": "2018-08-09"
-      },
-      {
-       "n": 69,
-       "t": "¡Super Chouchou: lío amoroso!",
-       "f": "2018-08-16"
-      },
-      {
-       "n": 70,
-       "t": "Más allá de los nervios",
-       "f": "2018-08-23"
-      },
-      {
-       "n": 71,
-       "t": "La piedra más dura del mundo",
-       "f": "2018-08-30"
-      },
-      {
-       "n": 72,
-       "t": "La voluntad de Mitsuki",
-       "f": "2018-09-06"
-      },
-      {
-       "n": 73,
-       "t": "La otra cara de la luna",
-       "f": "2018-09-13"
-      },
-      {
-       "n": 74,
-       "t": "Inoshikacho como enemigos",
-       "f": "2018-09-20"
-      },
-      {
-       "n": 75,
-       "t": "Las pruebas de la Cueva Ryuchi",
-       "f": "2018-09-20"
-      },
-      {
-       "n": 76,
-       "t": "Tras la escama gekirin",
-       "f": "2018-10-07"
-      },
-      {
-       "n": 77,
-       "t": "¡Un poderoso enemigo! ¡El ataque de Galaga!",
-       "f": "2018-10-14"
-      },
-      {
-       "n": 78,
-       "t": "Los propósitos de cada uno",
-       "f": "2018-10-21"
-      },
-      {
-       "n": 79,
-       "t": "Reencuentro con Mitsuki",
-       "f": "2018-10-28"
-      },
-      {
-       "n": 80,
-       "t": "El amigo de Mitsuki",
-       "f": "2018-11-04"
-      },
-      {
-       "n": 81,
-       "t": "El deseo de Boruto",
-       "f": "2018-11-11"
-      },
-      {
-       "n": 82,
-       "t": "¡Infiltración en la Aldea de la Roca!",
-       "f": "2018-11-18"
-      },
-      {
-       "n": 83,
-       "t": "La justicia de Ounoki",
-       "f": "2018-11-25"
-      },
-      {
-       "n": 84,
-       "t": "Los sentimientos de Ounoki y Kuu",
-       "f": "2018-12-02"
-      },
-      {
-       "n": 85,
-       "t": "La piedra del corazón",
-       "f": "2018-12-09"
-      },
-      {
-       "n": 86,
-       "t": "La voluntad de Kozuchi",
-       "f": "2018-12-16"
-      },
-      {
-       "n": 87,
-       "t": "La sensación de estar vivo",
-       "f": "2018-12-23"
-      },
-      {
-       "n": 88,
-       "t": "¡El ataque de Kokuyou!",
-       "f": "2019-01-06"
-      },
-      {
-       "n": 89,
-       "t": "El corazón persiste",
-       "f": "2019-01-13"
-      },
-      {
-       "n": 90,
-       "t": "Mitsuki y Sekiei",
-       "f": "2019-01-20"
-      },
-      {
-       "n": 91,
-       "t": "La voluntad de Ounoki",
-       "f": "2019-01-27"
-      },
-      {
-       "n": 92,
-       "t": "Una nueva rutina",
-       "f": "2019-02-03"
-      },
-      {
-       "n": 93,
-       "t": "Día de Padres e Hijos",
-       "f": "2019-02-10"
-      },
-      {
-       "n": 94,
-       "t": "¡Platos llenos! Concurso de comida",
-       "f": "2019-02-17"
-      },
-      {
-       "n": 95,
-       "t": "Operación agasaja a tu hija",
-       "f": "2019-02-24"
-      },
-      {
-       "n": 96,
-       "t": "Sangre, sudor y Namida",
-       "f": "2019-03-03"
-      },
-      {
-       "n": 97,
-       "t": "La decisión de Shikadai",
-       "f": "2019-03-10"
-      },
-      {
-       "n": 98,
-       "t": "El bosque maldito",
-       "f": "2019-03-17"
-      },
-      {
-       "n": 99,
-       "t": "Juugo y el sello maldito",
-       "f": "2019-03-24"
-      },
-      {
-       "n": 100,
-       "t": "El camino fijado",
-       "f": "2019-03-31"
-      },
-      {
-       "n": 101,
-       "t": "Los refuerzos de Juugo",
-       "f": "2019-04-07"
-      },
-      {
-       "n": 102,
-       "t": "¡Combate desbocado!",
-       "f": "2019-04-14"
-      },
-      {
-       "n": 103,
-       "t": "Época de migración",
-       "f": "2019-04-21"
-      },
-      {
-       "n": 104,
-       "t": "Un pequeño compañero de piso",
-       "f": "2019-04-28"
-      },
-      {
-       "n": 105,
-       "t": "La herida del corazón",
-       "f": "2019-05-05"
-      },
-      {
-       "n": 106,
-       "t": "Yukemuri Ninpocho. ¡Misión de Rango S!",
-       "f": "2019-05-12"
-      },
-      {
-       "n": 107,
-       "t": "Yukemuri Ninpocho. ¡Guerra de perros y gatos!",
-       "f": "2019-05-19"
-      },
-      {
-       "n": 108,
-       "t": "Yukemuri Ninpocho. ¡La casa encantada!",
-       "f": "2019-05-26"
-      },
-      {
-       "n": 109,
-       "t": "Yukemuri Ninpocho. ¡Papas fritas y una roca gigante!",
-       "f": "2019-06-02"
-      },
-      {
-       "n": 110,
-       "t": "Yukemuri Ninpocho. ¡Aguas termales resucitadoras!",
-       "f": "2019-06-09"
-      },
-      {
-       "n": 111,
-       "t": "Yukemuri Ninpocho. ¡El rey para Mirai!",
-       "f": "2019-06-16"
-      },
-      {
-       "n": 112,
-       "t": "Reunión sobre el ascenso a chuunin",
-       "f": "2019-06-23"
-      },
-      {
-       "n": 113,
-       "t": "Potencial de líder",
-       "f": "2019-06-30"
-      },
-      {
-       "n": 114,
-       "t": "¡Guerra subsidiaria Gemaki!",
-       "f": "2019-07-07"
-      },
-      {
-       "n": 115,
-       "t": "El Equipo 25",
-       "f": "2019-07-14"
-      },
-      {
-       "n": 116,
-       "t": "Konohamaru y Lemon",
-       "f": "2019-07-21"
-      },
-      {
-       "n": 117,
-       "t": "El secreto de Lemon",
-       "f": "2019-07-28"
-      },
-      {
-       "n": 118,
-       "t": "El devorador de recuerdos",
-       "f": "2019-08-04"
-      },
-      {
-       "n": 119,
-       "t": "El camino del ninja de Konohamaru",
-       "f": "2019-08-11"
-      },
-      {
-       "n": 120,
-       "t": "Meta: Sasuke",
-       "f": "2019-08-18"
-      },
-      {
-       "n": 121,
-       "t": "La misión es proteger al Ichibi!",
-       "f": "2019-08-25"
-      },
-      {
-       "n": 122,
-       "t": "¡Combate de marionetas!",
-       "f": "2019-09-01"
-      },
-      {
-       "n": 123,
-       "t": "El regreso de Urashiki",
-       "f": "2019-09-08"
-      },
-      {
-       "n": 124,
-       "t": "Hora de decidirse",
-       "f": "2019-09-15"
-      },
-      {
-       "n": 125,
-       "t": "Boruto y Shinki",
-       "f": "2019-09-22"
-      },
-      {
-       "n": 126,
-       "t": "El plan de Shukaku",
-       "f": "2019-09-29"
-      },
-      {
-       "n": 127,
-       "t": "Tácticas de la seducción",
-       "f": "2019-10-06"
-      },
-      {
-       "n": 128,
-       "t": "El objetivo de Urashiki",
-       "f": "2019-10-13"
-      },
-      {
-       "n": 129,
-       "t": "La aldea oculta de Konoha",
-       "f": "2019-10-20"
-      },
-      {
-       "n": 130,
-       "t": "¡Reunión de genin!",
-       "f": "2019-10-27"
-      },
-      {
-       "n": 131,
-       "t": "El poder del Kyuubi",
-       "f": "2019-11-03"
-      },
-      {
-       "n": 132,
-       "t": "El encargo de Jiraiya",
-       "f": "2019-11-10"
-      },
-      {
-       "n": 133,
-       "t": "La aldea sin Sasuke",
-       "f": "2019-11-24"
-      },
-      {
-       "n": 134,
-       "t": "El poder de ver el futuro",
-       "f": "2019-12-01"
-      },
-      {
-       "n": 135,
-       "t": "Batalla final contra Urashiki",
-       "f": "2019-12-08"
-      },
-      {
-       "n": 136,
-       "t": "A través del tiempo",
-       "f": "2019-12-15"
-      },
-      {
-       "n": 137,
-       "t": "La Samurai de Reemplazo",
-       "f": "2019-12-22"
-      },
-      {
-       "n": 138,
-       "t": "El cumpleaños de Hiashi",
-       "f": "2019-12-29"
-      },
-      {
-       "n": 139,
-       "t": "¡Terror! Enko Onikuma",
-       "f": "2020-01-12"
-      },
-      {
-       "n": 140,
-       "t": "Shintenshin no Jutsu o papas fritas",
-       "f": "2020-01-19"
-      },
-      {
-       "n": 141,
-       "t": "El Castillo Hozuki, Prisión Shinobi",
-       "f": "2020-01-26"
-      },
-      {
-       "n": 142,
-       "t": "Prueba de Valor",
-       "f": "2020-02-02"
-      },
-      {
-       "n": 143,
-       "t": "El Agresor de Kokuri",
-       "f": "2020-02-09"
-      },
-      {
-       "n": 144,
-       "t": "El Secreto de Kokuri",
-       "f": "2020-02-16"
-      },
-      {
-       "n": 145,
-       "t": "Saliendo del castillo de Hozuki",
-       "f": "2020-02-23"
-      },
-      {
-       "n": 146,
-       "t": "¡A la fuga!",
-       "f": "2020-03-01"
-      },
-      {
-       "n": 147,
-       "t": "Batalla bajo la luna",
-       "f": "2020-03-08"
-      },
-      {
-       "n": 148,
-       "t": "¡Una nueva misión!",
-       "f": "2020-03-15"
-      },
-      {
-       "n": 149,
-       "t": "¡Amigos!",
-       "f": "2020-03-22"
-      },
-      {
-       "n": 150,
-       "t": "El valor de un as oculto",
-       "f": "2020-03-29"
-      },
-      {
-       "n": 151,
-       "t": "Boruto y Tento",
-       "f": "2020-04-05"
-      },
-      {
-       "n": 152,
-       "t": "Desarrollando el Ninjutsu Médico",
-       "f": "2020-04-12"
-      },
-      {
-       "n": 153,
-       "t": "Una armonía dorada",
-       "f": "2020-04-19"
-      },
-      {
-       "n": 154,
-       "t": "La prueba ninja de Himawari",
-       "f": "2020-04-26"
-      },
-      {
-       "n": 155,
-       "t": "Día lluvioso de Mitsuki",
-       "f": "2020-07-05"
-      },
-      {
-       "n": 156,
-       "t": "No puedo quedarme en mi forma delgada",
-       "f": "2020-07-12"
-      },
-      {
-       "n": 157,
-       "t": "Huellas Karas",
-       "f": "2020-07-19"
-      },
-      {
-       "n": 158,
-       "t": "El hombre que desapareció",
-       "f": "2020-07-26"
-      },
-      {
-       "n": 159,
-       "t": "La célula de Hashirama",
-       "f": "2020-08-02"
-      },
-      {
-       "n": 160,
-       "t": "A la tierra del silencio",
-       "f": "2020-08-09"
-      },
-      {
-       "n": 161,
-       "t": "El castillo de las pesadillas",
-       "f": "2020-08-16"
-      },
-      {
-       "n": 162,
-       "t": "Escapar de la red tensora",
-       "f": "2020-08-23"
-      },
-      {
-       "n": 163,
-       "t": "Los perseguidores",
-       "f": "2020-08-30"
-      },
-      {
-       "n": 164,
-       "t": "El Jutsu Prohibido de la Muerte",
-       "f": "2020-09-06"
-      },
-      {
-       "n": 165,
-       "t": "El deber de los cuatrillizos",
-       "f": "2020-09-13"
-      },
-      {
-       "n": 166,
-       "t": "Combate a muerte",
-       "f": "2020-09-20"
-      },
-      {
-       "n": 167,
-       "t": "Su decisión",
-       "f": "2020-09-27"
-      },
-      {
-       "n": 168,
-       "t": "¡Empieza el entrenamiento!",
-       "f": "2020-10-04"
-      },
-      {
-       "n": 169,
-       "t": "Una misión conjunta con la arena",
-       "f": "2020-10-11"
-      },
-      {
-       "n": 170,
-       "t": "Un nuevo Rasengan",
-       "f": "2020-10-18"
-      },
-      {
-       "n": 171,
-       "t": "Los resultados del entrenamiento",
-       "f": "2020-10-25"
-      },
-      {
-       "n": 172,
-       "t": "Una firma de miedo",
-       "f": "2020-11-01"
-      },
-      {
-       "n": 173,
-       "t": "El secreto detrás de la habitación subterránea",
-       "f": "2020-11-08"
-      },
-      {
-       "n": 174,
-       "t": "El renacimiento del árbol divino",
-       "f": "2020-11-15"
-      },
-      {
-       "n": 175,
-       "t": "¡Mas allá de los límites!",
-       "f": "2020-11-22"
-      },
-      {
-       "n": 176,
-       "t": "¡Bloquea la puerta A-Un!",
-       "f": "2020-11-29"
-      },
-      {
-       "n": 177,
-       "t": "El sistema de detección del muro de hierro",
-       "f": "2020-12-06"
-      },
-      {
-       "n": 178,
-       "t": "El ejemplo de nuestros padres",
-       "f": "2020-12-13"
-      },
-      {
-       "n": 179,
-       "t": "El plan de Victor",
-       "f": "2020-12-20"
-      },
-      {
-       "n": 180,
-       "t": "El asesino, Mugino",
-       "f": "2020-12-27"
-      },
-      {
-       "n": 181,
-       "t": "Receptáculo",
-       "f": "2021-01-10"
-      },
-      {
-       "n": 182,
-       "t": "Ao",
-       "f": "2021-01-17"
-      },
-      {
-       "n": 183,
-       "t": "La mano",
-       "f": "2021-01-24"
-      },
-      {
-       "n": 184,
-       "t": "Títeres",
-       "f": "2021-01-31"
-      },
-      {
-       "n": 185,
-       "t": "Herramienta",
-       "f": "2021-02-07"
-      },
-      {
-       "n": 186,
-       "t": "Cómo lo usas",
-       "f": "2021-02-14"
-      },
-      {
-       "n": 187,
-       "t": "Karma",
-       "f": "2021-02-21"
-      },
-      {
-       "n": 188,
-       "t": "El despertar",
-       "f": "2021-02-28"
-      },
-      {
-       "n": 189,
-       "t": "Resonancia",
-       "f": "2021-03-07"
-      },
-      {
-       "n": 190,
-       "t": "Fuga",
-       "f": "2021-03-14"
-      },
-      {
-       "n": 191,
-       "t": "Perro callejero",
-       "f": "2021-03-21"
-      },
-      {
-       "n": 192,
-       "t": "El pasado",
-       "f": "2021-03-28"
-      },
-      {
-       "n": 193,
-       "t": "Convivir",
-       "f": "2021-04-04"
-      },
-      {
-       "n": 194,
-       "t": "La casa de los Uzumaki",
-       "f": "2021-04-11"
-      },
-      {
-       "n": 195,
-       "t": "Jarrón",
-       "f": "2021-04-18"
-      },
-      {
-       "n": 196,
-       "t": "Poder de unión",
-       "f": "2021-04-25"
-      },
-      {
-       "n": 197,
-       "t": "Delta",
-       "f": "2021-05-02"
-      },
-      {
-       "n": 198,
-       "t": "Monstruo",
-       "f": "2021-05-09"
-      },
-      {
-       "n": 199,
-       "t": "Sobrecarga",
-       "f": "2021-05-16"
-      },
-      {
-       "n": 200,
-       "t": "Discipulo",
-       "f": "2021-05-23"
-      },
-      {
-       "n": 201,
-       "t": "Lágrimas Vacias",
-       "f": "2021-05-30"
-      },
-      {
-       "n": 202,
-       "t": "Una Organización Religiosa",
-       "f": "2021-06-06"
-      },
-      {
-       "n": 203,
-       "t": "¡Ataque!",
-       "f": "2021-06-13"
-      },
-      {
-       "n": 204,
-       "t": "Un Tipo Peligroso",
-       "f": "2021-06-20"
-      },
-      {
-       "n": 205,
-       "t": "Constatacion",
-       "f": "2021-06-27"
-      },
-      {
-       "n": 206,
-       "t": "El Nuevo Equipo 7",
-       "f": "2021-07-04"
-      },
-      {
-       "n": 207,
-       "t": "Regeneración",
-       "f": "2021-07-11"
-      },
-      {
-       "n": 208,
-       "t": "Momoshiki se manifiesta",
-       "f": "2021-07-18"
-      },
-      {
-       "n": 209,
-       "t": "El Paria",
-       "f": "2021-08-01"
-      },
-      {
-       "n": 210,
-       "t": "Pistas sobre Kara",
-       "f": "2021-08-08"
-      },
-      {
-       "n": 211,
-       "t": "Persecusión",
-       "f": "2021-08-15"
-      },
-      {
-       "n": 212,
-       "t": "La Deserción de Amado",
-       "f": "2021-08-22"
-      },
-      {
-       "n": 213,
-       "t": "Verdadera Identidad",
-       "f": "2021-08-29"
-      },
-      {
-       "n": 214,
-       "t": "Un Destino Predestinado",
-       "f": "2021-09-05"
-      },
-      {
-       "n": 215,
-       "t": "Determinación",
-       "f": "2021-09-12"
-      },
-      {
-       "n": 216,
-       "t": "Sacrificio",
-       "f": "2021-09-19"
-      },
-      {
-       "n": 217,
-       "t": "Determinación",
-       "f": "2021-09-26"
-      },
-      {
-       "n": 218,
-       "t": "Compañero",
-       "f": "2021-10-03"
-      },
-      {
-       "n": 219,
-       "t": "Retorno",
-       "f": "2021-10-10"
-      },
-      {
-       "n": 220,
-       "t": "El tiempo restante",
-       "f": "2021-10-17"
-      },
-      {
-       "n": 221,
-       "t": "Vuelve el examen de chuunin",
-       "f": "2021-10-24"
-      },
-      {
-       "n": 222,
-       "t": "La víspera de la última batalla",
-       "f": "2021-10-31"
-      },
-      {
-       "n": 223,
-       "t": "Inojin contra Hoki",
-       "f": "2021-11-07"
-      },
-      {
-       "n": 224,
-       "t": "La leyenda del bakeneko",
-       "f": "2021-11-14"
-      },
-      {
-       "n": 225,
-       "t": "Duelo entre amigas",
-       "f": "2021-11-21"
-      },
-      {
-       "n": 226,
-       "t": "Samurái contra ciencia",
-       "f": "2021-11-28"
-      },
-      {
-       "n": 227,
-       "t": "¡¿La última misión del Equipo 7?!",
-       "f": "2021-12-05"
-      },
-      {
-       "n": 228,
-       "t": "Kawaki, vía hacia la vida shinobi",
-       "f": "2021-12-12"
-      },
-      {
-       "n": 229,
-       "t": "Insubordinación",
-       "f": "2021-12-19"
-      },
-      {
-       "n": 230,
-       "t": "Deseo",
-       "f": "2021-12-26"
-      },
-      {
-       "n": 231,
-       "t": "Una katana oxidada",
-       "f": "2022-01-09"
-      },
-      {
-       "n": 232,
-       "t": "La primera misión del capitán Denki",
-       "f": "2022-01-16"
-      },
-      {
-       "n": 233,
-       "t": "Nuevo Equipo 7, en marcha",
-       "f": "2022-01-23"
-      },
-      {
-       "n": 234,
-       "t": "Un villano suelto",
-       "f": "2022-01-30"
-      },
-      {
-       "n": 235,
-       "t": "Infiltración en Doto",
-       "f": "2022-02-06"
-      },
-      {
-       "n": 236,
-       "t": "Huida",
-       "f": "2022-02-13"
-      },
-      {
-       "n": 237,
-       "t": "Fuerte móvil",
-       "f": "2022-02-20"
-      },
-      {
-       "n": 238,
-       "t": "Barco de asesinos",
-       "f": "2022-02-27"
-      },
-      {
-       "n": 239,
-       "t": "El chico de la isla de construcción naval",
-       "f": "2022-03-06"
-      },
-      {
-       "n": 240,
-       "t": "El sueño de Ikada",
-       "f": "2022-03-13"
-      },
-      {
-       "n": 241,
-       "t": "El secreto de Ikada",
-       "f": "2022-03-20"
-      },
-      {
-       "n": 242,
-       "t": "Seiren",
-       "f": "2022-03-27"
-      },
-      {
-       "n": 243,
-       "t": "Hogar",
-       "f": "2022-04-03"
-      },
-      {
-       "n": 244,
-       "t": "Fisura",
-       "f": "2022-04-10"
-      },
-      {
-       "n": 245,
-       "t": "La implacabilidad de Funamushi",
-       "f": "2022-04-17"
-      },
-      {
-       "n": 246,
-       "t": "Un duro golpe",
-       "f": "2022-04-24"
-      },
-      {
-       "n": 247,
-       "t": "Por Kagura",
-       "f": "2022-05-01"
-      },
-      {
-       "n": 248,
-       "t": "Otro duelo a muerte",
-       "f": "2022-05-08"
-      },
-      {
-       "n": 249,
-       "t": "Brotes de odio",
-       "f": "2022-05-15"
-      },
-      {
-       "n": 250,
-       "t": "Sangre de Funato",
-       "f": "2022-05-22"
-      },
-      {
-       "n": 251,
-       "t": "La determinación de ambos",
-       "f": "2022-05-29"
-      },
-      {
-       "n": 252,
-       "t": "La confianza",
-       "f": "2022-06-05"
-      },
-      {
-       "n": 253,
-       "t": "Sentimientos conflictivos",
-       "f": "2022-06-12"
-      },
-      {
-       "n": 254,
-       "t": "Remolino de venganza",
-       "f": "2022-06-19"
-      },
-      {
-       "n": 255,
-       "t": "Una tarea complicada",
-       "f": "2022-06-26"
-      },
-      {
-       "n": 256,
-       "t": "Una receta de calidad",
-       "f": "2022-07-03"
-      },
-      {
-       "n": 257,
-       "t": "¡¿Konohamaru se convierte en Hokage?!",
-       "f": "2022-07-10"
-      },
-      {
-       "n": 258,
-       "t": "La familia Uzumaki va a unas aguas termales",
-       "f": "2022-07-17"
-      },
-      {
-       "n": 259,
-       "t": "Heridas que no se curan",
-       "f": "2022-07-24"
-      },
-      {
-       "n": 260,
-       "t": "Fuegos artificiales del amor",
-       "f": "2022-07-31"
-      },
-      {
-       "n": 261,
-       "t": "Kawaki en la Academia Ninja",
-       "f": "2022-08-07"
-      },
-      {
-       "n": 262,
-       "t": "La fiesta del té de la princesa",
-       "f": "2022-08-14"
-      },
-      {
-       "n": 263,
-       "t": "¡Que florezca el talento del profesorado!",
-       "f": "2022-08-21"
-      },
-      {
-       "n": 264,
-       "t": "¡Grupo de exploración de las siete maravillas!",
-       "f": "2022-08-28"
-      },
-      {
-       "n": 265,
-       "t": "¡Duelo de equipos! ¡Ejercicios prácticos!",
-       "f": "2022-09-04"
-      },
-      {
-       "n": 266,
-       "t": "El secuestro de Himawari",
-       "f": "2022-09-11"
-      },
-      {
-       "n": 267,
-       "t": "¡¿Kawaki revela su identidad?!",
-       "f": "2022-09-18"
-      },
-      {
-       "n": 268,
-       "t": "Peligro en el festival escolar",
-       "f": "2022-09-25"
-      },
-      {
-       "n": 269,
-       "t": "Una sombra al acecho",
-       "f": "2022-10-02"
-      },
-      {
-       "n": 270,
-       "t": "Dos caras de la misma moneda",
-       "f": "2022-10-09"
-      },
-      {
-       "n": 271,
-       "t": "La isla de la traición",
-       "f": "2022-10-16"
-      },
-      {
-       "n": 272,
-       "t": "¡Únanse, estudiantes!",
-       "f": "2022-10-23"
-      },
-      {
-       "n": 273,
-       "t": "¡Adiós, academia!",
-       "f": "2022-10-30"
-      },
-      {
-       "n": 274,
-       "t": "El halcón que no puede volar",
-       "f": "2022-11-06"
-      },
-      {
-       "n": 275,
-       "t": "Vuelve a alzar el vuelo",
-       "f": "2022-11-13"
-      },
-      {
-       "n": 276,
-       "t": "Bienvenidos al laberinto",
-       "f": "2022-11-20"
-      },
-      {
-       "n": 277,
-       "t": "Vidas que se apagan",
-       "f": "2022-11-27"
-      },
-      {
-       "n": 278,
-       "t": "El juego de las sillas",
-       "f": "2022-12-04"
-      },
-      {
-       "n": 279,
-       "t": "La pared del 7",
-       "f": "2022-12-11"
-      },
-      {
-       "n": 280,
-       "t": "Solución",
-       "f": "2022-12-18"
-      },
-      {
-       "n": 281,
-       "t": "La verdad sobre Yatsume",
-       "f": "2022-12-25"
-      },
-      {
-       "n": 282,
-       "t": "Biografías de Sasuke. Infiltración",
-       "f": "2023-01-08"
-      },
-      {
-       "n": 283,
-       "t": "Biografías de Sasuke. Contando estrellas",
-       "f": "2023-01-15"
-      },
-      {
-       "n": 284,
-       "t": "Biografías de Sasuke. El secreto del sótano",
-       "f": "2023-01-22"
-      },
-      {
-       "n": 285,
-       "t": "Biografías de Sasuke. El cielo que cae en la tierra",
-       "f": "2023-01-29"
-      },
-      {
-       "n": 286,
-       "t": "Biografías de Sasuke. Anillo",
-       "f": "2023-02-05"
-      },
-      {
-       "n": 287,
-       "t": "Arañazos",
-       "f": "2023-02-12"
-      },
-      {
-       "n": 288,
-       "t": "Cautivo",
-       "f": "2023-02-19"
-      },
-      {
-       "n": 289,
-       "t": "Cualificación",
-       "f": "2023-02-26"
-      },
-      {
-       "n": 290,
-       "t": "Presencia",
-       "f": "2023-03-05"
-      },
-      {
-       "n": 291,
-       "t": "Control",
-       "f": "2023-03-12"
-      },
-      {
-       "n": 292,
-       "t": "Anhelo",
-       "f": "2023-03-19"
-      },
-      {
-       "n": 293,
-       "t": "Despedida",
-       "f": "2023-03-26"
+       "t": "Episodio 6",
+       "f": "2026-12-09"
       }
      ]
     }
@@ -5266,7 +2691,7 @@
     "Crimen",
     "Romance"
    ],
-   "imdb": 6.0,
+   "imdb": 6.1,
    "rt": 83,
    "duracion": "1 h 56 min",
    "sinopsis": "Verano de 1990, en plena reunificación alemana tras la caída del muro de Berlín. Una familia encuentra en un almacén subterráneo millones de marcos de Alemania del Este, una moneda que está a punto de perder todo su valor frente a los marcos alemanes occidentales. Aprovechando diferentes vacíos legales, la familia dispondrá de unos pocos días para obtener beneficio del dinero, aplicando el mayor ingenio posible.",
@@ -5299,87 +2724,6 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=ycrfKNecVhI",
    "temporadas_det": []
-  },
-  {
-   "id": "27718799",
-   "titulo": "Bunt",
-   "tipo": "s",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-09",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 temporada, 6 episodios",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
-   "reparto": [
-    {
-     "nombre": "Borys Szyc",
-     "foto": "https://image.tmdb.org/t/p/w185/6QhzSLWevLMRckCtXDNMcpHfPeH.jpg"
-    },
-    {
-     "nombre": "Filip Pławiak",
-     "foto": "https://image.tmdb.org/t/p/w185/pJCpBzyQExOPT4OTaghy86Zez3C.jpg"
-    },
-    {
-     "nombre": "Anita Szepelska",
-     "foto": "https://image.tmdb.org/t/p/w185/1aJdROd0sA39pVzdpPY5TmFVnIx.jpg"
-    },
-    {
-     "nombre": "Artur Kujawa",
-     "foto": null
-    },
-    {
-     "nombre": "Ryszard Kakietek",
-     "foto": null
-    },
-    {
-     "nombre": "Michał Pietrzak",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2026-12-09"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2026-12-09"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2026-12-09"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2026-12-09"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2026-12-09"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2026-12-09"
-      }
-     ]
-    }
-   ]
   },
   {
    "id": "26635370",
