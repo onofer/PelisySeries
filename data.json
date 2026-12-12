@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T05:34:41+00:00",
+ "generado": "2026-12-12T21:52:35+00:00",
  "pais": "ES",
  "items": [
   {
@@ -793,17 +793,17 @@
    ],
    "imdb": null,
    "rt": null,
-   "duracion": "1 h 35 min",
-   "sinopsis": "",
-   "poster": "https://cdn.movieofthenight.com/show/20631531/poster/vertical/en/240.jpg?Expires=1821547326&Signature=fP7raKB~RGy8EJ~Ac7Owue0M4is-3CvlhkDakLjdT2sQyS2AJxP2bxIjUM7D9U40xFJReo8GizxHf0htmaEhR28aH3LVZnGs5OWnU22P0dPxvGNp06OSa4N0Pm~wrk4k3drECkH3VaA-QaaP1-eu16B-RFssh0kpmMSFdUb7q8xVWnEd3RpemQOXGyoF52brQIIJGSsFLVIsQFOTD-rroKG358tPUg5BwxEDkpPF3vs8n5DF-nHF7kqMod9gH6ztW-7jtjZdU~BIrHA4i9O3iXIjcHASKvyHXrS~KJdSay~w3gdGR5k2Tp-QMnxR9KT6-hBDbu97AzHWC7jTs~vNsw__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "duracion": "1 h 38 min",
+   "sinopsis": "Cuatro países, cuatro hombres y cuatro encuentros que pondrán en duda todo lo que creían estar seguros sobre ellos mismos. Justo cuando pensabas que las cosas no podían complicarse más, llega un chico que añade una nueva perspectiva.",
+   "poster": "https://image.tmdb.org/t/p/w342/g8eK6q4mNm6g7KqBB6vXuQgabXM.jpg",
    "reparto": [
     {
      "nombre": "Günter Tolar",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/cU00sPHYYTyHzcfycn6Ejs1929Q.jpg"
     },
     {
      "nombre": "Kristóf Gellén",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/msmDQJeGhf37dsIjPL3lAWqHLh1.jpg"
     },
     {
      "nombre": "Birgit Stimmer",
@@ -822,53 +822,54 @@
      "foto": null
     }
    ],
-   "trailer": null,
+   "trailer": "https://www.youtube.com/watch?v=8V26mqxxeMM",
    "temporadas_det": []
   },
   {
    "id": "14625352",
-   "titulo": "Opus",
+   "titulo": "La última obra",
    "tipo": "p",
    "plataforma": "prime",
    "estado": "expiring",
    "fecha": "2026-12-13",
-   "genero": "Música",
+   "genero": "Terror",
    "generos": [
-    "Música",
+    "Terror",
+    "Misterio",
     "Suspense"
    ],
    "imdb": 5.6,
-   "rt": null,
+   "rt": 39,
    "duracion": "1 h 44 min",
-   "sinopsis": "A young writer (Ayo Edebiri) is invited to the remote compound of a legendary pop star (John Malkovich) who mysteriously disappeared thirty years ago. Surrounded by the star's cult of sycophants and intoxicated journalists, she finds herself in the middle of his twisted plan.",
-   "poster": "https://cdn.movieofthenight.com/show/14625352/poster/vertical/en/240.jpg?Expires=1824286511&Signature=WPRAzOH3fce0upLUNGeRJ6t9DyjV-JYTCQZEcJbqs4EqatqJWSkzm7b3~o3CMI5S6hCWSx53H4xH4OWidBVsnEWSk3FaGaU5OWRzu0ETHDxkctLs97ThaEnVrgm6pzA-RLjUeZO~7a0UJ4J94EbPyJWO0N-eufA4en2Lb~RInwXqtdn-Rpg9FT041qXQPqXgEmhciG2HRpBrH0b0oPgIlzkIFByR68~gt84sDbQLykvlWcY0y7GDUkz-NpN7vRLApwb3hS8FKJvbkML3TMfyaYsHciUT1rOFvesXofMlVLUr199zxUp-v7E~mgEklxQyVY4tDk3tnyIy-VUxMk49lw__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "sinopsis": "Una joven escritora es invitada al remoto complejo de una legendaria estrella del pop que desapareció misteriosamente hace 30 años.",
+   "poster": "https://image.tmdb.org/t/p/w342/5KPh4GB1Vng9g9QOhvXCTtMAEc.jpg",
    "reparto": [
     {
      "nombre": "Ayo Edebiri",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/wrqYWaAmVPM2yueEEQUtMo6kCp2.jpg"
     },
     {
      "nombre": "John Malkovich",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/7GoOdGNc4ra1L0F5nJTkmIB37iu.jpg"
     },
     {
      "nombre": "Juliette Lewis",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/sSGCW01aUsYlVQhuk3XSY7cl6Ww.jpg"
     },
     {
      "nombre": "Murray Bartlett",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/eN20zfcRB2F51bmUbTK9byQCpb9.jpg"
     },
     {
      "nombre": "Melissa Chambers",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/1d2rGqa7lDmHDxAIYiVqPPe3mgn.jpg"
     },
     {
      "nombre": "Tony Hale",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/3dEyZgTye0Ec17VGKp0mJ3aU6ty.jpg"
     }
    ],
-   "trailer": null,
+   "trailer": "https://www.youtube.com/watch?v=jmTW7aCv23M",
    "temporadas_det": []
   },
   {
@@ -887,7 +888,7 @@
     "Familia"
    ],
    "imdb": 7.0,
-   "rt": null,
+   "rt": 87,
    "duracion": "1 h 35 min",
    "sinopsis": "Cuando el durante mucho tiempo perdido padre de Po aparece de repente, el dúo ya reunido viaja a un paraíso secreto de pandas para conocer a montones de nuevos e hilarantes osos. Pero cuando el villano sobrenatural Kai comienza a recorrer toda China venciendo a todos los maestros de kung fu, Po deberá hacer lo imposible: aprender a entrenar a una comunidad repleta de divertidos y torpes hermanos para formar el equipo definitivo de Kung Fu Pandas.",
    "poster": "https://image.tmdb.org/t/p/w342/t11f8palNbICK9Ip5QLrUfhLJYq.jpg",
@@ -969,53 +970,6 @@
    "temporadas_det": []
   },
   {
-   "id": "1364",
-   "titulo": "Kung Fu Panda 2",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-14",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Animación"
-   ],
-   "imdb": 7.2,
-   "rt": null,
-   "duracion": "1 h 30 min",
-   "sinopsis": "Po is now living his dream as The Dragon Warrior, protecting the Valley of Peace alongside his friends and fellow kung fu masters, The Furious Five-Tigress, Crane, Mantis, Viper and Monkey. But Po's new life of awesomeness is threatened by the emergence of a formidable villain, who plans to use a secret, unstoppable weapon to conquer China and destroy kung fu. It is up to Po and The Furious Five to journey across China to face this threat and vanquish it. But how can Po stop a weapon that can stop kung fu? He must look to his past and uncover the secrets of his mysterious origins; only then will he be able to unlock the strength he needs to succeed.",
-   "poster": "https://cdn.movieofthenight.com/show/1364/poster/vertical/en/240.jpg?Expires=1815909270&Signature=NV8aqNHhFspmBNS5YRpMViCNVMC9SaHoO5AwsbR~8TBbKvEVmVTw0rpvEOEw3l3IbFI7wgfMidHpqu8VZRjPXz3Fmu1Z6aGOfmj-i8ImgsQRVBqpplUU2dNhFWCEoflfwhfKSewpcu1vWVqeN4x4SeV7x~BqPzB9FoJlTndIcE~Ef5J2UyCs5S8rv2TyBp8ho-barsaW9EKiodz4UXaL2PCYuj2v8Ll3m~2ymqi3LfF1ob6~l1rvMZ0wA-a7neZcrLdXawhvoCu3xCHFl8JdGeDbuwbK65TO5ojVEXM4ORuys3DSw5YZJdAFBCw29bnc~G60im4wGkhxTBGFsLRZEQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "reparto": [
-    {
-     "nombre": "Jack Black",
-     "foto": null
-    },
-    {
-     "nombre": "Angelina Jolie",
-     "foto": null
-    },
-    {
-     "nombre": "Dustin Hoffman",
-     "foto": null
-    },
-    {
-     "nombre": "Gary Oldman",
-     "foto": null
-    },
-    {
-     "nombre": "Jackie Chan",
-     "foto": null
-    },
-    {
-     "nombre": "Lucy Liu",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
    "id": "683",
    "titulo": "Kung Fu Panda",
    "tipo": "p",
@@ -1064,50 +1018,98 @@
    "temporadas_det": []
   },
   {
+   "id": "1364",
+   "titulo": "Kung Fu Panda 2",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-14",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Familia",
+    "Comedia",
+    "Acción"
+   ],
+   "imdb": 7.2,
+   "rt": 82,
+   "duracion": "1 h 30 min",
+   "sinopsis": "Po está ahora viviendo su sueño como el Guerrero del Dragón, protegiendo el Valle de la Paz junto a sus amigos y sus compañeros maestros del kung fu. Los Cinco Furiosos. Pero su nueva e impresionante vida se encuentra amenazada por la aparición de un villano formidable, que planea usar un arma secreta imparable para conquistar China y destruir el kung fu. Po debe volver la vista a su pasado para descubrir los secretos de su misterioso origen; solo entonces podrá adquirir la fuerza que necesita para vencer.",
+   "poster": "https://image.tmdb.org/t/p/w342/aNji9U9SPTecmoqGippQUBEyouy.jpg",
+   "reparto": [
+    {
+     "nombre": "Jack Black",
+     "foto": "https://image.tmdb.org/t/p/w185/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
+    },
+    {
+     "nombre": "Angelina Jolie",
+     "foto": "https://image.tmdb.org/t/p/w185/bXNxIKcJ5cNNW8QFrBPWcfTSu9x.jpg"
+    },
+    {
+     "nombre": "Dustin Hoffman",
+     "foto": "https://image.tmdb.org/t/p/w185/yFjTzJHE6AFbwQifOlnNDzmiwlq.jpg"
+    },
+    {
+     "nombre": "Gary Oldman",
+     "foto": "https://image.tmdb.org/t/p/w185/yhaSM5habNNI1Tf4ALRwRk3VvSZ.jpg"
+    },
+    {
+     "nombre": "Jackie Chan",
+     "foto": "https://image.tmdb.org/t/p/w185/nraZoTzwJQPHspAVsKfgl3RXKKa.jpg"
+    },
+    {
+     "nombre": "Lucy Liu",
+     "foto": "https://image.tmdb.org/t/p/w185/9nbtjqsx3De7hO2XDtrBQ7M9VCH.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=kJVdvDhhWrg",
+   "temporadas_det": []
+  },
+  {
    "id": "2593",
    "titulo": "Superman",
    "tipo": "p",
    "plataforma": "hbo",
    "estado": "expiring",
    "fecha": "2026-12-14",
-   "genero": "Acción",
+   "genero": "Ciencia ficción",
    "generos": [
+    "Ciencia ficción",
     "Acción",
-    "Aventura",
-    "Ciencia ficción"
+    "Aventura"
    ],
    "imdb": 7.3,
-   "rt": null,
+   "rt": 87,
    "duracion": "2 h 23 min",
-   "sinopsis": "Superman (Christopher Reeve) learns of a plot to destroy the West Coast.",
-   "poster": "https://cdn.movieofthenight.com/show/2593/poster/vertical/en/240.jpg?Expires=1818130930&Signature=HZfXsqzw5642s04nDOt63tkQXMeuJEBntaifLEA49yunw70EZV-nxzsvz5jwDdCoX9oPIiXB-FzIUjTGJpvc1WJw1ioOAm3zq5dmuWFZM1jN0OsLVNZEI4~AP9aNM6EDiFNrmP4tzHSHNGwcf4bJRhV2DsDPD1xjy0aKjqRy55Hmm16mdeaMCDr87li9kiAcd7swtFOGZkhnzzR5OA7HQzbl~~MXmBu8eO6u42-Aezi5rCIpugOAXT-gVYwLz6Zq12X9Jj0l~EfQY3ON9NxENiuDJ4w6YthyzhKjOZ293ZNAR5Wbrzofl8kuR0tWehH92ZwieXHQItkuLDayBgPQqQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "sinopsis": "Desde una galaxia remota, un recién nacido es enviado por sus padres al espacio debido a la inminente destrucción del planeta donde viven. La nave aterriza en la Tierra, y el niño es adoptado por unos granjeros que le inculcan los mejores valores humanos. Con los años el joven se irá a Metrópolis y allí usará sus poderes sobrenaturales para luchar contra el mal.",
+   "poster": "https://image.tmdb.org/t/p/w342/esDQ66ANmrYR87NxAoP5IpErqwa.jpg",
    "reparto": [
     {
      "nombre": "Christopher Reeve",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/vAGrPf3ajy6OVE3FhgABynZfybP.jpg"
     },
     {
      "nombre": "Margot Kidder",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/uJI4BwpmD9fX8D8jBdn2jT5rpvo.jpg"
     },
     {
      "nombre": "Gene Hackman",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/zDlv9vXjnRsvwNI0bARG0uOt5CJ.jpg"
     },
     {
      "nombre": "Marlon Brando",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/yIvLpf9U9NfAvC7fuAgOQ8tu51T.jpg"
     },
     {
      "nombre": "Ned Beatty",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/rUNNq9CYLkyOwnyGd8QA0LzhmJf.jpg"
     },
     {
      "nombre": "Jackie Cooper",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/pbdUaMBfLq2qUP1jg7dM9hINRcI.jpg"
     }
    ],
-   "trailer": null,
+   "trailer": "https://www.youtube.com/watch?v=xXyuUbtpmxE",
    "temporadas_det": []
   },
   {
@@ -1122,10 +1124,10 @@
     "Documental"
    ],
    "imdb": 5.4,
-   "rt": null,
-   "duracion": "1 h 07 min",
+   "rt": 89,
+   "duracion": "1 h 19 min",
    "sinopsis": "This extraordinary documentary tells the story of Lucy, a chimpanzee raised as a human from birth and her caretaker Janis Carter, who left her life in the U.S. behind to give Lucy a new start in the wild.",
-   "poster": "https://cdn.movieofthenight.com/show/127482/poster/vertical/en/240.jpg?Expires=1819946417&Signature=Hy9rVDaKZPw7rU0xL9BwWEDMh531kAVqALxWnNrWysgkGCfrj5gvAIKI-L3ppR8v12VK7waszF6UdIfjGwTpSjqlUp5vM108ncPNQmAhJKth11QVgwmoi6sI45KOruNZrwySymXbG~PqSyrVJ4uJ6FcR7OSix96Can~6hRNHPGXb0H~X2wmL5lHgnOB2BGnzT~JCcOnDDFEAr6vafBGRUgGikebxIsyR7ITP-jHTQHFknqcLzr3Z-nu7tCyhrEL2Hkpx~qd3fM25VXvMzKzNPZAorwQtHSiSmrgw0L53xoAV54qgKiLIsmmPl44Gs4ToZfD3FY2mVnBEWk6uMuFDRg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "poster": "https://image.tmdb.org/t/p/w342/1YBksJj4AkLzXSZQTbCHOxpvBW2.jpg",
    "reparto": [
     {
      "nombre": "Janis Carter",
@@ -1137,18 +1139,18 @@
     },
     {
      "nombre": "Lorna Nickson Brown",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/dF8x2uIqLMQ3pIiHUGNz8CuyJaj.jpg"
     },
     {
      "nombre": "Matthew Brenher",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/h3786vGOEGbM1aRKA9Lt9ltaH4f.jpg"
     },
     {
      "nombre": "Jacinta Mulcahy",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/k8iGmXKiUcpTz2bEnPbWGLGpPMq.jpg"
     }
    ],
-   "trailer": null,
+   "trailer": "https://www.youtube.com/watch?v=3jL7u5BznRo",
    "temporadas_det": []
   },
   {
@@ -5276,6 +5278,1086 @@
        "f": "2015-05-20"
       }
      ]
+    },
+    {
+     "n": 8,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2015-07-21"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2015-07-28"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2015-08-04"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2015-08-11"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2015-08-18"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2015-08-25"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2015-10-06"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2015-10-05"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2015-10-14"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2015-10-14"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2015-10-20"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2015-10-20"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2015-10-27"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2015-10-28"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2015-11-03"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2015-11-03"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2015-11-10"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2015-11-10"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2015-11-17"
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": "2015-11-24"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2016-04-05"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2016-04-05"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2016-04-12"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2016-04-12"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2016-04-19"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2016-04-19"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2016-04-26"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2016-04-26"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2016-05-03"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2016-05-03"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2016-05-10"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2016-05-10"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2016-05-17"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2016-05-17"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2016-05-24"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2017-04-12"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2017-04-12"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2017-04-19"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2017-04-19"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2017-04-26"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2017-04-26"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2017-05-03"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2017-05-03"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2017-05-10"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2017-05-10"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2017-05-17"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2017-05-17"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2017-05-24"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2017-05-24"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2017-05-31"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2017-05-31"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2017-06-07"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2017-06-07"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2017-06-14"
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": "2017-06-14"
+      },
+      {
+       "n": 21,
+       "t": "Episodio 21",
+       "f": "2017-07-12"
+      },
+      {
+       "n": 22,
+       "t": "Episodio 22",
+       "f": "2017-07-19"
+      },
+      {
+       "n": 23,
+       "t": "Episodio 23",
+       "f": "2017-07-26"
+      },
+      {
+       "n": 24,
+       "t": "Episodio 24",
+       "f": "2017-08-02"
+      },
+      {
+       "n": 25,
+       "t": "Episodio 25",
+       "f": "2017-08-02"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2017-11-08"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2017-11-08"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2017-11-15"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2017-11-15"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2017-11-22"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2017-11-29"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2017-11-29"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2017-12-06"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2017-12-06"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2017-12-13"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2017-12-13"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2017-12-20"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2017-12-20"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2018-01-10"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2018-01-10"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2018-01-17"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2018-01-17"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2018-01-24"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2018-01-31"
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": "2018-02-07"
+      },
+      {
+       "n": 21,
+       "t": "Episodio 21",
+       "f": "2018-02-21"
+      },
+      {
+       "n": 22,
+       "t": "Episodio 22",
+       "f": "2018-02-28"
+      },
+      {
+       "n": 23,
+       "t": "Episodio 23",
+       "f": "2018-03-07"
+      },
+      {
+       "n": 24,
+       "t": "Episodio 24",
+       "f": "2018-03-14"
+      },
+      {
+       "n": 25,
+       "t": "Episodio 25",
+       "f": "2018-03-14"
+      },
+      {
+       "n": 26,
+       "t": "Episodio 26",
+       "f": "2018-03-21"
+      },
+      {
+       "n": 27,
+       "t": "Episodio 27",
+       "f": "2018-03-21"
+      },
+      {
+       "n": 28,
+       "t": "Episodio 28",
+       "f": "2018-03-28"
+      },
+      {
+       "n": 29,
+       "t": "Episodio 29",
+       "f": "2018-03-28"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2018-11-07"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2018-11-07"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2018-11-14"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2018-11-21"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2018-11-21"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2018-11-21"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2018-11-28"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2018-12-05"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2019-01-09"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2019-01-09"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2019-01-16"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2019-01-16"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2019-01-23"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2019-01-23"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2019-01-30"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2019-01-30"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2021-04-20"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2021-04-20"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2021-04-27"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2021-04-27"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2021-05-04"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2021-05-04"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2021-05-11"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2021-05-11"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2021-05-18"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2021-05-25"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2021-11-02"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2021-11-02"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2021-11-09"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2021-11-09"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2021-11-16"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2021-11-16"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2021-11-23"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2021-11-30"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2021-11-30"
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": "2021-12-07"
+      },
+      {
+       "n": 21,
+       "t": "Episodio 21",
+       "f": "2021-12-07"
+      },
+      {
+       "n": 22,
+       "t": "Episodio 22",
+       "f": "2021-12-14"
+      },
+      {
+       "n": 23,
+       "t": "Episodio 23",
+       "f": "2021-12-14"
+      },
+      {
+       "n": 24,
+       "t": "Episodio 24",
+       "f": "2021-12-21"
+      },
+      {
+       "n": 25,
+       "t": "Episodio 25",
+       "f": "2021-12-28"
+      },
+      {
+       "n": 26,
+       "t": "Episodio 26",
+       "f": "2021-12-28"
+      },
+      {
+       "n": 27,
+       "t": "Episodio 27",
+       "f": "2022-01-04"
+      },
+      {
+       "n": 28,
+       "t": "Episodio 28",
+       "f": "2022-01-04"
+      },
+      {
+       "n": 29,
+       "t": "Episodio 29",
+       "f": "2022-01-11"
+      },
+      {
+       "n": 30,
+       "t": "Episodio 30",
+       "f": "2022-01-11"
+      },
+      {
+       "n": 31,
+       "t": "Episodio 31",
+       "f": "2022-01-18"
+      },
+      {
+       "n": 32,
+       "t": "Episodio 32",
+       "f": "2022-01-18"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2022-03-08"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2022-03-08"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2022-03-15"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2022-03-15"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2022-03-22"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2022-03-22"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2022-03-29"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2022-03-29"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2022-04-05"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2022-04-05"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2022-04-12"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2022-04-12"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2022-04-19"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2022-04-19"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2023-06-06"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2023-06-06"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2023-06-13"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2023-06-13"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2023-06-20"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2023-06-20"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2023-06-27"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2023-06-27"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2023-07-11"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2023-07-11"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2023-07-18"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2023-07-18"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2023-07-25"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2023-07-25"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2023-08-01"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2023-08-01"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2023-08-08"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2023-08-08"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2023-08-08"
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": "2023-08-08"
+      },
+      {
+       "n": 21,
+       "t": "Episodio 21",
+       "f": "2023-08-15"
+      },
+      {
+       "n": 22,
+       "t": "Episodio 22",
+       "f": "2023-08-15"
+      },
+      {
+       "n": 23,
+       "t": "Episodio 23",
+       "f": "2023-08-15"
+      },
+      {
+       "n": 24,
+       "t": "Episodio 24",
+       "f": "2023-08-15"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2025-06-07"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2025-06-14"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2025-06-21"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2025-06-28"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2025-07-12"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2025-07-19"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2025-07-26"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2025-08-02"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2025-08-09"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2025-08-16"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2026-02-28"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2026-02-28"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2026-03-07"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2026-03-14"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2026-03-21"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2026-03-28"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2026-04-04"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2026-04-11"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2026-04-18"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2026-04-25"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2026-05-02"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2026-05-09"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2026-05-30"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2026-06-06"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2026-06-13"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2026-06-20"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2026-06-27"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2026-07-11"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2026-07-18"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": ""
+      }
+     ]
     }
    ]
   },
@@ -5589,7 +6671,108 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=GMDYRQFMU1E",
-   "temporadas_det": []
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2010-07-19"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2010-07-26"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2010-08-02"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2010-08-09"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2010-08-16"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2010-08-23"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2010-08-29"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2010-09-06"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2010-09-13"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2010-09-20"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2010-09-26"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2010-10-04"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2010-10-10"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2010-10-18"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2010-10-25"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2010-10-29"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2010-11-08"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2010-11-15"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2010-11-22"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "27718919",
@@ -5729,7 +6912,63 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=_jK4jeAn-d0",
-   "temporadas_det": []
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "El elegido",
+       "f": "2024-01-25"
+      },
+      {
+       "n": 2,
+       "t": "Herencia",
+       "f": "2024-01-25"
+      },
+      {
+       "n": 3,
+       "t": "La apuesta",
+       "f": "2024-01-25"
+      },
+      {
+       "n": 4,
+       "t": "La venganza",
+       "f": "2024-01-25"
+      },
+      {
+       "n": 5,
+       "t": "La ejecución",
+       "f": "2024-01-25"
+      },
+      {
+       "n": 6,
+       "t": "Juego de máscaras",
+       "f": "2024-01-25"
+      },
+      {
+       "n": 7,
+       "t": "El mito",
+       "f": "2024-01-25"
+      },
+      {
+       "n": 8,
+       "t": "La boda",
+       "f": "2024-01-25"
+      },
+      {
+       "n": 9,
+       "t": "Desenmascarados",
+       "f": "2024-01-25"
+      },
+      {
+       "n": 10,
+       "t": "Baile de máscaras para tres funerales",
+       "f": "2024-01-25"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "25370811",
@@ -5774,7 +7013,58 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=sdDLghHJsac",
-   "temporadas_det": []
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2026-08-09"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2026-08-16"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2026-08-23"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2026-08-30"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2026-09-06"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2026-09-13"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2026-09-20"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2026-09-27"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2026-10-04"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "2491028",
@@ -5819,7 +7109,1948 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=glL5hTOap1c",
-   "temporadas_det": []
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2006-03-21"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2006-03-28"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2006-04-04"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2006-04-11"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2006-04-18"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2006-04-25"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2006-05-02"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2006-05-13"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2007-01-16"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2007-01-23"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2007-01-30"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2007-02-06"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2007-02-13"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2007-02-20"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2007-02-27"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2007-03-06"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2007-03-13"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2007-03-20"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2007-11-06"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2007-11-13"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2007-11-20"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2007-11-27"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2007-12-04"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2007-12-11"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2007-12-18"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2008-01-01"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2008-01-08"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2008-01-15"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2008-01-22"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2008-01-29"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2008-11-25"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2008-12-02"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2008-12-09"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2008-12-16"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2008-12-23"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2008-12-30"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2009-01-06"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2009-01-13"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2009-01-20"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2009-01-27"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2009-02-03"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2009-02-10"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2009-02-17"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2009-02-24"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2009-06-11"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2009-11-05"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2009-11-12"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2009-11-19"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2009-12-03"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2009-12-10"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2009-12-17"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2010-01-07"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2010-01-14"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2010-01-21"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2010-01-28"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2010-02-04"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2010-02-11"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2010-02-18"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2010-02-25"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2010-03-04"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2010-03-10"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2010-03-11"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2011-03-06"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2011-03-13"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2011-03-20"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2011-03-27"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2011-04-03"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2011-04-10"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2011-04-17"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2011-04-24"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2011-05-01"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2011-05-08"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2011-05-15"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2011-05-22"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2011-06-05"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2011-06-12"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2011-06-13"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2011-06-20"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2012-02-07"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2012-02-14"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2012-02-21"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2012-02-28"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2012-03-06"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2012-03-13"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2012-03-19"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2012-04-03"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2012-06-26"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2012-04-17"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2012-04-24"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2012-05-01"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2012-05-08"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2012-05-15"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2012-05-22"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2012-05-29"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2012-06-05"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2012-06-12"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2012-06-19"
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": "2012-06-26"
+      },
+      {
+       "n": 21,
+       "t": "Episodio 21",
+       "f": "2012-07-10"
+      },
+      {
+       "n": 22,
+       "t": "Episodio 22",
+       "f": "2012-07-17"
+      },
+      {
+       "n": 23,
+       "t": "Episodio 23",
+       "f": "2012-07-24"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2013-04-01"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2013-04-08"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2013-04-15"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2013-04-22"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2013-04-29"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2013-05-06"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2013-05-13"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2013-05-20"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2013-05-27"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2013-06-03"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2013-06-10"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2013-06-17"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2013-07-01"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2013-07-08"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2013-07-15"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2013-07-22"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2013-07-29"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2013-08-05"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2013-08-12"
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": "2013-08-19"
+      },
+      {
+       "n": 21,
+       "t": "Episodio 21",
+       "f": "2013-08-26"
+      },
+      {
+       "n": 22,
+       "t": "Episodio 22",
+       "f": "2013-09-01"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2014-04-14"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2014-04-21"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2014-04-28"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2014-05-05"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2014-05-12"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2014-05-26"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2014-06-02"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2014-06-09"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2014-06-16"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2014-06-23"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2014-06-30"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2014-07-07"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2014-07-14"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2014-07-21"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2014-07-28"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2014-08-11"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2014-08-11"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2014-08-18"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2014-09-25"
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": "2014-09-01"
+      },
+      {
+       "n": 21,
+       "t": "Episodio 21",
+       "f": "2014-09-08"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2015-06-08"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2015-06-15"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2015-06-22"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2015-06-29"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2015-07-06"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2015-07-13"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2015-07-20"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2015-07-27"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2015-08-03"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2015-08-10"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2015-08-17"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2015-08-24"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2015-08-31"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2015-09-07"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2015-09-14"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2015-09-21"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2015-09-28"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2015-10-05"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2015-10-12"
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": "2015-10-19"
+      },
+      {
+       "n": 21,
+       "t": "Episodio 21",
+       "f": "2015-10-26"
+      },
+      {
+       "n": 22,
+       "t": "Episodio 22",
+       "f": "2015-11-01"
+      },
+      {
+       "n": 23,
+       "t": "Episodio 23",
+       "f": "2015-11-12"
+      },
+      {
+       "n": 24,
+       "t": "Episodio 24",
+       "f": "2015-11-12"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2016-06-20"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2016-06-27"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2016-07-11"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2016-07-18"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2016-07-25"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2016-08-01"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2016-08-15"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2016-08-22"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2016-08-29"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2016-09-05"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2016-09-12"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2016-09-19"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2016-09-26"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2016-10-03"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2016-10-10"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2016-10-17"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2016-10-24"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2016-10-31"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2016-11-07"
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": "2016-11-14"
+      },
+      {
+       "n": 21,
+       "t": "Episodio 21",
+       "f": "2016-11-21"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2017-07-10"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2017-07-17"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2017-07-24"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2017-07-31"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2017-08-07"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2017-08-14"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2017-08-21"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2017-08-28"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2017-09-04"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2017-09-11"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2017-09-18"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2017-09-25"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2017-10-02"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2017-10-09"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2017-10-16"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2017-10-23"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2017-10-30"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2017-11-06"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2017-11-13"
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": "2017-11-20"
+      },
+      {
+       "n": 21,
+       "t": "Episodio 21",
+       "f": "2017-11-27"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2018-07-16"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2018-07-23"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2018-07-30"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2018-08-06"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2018-08-13"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2018-08-20"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2018-08-27"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2018-09-10"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2018-09-17"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2018-09-24"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2018-10-01"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2018-10-08"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2018-10-15"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2018-10-22"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2018-10-29"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2018-11-05"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2018-11-12"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2018-11-19"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2018-11-25"
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": "2018-12-02"
+      },
+      {
+       "n": 21,
+       "t": "Episodio 21",
+       "f": "2018-12-09"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2019-08-06"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2019-08-13"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2019-08-20"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2019-08-26"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2019-09-03"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2019-09-10"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2019-09-17"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2019-09-24"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2019-10-01"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2019-10-08"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2019-10-15"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2019-10-22"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2019-10-29"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2019-11-05"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2019-11-12"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2019-11-19"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2019-11-26"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2019-12-03"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2019-12-10"
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": "2019-12-17"
+      },
+      {
+       "n": 21,
+       "t": "Episodio 21",
+       "f": "2019-12-18"
+      },
+      {
+       "n": 22,
+       "t": "Episodio 22",
+       "f": "2019-12-23"
+      },
+      {
+       "n": 23,
+       "t": "Episodio 23",
+       "f": "2019-12-26"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2020-10-07"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2020-10-14"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2020-10-21"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2020-11-04"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2020-11-11"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2020-11-18"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2020-11-25"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2020-12-02"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2020-12-09"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2020-12-16"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2020-12-23"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2020-12-30"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2021-01-06"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2021-01-13"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2021-01-20"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2021-01-27"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2021-12-01"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2021-12-08"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2021-12-15"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2021-12-22"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2022-01-05"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2022-01-12"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2022-01-19"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2022-02-02"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2022-02-09"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2022-02-16"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2022-03-02"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2022-03-09"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2022-03-16"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2022-03-23"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2022-03-30"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2022-04-06"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2022-04-13"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2022-04-20"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2022-04-27"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2023-06-07"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2023-06-14"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2023-06-21"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2023-06-28"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2023-07-05"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2023-07-12"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2023-07-19"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2023-07-26"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2023-08-02"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2023-08-09"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2023-08-23"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2023-08-30"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2023-09-06"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2023-09-13"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2023-09-20"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2023-09-27"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2023-10-04"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2023-10-11"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2024-07-11"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2024-07-18"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2024-07-25"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2024-08-01"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2024-08-08"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2024-08-15"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2024-08-22"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2024-08-29"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2024-09-05"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2024-09-12"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2024-09-19"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2024-09-26"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2024-10-03"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2024-10-10"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2024-10-17"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2024-10-24"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2024-10-31"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2024-11-07"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2024-11-14"
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": "2024-11-21"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2025-07-10"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2025-07-17"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2025-07-24"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2025-07-31"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2025-08-07"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2025-08-14"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2025-08-21"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2025-08-28"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2025-09-04"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2025-09-11"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2025-09-18"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2025-09-25"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2025-10-02"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2025-10-09"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2025-10-16"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2025-10-23"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2025-10-30"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2025-11-06"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2025-11-13"
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": "2025-11-20"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2026-07-09"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2026-07-16"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2026-07-23"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2026-07-30"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2026-08-06"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2026-08-13"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2026-08-20"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2026-08-27"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2026-09-03"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2026-09-10"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2026-09-17"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2026-09-24"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2026-10-01"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2026-10-08"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2026-10-15"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2026-10-22"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2026-10-29"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2026-11-05"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": ""
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "27783205",
@@ -5844,7 +9075,33 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=GA2_8KIv2dM",
-   "temporadas_det": []
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Gran Justin, pequeño Justin",
+       "f": "2026-12-10"
+      },
+      {
+       "n": 2,
+       "t": "Justificado",
+       "f": "2026-12-10"
+      },
+      {
+       "n": 3,
+       "t": "El rey de la selva",
+       "f": "2026-12-17"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2026-12-22"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "27787720",
@@ -5864,7 +9121,1513 @@
    "poster": "https://image.tmdb.org/t/p/w342/v0kV03kUJ5hj8PdNP21PzoGmrq0.jpg",
    "reparto": [],
    "trailer": null,
-   "temporadas_det": []
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "1994-04-04"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "1994-04-05"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "1994-04-06"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "1994-04-07"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "1994-04-08"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "1994-04-11"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "1994-04-12"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "1994-04-13"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "1994-04-14"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "1994-04-15"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "1994-04-18"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "1994-04-19"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "1994-04-20"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "1994-04-21"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "1994-04-22"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "1994-04-25"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "1994-04-26"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "1994-04-27"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "1994-04-28"
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": "1994-04-29"
+      },
+      {
+       "n": 21,
+       "t": "Episodio 21",
+       "f": "1994-05-02"
+      },
+      {
+       "n": 22,
+       "t": "Episodio 22",
+       "f": "1994-05-03"
+      },
+      {
+       "n": 23,
+       "t": "Episodio 23",
+       "f": "1994-05-04"
+      },
+      {
+       "n": 24,
+       "t": "Episodio 24",
+       "f": "1994-05-05"
+      },
+      {
+       "n": 25,
+       "t": "Episodio 25",
+       "f": "1994-05-06"
+      },
+      {
+       "n": 26,
+       "t": "Episodio 26",
+       "f": "1994-05-09"
+      },
+      {
+       "n": 27,
+       "t": "Episodio 27",
+       "f": "1994-05-10"
+      },
+      {
+       "n": 28,
+       "t": "Episodio 28",
+       "f": "1994-05-11"
+      },
+      {
+       "n": 29,
+       "t": "Episodio 29",
+       "f": "1994-05-12"
+      },
+      {
+       "n": 30,
+       "t": "Episodio 30",
+       "f": "1994-05-13"
+      },
+      {
+       "n": 31,
+       "t": "Episodio 31",
+       "f": "1994-05-16"
+      },
+      {
+       "n": 32,
+       "t": "Episodio 32",
+       "f": "1994-05-17"
+      },
+      {
+       "n": 33,
+       "t": "Episodio 33",
+       "f": "1994-05-18"
+      },
+      {
+       "n": 34,
+       "t": "Episodio 34",
+       "f": "1994-05-19"
+      },
+      {
+       "n": 35,
+       "t": "Episodio 35",
+       "f": "1994-05-20"
+      },
+      {
+       "n": 36,
+       "t": "Episodio 36",
+       "f": "1994-05-23"
+      },
+      {
+       "n": 37,
+       "t": "Episodio 37",
+       "f": "1994-05-24"
+      },
+      {
+       "n": 38,
+       "t": "Episodio 38",
+       "f": "1994-05-25"
+      },
+      {
+       "n": 39,
+       "t": "Episodio 39",
+       "f": "1994-05-26"
+      },
+      {
+       "n": 40,
+       "t": "Episodio 40",
+       "f": "1994-05-27"
+      },
+      {
+       "n": 41,
+       "t": "Episodio 41",
+       "f": "1994-05-30"
+      },
+      {
+       "n": 42,
+       "t": "Episodio 42",
+       "f": "1994-05-31"
+      },
+      {
+       "n": 43,
+       "t": "Episodio 43",
+       "f": "1994-06-01"
+      },
+      {
+       "n": 44,
+       "t": "Episodio 44",
+       "f": "1994-06-02"
+      },
+      {
+       "n": 45,
+       "t": "Episodio 45",
+       "f": "1994-06-03"
+      },
+      {
+       "n": 46,
+       "t": "Episodio 46",
+       "f": "1994-06-06"
+      },
+      {
+       "n": 47,
+       "t": "Episodio 47",
+       "f": "1994-06-07"
+      },
+      {
+       "n": 48,
+       "t": "Episodio 48",
+       "f": "1994-06-08"
+      },
+      {
+       "n": 49,
+       "t": "Episodio 49",
+       "f": "1994-06-09"
+      },
+      {
+       "n": 50,
+       "t": "Episodio 50",
+       "f": "1994-06-10"
+      },
+      {
+       "n": 51,
+       "t": "Episodio 51",
+       "f": "1994-06-13"
+      },
+      {
+       "n": 52,
+       "t": "Episodio 52",
+       "f": "1994-06-14"
+      },
+      {
+       "n": 53,
+       "t": "Episodio 53",
+       "f": "1994-06-15"
+      },
+      {
+       "n": 54,
+       "t": "Episodio 54",
+       "f": "1994-06-16"
+      },
+      {
+       "n": 55,
+       "t": "Episodio 55",
+       "f": "1994-06-17"
+      },
+      {
+       "n": 56,
+       "t": "Episodio 56",
+       "f": "1994-06-20"
+      },
+      {
+       "n": 57,
+       "t": "Episodio 57",
+       "f": "1994-06-21"
+      },
+      {
+       "n": 58,
+       "t": "Episodio 58",
+       "f": "1994-06-22"
+      },
+      {
+       "n": 59,
+       "t": "Episodio 59",
+       "f": "1994-06-23"
+      },
+      {
+       "n": 60,
+       "t": "Episodio 60",
+       "f": "1994-06-24"
+      },
+      {
+       "n": 61,
+       "t": "Episodio 61",
+       "f": "1994-06-27"
+      },
+      {
+       "n": 62,
+       "t": "Episodio 62",
+       "f": "1994-06-28"
+      },
+      {
+       "n": 63,
+       "t": "Episodio 63",
+       "f": "1994-06-29"
+      },
+      {
+       "n": 64,
+       "t": "Episodio 64",
+       "f": "1994-06-30"
+      },
+      {
+       "n": 65,
+       "t": "Episodio 65",
+       "f": "1994-07-01"
+      },
+      {
+       "n": 66,
+       "t": "Episodio 66",
+       "f": "1994-07-04"
+      },
+      {
+       "n": 67,
+       "t": "Episodio 67",
+       "f": "1994-07-05"
+      },
+      {
+       "n": 68,
+       "t": "Episodio 68",
+       "f": "1994-07-06"
+      },
+      {
+       "n": 69,
+       "t": "Episodio 69",
+       "f": "1994-07-07"
+      },
+      {
+       "n": 70,
+       "t": "Episodio 70",
+       "f": "1994-07-08"
+      },
+      {
+       "n": 71,
+       "t": "Episodio 71",
+       "f": "1994-07-11"
+      },
+      {
+       "n": 72,
+       "t": "Episodio 72",
+       "f": "1994-07-12"
+      },
+      {
+       "n": 73,
+       "t": "Episodio 73",
+       "f": "1994-07-13"
+      },
+      {
+       "n": 74,
+       "t": "Episodio 74",
+       "f": "1994-07-14"
+      },
+      {
+       "n": 75,
+       "t": "Episodio 75",
+       "f": "1994-07-15"
+      },
+      {
+       "n": 76,
+       "t": "Episodio 76",
+       "f": "1994-07-18"
+      },
+      {
+       "n": 77,
+       "t": "Episodio 77",
+       "f": "1994-07-19"
+      },
+      {
+       "n": 78,
+       "t": "Episodio 78",
+       "f": "1994-07-20"
+      },
+      {
+       "n": 79,
+       "t": "Episodio 79",
+       "f": "1994-07-21"
+      },
+      {
+       "n": 80,
+       "t": "Episodio 80",
+       "f": "1994-07-22"
+      },
+      {
+       "n": 81,
+       "t": "Episodio 81",
+       "f": "1994-07-25"
+      },
+      {
+       "n": 82,
+       "t": "Episodio 82",
+       "f": "1994-07-26"
+      },
+      {
+       "n": 83,
+       "t": "Episodio 83",
+       "f": "1994-07-27"
+      },
+      {
+       "n": 84,
+       "t": "Episodio 84",
+       "f": "1994-07-28"
+      },
+      {
+       "n": 85,
+       "t": "Episodio 85",
+       "f": "1994-07-29"
+      },
+      {
+       "n": 86,
+       "t": "Episodio 86",
+       "f": "1994-08-01"
+      },
+      {
+       "n": 87,
+       "t": "Episodio 87",
+       "f": "1994-08-02"
+      },
+      {
+       "n": 88,
+       "t": "Episodio 88",
+       "f": "1994-08-03"
+      },
+      {
+       "n": 89,
+       "t": "Episodio 89",
+       "f": "1994-08-04"
+      },
+      {
+       "n": 90,
+       "t": "Episodio 90",
+       "f": "1994-08-05"
+      },
+      {
+       "n": 91,
+       "t": "Episodio 91",
+       "f": "1994-08-08"
+      },
+      {
+       "n": 92,
+       "t": "Episodio 92",
+       "f": "1994-08-09"
+      },
+      {
+       "n": 93,
+       "t": "Episodio 93",
+       "f": "1994-08-10"
+      },
+      {
+       "n": 94,
+       "t": "Episodio 94",
+       "f": "1994-08-11"
+      },
+      {
+       "n": 95,
+       "t": "Episodio 95",
+       "f": "1994-08-12"
+      },
+      {
+       "n": 96,
+       "t": "Episodio 96",
+       "f": "1994-08-15"
+      },
+      {
+       "n": 97,
+       "t": "Episodio 97",
+       "f": "1994-08-16"
+      },
+      {
+       "n": 98,
+       "t": "Episodio 98",
+       "f": "1994-08-17"
+      },
+      {
+       "n": 99,
+       "t": "Episodio 99",
+       "f": "1994-08-18"
+      },
+      {
+       "n": 100,
+       "t": "Episodio 100",
+       "f": "1994-08-19"
+      },
+      {
+       "n": 101,
+       "t": "Episodio 101",
+       "f": "1994-08-22"
+      },
+      {
+       "n": 102,
+       "t": "Episodio 102",
+       "f": "1994-08-23"
+      },
+      {
+       "n": 103,
+       "t": "Episodio 103",
+       "f": "1994-08-24"
+      },
+      {
+       "n": 104,
+       "t": "Episodio 104",
+       "f": "1994-08-25"
+      },
+      {
+       "n": 105,
+       "t": "Episodio 105",
+       "f": "1994-08-26"
+      },
+      {
+       "n": 106,
+       "t": "Episodio 106",
+       "f": "1994-08-29"
+      },
+      {
+       "n": 107,
+       "t": "Episodio 107",
+       "f": "1994-08-30"
+      },
+      {
+       "n": 108,
+       "t": "Episodio 108",
+       "f": "1994-08-31"
+      },
+      {
+       "n": 109,
+       "t": "Episodio 109",
+       "f": "1994-09-01"
+      },
+      {
+       "n": 110,
+       "t": "Episodio 110",
+       "f": "1994-09-02"
+      },
+      {
+       "n": 111,
+       "t": "Episodio 111",
+       "f": "1994-09-05"
+      },
+      {
+       "n": 112,
+       "t": "Episodio 112",
+       "f": "1994-09-06"
+      },
+      {
+       "n": 113,
+       "t": "Episodio 113",
+       "f": "1994-09-07"
+      },
+      {
+       "n": 114,
+       "t": "Episodio 114",
+       "f": "1994-09-08"
+      },
+      {
+       "n": 115,
+       "t": "Episodio 115",
+       "f": "1994-09-09"
+      },
+      {
+       "n": 116,
+       "t": "Episodio 116",
+       "f": "1994-09-12"
+      },
+      {
+       "n": 117,
+       "t": "Episodio 117",
+       "f": "1994-09-13"
+      },
+      {
+       "n": 118,
+       "t": "Episodio 118",
+       "f": "1994-09-14"
+      },
+      {
+       "n": 119,
+       "t": "Episodio 119",
+       "f": "1994-09-15"
+      },
+      {
+       "n": 120,
+       "t": "Episodio 120",
+       "f": "1994-09-16"
+      },
+      {
+       "n": 121,
+       "t": "Episodio 121",
+       "f": "1994-09-19"
+      },
+      {
+       "n": 122,
+       "t": "Episodio 122",
+       "f": "1994-09-20"
+      },
+      {
+       "n": 123,
+       "t": "Episodio 123",
+       "f": "1994-09-21"
+      },
+      {
+       "n": 124,
+       "t": "Episodio 124",
+       "f": "1994-09-22"
+      },
+      {
+       "n": 125,
+       "t": "Episodio 125",
+       "f": "1994-09-23"
+      },
+      {
+       "n": 126,
+       "t": "Episodio 126",
+       "f": "1994-09-26"
+      },
+      {
+       "n": 127,
+       "t": "Episodio 127",
+       "f": "1994-09-27"
+      },
+      {
+       "n": 128,
+       "t": "Episodio 128",
+       "f": "1994-09-28"
+      },
+      {
+       "n": 129,
+       "t": "Episodio 129",
+       "f": "1994-09-29"
+      },
+      {
+       "n": 130,
+       "t": "Episodio 130",
+       "f": "1994-09-30"
+      },
+      {
+       "n": 131,
+       "t": "Episodio 131",
+       "f": "1994-10-03"
+      },
+      {
+       "n": 132,
+       "t": "Episodio 132",
+       "f": "1994-10-04"
+      },
+      {
+       "n": 133,
+       "t": "Episodio 133",
+       "f": "1994-10-05"
+      },
+      {
+       "n": 134,
+       "t": "Episodio 134",
+       "f": "1994-10-06"
+      },
+      {
+       "n": 135,
+       "t": "Episodio 135",
+       "f": "1994-10-07"
+      },
+      {
+       "n": 136,
+       "t": "Episodio 136",
+       "f": "1994-10-10"
+      },
+      {
+       "n": 137,
+       "t": "Episodio 137",
+       "f": "1994-10-11"
+      },
+      {
+       "n": 138,
+       "t": "Episodio 138",
+       "f": "1994-10-12"
+      },
+      {
+       "n": 139,
+       "t": "Episodio 139",
+       "f": "1994-10-13"
+      },
+      {
+       "n": 140,
+       "t": "Episodio 140",
+       "f": "1994-10-14"
+      },
+      {
+       "n": 141,
+       "t": "Episodio 141",
+       "f": "1994-10-17"
+      },
+      {
+       "n": 142,
+       "t": "Episodio 142",
+       "f": "1994-10-18"
+      },
+      {
+       "n": 143,
+       "t": "Episodio 143",
+       "f": "1994-10-19"
+      },
+      {
+       "n": 144,
+       "t": "Episodio 144",
+       "f": "1994-10-20"
+      },
+      {
+       "n": 145,
+       "t": "Episodio 145",
+       "f": "1994-10-21"
+      },
+      {
+       "n": 146,
+       "t": "Episodio 146",
+       "f": "1994-10-24"
+      },
+      {
+       "n": 147,
+       "t": "Episodio 147",
+       "f": "1994-10-25"
+      },
+      {
+       "n": 148,
+       "t": "Episodio 148",
+       "f": "1994-10-26"
+      },
+      {
+       "n": 149,
+       "t": "Episodio 149",
+       "f": "1994-10-27"
+      },
+      {
+       "n": 150,
+       "t": "Episodio 150",
+       "f": "1994-10-28"
+      },
+      {
+       "n": 151,
+       "t": "Episodio 151",
+       "f": "1994-10-31"
+      },
+      {
+       "n": 152,
+       "t": "Episodio 152",
+       "f": "1994-11-01"
+      },
+      {
+       "n": 153,
+       "t": "Episodio 153",
+       "f": "1994-11-02"
+      },
+      {
+       "n": 154,
+       "t": "Episodio 154",
+       "f": "1994-11-03"
+      },
+      {
+       "n": 155,
+       "t": "Episodio 155",
+       "f": "1994-11-04"
+      },
+      {
+       "n": 156,
+       "t": "Episodio 156",
+       "f": "1994-11-07"
+      },
+      {
+       "n": 157,
+       "t": "Episodio 157",
+       "f": "1994-11-08"
+      },
+      {
+       "n": 158,
+       "t": "Episodio 158",
+       "f": "1994-11-09"
+      },
+      {
+       "n": 159,
+       "t": "Episodio 159",
+       "f": "1994-11-10"
+      },
+      {
+       "n": 160,
+       "t": "Episodio 160",
+       "f": "1994-11-11"
+      },
+      {
+       "n": 161,
+       "t": "Episodio 161",
+       "f": "1994-11-14"
+      },
+      {
+       "n": 162,
+       "t": "Episodio 162",
+       "f": "1994-11-15"
+      },
+      {
+       "n": 163,
+       "t": "Episodio 163",
+       "f": "1994-11-16"
+      },
+      {
+       "n": 164,
+       "t": "Episodio 164",
+       "f": "1994-11-17"
+      },
+      {
+       "n": 165,
+       "t": "Episodio 165",
+       "f": "1994-11-18"
+      },
+      {
+       "n": 166,
+       "t": "Episodio 166",
+       "f": "1994-11-21"
+      },
+      {
+       "n": 167,
+       "t": "Episodio 167",
+       "f": "1994-11-22"
+      },
+      {
+       "n": 168,
+       "t": "Episodio 168",
+       "f": "1994-11-23"
+      },
+      {
+       "n": 169,
+       "t": "Episodio 169",
+       "f": "1994-11-24"
+      },
+      {
+       "n": 170,
+       "t": "Episodio 170",
+       "f": "1994-11-25"
+      },
+      {
+       "n": 171,
+       "t": "Episodio 171",
+       "f": "1994-11-28"
+      },
+      {
+       "n": 172,
+       "t": "Episodio 172",
+       "f": "1994-11-29"
+      },
+      {
+       "n": 173,
+       "t": "Episodio 173",
+       "f": "1994-11-30"
+      },
+      {
+       "n": 174,
+       "t": "Episodio 174",
+       "f": "1994-12-01"
+      },
+      {
+       "n": 175,
+       "t": "Episodio 175",
+       "f": "1994-12-02"
+      },
+      {
+       "n": 176,
+       "t": "Episodio 176",
+       "f": "1994-12-05"
+      },
+      {
+       "n": 177,
+       "t": "Episodio 177",
+       "f": "1994-12-06"
+      },
+      {
+       "n": 178,
+       "t": "Episodio 178",
+       "f": "1994-12-07"
+      },
+      {
+       "n": 179,
+       "t": "Episodio 179",
+       "f": "1994-12-08"
+      },
+      {
+       "n": 180,
+       "t": "Episodio 180",
+       "f": "1994-12-09"
+      },
+      {
+       "n": 181,
+       "t": "Episodio 181",
+       "f": "1994-12-12"
+      },
+      {
+       "n": 182,
+       "t": "Episodio 182",
+       "f": "1994-12-13"
+      },
+      {
+       "n": 183,
+       "t": "Episodio 183",
+       "f": "1994-12-14"
+      },
+      {
+       "n": 184,
+       "t": "Episodio 184",
+       "f": "1994-12-15"
+      },
+      {
+       "n": 185,
+       "t": "Episodio 185",
+       "f": "1994-12-16"
+      },
+      {
+       "n": 186,
+       "t": "Episodio 186",
+       "f": "1994-12-19"
+      },
+      {
+       "n": 187,
+       "t": "Episodio 187",
+       "f": "1994-12-20"
+      },
+      {
+       "n": 188,
+       "t": "Episodio 188",
+       "f": "1994-12-21"
+      },
+      {
+       "n": 189,
+       "t": "Episodio 189",
+       "f": "1994-12-22"
+      },
+      {
+       "n": 190,
+       "t": "Episodio 190",
+       "f": "1994-12-23"
+      },
+      {
+       "n": 191,
+       "t": "Episodio 191",
+       "f": "1994-12-26"
+      },
+      {
+       "n": 192,
+       "t": "Episodio 192",
+       "f": "1994-12-27"
+      },
+      {
+       "n": 193,
+       "t": "Episodio 193",
+       "f": "1994-12-28"
+      },
+      {
+       "n": 194,
+       "t": "Episodio 194",
+       "f": "1994-12-29"
+      },
+      {
+       "n": 195,
+       "t": "Episodio 195",
+       "f": "1994-12-30"
+      },
+      {
+       "n": 196,
+       "t": "Episodio 196",
+       "f": "1995-01-02"
+      },
+      {
+       "n": 197,
+       "t": "Episodio 197",
+       "f": "1995-01-03"
+      },
+      {
+       "n": 198,
+       "t": "Episodio 198",
+       "f": "1995-01-04"
+      },
+      {
+       "n": 199,
+       "t": "Episodio 199",
+       "f": "1995-01-05"
+      },
+      {
+       "n": 200,
+       "t": "Episodio 200",
+       "f": "1995-01-06"
+      },
+      {
+       "n": 201,
+       "t": "Episodio 201",
+       "f": "1995-01-09"
+      },
+      {
+       "n": 202,
+       "t": "Episodio 202",
+       "f": "1995-01-10"
+      },
+      {
+       "n": 203,
+       "t": "Episodio 203",
+       "f": "1995-01-11"
+      },
+      {
+       "n": 204,
+       "t": "Episodio 204",
+       "f": "1995-01-12"
+      },
+      {
+       "n": 205,
+       "t": "Episodio 205",
+       "f": "1995-01-13"
+      },
+      {
+       "n": 206,
+       "t": "Episodio 206",
+       "f": "1995-01-16"
+      },
+      {
+       "n": 207,
+       "t": "Episodio 207",
+       "f": "1995-01-17"
+      },
+      {
+       "n": 208,
+       "t": "Episodio 208",
+       "f": "1995-01-18"
+      },
+      {
+       "n": 209,
+       "t": "Episodio 209",
+       "f": "1995-01-19"
+      },
+      {
+       "n": 210,
+       "t": "Episodio 210",
+       "f": "1995-01-20"
+      },
+      {
+       "n": 211,
+       "t": "Episodio 211",
+       "f": "1995-01-23"
+      },
+      {
+       "n": 212,
+       "t": "Episodio 212",
+       "f": "1995-01-24"
+      },
+      {
+       "n": 213,
+       "t": "Episodio 213",
+       "f": "1995-01-25"
+      },
+      {
+       "n": 214,
+       "t": "Episodio 214",
+       "f": "1995-01-26"
+      },
+      {
+       "n": 215,
+       "t": "Episodio 215",
+       "f": "1995-01-27"
+      },
+      {
+       "n": 216,
+       "t": "Episodio 216",
+       "f": "1995-01-30"
+      },
+      {
+       "n": 217,
+       "t": "Episodio 217",
+       "f": "1995-01-31"
+      },
+      {
+       "n": 218,
+       "t": "Episodio 218",
+       "f": "1995-02-01"
+      },
+      {
+       "n": 219,
+       "t": "Episodio 219",
+       "f": "1995-02-02"
+      },
+      {
+       "n": 220,
+       "t": "Episodio 220",
+       "f": "1995-02-03"
+      },
+      {
+       "n": 221,
+       "t": "Episodio 221",
+       "f": "1995-02-06"
+      },
+      {
+       "n": 222,
+       "t": "Episodio 222",
+       "f": "1995-02-07"
+      },
+      {
+       "n": 223,
+       "t": "Episodio 223",
+       "f": "1995-02-08"
+      },
+      {
+       "n": 224,
+       "t": "Episodio 224",
+       "f": "1995-02-09"
+      },
+      {
+       "n": 225,
+       "t": "Episodio 225",
+       "f": "1995-02-10"
+      },
+      {
+       "n": 226,
+       "t": "Episodio 226",
+       "f": "1995-02-13"
+      },
+      {
+       "n": 227,
+       "t": "Episodio 227",
+       "f": "1995-02-14"
+      },
+      {
+       "n": 228,
+       "t": "Episodio 228",
+       "f": "1995-02-15"
+      },
+      {
+       "n": 229,
+       "t": "Episodio 229",
+       "f": "1995-02-16"
+      },
+      {
+       "n": 230,
+       "t": "Episodio 230",
+       "f": "1995-02-17"
+      },
+      {
+       "n": 231,
+       "t": "Episodio 231",
+       "f": "1995-02-20"
+      },
+      {
+       "n": 232,
+       "t": "Episodio 232",
+       "f": "1995-02-21"
+      },
+      {
+       "n": 233,
+       "t": "Episodio 233",
+       "f": "1995-02-22"
+      },
+      {
+       "n": 234,
+       "t": "Episodio 234",
+       "f": "1995-02-23"
+      },
+      {
+       "n": 235,
+       "t": "Episodio 235",
+       "f": "1995-02-24"
+      },
+      {
+       "n": 236,
+       "t": "Episodio 236",
+       "f": "1995-02-27"
+      },
+      {
+       "n": 237,
+       "t": "Episodio 237",
+       "f": "1995-02-28"
+      },
+      {
+       "n": 238,
+       "t": "Episodio 238",
+       "f": "1995-03-01"
+      },
+      {
+       "n": 239,
+       "t": "Episodio 239",
+       "f": "1995-03-02"
+      },
+      {
+       "n": 240,
+       "t": "Episodio 240",
+       "f": "1995-03-03"
+      },
+      {
+       "n": 241,
+       "t": "Episodio 241",
+       "f": "1995-03-06"
+      },
+      {
+       "n": 242,
+       "t": "Episodio 242",
+       "f": "1995-03-07"
+      },
+      {
+       "n": 243,
+       "t": "Episodio 243",
+       "f": "1995-03-08"
+      },
+      {
+       "n": 244,
+       "t": "Episodio 244",
+       "f": "1995-03-09"
+      },
+      {
+       "n": 245,
+       "t": "Episodio 245",
+       "f": "1995-03-10"
+      },
+      {
+       "n": 246,
+       "t": "Episodio 246",
+       "f": "1995-03-13"
+      },
+      {
+       "n": 247,
+       "t": "Episodio 247",
+       "f": "1995-03-14"
+      },
+      {
+       "n": 248,
+       "t": "Episodio 248",
+       "f": "1995-03-15"
+      },
+      {
+       "n": 249,
+       "t": "Episodio 249",
+       "f": "1995-03-16"
+      },
+      {
+       "n": 250,
+       "t": "Episodio 250",
+       "f": "1995-03-17"
+      },
+      {
+       "n": 251,
+       "t": "Episodio 251",
+       "f": "1995-03-20"
+      },
+      {
+       "n": 252,
+       "t": "Episodio 252",
+       "f": "1995-03-21"
+      },
+      {
+       "n": 253,
+       "t": "Episodio 253",
+       "f": "1995-03-22"
+      },
+      {
+       "n": 254,
+       "t": "Episodio 254",
+       "f": "1995-03-23"
+      },
+      {
+       "n": 255,
+       "t": "Episodio 255",
+       "f": "1995-03-24"
+      },
+      {
+       "n": 256,
+       "t": "Episodio 256",
+       "f": "1995-03-27"
+      },
+      {
+       "n": 257,
+       "t": "Episodio 257",
+       "f": "1995-03-28"
+      },
+      {
+       "n": 258,
+       "t": "Episodio 258",
+       "f": "1995-03-29"
+      },
+      {
+       "n": 259,
+       "t": "Episodio 259",
+       "f": "1995-03-30"
+      },
+      {
+       "n": 260,
+       "t": "Episodio 260",
+       "f": "1995-03-31"
+      },
+      {
+       "n": 261,
+       "t": "Episodio 261",
+       "f": "1995-04-03"
+      },
+      {
+       "n": 262,
+       "t": "Episodio 262",
+       "f": "1995-04-04"
+      },
+      {
+       "n": 263,
+       "t": "Episodio 263",
+       "f": "1995-04-05"
+      },
+      {
+       "n": 264,
+       "t": "Episodio 264",
+       "f": "1995-04-06"
+      },
+      {
+       "n": 265,
+       "t": "Episodio 265",
+       "f": "1995-04-07"
+      },
+      {
+       "n": 266,
+       "t": "Episodio 266",
+       "f": "1995-04-10"
+      },
+      {
+       "n": 267,
+       "t": "Episodio 267",
+       "f": "1995-04-11"
+      },
+      {
+       "n": 268,
+       "t": "Episodio 268",
+       "f": "1995-04-12"
+      },
+      {
+       "n": 269,
+       "t": "Episodio 269",
+       "f": "1995-04-13"
+      },
+      {
+       "n": 270,
+       "t": "Episodio 270",
+       "f": "1995-04-14"
+      },
+      {
+       "n": 271,
+       "t": "Episodio 271",
+       "f": "1995-04-17"
+      },
+      {
+       "n": 272,
+       "t": "Episodio 272",
+       "f": "1995-04-18"
+      },
+      {
+       "n": 273,
+       "t": "Episodio 273",
+       "f": "1995-04-19"
+      },
+      {
+       "n": 274,
+       "t": "Episodio 274",
+       "f": "1995-04-20"
+      },
+      {
+       "n": 275,
+       "t": "Episodio 275",
+       "f": "1995-04-21"
+      },
+      {
+       "n": 276,
+       "t": "Episodio 276",
+       "f": "1995-04-24"
+      },
+      {
+       "n": 277,
+       "t": "Episodio 277",
+       "f": "1995-04-25"
+      },
+      {
+       "n": 278,
+       "t": "Episodio 278",
+       "f": "1995-04-26"
+      },
+      {
+       "n": 279,
+       "t": "Episodio 279",
+       "f": "1995-04-27"
+      },
+      {
+       "n": 280,
+       "t": "Episodio 280",
+       "f": "1995-04-28"
+      },
+      {
+       "n": 281,
+       "t": "Episodio 281",
+       "f": "1995-05-01"
+      },
+      {
+       "n": 282,
+       "t": "Episodio 282",
+       "f": "1995-05-02"
+      },
+      {
+       "n": 283,
+       "t": "Episodio 283",
+       "f": "1995-05-03"
+      },
+      {
+       "n": 284,
+       "t": "Episodio 284",
+       "f": "1995-05-04"
+      },
+      {
+       "n": 285,
+       "t": "Episodio 285",
+       "f": "1995-05-05"
+      },
+      {
+       "n": 286,
+       "t": "Episodio 286",
+       "f": "1995-05-08"
+      },
+      {
+       "n": 287,
+       "t": "Episodio 287",
+       "f": "1995-05-09"
+      },
+      {
+       "n": 288,
+       "t": "Episodio 288",
+       "f": "1995-05-10"
+      },
+      {
+       "n": 289,
+       "t": "Episodio 289",
+       "f": "1995-05-11"
+      },
+      {
+       "n": 290,
+       "t": "Episodio 290",
+       "f": "1995-05-12"
+      },
+      {
+       "n": 291,
+       "t": "Episodio 291",
+       "f": "1995-05-15"
+      },
+      {
+       "n": 292,
+       "t": "Episodio 292",
+       "f": "1995-05-16"
+      },
+      {
+       "n": 293,
+       "t": "Episodio 293",
+       "f": "1995-05-17"
+      },
+      {
+       "n": 294,
+       "t": "Episodio 294",
+       "f": "1995-05-18"
+      },
+      {
+       "n": 295,
+       "t": "Episodio 295",
+       "f": "1995-05-19"
+      },
+      {
+       "n": 296,
+       "t": "Episodio 296",
+       "f": "1995-05-22"
+      },
+      {
+       "n": 297,
+       "t": "Episodio 297",
+       "f": "1995-05-23"
+      },
+      {
+       "n": 298,
+       "t": "Episodio 298",
+       "f": "1995-05-24"
+      },
+      {
+       "n": 299,
+       "t": "Episodio 299",
+       "f": "1995-05-25"
+      },
+      {
+       "n": 300,
+       "t": "Episodio 300",
+       "f": "1995-05-26"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "19960253",
@@ -5884,7 +10647,273 @@
    "poster": "https://image.tmdb.org/t/p/w342/8s78Vohbz11oZA3vvsCEDjWi6lp.jpg",
    "reparto": [],
    "trailer": null,
-   "temporadas_det": []
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "El terrible grandullón",
+       "f": "2001-01-01"
+      },
+      {
+       "n": 2,
+       "t": "La misteriosa isla de los barriga pintada",
+       "f": ""
+      },
+      {
+       "n": 3,
+       "t": "Una prueba muy complicada",
+       "f": ""
+      },
+      {
+       "n": 4,
+       "t": "Ataque a traición",
+       "f": ""
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": ""
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": ""
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": ""
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": ""
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": ""
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": ""
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": ""
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": ""
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": ""
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": ""
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": ""
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": ""
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": ""
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": ""
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": ""
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": ""
+      },
+      {
+       "n": 21,
+       "t": "Episodio 21",
+       "f": ""
+      },
+      {
+       "n": 22,
+       "t": "Episodio 22",
+       "f": ""
+      },
+      {
+       "n": 23,
+       "t": "Episodio 23",
+       "f": ""
+      },
+      {
+       "n": 24,
+       "t": "Episodio 24",
+       "f": ""
+      },
+      {
+       "n": 25,
+       "t": "Episodio 25",
+       "f": ""
+      },
+      {
+       "n": 26,
+       "t": "Episodio 26",
+       "f": ""
+      },
+      {
+       "n": 27,
+       "t": "El mejor jinete de la ciudad",
+       "f": ""
+      },
+      {
+       "n": 28,
+       "t": "Episodio 28",
+       "f": ""
+      },
+      {
+       "n": 29,
+       "t": "Episodio 29",
+       "f": ""
+      },
+      {
+       "n": 30,
+       "t": "Episodio 30",
+       "f": ""
+      },
+      {
+       "n": 31,
+       "t": "Episodio 31",
+       "f": ""
+      },
+      {
+       "n": 32,
+       "t": "Episodio 32",
+       "f": ""
+      },
+      {
+       "n": 33,
+       "t": "Episodio 33",
+       "f": ""
+      },
+      {
+       "n": 34,
+       "t": "Episodio 34",
+       "f": ""
+      },
+      {
+       "n": 35,
+       "t": "Episodio 35",
+       "f": ""
+      },
+      {
+       "n": 36,
+       "t": "Episodio 36",
+       "f": ""
+      },
+      {
+       "n": 37,
+       "t": "Episodio 37",
+       "f": ""
+      },
+      {
+       "n": 38,
+       "t": "Episodio 38",
+       "f": ""
+      },
+      {
+       "n": 39,
+       "t": "Episodio 39",
+       "f": ""
+      },
+      {
+       "n": 40,
+       "t": "Episodio 40",
+       "f": ""
+      },
+      {
+       "n": 41,
+       "t": "Episodio 41",
+       "f": ""
+      },
+      {
+       "n": 42,
+       "t": "Episodio 42",
+       "f": ""
+      },
+      {
+       "n": 43,
+       "t": "Episodio 43",
+       "f": ""
+      },
+      {
+       "n": 44,
+       "t": "Episodio 44",
+       "f": ""
+      },
+      {
+       "n": 45,
+       "t": "Episodio 45",
+       "f": ""
+      },
+      {
+       "n": 46,
+       "t": "Episodio 46",
+       "f": ""
+      },
+      {
+       "n": 47,
+       "t": "Episodio 47",
+       "f": ""
+      },
+      {
+       "n": 48,
+       "t": "Episodio 48",
+       "f": ""
+      },
+      {
+       "n": 49,
+       "t": "Episodio 49",
+       "f": ""
+      },
+      {
+       "n": 50,
+       "t": "Episodio 50",
+       "f": ""
+      },
+      {
+       "n": 51,
+       "t": "Episodio 51",
+       "f": ""
+      },
+      {
+       "n": 52,
+       "t": "La gran victoria",
+       "f": ""
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "155933",
@@ -6334,310 +11363,6 @@
    "sinopsis": "Relive the tragic moments that rocked the world when a luxury cruise liner struck a rocky reef off the Italian coast and capsized, killing 32 people.",
    "poster": "https://image.tmdb.org/t/p/w342/f9nbQtTZGGY7NnTE4UyodJExDAC.jpg",
    "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "27897147",
-   "titulo": "El Asesino de Gatos",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-12",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 19 min",
-   "sinopsis": "Behind the facade of a charismatic young man who loved animals, a perverse and manipulative mind hid. The surprise would come when by reporting it they would uncover something much worse.",
-   "poster": "https://image.tmdb.org/t/p/w342/gbkzwYjAXck0NNSqsdbZ4qHiDSc.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "25905723",
-   "titulo": "The Golden Age: En film om Union Carbide Productions",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-12",
-   "genero": "Documental",
-   "generos": [
-    "Documental",
-    "Música"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 46 min",
-   "sinopsis": "After a string of controversial remarks gets him dropped from his music label, pop star Maya O'Malley sets out on a spiritual pilgrimage throughout India in an attempt to resolve his troubled past.",
-   "poster": "https://image.tmdb.org/t/p/w342/ywPdHGif3apl987kfvsz1fCpX0x.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "135504",
-   "titulo": "Fortuna",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-12",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": 5.2,
-   "rt": null,
-   "duracion": "1 h 50 min",
-   "sinopsis": "Fortuna (Kidist Siyum) es una niña etíope de 14 años, la cual no ha tenido noticias de sus padres desde que llegó a Lampedusa. Junto con otros refugiados, recibe cobijo para el invierno en un hospicio católico, el cual se encuentra a 2000 metros de altura. Mientras espera una respuesta por parte de las autoridades, se encuentra con Kabir, un refugiado del que se enamorará desesperadamente. Juntos, mantienen una complicada relación en secreto hasta que un día Kabir desaparece.",
-   "poster": "https://image.tmdb.org/t/p/w342/fgtGlehldB7f6lL4e3oJWjpmtiD.jpg",
-   "reparto": [
-    {
-     "nombre": "Kidist Siyum",
-     "foto": "https://image.tmdb.org/t/p/w185/3Ot2fNQYWCFBTTgxTqqO8zCnHgU.jpg"
-    },
-    {
-     "nombre": "Bruno Ganz",
-     "foto": "https://image.tmdb.org/t/p/w185/8bhS1PObqe8OOVcyIRxV5Rcdufd.jpg"
-    },
-    {
-     "nombre": "Patrick d'Assumçao",
-     "foto": "https://image.tmdb.org/t/p/w185/5j87FUF2Lp01gO5e8pD2VHsOE1q.jpg"
-    },
-    {
-     "nombre": "Yoann Blanc",
-     "foto": "https://image.tmdb.org/t/p/w185/mBed4TQcWd3xhugRUk1yaVNJNP5.jpg"
-    },
-    {
-     "nombre": "Antonin Schopfer",
-     "foto": "https://image.tmdb.org/t/p/w185/4WUHgbSo7HF8mJZZz4NLlfzJxvf.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=U4N9JKFTcR8",
-   "temporadas_det": []
-  },
-  {
-   "id": "94184",
-   "titulo": "Gatlopp: Hell of a Game",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-12",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia",
-    "Terror"
-   ],
-   "imdb": 5.9,
-   "rt": null,
-   "duracion": "1 h 20 min",
-   "sinopsis": "A group of old friends reuniting after ten years for an evening of fun and nostalgia come to realize their drinking game could send them all to hell.",
-   "poster": "https://cdn.movieofthenight.com/show/94184/poster/vertical/en/240.jpg?Expires=1818386546&Signature=YnyiZewHORywEkmRz5qxQcFmWDoCfDT-AXRNQ5TKBTF1It-Mv2heqmq3XyAIQ20SmHF65iudkm5I1QCa7Ct4ZBcBypEfDl-aM7s8VZS8buVQzQKxtKjTeTtFPjZk0J-lnRFn4K7ZQzl0Rwl09qMUQiiPkOCiu4~IO0qUK23pZmm2jhNQIqPHjNgjbHXH9MjxYdLgdz~f~4uvRFTeTf28SaRTOgwly2it51RktVTPJwhj7d1RGg87INn-G-95m9turoyFDxJe3I-AfEFjCK5SUFBmDZhfsLnjyQ2ZyX9L00Igd0Anv5WR0Drb0B2oVI283Gb8kB~5-hNjXZ6si9aM8g__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "reparto": [
-    {
-     "nombre": "Emmy Raver-Lampman",
-     "foto": null
-    },
-    {
-     "nombre": "Jim Mahoney",
-     "foto": null
-    },
-    {
-     "nombre": "Jon Bass",
-     "foto": null
-    },
-    {
-     "nombre": "Sarunas J. Jackson",
-     "foto": null
-    },
-    {
-     "nombre": "Shelley Hennig",
-     "foto": null
-    },
-    {
-     "nombre": "Nancy Linehan Charles",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "27522449",
-   "titulo": "Scorpion",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-12",
-   "genero": "Suspense",
-   "generos": [
-    "Suspense"
-   ],
-   "imdb": 3.7,
-   "rt": null,
-   "duracion": "1 h 31 min",
-   "sinopsis": "A CIA assassin goes into hiding after taking the fall for a failed mission. To protect his daughter, he must take down the agency chief who set him up.",
-   "poster": "https://cdn.movieofthenight.com/show/27522449/poster/vertical/en/240.jpg?Expires=1826305642&Signature=DI4EGSJCaceamCpnbkjGPR6LrEBZHqLz8sHM78jIpJ5hgbfhHAduqfEE6g5aiaYlG3aym8j4WmeKz~ZJX6A8RISFO46sVvUu6eoZaQ2FysXb7xIEMkPLkPZAbs5h0ePSN5ELnd5LuzXYd6kquG1CIHK0xBjWWW3aaTYIFV731aoBfg6708jkGXrDUhPsQDxF5WtSwY2upe~MrfzyKVfNltcJYR9RB~dvmKjX3GM-ompDZlK-nmf14XHMo~sb0FlHfbE9~jcMvpFXtfkELKznBmUH~szIejtVpH2UTW-n1yyd-XmPzNGvkCuljqbA4JmaZA5VecewRMfffsBI7myUzg__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "reparto": [
-    {
-     "nombre": "Aaron Eckhart",
-     "foto": null
-    },
-    {
-     "nombre": "Kaitlyn Kemp",
-     "foto": null
-    },
-    {
-     "nombre": "Timothy V. Murphy",
-     "foto": null
-    },
-    {
-     "nombre": "Laurie Love",
-     "foto": null
-    },
-    {
-     "nombre": "May Badr",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "155469",
-   "titulo": "Super Furball",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-12",
-   "genero": "Aventura",
-   "generos": [
-    "Aventura",
-    "Familia",
-    "Fantasía"
-   ],
-   "imdb": 4.4,
-   "rt": null,
-   "duracion": "1 h 21 min",
-   "sinopsis": "A bite from her pet guinea pig turns Emilia into a 4-foot-tall furry superhero who uses her newfound ability to save a school of endangered herring.",
-   "poster": "https://cdn.movieofthenight.com/show/155469/poster/vertical/en/240.jpg?Expires=1820677695&Signature=N7XgT9TDOwrd~rsNJMuH83-OvsN8mvCQOD~dqA25Za~nUxYzial9j-jDeUBMjdJjqq3Q2EnLdaPcq1-wAaeCq0F2vbz9NbKGp4tIIXzVMwyJighvE1gRnHHJhNriS4W0JGWCGAHwsRFxoHXR4ZkQHExvyqc58RS1cDdbHBTP~kgLfNo4gtashI5KX6s~RlUz2HrOQEYB4ZwnxR-C8jlo9dHCTqtDon6O~3UZk9e-zjtelrxjDBwYBggg5mgna7GcCPQoDyHeO1fa9~qqdNJboRBzhPQo6TgxJJ7q0ZiTI7k~jBBEkB1cQlrTj6O3TBzBLXZGJefR3ypnkclrPq410A__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "reparto": [
-    {
-     "nombre": "Ella Jäppinen",
-     "foto": null
-    },
-    {
-     "nombre": "Viljami Lahti",
-     "foto": null
-    },
-    {
-     "nombre": "Essi Hellén",
-     "foto": null
-    },
-    {
-     "nombre": "Eero Ritala",
-     "foto": null
-    },
-    {
-     "nombre": "Esko Salminen",
-     "foto": null
-    },
-    {
-     "nombre": "Arttu Wiskari",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "73052",
-   "titulo": "Cats",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-12",
-   "genero": "Aventura",
-   "generos": [
-    "Aventura",
-    "Animación"
-   ],
-   "imdb": 5.2,
-   "rt": null,
-   "duracion": "1 h 26 min",
-   "sinopsis": "When his adventurous son sets out to find the legendary cat's paradise, a timid indoor cat must overcome his fears and embark on a daring journey.",
-   "poster": "https://cdn.movieofthenight.com/show/73052/poster/vertical/en/240.jpg?Expires=1819914386&Signature=V465sLBrWvj2nqsaafgVB2tfDWsWEl7eH18TbqEbAZkO6e07UBnNw54GbBt0t65W~LAr6q0g7Pm43bc~wdfdD2SC2egYK6fEe9NeFN4AuqtV5dux57webMK50G7K6m1TPy4vCrkDsLh4yhPgowwWeXrbMUhIQfxmJYyn8ZyZVISRSu-Pwl6hmVNnm~hP-uc4qlbUQ1QiBqhcJyfKCr3GHWv2J-Vbg5TGVAPREfpJmaVOnHKeyJ-9PIwISBun7fYyAlGxaom3WAJPxUPOle6HdOsXqhRkXQpAH7Ntfvfi23Q9pYX4AL1yvrpReX5QUfppzR7mOCqVNqRVfFkMx0NBUQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "reparto": [
-    {
-     "nombre": "Li Yufeng",
-     "foto": null
-    },
-    {
-     "nombre": "Yang Yanduo",
-     "foto": null
-    },
-    {
-     "nombre": "Emil Chau Wah-kin",
-     "foto": null
-    },
-    {
-     "nombre": "Zhang Zhe",
-     "foto": null
-    },
-    {
-     "nombre": "Chen Linsheng",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "18622633",
-   "titulo": "Heidi: Rescue of the Lynx",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-12",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Familia"
-   ],
-   "imdb": 5.4,
-   "rt": null,
-   "duracion": "1 h 18 min",
-   "sinopsis": "When eight-year-old Heidi saves a lynx family and their home from a greedy businessman, she gets her grandfather to come clean with the village community, and she realizes that her beloved little lynx belongs with his family in the wild just as she belongs with her grandfather in the mountains.",
-   "poster": "https://cdn.movieofthenight.com/show/18622633/poster/vertical/en/240.jpg?Expires=1821508556&Signature=Dwl2p~HIJr~5wKMgW5o991s8B0KmKPD7TWeow1nVS5coMFBDL4eaHmPZWvtTr~iMufwlQ-VhwE7jrgUh0dnRaEsmgsyeWWsszaaB3d1BB7YGilnCyGllbu0HHb5mBrhDNg0hdkw0O6~2Bolz87ZUtui755aoxLZXu7t0~KhQXY-wmpGYIzjLfmF5OmhNxX89w2Tb7uSawq-xgHcNVlnX6GsDWMtbig4d8hQPyMiWitPCYXNoJUTHklNg-4e-juIgnqW5bZ1FLZctwDSsesLKj-ZEccHu1-Fz2L72TQrCzHoQkVfDfR4b2usLypq23FdAW6ygz6mOQm78-m0onOcI~Q__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "reparto": [
-    {
-     "nombre": "Lilly Graffam",
-     "foto": null
-    },
-    {
-     "nombre": "Tom Zahner",
-     "foto": null
-    },
-    {
-     "nombre": "Leonardo Lucero",
-     "foto": null
-    },
-    {
-     "nombre": "Andrea Dewell",
-     "foto": null
-    },
-    {
-     "nombre": "Michael McCown",
-     "foto": null
-    },
-    {
-     "nombre": "Lily Held",
-     "foto": null
-    }
-   ],
    "trailer": null,
    "temporadas_det": []
   },
@@ -8083,36 +12808,36 @@
    ],
    "imdb": 5.8,
    "rt": null,
-   "duracion": "1 h 18 min",
-   "sinopsis": "Academy Award-nominated superstar Sacha Baron Cohen revisits one of his most popular characterizations, Bruno, a wildly effete fashion reporter from Austria, in this laugh out loud comedy. Cohen's inimitable, verite style and commitment to character that made 'Borat' a international sensation are on full display here as he patrols the catwalks and after show parties of New York Fashion week, taking the fashion pulse of America, and seeking out his prey as if it was a bargain at a Barney's sale!",
-   "poster": "https://cdn.movieofthenight.com/show/3086/poster/vertical/en/240.jpg?Expires=1817087270&Signature=hqQrRMT8QlW98f6PqzTq8D1VTgUCQ6m99rNzSJktFbzAH~et8oCD6De2FG2l70SUG76GCTrzOHQEyqRjp84HipeJ73JsLMoYDmcMQcbLb2FQis7zrpjQJZ5hpMZ6ffIIfIvcCJIkWpTviJAyV~89ApFGSk06hpvCgbrvhMOCihxmB7kuVkt-FfSIS5zEe7C-4nyIhU05-HbMdKc3wHyxl39KW2kCNOtH1SjgT5ptzXDvZ0d9Cd~IRzaSn8RRx5u5V3dMP4pIExCIbDPTQCT32bGp4RzH8X8phnmRjVKW3KrtIfy1A13xXs8evAiPEK6QyCnw-tP-VXdoY-vTk7HfSA__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "duracion": "1 h 21 min",
+   "sinopsis": "Sacha Baron Cohen interpreta a Brüno, un reportero gay con cierta obsesión por la moda y por el culto al cuerpo. Brüno no sólo sembrará el caos y la controversia en el mundo de la moda para sacar a la luz sus miserias, sino que también ha dirigido sus cáusticos dardos hacia otros aspectos, caso de las estrellas que adoptan niños de otros continentes, los militares o las prácticas sadomaso.",
+   "poster": "https://image.tmdb.org/t/p/w342/wcUc7TYtsb72dHVb51sYaGIvQsr.jpg",
    "reparto": [
     {
      "nombre": "Sacha Baron Cohen",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/bGzXHu8zwWqUY5gEExSh3deQd2j.jpg"
     },
     {
      "nombre": "Gustaf Hammarsten",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/aDiOyuZzeyWc1WZLog5qO1nssBS.jpg"
     },
     {
      "nombre": "Clifford Bañagale",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/r7ZO6aDxIXcoPxsWaoP9yNl1EMx.jpg"
     },
     {
      "nombre": "Josh Meyers",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/WhY4Lr9d6QikXlrYeaFdyMmo1i.jpg"
     },
     {
      "nombre": "Toby Holguin",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/4jjsgFJYudtaIaX7ITxiFoBEQlo.jpg"
     },
     {
      "nombre": "Robert Huerta",
      "foto": null
     }
    ],
-   "trailer": null,
+   "trailer": "https://www.youtube.com/watch?v=79dJSf38D10",
    "temporadas_det": []
   },
   {
@@ -8596,7 +13321,7 @@
   },
   {
    "id": "11334",
-   "titulo": "The Replacement Killers",
+   "titulo": "Asesinos de reemplazo",
    "tipo": "p",
    "plataforma": "netflix",
    "estado": "upcoming",
@@ -8610,69 +13335,70 @@
    "imdb": 6.1,
    "rt": null,
    "duracion": "1 h 27 min",
-   "sinopsis": "International superstar Chow Yun-Fat makes his Hollywood debut with Oscar-winner Mira Sorvino in this fierce and explosive action-thriller. After he betrays Mr. Wei, the ruthless crime boss who hired him to avenge his son's death, professional killer John Lee goes on the run. Enlisting the aid of the beautiful document forger Meg Coburn, Lee attempts to return to his family in China before they..",
-   "poster": "https://cdn.movieofthenight.com/show/11334/poster/vertical/en/240.jpg?Expires=1820702129&Signature=kFbayvpBoJXGGcfdJV4fwUIUh7RbI5lvY8WFSkSq2N19oKKYo8PjWuzEl7sVWGt~yk7THASj-Tt5aCC9PH0u9Ka-USL1Ia8SX8cxVF2ITjlPILZ0eP~NzLA-P0W72vb9bjnkGIwnk4i2~fyerQKNwNgBmMmL1WwiRXfkAADqqBTKbHNjmDiMEpEELHmSx9vCQtNvqOwOPPxWoBoXHi34acfk6430XY~~-jr~kslnna0fFfYJFg9dMZfhApJMD~uq3jVeIn46hg2Zayhh5x1MTF5x~HYYSs77iit6aOYR9SlzyRR22N2c~~ycEvfpghobEysqHjYrkUeRC37fYg1VvA__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "sinopsis": "Un asesino a sueldo chino, arrepentido por su pasado, se niega a trabajar para un mafioso que quiere que acabe con la vida de un detective. En consecuencia, el gángster le amenaza con acabar con la vida de su familia que vive en Beijing. Para impedirlo, y gracias a la ayuda de una joven, emprenderá una carrera contra reloj para tratar de salvar a sus seres queridos.",
+   "poster": "https://image.tmdb.org/t/p/w342/1xbVkp4gTKcgqfUMktft1SJQdZj.jpg",
    "reparto": [
     {
-     "nombre": "Chow Yun-Fat",
-     "foto": null
+     "nombre": "Chow Yun-fat",
+     "foto": "https://image.tmdb.org/t/p/w185/2Jybmz4PSuilsSnmQ4tYWXykPjC.jpg"
     },
     {
      "nombre": "Mira Sorvino",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/3CPM8yvppihiKsA1pf4x8PJe4x6.jpg"
     },
     {
      "nombre": "Michael Rooker",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/ngOuHNIAGrKyY1O7F0f9C5Q9ONg.jpg"
     },
     {
-     "nombre": "Kenneth Tsang",
-     "foto": null
+     "nombre": "曾江",
+     "foto": "https://image.tmdb.org/t/p/w185/nqlO9OTaqPA38fEmWont8n6spms.jpg"
     },
     {
      "nombre": "Jürgen Prochnow",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/4489XcYBPCY0CoqLHN04Bjz4A3q.jpg"
     },
     {
      "nombre": "Til Schweiger",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/3Jk7y4sKgckrN9RzAAt0drlR0QG.jpg"
     }
    ],
-   "trailer": null,
+   "trailer": "https://www.youtube.com/watch?v=_tZWcpRRgHs",
    "temporadas_det": []
   },
   {
    "id": "27897788",
-   "titulo": "Revenge",
+   "titulo": "Zemsta",
    "tipo": "p",
    "plataforma": "netflix",
    "estado": "upcoming",
    "fecha": "2026-12-23",
    "genero": "Comedia",
    "generos": [
-    "Comedia"
+    "Comedia",
+    "Suspense"
    ],
    "imdb": null,
    "rt": null,
    "duracion": "10 min",
    "sinopsis": "It's said revenge is a dish best served cold, but the Cinema List is here to bring tales of fiery vengeance with Hamlet starring Riz Ahmed, the franchise-sparking Mad Max and much more.",
-   "poster": "https://cdn.movieofthenight.com/show/27897788/poster/vertical/en/240.jpg?Expires=1828005073&Signature=VxPxrUF5gmHIkwpHd3FNEWQ674RvTvAFTHQF~34~jVKeW5yQ3QQFoQSoDjy4bQJKkw0aSGO0qs9Rx~LB8hU4T9fZEBgwE5rte-TipVpJKxaVLVVSsaa9kWy0YTsQu4Raik3bv7xiXnIWWVftXFKxj1jAttF4sIz-W80L0gB~dAkoK51mkoxh1DEEt9JhzbDiyI-WgXGaO~DGvr5qX~KuqdHwvgqfAv-z-sJw4FR3Ryo6Qkj6ItdFsZRO18gjE4kt7~hjHGOQErP7pGsgFgcVJztGVtc5GnF2BMd8BglXnMXAVH5utgXDe9pAvtXxFNzFLFlaPon0dnF~-It~wdwDkg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "poster": "https://image.tmdb.org/t/p/w342/ikx0nF6P1XBsOHvNaFjGHexlowI.jpg",
    "reparto": [
     {
      "nombre": "Vanessa Aleksander",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/c7QZ7T7Tnxt9m7dS25wsOOvg0Iu.jpg"
     },
     {
      "nombre": "Izabela Kuna",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/9HlH5BCTSOwcQ5H7c1M9iPtbddn.jpg"
     },
     {
      "nombre": "Michał Żebrowski",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/4qzNrGn4V17nDPF3HmJcpk0rLb2.jpg"
     },
     {
      "nombre": "Dawid Ptak",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/6TKHcsr6lkJpymAKoz0myHBrRYQ.jpg"
     },
     {
      "nombre": "Adam Szustak",
@@ -8696,36 +13422,36 @@
    ],
    "imdb": 8.1,
    "rt": null,
-   "duracion": "2 h 10 min",
-   "sinopsis": "Pete \"Maverick\" Mitchell trains a new generation of Navy fighter pilots for a dangerous mission.",
-   "poster": "https://cdn.movieofthenight.com/show/632/poster/vertical/en/240.jpg?Expires=1813607546&Signature=GbOOUOOBHI680H6p-1~GuUVRdrzD8CcvRWUq~LagSHwO4qUnFFF7wGbDQdJtKVQTgQ2nqlTxQtQgibKQq8zOAhLfInJbXWAnre~D9Z9HViMX0ZdwD-U91EikdKeuIKqrD1u4TcJlkcXE2sY9fpxNH2z5bm8vUfoY67XadEz2T4RnSjqnRo3LYT9-yXbcN5ttFL9d8M-YmPrFZN0cBWyqemup1TyKpZjxysjI496FrvTsFpFY2Xi-oA-Sh8KSEXSliQtCqdqssUwkvRHizoXDrFiPgGnawDXKTjy1NQIj8plkuVQvqhc7lte4-RWEEsxImhxOOKP~y~OpEHFQjnRWzg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "duracion": "2 h 11 min",
+   "sinopsis": "Después de más de 30 años de servicio como uno de los mejores aviadores de la Armada, Pete \"Maverick\" Mitchell se encuentra dónde siempre quiso estar, empujando los límites como un valiente piloto de prueba y esquivando el alcance en su rango, que no le dejaría volar emplazándolo en tierra. Cuando se encuentra entrenando a un destacamento de graduados de Top Gun para una misión especializada, Maverick se encuentra allí con el teniente Bradley Bradshaw, el hijo de su difunto amigo \"Goose\".",
+   "poster": "https://image.tmdb.org/t/p/w342/AlWpEpQq0RgZIXVHAHZtFhEvRgd.jpg",
    "reparto": [
     {
      "nombre": "Tom Cruise",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg"
     },
     {
      "nombre": "Miles Teller",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/kDf3sW3USjEBDQ3Ua7lbwOfwty6.jpg"
     },
     {
      "nombre": "Jennifer Connelly",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/bpILtSl6z5xc6YOAiPnDBlXDYMJ.jpg"
     },
     {
      "nombre": "Bashir Salahuddin",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/ZL5MRzjd6kWkvQXqh5mgPY1CKP.jpg"
     },
     {
      "nombre": "Jon Hamm",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/mrXE5fZbEDPc7BEE5G21J6qrwzi.jpg"
     },
     {
      "nombre": "Charles Parnell",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/wLywO5xtR97YKtkYb57hXEFpL7j.jpg"
     }
    ],
-   "trailer": null,
+   "trailer": "https://www.youtube.com/watch?v=Klc__shdj88",
    "temporadas_det": []
   },
   {
@@ -8742,20 +13468,20 @@
    "imdb": 6.0,
    "rt": null,
    "duracion": "1 h 41 min",
-   "sinopsis": "From breaking stereotypes to home break-ins, Gabriel Iglesias brings comedy to life's unexpected twists in this stand-up special.",
-   "poster": "https://cdn.movieofthenight.com/show/14625295/poster/vertical/en/240.jpg?Expires=1818629168&Signature=NVMOVtXjsh5KI8hKfDaoXrvhJWFdh-fZb3rCpexVx3D48Dg2TOXesG9rWiE6sd28TmpXLVzgDSH7HIdhyzS-4oYOmo7mnZxWbIKdQ5iEq6~3PcNIX2rE5UPZMr84dXIIgt5kUfUTXju6Qzv1y2ciO381i3jRgRKkcnEPMlRryRNy6BfCC92p-qelI8xV1fSuEWPNLItiqovvbJbKy5Tqt7w1sm-7FP3J-UvorPIzDyvW0X~UHYD9QToM8cs1WTAYMvlteqXEqRj3RRKoYEEax29RFUJ2l9cjaXbsLTYLcxPlb7MUC5KZanTSXQR0FMrZkNFRJG3cdKbBSHKDL9eHbQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "sinopsis": "En este monólogo especial, Gabriel Iglesias saca el lado cómico de las situaciones inesperadas de la vida, desde su desafío a los estereotipos hasta un robo en su casa.",
+   "poster": "https://image.tmdb.org/t/p/w342/rrirqMQQfsvOzq3VC6vIW804xBo.jpg",
    "reparto": [
     {
      "nombre": "Gabriel Iglesias",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/8Bjy3RZ5TfNs3oUOUpxTv84G01f.jpg"
     }
    ],
-   "trailer": null,
+   "trailer": "https://www.youtube.com/watch?v=ybzJy_jdJgA",
    "temporadas_det": []
   },
   {
    "id": "25667659",
-   "titulo": "GROTESQQQUE",
+   "titulo": "GROTESQQQUE -グロテスク-",
    "tipo": "p",
    "plataforma": "netflix",
    "estado": "upcoming",
@@ -8763,40 +13489,42 @@
    "genero": "Animación",
    "generos": [
     "Animación",
-    "Ciencia ficción"
+    "Ciencia ficción",
+    "Acción",
+    "Drama"
    ],
    "imdb": null,
    "rt": null,
-   "duracion": "",
+   "duracion": "1 h 44 min",
    "sinopsis": "",
-   "poster": "https://cdn.movieofthenight.com/show/25667659/poster/vertical/en/240.jpg?Expires=1820773501&Signature=YKco~DBP-rF2y7jr~tYr5KzxTP47BsJfWWuCcqPiCSko6xrq-TvJamPKsbXOjxsFKQ00mZufwZmp2SHE24yKTWbxgqcSGOK5M-N8Dtd49-uBn4v4DWWWqUqc7ExyRZzWCGUDk8aCgcHF1emvPkcv6lCA-f-Z-ZW93g0Lfm6WC--UlO6e6TXAXjfPO3GUTAjNMnxKq0tGb7lVrDM-V2TzOUw6TBZvkAzo6rDHayOSdZ7N0FM4KuYOcl7D9LqSwKXolvIlUO11rjMIcpb9dsVxeM2s0afI5WyDZyJsG6dVMeFA0MsHjdzhYtQ4Fm955r0lj-5g~9ZrHY89lEItDxzYOg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "poster": "https://image.tmdb.org/t/p/w342/tLiCExCaevA5t2mXwsW6qUfimVE.jpg",
    "reparto": [
     {
      "nombre": "Kana Ichinose",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/hBJx5tpLA2vkXqfkPZosGjW4e8C.jpg"
     },
     {
-     "nombre": "Gen Hoshino",
-     "foto": null
+     "nombre": "星野源",
+     "foto": "https://image.tmdb.org/t/p/w185/3DBWEx7MXbtesEvBcfpzyZF42OL.jpg"
     },
     {
      "nombre": "Sara Minami",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/4Ixs64qw8oE7BBy9TMA6dhUkzjc.jpg"
     },
     {
      "nombre": "Ikumi Hasegawa",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/aHLid4WeTafrtfqDRAZSw5K7dTj.jpg"
     },
     {
      "nombre": "Saori Hayami",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/gLv9lO7dlUbIsmyJUvgegqAAXki.jpg"
     },
     {
      "nombre": "Maaya Uchida",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/lrcxZXkIgHU55dMs8C4DKkUohqJ.jpg"
     }
    ],
-   "trailer": null,
+   "trailer": "https://www.youtube.com/watch?v=8jOO9ONJr3M",
    "temporadas_det": []
   },
   {
