@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T05:45:21+00:00",
+ "generado": "2026-12-16T16:55:14+00:00",
  "pais": "ES",
  "items": [
   {
@@ -1688,54 +1688,6 @@
    "temporadas_det": []
   },
   {
-   "id": "12276",
-   "titulo": "Cortocircuito 2",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-15",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia",
-    "Familia",
-    "Ciencia ficción",
-    "Drama"
-   ],
-   "imdb": 5.9,
-   "rt": 43,
-   "duracion": "1 h 55 min",
-   "sinopsis": "El robot Número Cinco, más conocido como Johnny Cinco, sale muy animado en busca de un poco de \"input urbano\", pero unos pandilleros, un banquero codicioso y una banda de rateros ven en su ingenuidad un billete de alta tecnología hacia una vida resuelta.",
-   "poster": "https://image.tmdb.org/t/p/w342/w9GNBKn3FNLbhl8CmNOq5El0Ekf.jpg",
-   "reparto": [
-    {
-     "nombre": "Tim Blaney",
-     "foto": "https://image.tmdb.org/t/p/w185/t0KK9MfZTgpLHYWDit18exJlhgW.jpg"
-    },
-    {
-     "nombre": "Fisher Stevens",
-     "foto": "https://image.tmdb.org/t/p/w185/7BQcIRP53YOsKTkVmwI2h6oUodq.jpg"
-    },
-    {
-     "nombre": "Michael McKean",
-     "foto": "https://image.tmdb.org/t/p/w185/xuEZeuylzznJcf0nDs1RlvuzaPr.jpg"
-    },
-    {
-     "nombre": "Cynthia Gibb",
-     "foto": "https://image.tmdb.org/t/p/w185/ctIkvIE2F0bnDBHvmIVP1NK6nJq.jpg"
-    },
-    {
-     "nombre": "Jack Weston",
-     "foto": "https://image.tmdb.org/t/p/w185/aLTp2ebfPCMcL14LxcQvWRy7k2M.jpg"
-    },
-    {
-     "nombre": "Dee McCafferty",
-     "foto": "https://image.tmdb.org/t/p/w185/luNGnB8AkS6WXdTDcwu80mHsatg.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=RaKYwiYUrXI",
-   "temporadas_det": []
-  },
-  {
    "id": "27300742",
    "titulo": "El diario de Greg en Navidad: Volando voy",
    "tipo": "p",
@@ -1780,85 +1732,6 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=EHTVP7ifMzc",
-   "temporadas_det": []
-  },
-  {
-   "id": "27304812",
-   "titulo": "Give Me Some Sugah",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-16",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "",
-   "sinopsis": "Lenore es una mujer felizmente casada que ha encontrado seguridad en su trabajo como contable en una gran empresa. Pero cuando a los 55 años no consigue el ascenso que esperaba, decide que es hora de hacer algo que siempre ha querido hacer: abrir su propia panadería, donde encuentra la verdadera felicidad.",
-   "poster": "https://image.tmdb.org/t/p/w342/jCo0WJZtVqAlNfgB4mthc5yGyuy.jpg",
-   "reparto": [
-    {
-     "nombre": "Taraji P. Henson",
-     "foto": "https://image.tmdb.org/t/p/w185/jUU2X9mDwJaAniEmJOfvImBS9qb.jpg"
-    },
-    {
-     "nombre": "Joey Bada$$",
-     "foto": "https://image.tmdb.org/t/p/w185/uwT51NJL2Dnx03p7wGKlkzdsUkp.jpg"
-    },
-    {
-     "nombre": "Aunjanue Ellis-Taylor",
-     "foto": "https://image.tmdb.org/t/p/w185/e54DfgDyS67xdtomYODFule6Ofa.jpg"
-    },
-    {
-     "nombre": "Russell Hornsby",
-     "foto": "https://image.tmdb.org/t/p/w185/lA2XCK2GgwVoboX3NskkKp5rxOF.jpg"
-    },
-    {
-     "nombre": "Alexis Louder",
-     "foto": "https://image.tmdb.org/t/p/w185/fCLuN1yyzMYPIuw7WndyYQ02cfv.jpg"
-    },
-    {
-     "nombre": "Arischa Conner",
-     "foto": "https://image.tmdb.org/t/p/w185/63Vqb2q4Gwv0jZMPSkGspGmn1NB.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=tLdpJLVaVRQ",
-   "temporadas_det": []
-  },
-  {
-   "id": "27892331",
-   "titulo": "A Deadly Affair: The Pamela Smart Story",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-16",
-   "genero": "Documental",
-   "generos": [
-    "Documental",
-    "Crimen"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/ef7u388DJOgs9n0mIHI4xmO1uEv.jpg",
-   "reparto": [
-    {
-     "nombre": "Pamela Smart",
-     "foto": null
-    },
-    {
-     "nombre": "Gregg Smart",
-     "foto": null
-    },
-    {
-     "nombre": "William \"Billy\" Flynn",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=fdrO-2S84KI",
    "temporadas_det": []
   },
   {
@@ -4227,6 +4100,101 @@
    "poster": "https://image.tmdb.org/t/p/w342/2lbMJUln8u3z3CBBkmVxZ9Eh7u6.jpg",
    "reparto": [],
    "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "5460735",
+   "titulo": "Noche de paz",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "upcoming",
+   "fecha": "2026-12-28",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Suspense",
+    "Crimen",
+    "Drama"
+   ],
+   "imdb": 5.5,
+   "rt": null,
+   "duracion": "1 h 44 min",
+   "sinopsis": "Es Nochebuena y un padre es testigo de la muerte de su hijo cuando este queda atrapado en un fuego cruzado entre bandas. Roto de dolor y sin voz, debido a una herida profunda que afecta a sus cuerdas vocales, decidirá someterse a un estricto entrenamiento para vengar su muerte.",
+   "poster": "https://image.tmdb.org/t/p/w342/pea7Wjf7c7siaXrlzLD7XYXubbI.jpg",
+   "reparto": [
+    {
+     "nombre": "Joel Kinnaman",
+     "foto": "https://image.tmdb.org/t/p/w185/c4TTWy1WntzDxpgIe8kbODjWOfD.jpg"
+    },
+    {
+     "nombre": "Kid Cudi",
+     "foto": "https://image.tmdb.org/t/p/w185/z5TRmx4WQB9Ge1WQa6VdxBKnwmC.jpg"
+    },
+    {
+     "nombre": "Harold Torres",
+     "foto": "https://image.tmdb.org/t/p/w185/lOAED2Que041vtPP0bKuBYE2xVr.jpg"
+    },
+    {
+     "nombre": "Catalina Sandino Moreno",
+     "foto": "https://image.tmdb.org/t/p/w185/ngXdX7EnGFC4dsPdQmDdfUxXDm6.jpg"
+    },
+    {
+     "nombre": "Valeria Santaella",
+     "foto": "https://image.tmdb.org/t/p/w185/mp7RdKj44Fx0hkJnrUtqO7GgOI7.jpg"
+    },
+    {
+     "nombre": "Vinny O'Brien",
+     "foto": "https://image.tmdb.org/t/p/w185/7N0xG2bvAXtJX4BOr4Djl92T1FI.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=eKmEdwQLzoA",
+   "temporadas_det": []
+  },
+  {
+   "id": "2699925",
+   "titulo": "Operación Kandahar",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "upcoming",
+   "fecha": "2026-12-28",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Suspense",
+    "Bélica"
+   ],
+   "imdb": 6.2,
+   "rt": null,
+   "duracion": "1 h 59 min",
+   "sinopsis": "Tras sabotear un reactor nuclear iraní, el agente de la CIA Tom Harris (Gerard Butler) descubre que su identidad ha sido revelada a los medios después de que un informante expusiera la implicación de la CIA en la destrucción del reactor. Harris dispone de sólo 30 horas para llegar al aeropuerto de Kandahar (Afganistán) y evitar su muerte y captura. Para conseguirlo, necesitará la ayuda de un traductor afgano llamado Mo (Navid Negahban) que desprecia la violencia y el derramamiento de sangre causado por el conflicto bélico. Perseguidos por peligrosas amenazas, entre las que se encuentra el despiadado asesino Kahil (Ali Fazal), Tom y Mo se verán obligados a unir fuerzas para llegar, de una pieza, a Kandahar.",
+   "poster": "https://image.tmdb.org/t/p/w342/qE2EsMv37IjXLjc6ixOU3LeRtZl.jpg",
+   "reparto": [
+    {
+     "nombre": "Gerard Butler",
+     "foto": "https://image.tmdb.org/t/p/w185/i54XoxYieuff2w6MwyfwVUBvmR0.jpg"
+    },
+    {
+     "nombre": "Navid Negahban",
+     "foto": "https://image.tmdb.org/t/p/w185/pWi5tINf4mDvTYbNKZDJPODYKra.jpg"
+    },
+    {
+     "nombre": "Travis Fimmel",
+     "foto": "https://image.tmdb.org/t/p/w185/kuTSw3I2hqb5N1QqYrXPX8zd8EA.jpg"
+    },
+    {
+     "nombre": "Ali Fazal",
+     "foto": "https://image.tmdb.org/t/p/w185/lLDmx3RDuMXObASvdFXeUh1GOgd.jpg"
+    },
+    {
+     "nombre": "Bahador Foladi",
+     "foto": "https://image.tmdb.org/t/p/w185/iciyiV1tj2osd3JTOInoc24e4r3.jpg"
+    },
+    {
+     "nombre": "Nina Toussaint-White",
+     "foto": "https://image.tmdb.org/t/p/w185/pnuX4VjMKvIrddthUPKq5xebEmM.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=W57zTuI6Wwo",
    "temporadas_det": []
   }
  ]
