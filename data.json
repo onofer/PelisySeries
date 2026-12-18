@@ -1,1680 +1,52 @@
 {
- "generado": "2026-12-17T21:55:20+00:00",
+ "generado": "2026-12-18T04:46:16+00:00",
  "pais": "ES",
  "items": [
   {
-   "id": "4030",
-   "titulo": "Géminis",
+   "id": "14625902",
+   "titulo": "Una batalla tras otra",
    "tipo": "p",
    "plataforma": "prime",
    "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Suspense",
-    "Ciencia ficción"
-   ],
-   "imdb": 5.8,
-   "rt": 26,
-   "duracion": "1 h 57 min",
-   "sinopsis": "Henry Bogan, un asesino a sueldo, pretende retirarse porque se siente viejo. Sin embargo, hay alguien que no está dispuesto a permitírselo porque tiene la misión de matarlo: un clon suyo más joven, más rápido y más fuerte.",
-   "poster": "https://image.tmdb.org/t/p/w342/imuYGNcXgv6rmZBtwWRypGc7TqH.jpg",
-   "reparto": [
-    {
-     "nombre": "Will Smith",
-     "foto": "https://image.tmdb.org/t/p/w185/8TlKqbXYgHmmaEoPBJ7djJ8Rxxa.jpg"
-    },
-    {
-     "nombre": "Mary Elizabeth Winstead",
-     "foto": "https://image.tmdb.org/t/p/w185/vQn6IGsClpyhV6KTba9EDqSK7e2.jpg"
-    },
-    {
-     "nombre": "Clive Owen",
-     "foto": "https://image.tmdb.org/t/p/w185/xlWpuLgwxMnZEVgV9OID1TkUNtP.jpg"
-    },
-    {
-     "nombre": "Benedict Wong",
-     "foto": "https://image.tmdb.org/t/p/w185/yYfLyrC2CE6vBWSJfkpuVKL2POM.jpg"
-    },
-    {
-     "nombre": "Douglas Hodge",
-     "foto": "https://image.tmdb.org/t/p/w185/tENL3Uxt07Rn21o0y0eolwTnkoZ.jpg"
-    },
-    {
-     "nombre": "Ralph Brown",
-     "foto": "https://image.tmdb.org/t/p/w185/20VVWsUZHmTmN80xgHyy6LAFDuC.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=yF-6aUHkSJk",
-   "temporadas_det": []
-  },
-  {
-   "id": "10246798",
-   "titulo": "A Complete Unknown",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Música"
-   ],
-   "imdb": 7.2,
-   "rt": 81,
-   "duracion": "2 h 21 min",
-   "sinopsis": "Bob Dylan se hizo un nombre en el mundo del folk a muy temprana edad con sus versiones acústicas. Así que cuando en 1965, en el Newport Folk Festival, decidió conectar una guitarra eléctrica y usarla en su concierto, fue un duro golpe para los puristas del folk que veían el futuro del género en el joven. Desde ese momento, la vida de Dylan cambió profundamente. Siendo atacado por un gran grupo de seguidores del folk que lo tachaban de traidor, haciendo que su carrera no volviera a ser la misma. Ese concierto fue clave, se declaró como un músico independiente y fue el comienzo de la voz de una generación.",
-   "poster": "https://image.tmdb.org/t/p/w342/staVor97Wqd8omvgEEXbc7sXJR.jpg",
-   "reparto": [
-    {
-     "nombre": "Timothée Chalamet",
-     "foto": "https://image.tmdb.org/t/p/w185/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
-    },
-    {
-     "nombre": "Edward Norton",
-     "foto": "https://image.tmdb.org/t/p/w185/8nytsqL59SFJTVYVrN72k6qkGgJ.jpg"
-    },
-    {
-     "nombre": "Elle Fanning",
-     "foto": "https://image.tmdb.org/t/p/w185/hGL46Q5bkVkQbKAT0SrXcV6ZvRg.jpg"
-    },
-    {
-     "nombre": "Monica Barbaro",
-     "foto": "https://image.tmdb.org/t/p/w185/yLhKN6jFrL8LOzXCUxolYMzFe86.jpg"
-    },
-    {
-     "nombre": "Scoot McNairy",
-     "foto": "https://image.tmdb.org/t/p/w185/oP2LJEqupxVZ2XdEW1lN5Q5LF3M.jpg"
-    },
-    {
-     "nombre": "Dan Fogler",
-     "foto": "https://image.tmdb.org/t/p/w185/zJWbLEjfbDthBMucq9M6L4GJXL3.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=ob4SHtT6cC0",
-   "temporadas_det": []
-  },
-  {
-   "id": "76",
-   "titulo": "Pulp Fiction",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-18",
    "genero": "Suspense",
    "generos": [
     "Suspense",
     "Crimen",
     "Comedia"
    ],
-   "imdb": 8.7,
-   "rt": 92,
-   "duracion": "2 h 34 min",
-   "sinopsis": "Jules y Vincent, dos asesinos a sueldo con muy pocas luces, trabajan para Marsellus Wallace. Vincent le confiesa a Jules que Marsellus le ha pedido que cuide de Mia, su mujer. Jules le recomienda prudencia porque es muy peligroso sobrepasarse con la novia del jefe. Cuando llega la hora de trabajar, ambos deben ponerse manos a la obra. Su misión: recuperar un misterioso maletín.",
-   "poster": "https://image.tmdb.org/t/p/w342/hNcQAuquJxTxl2fJFs1R42DrWcf.jpg",
-   "reparto": [
-    {
-     "nombre": "John Travolta",
-     "foto": "https://image.tmdb.org/t/p/w185/ap8eEYfBKTLixmVVpRlq4NslDD5.jpg"
-    },
-    {
-     "nombre": "Samuel L. Jackson",
-     "foto": "https://image.tmdb.org/t/p/w185/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg"
-    },
-    {
-     "nombre": "Uma Thurman",
-     "foto": "https://image.tmdb.org/t/p/w185/sBgAZWi3o4FsnaTvnTNtK6jpQcF.jpg"
-    },
-    {
-     "nombre": "Bruce Willis",
-     "foto": "https://image.tmdb.org/t/p/w185/w3aXr1e7gQCn8MSp1vW4sXHn99P.jpg"
-    },
-    {
-     "nombre": "Ving Rhames",
-     "foto": "https://image.tmdb.org/t/p/w185/tOVDvu1EQP78AwaUw6uh1wN818E.jpg"
-    },
-    {
-     "nombre": "Harvey Keitel",
-     "foto": "https://image.tmdb.org/t/p/w185/7P30hza1neYWW3r7rSQOC736K2Z.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Yydi7TMo5n0",
-   "temporadas_det": []
-  },
-  {
-   "id": "4886",
-   "titulo": "xXx: Reactivated",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Crimen"
-   ],
-   "imdb": 5.4,
-   "rt": 46,
-   "duracion": "1 h 46 min",
-   "sinopsis": "Xander Cage a.k.a. xXx (Triple X) es un rebelde amante de los deportes extremos que adora romper las leyes y que por ello acaba siendo atrapado por las autoridades de Estados Unidos. Entonces se ve obligado a colaborar como agente encubierto participando en numerosos episodios de riesgo. Tras un fatídico incidente, Xander es dado por muerto. Pero ahora, vuelve a la acción de incógnita acompañado de su agente instructor Augustus Gibbons.",
-   "poster": "https://image.tmdb.org/t/p/w342/rc830XBY2h8HBtHeISpR9qb2PU6.jpg",
-   "reparto": [
-    {
-     "nombre": "Vin Diesel",
-     "foto": "https://image.tmdb.org/t/p/w185/nZdVry7lnUkE24PnXakok9okvL4.jpg"
-    },
-    {
-     "nombre": "Donnie Yen",
-     "foto": "https://image.tmdb.org/t/p/w185/hTlhrrZMj8hZVvD17j4KyAFWBHc.jpg"
-    },
-    {
-     "nombre": "Ruby Rose",
-     "foto": "https://image.tmdb.org/t/p/w185/djhT0A2hZxpYKPnCeRtim8qUdPi.jpg"
-    },
-    {
-     "nombre": "Deepika Padukone",
-     "foto": "https://image.tmdb.org/t/p/w185/rzvvBQ0r6oiqDdzcsdTRB7jN4Rx.jpg"
-    },
-    {
-     "nombre": "Toni Collette",
-     "foto": "https://image.tmdb.org/t/p/w185/lzXRh16qe4HHeBN6tMyw0DHvaMn.jpg"
-    },
-    {
-     "nombre": "Samuel L. Jackson",
-     "foto": "https://image.tmdb.org/t/p/w185/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=0j2Sm_XHha0",
-   "temporadas_det": []
-  },
-  {
-   "id": "66",
-   "titulo": "Cadena perpetua",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Crimen"
-   ],
-   "imdb": 9.0,
-   "rt": 89,
-   "duracion": "2 h 23 min",
-   "sinopsis": "Acusado del asesinato de su mujer, Andrew Dufresne, tras ser condenado a cadena perpetua, es enviado a la prisión de Shawshank. Con el paso de los años conseguirá ganarse la confianza del director del centro y el respeto de sus compañeros presidiarios, especialmente de Red, el jefe de la mafia de los sobornos.",
-   "poster": "https://image.tmdb.org/t/p/w342/uRRTV7p6l2ivtODWJVVAMRrwTn2.jpg",
-   "reparto": [
-    {
-     "nombre": "Tim Robbins",
-     "foto": "https://image.tmdb.org/t/p/w185/djLVFETFTvPyVUdrd7aLVykobof.jpg"
-    },
-    {
-     "nombre": "Morgan Freeman",
-     "foto": "https://image.tmdb.org/t/p/w185/jPsLqiYGSofU4s6BjrxnefMfabb.jpg"
-    },
-    {
-     "nombre": "Bob Gunton",
-     "foto": "https://image.tmdb.org/t/p/w185/ulbVvuBToBN3aCGcV028hwO0MOP.jpg"
-    },
-    {
-     "nombre": "William Sadler",
-     "foto": "https://image.tmdb.org/t/p/w185/rWeb2kjYCA7V9MC9kRwRpm57YoY.jpg"
-    },
-    {
-     "nombre": "Clancy Brown",
-     "foto": "https://image.tmdb.org/t/p/w185/1JeBRNG7VS7r64V9lOvej9bZXW5.jpg"
-    },
-    {
-     "nombre": "Gil Bellows",
-     "foto": "https://image.tmdb.org/t/p/w185/eCOIv2nSGnWTHdn88NoMyNOKWyR.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=PLl99DlL6b4",
-   "temporadas_det": []
-  },
-  {
-   "id": "10246798",
-   "titulo": "A Complete Unknown",
-   "tipo": "p",
-   "plataforma": "hbo",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Música"
-   ],
-   "imdb": 7.2,
-   "rt": 81,
-   "duracion": "2 h 21 min",
-   "sinopsis": "Bob Dylan se hizo un nombre en el mundo del folk a muy temprana edad con sus versiones acústicas. Así que cuando en 1965, en el Newport Folk Festival, decidió conectar una guitarra eléctrica y usarla en su concierto, fue un duro golpe para los puristas del folk que veían el futuro del género en el joven. Desde ese momento, la vida de Dylan cambió profundamente. Siendo atacado por un gran grupo de seguidores del folk que lo tachaban de traidor, haciendo que su carrera no volviera a ser la misma. Ese concierto fue clave, se declaró como un músico independiente y fue el comienzo de la voz de una generación.",
-   "poster": "https://image.tmdb.org/t/p/w342/staVor97Wqd8omvgEEXbc7sXJR.jpg",
-   "reparto": [
-    {
-     "nombre": "Timothée Chalamet",
-     "foto": "https://image.tmdb.org/t/p/w185/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
-    },
-    {
-     "nombre": "Edward Norton",
-     "foto": "https://image.tmdb.org/t/p/w185/8nytsqL59SFJTVYVrN72k6qkGgJ.jpg"
-    },
-    {
-     "nombre": "Elle Fanning",
-     "foto": "https://image.tmdb.org/t/p/w185/hGL46Q5bkVkQbKAT0SrXcV6ZvRg.jpg"
-    },
-    {
-     "nombre": "Monica Barbaro",
-     "foto": "https://image.tmdb.org/t/p/w185/yLhKN6jFrL8LOzXCUxolYMzFe86.jpg"
-    },
-    {
-     "nombre": "Scoot McNairy",
-     "foto": "https://image.tmdb.org/t/p/w185/oP2LJEqupxVZ2XdEW1lN5Q5LF3M.jpg"
-    },
-    {
-     "nombre": "Dan Fogler",
-     "foto": "https://image.tmdb.org/t/p/w185/zJWbLEjfbDthBMucq9M6L4GJXL3.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=ob4SHtT6cC0",
-   "temporadas_det": []
-  },
-  {
-   "id": "66",
-   "titulo": "Cadena perpetua",
-   "tipo": "p",
-   "plataforma": "hbo",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Crimen"
-   ],
-   "imdb": 9.0,
-   "rt": 89,
-   "duracion": "2 h 23 min",
-   "sinopsis": "Acusado del asesinato de su mujer, Andrew Dufresne, tras ser condenado a cadena perpetua, es enviado a la prisión de Shawshank. Con el paso de los años conseguirá ganarse la confianza del director del centro y el respeto de sus compañeros presidiarios, especialmente de Red, el jefe de la mafia de los sobornos.",
-   "poster": "https://image.tmdb.org/t/p/w342/uRRTV7p6l2ivtODWJVVAMRrwTn2.jpg",
-   "reparto": [
-    {
-     "nombre": "Tim Robbins",
-     "foto": "https://image.tmdb.org/t/p/w185/djLVFETFTvPyVUdrd7aLVykobof.jpg"
-    },
-    {
-     "nombre": "Morgan Freeman",
-     "foto": "https://image.tmdb.org/t/p/w185/jPsLqiYGSofU4s6BjrxnefMfabb.jpg"
-    },
-    {
-     "nombre": "Bob Gunton",
-     "foto": "https://image.tmdb.org/t/p/w185/ulbVvuBToBN3aCGcV028hwO0MOP.jpg"
-    },
-    {
-     "nombre": "William Sadler",
-     "foto": "https://image.tmdb.org/t/p/w185/rWeb2kjYCA7V9MC9kRwRpm57YoY.jpg"
-    },
-    {
-     "nombre": "Clancy Brown",
-     "foto": "https://image.tmdb.org/t/p/w185/1JeBRNG7VS7r64V9lOvej9bZXW5.jpg"
-    },
-    {
-     "nombre": "Gil Bellows",
-     "foto": "https://image.tmdb.org/t/p/w185/eCOIv2nSGnWTHdn88NoMyNOKWyR.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=PLl99DlL6b4",
-   "temporadas_det": []
-  },
-  {
-   "id": "76",
-   "titulo": "Pulp Fiction",
-   "tipo": "p",
-   "plataforma": "hbo",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Suspense",
-   "generos": [
-    "Suspense",
-    "Crimen",
-    "Comedia"
-   ],
-   "imdb": 8.7,
-   "rt": 92,
-   "duracion": "2 h 34 min",
-   "sinopsis": "Jules y Vincent, dos asesinos a sueldo con muy pocas luces, trabajan para Marsellus Wallace. Vincent le confiesa a Jules que Marsellus le ha pedido que cuide de Mia, su mujer. Jules le recomienda prudencia porque es muy peligroso sobrepasarse con la novia del jefe. Cuando llega la hora de trabajar, ambos deben ponerse manos a la obra. Su misión: recuperar un misterioso maletín.",
-   "poster": "https://image.tmdb.org/t/p/w342/hNcQAuquJxTxl2fJFs1R42DrWcf.jpg",
-   "reparto": [
-    {
-     "nombre": "John Travolta",
-     "foto": "https://image.tmdb.org/t/p/w185/ap8eEYfBKTLixmVVpRlq4NslDD5.jpg"
-    },
-    {
-     "nombre": "Samuel L. Jackson",
-     "foto": "https://image.tmdb.org/t/p/w185/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg"
-    },
-    {
-     "nombre": "Uma Thurman",
-     "foto": "https://image.tmdb.org/t/p/w185/sBgAZWi3o4FsnaTvnTNtK6jpQcF.jpg"
-    },
-    {
-     "nombre": "Bruce Willis",
-     "foto": "https://image.tmdb.org/t/p/w185/w3aXr1e7gQCn8MSp1vW4sXHn99P.jpg"
-    },
-    {
-     "nombre": "Ving Rhames",
-     "foto": "https://image.tmdb.org/t/p/w185/tOVDvu1EQP78AwaUw6uh1wN818E.jpg"
-    },
-    {
-     "nombre": "Harvey Keitel",
-     "foto": "https://image.tmdb.org/t/p/w185/7P30hza1neYWW3r7rSQOC736K2Z.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Yydi7TMo5n0",
-   "temporadas_det": []
-  },
-  {
-   "id": "4030",
-   "titulo": "Géminis",
-   "tipo": "p",
-   "plataforma": "hbo",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Suspense",
-    "Ciencia ficción"
-   ],
-   "imdb": 5.8,
-   "rt": 26,
-   "duracion": "1 h 57 min",
-   "sinopsis": "Henry Bogan, un asesino a sueldo, pretende retirarse porque se siente viejo. Sin embargo, hay alguien que no está dispuesto a permitírselo porque tiene la misión de matarlo: un clon suyo más joven, más rápido y más fuerte.",
-   "poster": "https://image.tmdb.org/t/p/w342/imuYGNcXgv6rmZBtwWRypGc7TqH.jpg",
-   "reparto": [
-    {
-     "nombre": "Will Smith",
-     "foto": "https://image.tmdb.org/t/p/w185/8TlKqbXYgHmmaEoPBJ7djJ8Rxxa.jpg"
-    },
-    {
-     "nombre": "Mary Elizabeth Winstead",
-     "foto": "https://image.tmdb.org/t/p/w185/vQn6IGsClpyhV6KTba9EDqSK7e2.jpg"
-    },
-    {
-     "nombre": "Clive Owen",
-     "foto": "https://image.tmdb.org/t/p/w185/xlWpuLgwxMnZEVgV9OID1TkUNtP.jpg"
-    },
-    {
-     "nombre": "Benedict Wong",
-     "foto": "https://image.tmdb.org/t/p/w185/yYfLyrC2CE6vBWSJfkpuVKL2POM.jpg"
-    },
-    {
-     "nombre": "Douglas Hodge",
-     "foto": "https://image.tmdb.org/t/p/w185/tENL3Uxt07Rn21o0y0eolwTnkoZ.jpg"
-    },
-    {
-     "nombre": "Ralph Brown",
-     "foto": "https://image.tmdb.org/t/p/w185/20VVWsUZHmTmN80xgHyy6LAFDuC.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=yF-6aUHkSJk",
-   "temporadas_det": []
-  },
-  {
-   "id": "4886",
-   "titulo": "xXx: Reactivated",
-   "tipo": "p",
-   "plataforma": "hbo",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Crimen"
-   ],
-   "imdb": 5.4,
-   "rt": 46,
-   "duracion": "1 h 46 min",
-   "sinopsis": "Xander Cage a.k.a. xXx (Triple X) es un rebelde amante de los deportes extremos que adora romper las leyes y que por ello acaba siendo atrapado por las autoridades de Estados Unidos. Entonces se ve obligado a colaborar como agente encubierto participando en numerosos episodios de riesgo. Tras un fatídico incidente, Xander es dado por muerto. Pero ahora, vuelve a la acción de incógnita acompañado de su agente instructor Augustus Gibbons.",
-   "poster": "https://image.tmdb.org/t/p/w342/rc830XBY2h8HBtHeISpR9qb2PU6.jpg",
-   "reparto": [
-    {
-     "nombre": "Vin Diesel",
-     "foto": "https://image.tmdb.org/t/p/w185/nZdVry7lnUkE24PnXakok9okvL4.jpg"
-    },
-    {
-     "nombre": "Donnie Yen",
-     "foto": "https://image.tmdb.org/t/p/w185/hTlhrrZMj8hZVvD17j4KyAFWBHc.jpg"
-    },
-    {
-     "nombre": "Ruby Rose",
-     "foto": "https://image.tmdb.org/t/p/w185/djhT0A2hZxpYKPnCeRtim8qUdPi.jpg"
-    },
-    {
-     "nombre": "Deepika Padukone",
-     "foto": "https://image.tmdb.org/t/p/w185/rzvvBQ0r6oiqDdzcsdTRB7jN4Rx.jpg"
-    },
-    {
-     "nombre": "Toni Collette",
-     "foto": "https://image.tmdb.org/t/p/w185/lzXRh16qe4HHeBN6tMyw0DHvaMn.jpg"
-    },
-    {
-     "nombre": "Samuel L. Jackson",
-     "foto": "https://image.tmdb.org/t/p/w185/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=0j2Sm_XHha0",
-   "temporadas_det": []
-  },
-  {
-   "id": "10090",
-   "titulo": "Una cuestión de género",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Historia"
-   ],
-   "imdb": 7.1,
-   "rt": 72,
-   "duracion": "2 h 01 min",
-   "sinopsis": "Biopic sobre la jueza del Tribunal Supremo de los EE. UU. Ruth Bader Ginsburg, la segunda mujer en la historia (tras Sandra Day O'Connor) que sirvió en este alto órgano judicial. Ginsburg fue nombrada para el alto tribunal en 1993 por el Presidente Bill Clinton. Ruth, junto a su marido el abogado Martin Ginsburg, cambió el curso de la historia con un singular caso sobre discriminación de género que abrió el camino para la igualdad en los Tribunales.",
-   "poster": "https://image.tmdb.org/t/p/w342/eXbt9oUWzWAVVzxOb8HP1g8S9c.jpg",
-   "reparto": [
-    {
-     "nombre": "Felicity Jones",
-     "foto": "https://image.tmdb.org/t/p/w185/35KdWSfTldNEdsn4MUGFIRoxJEu.jpg"
-    },
-    {
-     "nombre": "Armie Hammer",
-     "foto": "https://image.tmdb.org/t/p/w185/4Z5nLW2biRjqstDMKqSaeQYAesK.jpg"
-    },
-    {
-     "nombre": "Justin Theroux",
-     "foto": "https://image.tmdb.org/t/p/w185/vnI9L0rXBAw1HeC0Q8hJGeJMGAW.jpg"
-    },
-    {
-     "nombre": "Sam Waterston",
-     "foto": "https://image.tmdb.org/t/p/w185/cSCy9Ng1QJSbEi440342bL71ceF.jpg"
-    },
-    {
-     "nombre": "Kathy Bates",
-     "foto": "https://image.tmdb.org/t/p/w185/3MsayDvY73uXGVbCFHyy1ABTacV.jpg"
-    },
-    {
-     "nombre": "Cailee Spaeny",
-     "foto": "https://image.tmdb.org/t/p/w185/iHC2aQL4aRNVvgAbxnpbVtBPQBp.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=UepKPBffPtM",
-   "temporadas_det": []
-  },
-  {
-   "id": "12350",
-   "titulo": "Tu mejor amigo: Un nuevo viaje",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Familia",
-   "generos": [
-    "Familia",
-    "Aventura",
-    "Drama"
-   ],
-   "imdb": 6.2,
-   "rt": 53,
-   "duracion": "1 h 50 min",
-   "sinopsis": "Narra la historia de Bailey, un perro leal que encuentra el significado de su propia existencia a través de la vida de los humanos a los que les enseña a reír y amar.",
-   "poster": "https://image.tmdb.org/t/p/w342/cq7oRDzpSSldtyUuhW8aDL53OCV.jpg",
-   "reparto": [
-    {
-     "nombre": "Marg Helgenberger",
-     "foto": "https://image.tmdb.org/t/p/w185/wPfXSAsk1l9Ry2sqN1Ei8GwjI9E.jpg"
-    },
-    {
-     "nombre": "Betty Gilpin",
-     "foto": "https://image.tmdb.org/t/p/w185/bNY6pwoztA95dzFCcvDQCs7TbbF.jpg"
-    },
-    {
-     "nombre": "헨리",
-     "foto": "https://image.tmdb.org/t/p/w185/apbaSap49dGzaE6TcmUshTWN25q.jpg"
-    },
-    {
-     "nombre": "Kathryn Prescott",
-     "foto": "https://image.tmdb.org/t/p/w185/h4K970PqPapI69OBd84aP0GYIiF.jpg"
-    },
-    {
-     "nombre": "Dennis Quaid",
-     "foto": "https://image.tmdb.org/t/p/w185/lMaDAJHzsKH7U3dln2B3kY3rOhE.jpg"
-    },
-    {
-     "nombre": "Josh Gad",
-     "foto": "https://image.tmdb.org/t/p/w185/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=dQd169iW4VE",
-   "temporadas_det": []
-  },
-  {
-   "id": "5461233",
-   "titulo": "Smothered",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia"
-   ],
-   "imdb": 5.5,
-   "rt": null,
-   "duracion": "1 temporada, 6 episodios",
-   "sinopsis": "Sammy es una joven independiente que está harta de las aplicaciones de citas. Tom es un hombre de gran corazón con una enorme carga psicológica. Una noche, los dos se conocen, salta la chispa y acaban cantando borrachos en un karaoke. Acuerdan mantener un lío sin compromiso, pero la situación se complica cada vez más a medida que se van intensificando los sentimientos. Sammy pronto descubre que hay otra en la vida de Tom: su hija de seis años.",
-   "poster": "https://image.tmdb.org/t/p/w342/4ba0EQtn0d8f6kNj9FcbhUawAbX.jpg",
-   "reparto": [
-    {
-     "nombre": "Danielle Vitalis",
-     "foto": "https://image.tmdb.org/t/p/w185/9MypVBABbiI0TWrRJc5ihNQC15N.jpg"
-    },
-    {
-     "nombre": "Jon Pointing",
-     "foto": "https://image.tmdb.org/t/p/w185/44uiVF37L3jsIq90bBWVFUh8XAB.jpg"
-    },
-    {
-     "nombre": "Aisling Bea",
-     "foto": "https://image.tmdb.org/t/p/w185/9GDvJGiyRkCOmzlEUsMfWI0np89.jpg"
-    },
-    {
-     "nombre": "Self Esteem",
-     "foto": "https://image.tmdb.org/t/p/w185/1FCHGU45lmACWq6whyaSLSYUZQ7.jpg"
-    },
-    {
-     "nombre": "Blair Underwood",
-     "foto": "https://image.tmdb.org/t/p/w185/3e6my8gZYS3L2OP4ZTN1psQDYIT.jpg"
-    },
-    {
-     "nombre": "Jordan Stephens",
-     "foto": "https://image.tmdb.org/t/p/w185/3XEHrz0q4meuUmdWv9TMvNHK1fU.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=6eakT52a_Hs",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2023-12-07"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2023-12-07"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2023-12-14"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2023-12-14"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2023-12-21"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2023-12-21"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "9875",
-   "titulo": "Si no te hubiese conocido",
-   "tipo": "s",
-   "plataforma": "netflix",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Ciencia ficción",
-    "Fantasía",
-    "Misterio"
-   ],
-   "imdb": 6.2,
-   "rt": null,
-   "duracion": "1 temporada, 10 episodios",
-   "sinopsis": "Eduard, un hombre de negocios de mediana edad, casado felizmente con Elisa y padre de dos hijos, ve de repente cómo su vida da un giro inesperado: una desgracia que él mismo provoca de manera indirecta le golpea brutalmente. Ni su familia ni sus mejores amigos pueden hacer nada para apaciguar su dolor. La aparición de una anciana misteriosa hará que recupere poco a poco las ganas de vivir.",
-   "poster": "https://image.tmdb.org/t/p/w342/vw9jIxOCDFKFtlA3eIi3zqmMWhg.jpg",
-   "reparto": [
-    {
-     "nombre": "Pablo Derqui",
-     "foto": "https://image.tmdb.org/t/p/w185/aqwJOsmnqbigPR5tZ6QFp4Q25XM.jpg"
-    },
-    {
-     "nombre": "Andrea Ros",
-     "foto": "https://image.tmdb.org/t/p/w185/3y05MgFXtRaz9heZFCuB7SOD8NH.jpg"
-    },
-    {
-     "nombre": "Javier Beltrán",
-     "foto": "https://image.tmdb.org/t/p/w185/9vR2zuPUu4qUmM5pAJ4T8BjS6G8.jpg"
-    },
-    {
-     "nombre": "Montse Guallar",
-     "foto": "https://image.tmdb.org/t/p/w185/ngsTinFxECBGTgzHY4Z86Ymnw5Y.jpg"
-    },
-    {
-     "nombre": "Mercedes Sampietro",
-     "foto": "https://image.tmdb.org/t/p/w185/5ZwykqdX9ClgABxC8d9VGSDW4kd.jpg"
-    },
-    {
-     "nombre": "David Vert",
-     "foto": "https://image.tmdb.org/t/p/w185/cCVObNMnEt8PwK2ORw4T61vcf3l.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=qQWmu1OMJUk",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Si no la hubiese conocido",
-       "f": "2018-10-15"
-      },
-      {
-       "n": 2,
-       "t": "La llave",
-       "f": "2018-10-22"
-      },
-      {
-       "n": 3,
-       "t": "No se conocerán",
-       "f": "2018-10-29"
-      },
-      {
-       "n": 4,
-       "t": "No debería haberla conocido",
-       "f": "2018-11-05"
-      },
-      {
-       "n": 5,
-       "t": "El beso",
-       "f": "2018-11-12"
-      },
-      {
-       "n": 6,
-       "t": "No entro",
-       "f": "2018-11-19"
-      },
-      {
-       "n": 7,
-       "t": "Es y no es",
-       "f": "2018-11-26"
-      },
-      {
-       "n": 8,
-       "t": "Les alas de una mariposa",
-       "f": "2018-12-03"
-      },
-      {
-       "n": 9,
-       "t": "Ciencias o letras",
-       "f": "2018-12-10"
-      },
-      {
-       "n": 10,
-       "t": "Universo cero",
-       "f": "2018-12-17"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "3453",
-   "titulo": "Como la vida misma",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia",
-    "Romance",
-    "Drama"
-   ],
-   "imdb": 6.5,
-   "rt": 29,
-   "duracion": "1 h 54 min",
-   "sinopsis": "“Como la vida misma” es una comedia romántica Holly Berenson (Katherine Heigl) es una organizadora de servicios de banquetes para fiestas y Eric Messer (Josh Duhamel) es el director de una cadena de deportes.Tras su primera cita desastrosa, lo único que tienen en común es su antipatía del uno por el otro y su amor por su ahijada, Sophie.Holly y Messer se ven forzados a dejar de lado las diferencias entre ellos mientras viven bajo el mismo techo.Sin embargo la vida los pondrá a prueba, cuando luego de un terrible accidente se convierten en lo único que Sophie tiene en su vida. Holly y Eric se ven obligados a dejar sus diferencias a un lado y sortear ambiciones y calendarios sociales para encontrar la armonía del nuevo hogar que están destinados a formar.",
-   "poster": "https://image.tmdb.org/t/p/w342/yS5rwHNWrJr6n91P9mlstlSO9ca.jpg",
-   "reparto": [
-    {
-     "nombre": "Katherine Heigl",
-     "foto": "https://image.tmdb.org/t/p/w185/1yYJI5qtkeJMZo9JU4KMVuO2Hy9.jpg"
-    },
-    {
-     "nombre": "Josh Duhamel",
-     "foto": "https://image.tmdb.org/t/p/w185/5Rp9aeWdN2S623KCjwfii9MhDK1.jpg"
-    },
-    {
-     "nombre": "Josh Lucas",
-     "foto": "https://image.tmdb.org/t/p/w185/ueR4CH32f22DGjFxuhnW1o3YKB3.jpg"
-    },
-    {
-     "nombre": "Alexis Clagett",
-     "foto": null
-    },
-    {
-     "nombre": "Brynn Clagett",
-     "foto": null
-    },
-    {
-     "nombre": "Brooke Clagett",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=ZNSeUYw95NY",
-   "temporadas_det": []
-  },
-  {
-   "id": "113",
-   "titulo": "Fargo",
-   "tipo": "s",
-   "plataforma": "netflix",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Crimen",
-   "generos": [
-    "Crimen",
-    "Drama"
-   ],
-   "imdb": 8.3,
-   "rt": null,
-   "duracion": "5 temporadas, 51 episodios",
-   "sinopsis": "Un vendedor ve cómo su mundo cambia por completo con la llegada de un misterioso y salvaje desconocido. Serie basada en la película del mismo título de los hermanos Coen, que sin embargo presenta personajes diferentes y se ambienta en 2006.",
-   "poster": "https://image.tmdb.org/t/p/w342/a3VW6khsyUVKrG0GBCWFG3NzWPX.jpg",
-   "reparto": [
-    {
-     "nombre": "Juno Temple",
-     "foto": "https://image.tmdb.org/t/p/w185/n20TNExAma6q9iVcWtPRxLl7pEc.jpg"
-    },
-    {
-     "nombre": "Jennifer Jason Leigh",
-     "foto": "https://image.tmdb.org/t/p/w185/7DbG2AO3nygHAkNC866HLPKkxv9.jpg"
-    },
-    {
-     "nombre": "David Rysdahl",
-     "foto": "https://image.tmdb.org/t/p/w185/yYTsO3nH4ikZJ3K2XTgQASEOWiU.jpg"
-    },
-    {
-     "nombre": "Joe Keery",
-     "foto": "https://image.tmdb.org/t/p/w185/ayIAVLMfZGEGIFwAo3pPnY7p59.jpg"
-    },
-    {
-     "nombre": "Lamorne Morris",
-     "foto": "https://image.tmdb.org/t/p/w185/9qPDnMsF7JbYSSn1K9yryFBmmXl.jpg"
-    },
-    {
-     "nombre": "Richa Shukla Moorjani",
-     "foto": "https://image.tmdb.org/t/p/w185/sjVT48HG4swvjkWhWR3cBExZt6S.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=FXIeYKlMA_0",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "La paradoja del cocodrilo",
-       "f": "2014-04-15"
-      },
-      {
-       "n": 2,
-       "t": "El príncipe gallo",
-       "f": "2014-04-22"
-      },
-      {
-       "n": 3,
-       "t": "Un camino embarrado",
-       "f": "2014-04-29"
-      },
-      {
-       "n": 4,
-       "t": "Comerse la culpa",
-       "f": "2014-05-06"
-      },
-      {
-       "n": 5,
-       "t": "Los seis inalcanzables",
-       "f": "2014-05-13"
-      },
-      {
-       "n": 6,
-       "t": "El asno de Buridán",
-       "f": "2014-05-20"
-      },
-      {
-       "n": 7,
-       "t": "¿Quién afeita al barbero?",
-       "f": "2014-05-27"
-      },
-      {
-       "n": 8,
-       "t": "El montón",
-       "f": "2014-06-03"
-      },
-      {
-       "n": 9,
-       "t": "Un zorro, un conejo y una col",
-       "f": "2014-06-10"
-      },
-      {
-       "n": 10,
-       "t": "La encrucijada de Morton",
-       "f": "2014-06-17"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Esperando a Holanda",
-       "f": "2015-10-12"
-      },
-      {
-       "n": 2,
-       "t": "Ante la ley",
-       "f": "2015-10-19"
-      },
-      {
-       "n": 3,
-       "t": "El mito de Sísifo",
-       "f": "2015-10-26"
-      },
-      {
-       "n": 4,
-       "t": "Temor y Temblor",
-       "f": "2015-11-02"
-      },
-      {
-       "n": 5,
-       "t": "El regalo de los Reyes Magos",
-       "f": "2015-11-09"
-      },
-      {
-       "n": 6,
-       "t": "Rinoceronte",
-       "f": "2015-11-16"
-      },
-      {
-       "n": 7,
-       "t": "¿Hiciste tú eso? ¡No, lo hiciste tú!",
-       "f": "2015-11-23"
-      },
-      {
-       "n": 8,
-       "t": "Loplop",
-       "f": "2015-11-30"
-      },
-      {
-       "n": 9,
-       "t": "El castillo",
-       "f": "2015-12-07"
-      },
-      {
-       "n": 10,
-       "t": "Palíndromo",
-       "f": "2015-12-14"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Principio de espacios vacíos",
-       "f": "2017-04-19"
-      },
-      {
-       "n": 2,
-       "t": "Principio de elección restringida",
-       "f": "2017-04-26"
-      },
-      {
-       "n": 3,
-       "t": "Principio de no contradicción",
-       "f": "2017-05-03"
-      },
-      {
-       "n": 4,
-       "t": "La aritmética de salvarse por los pelos",
-       "f": "2017-05-10"
-      },
-      {
-       "n": 5,
-       "t": "La casa del propósito especial",
-       "f": "2017-05-17"
-      },
-      {
-       "n": 6,
-       "t": "El señor inmisericorde",
-       "f": "2017-05-24"
-      },
-      {
-       "n": 7,
-       "t": "Principio de inevitabilidad",
-       "f": "2017-05-31"
-      },
-      {
-       "n": 8,
-       "t": "¿Quién reina en la tierra de la negación?",
-       "f": "2017-06-07"
-      },
-      {
-       "n": 9,
-       "t": "Aporía",
-       "f": "2017-06-14"
-      },
-      {
-       "n": 10,
-       "t": "Alquien a quien amar",
-       "f": "2017-06-21"
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Bienvenidos a la economía alternativa",
-       "f": "2020-09-27"
-      },
-      {
-       "n": 2,
-       "t": "La tierra de hablar y matar",
-       "f": "2020-09-27"
-      },
-      {
-       "n": 3,
-       "t": "Raddoppiarlo",
-       "f": "2020-10-04"
-      },
-      {
-       "n": 4,
-       "t": "Jugar a la guerra",
-       "f": "2020-10-11"
-      },
-      {
-       "n": 5,
-       "t": "La cuna de la civilización",
-       "f": "2020-10-18"
-      },
-      {
-       "n": 6,
-       "t": "Camp Elegance",
-       "f": "2020-10-25"
-      },
-      {
-       "n": 7,
-       "t": "Reservado",
-       "f": "2020-11-01"
-      },
-      {
-       "n": 8,
-       "t": "El punto mas bajo",
-       "f": "2020-11-08"
-      },
-      {
-       "n": 9,
-       "t": "Este/Oeste",
-       "f": "2020-11-15"
-      },
-      {
-       "n": 10,
-       "t": "Feliz",
-       "f": "2020-11-22"
-      },
-      {
-       "n": 11,
-       "t": "Storia Americana",
-       "f": "2020-11-29"
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "eps": [
-      {
-       "n": 1,
-       "t": "La tragedia de los bienes comunales",
-       "f": "2023-11-21"
-      },
-      {
-       "n": 2,
-       "t": "Pruebas y adversidades",
-       "f": "2023-11-21"
-      },
-      {
-       "n": 3,
-       "t": "La paradoja del intermediario",
-       "f": "2023-11-28"
-      },
-      {
-       "n": 4,
-       "t": "Insolubilia",
-       "f": "2023-12-05"
-      },
-      {
-       "n": 5,
-       "t": "La tigresa",
-       "f": "2023-12-12"
-      },
-      {
-       "n": 6,
-       "t": "El Tender Trap",
-       "f": "2023-12-19"
-      },
-      {
-       "n": 7,
-       "t": "Linda",
-       "f": "2023-12-26"
-      },
-      {
-       "n": 8,
-       "t": "La manta",
-       "f": "2024-01-02"
-      },
-      {
-       "n": 9,
-       "t": "La mano inútil",
-       "f": "2024-01-09"
-      },
-      {
-       "n": 10,
-       "t": "Bisquick",
-       "f": "2024-01-16"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "370",
-   "titulo": "El discurso del rey",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Historia"
-   ],
-   "imdb": 7.9,
+   "imdb": 7.5,
    "rt": 94,
-   "duracion": "1 h 58 min",
-   "sinopsis": "El duque de York se convirtió en rey de Gran Bretaña con el nombre de Jorge VI (1936-1952), tras la abdicación de su hermano mayor Eduardo VIII. Su tartamudez, que constituía un gran inconveniente para el ejercicio de sus funciones, lo llevó a buscar la ayuda de Lionel Logue, un experto logopeda, que consiguió, aplicando una serie de técnicas poco ortodoxas, eliminar este defecto del rey.",
-   "poster": "https://image.tmdb.org/t/p/w342/ayrDCichVVOovfAikiS5NTmq8Wb.jpg",
+   "duracion": "2 h 42 min",
+   "sinopsis": "Un ex revolucionario, tras años apartado de la lucha, se ve obligado a volver a la acción para enfrentar a viejos enemigos en un ambiente cargado de tensión política, racismo y violencia militar... Adaptación modernizada de la novela 'Vineland', de Thomas Pynchon (1990), sobre los movimientos radicales de los años sesenta.",
+   "poster": "https://image.tmdb.org/t/p/w342/iZ1499F6hYxDxiqioy8oSUaxipG.jpg",
    "reparto": [
     {
-     "nombre": "Colin Firth",
-     "foto": "https://image.tmdb.org/t/p/w185/z6wxnkqSTnzO1tcBui0ss7ehdm9.jpg"
+     "nombre": "Leonardo DiCaprio",
+     "foto": "https://image.tmdb.org/t/p/w185/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg"
     },
     {
-     "nombre": "Geoffrey Rush",
-     "foto": "https://image.tmdb.org/t/p/w185/npXFjaFQzBNroCEPllGPTZ5IisA.jpg"
+     "nombre": "Sean Penn",
+     "foto": "https://image.tmdb.org/t/p/w185/9glqNTVpFpdN1nFklKaHPUyCwR6.jpg"
     },
     {
-     "nombre": "Helena Bonham Carter",
-     "foto": "https://image.tmdb.org/t/p/w185/hJMbNSPJ2PCahsP3rNEU39C8GWU.jpg"
+     "nombre": "Chase Infiniti",
+     "foto": "https://image.tmdb.org/t/p/w185/2goENGgg9OCz7qjMmm0HNxV9Kjj.jpg"
     },
     {
-     "nombre": "Guy Pearce",
-     "foto": "https://image.tmdb.org/t/p/w185/vTqk6Nh3WgqPubkS23eOlMAwmwa.jpg"
+     "nombre": "Benicio del Toro",
+     "foto": "https://image.tmdb.org/t/p/w185/aYomJWx0B2B8ra6Rmgt8lr0XCrw.jpg"
     },
     {
-     "nombre": "Timothy Spall",
-     "foto": "https://image.tmdb.org/t/p/w185/pcR6t8kpAgGwIUo4UjlP5gyKkNA.jpg"
+     "nombre": "Regina Hall",
+     "foto": "https://image.tmdb.org/t/p/w185/jiFZ4xNrvUUZLBHnJu71CvdN4kj.jpg"
     },
     {
-     "nombre": "Michael Gambon",
-     "foto": "https://image.tmdb.org/t/p/w185/3jdWkDKf4IODbG4JKTeaC7AzxZH.jpg"
+     "nombre": "Teyana Taylor",
+     "foto": "https://image.tmdb.org/t/p/w185/5b2dAuTsBejBsdm9SkWX4F7jG9w.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=z1KdfLRrmOg",
-   "temporadas_det": []
-  },
-  {
-   "id": "5318",
-   "titulo": "La duquesa",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Historia",
-    "Romance"
-   ],
-   "imdb": 6.9,
-   "rt": 62,
-   "duracion": "1 h 51 min",
-   "sinopsis": "Hermosa, glamurosa y adorada por el pueblo, Georgiana Spencer fue, como su descendiente Diana de Gales, la mujer más fascinante de su época. Pero mientras que su belleza y su carisma le forjó un nombre en la historia, el amor siempre se le escapó. Casada muy joven con uno de los hombres más ricos de Inglaterra, el duque de Devonshire, fue confidente íntima de ministros y de la Casa Real, llegando a ser un icono de la moda, madre adorada e influyente política para el partido liberal. Sin embargo, en el núcleo de su historia está la búsqueda desesperada de afecto y amor. Desde el apasionado pero fatídico romance con Charles Grey hasta el complicado triángulo amoroso con su marido y su mejor amiga lady Foster.",
-   "poster": "https://image.tmdb.org/t/p/w342/7pC3vFdud0POGjxdJ70ocg9iedj.jpg",
-   "reparto": [
-    {
-     "nombre": "Keira Knightley",
-     "foto": "https://image.tmdb.org/t/p/w185/bRC1B2VwV0wK3ElciFAK6QZf2wD.jpg"
-    },
-    {
-     "nombre": "Ralph Fiennes",
-     "foto": "https://image.tmdb.org/t/p/w185/tJr9GcmGNHhLVVEH3i7QYbj6hBi.jpg"
-    },
-    {
-     "nombre": "Charlotte Rampling",
-     "foto": "https://image.tmdb.org/t/p/w185/7fhg5FCcl0VfYERP5D0unpybqgx.jpg"
-    },
-    {
-     "nombre": "Dominic Cooper",
-     "foto": "https://image.tmdb.org/t/p/w185/wFPdARerxpaAaHucYGTSNqViWpn.jpg"
-    },
-    {
-     "nombre": "Hayley Atwell",
-     "foto": "https://image.tmdb.org/t/p/w185/nFgUcsA4j2NnMRLLtOLPahSXtPo.jpg"
-    },
-    {
-     "nombre": "Simon McBurney",
-     "foto": "https://image.tmdb.org/t/p/w185/h0J9UH1g1C0c8T8x1mjvfUv5X5f.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=FFg-oduezDs",
-   "temporadas_det": []
-  },
-  {
-   "id": "53669",
-   "titulo": "Con la cabeza llena de miel",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": 5.8,
-   "rt": 0,
-   "duracion": "2 h 07 min",
-   "sinopsis": "Una niña intenta ayudar a su abuelo, que sufre de Alzheimer, a superar su creciente olvido y termina en una aventura extraordinaria con él.",
-   "poster": "https://image.tmdb.org/t/p/w342/spgUd1FGEigXoPvC5pNd35mUI2E.jpg",
-   "reparto": [
-    {
-     "nombre": "Nick Nolte",
-     "foto": "https://image.tmdb.org/t/p/w185/jpYzFBi6zfn8CHVaXmqgiOTas4V.jpg"
-    },
-    {
-     "nombre": "Matt Dillon",
-     "foto": "https://image.tmdb.org/t/p/w185/wVoSUexYH79igPgxIXKWRlV2uBk.jpg"
-    },
-    {
-     "nombre": "Emily Mortimer",
-     "foto": "https://image.tmdb.org/t/p/w185/eEo8N3GW9L3woUH50Mn7mEAG0Z7.jpg"
-    },
-    {
-     "nombre": "Sophie Lane",
-     "foto": null
-    },
-    {
-     "nombre": "Jacqueline Bisset",
-     "foto": "https://image.tmdb.org/t/p/w185/oFAb5GVuP5mE2yEUZ6m70YiGIPw.jpg"
-    },
-    {
-     "nombre": "Eric Roberts",
-     "foto": "https://image.tmdb.org/t/p/w185/NiWg1TaUcal7xn1ZQeyA2dLd5F.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=azQSe8-CAq8",
-   "temporadas_det": []
-  },
-  {
-   "id": "5208",
-   "titulo": "Descubriendo a Forrester",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Historia"
-   ],
-   "imdb": 7.2,
-   "rt": 75,
-   "duracion": "2 h 16 min",
-   "sinopsis": "Conocido en su barrio por su condición de huraño solitario,... Forrester es un hombre cuyo misterio y excentricidad son casi míticos. Cuando Jamal, un destacado estudiante negro, logra colarse en su apartamento con una cartera repleta de trabajos literarios, de manera inesperada e insólita, se establece entre ellos una relación altamente provechosa.",
-   "poster": "https://image.tmdb.org/t/p/w342/e3pixypDGkiiIav9Nv4TKHLiqKE.jpg",
-   "reparto": [
-    {
-     "nombre": "Sean Connery",
-     "foto": "https://image.tmdb.org/t/p/w185/hbB676mW62gjsh0f51ICYE11niG.jpg"
-    },
-    {
-     "nombre": "Rob Brown",
-     "foto": "https://image.tmdb.org/t/p/w185/jVevsp9OsdImQ8YxNjdG3KLYket.jpg"
-    },
-    {
-     "nombre": "F. Murray Abraham",
-     "foto": "https://image.tmdb.org/t/p/w185/p2RYVGdrcP0m70BkkiKcwyrDeim.jpg"
-    },
-    {
-     "nombre": "Anna Paquin",
-     "foto": "https://image.tmdb.org/t/p/w185/5FjBCsn3kujldP8LizoCrc3hsHp.jpg"
-    },
-    {
-     "nombre": "Damany Mathis",
-     "foto": "https://image.tmdb.org/t/p/w185/rLnxN5cPd4xqpjeRVytzzTpdZId.jpg"
-    },
-    {
-     "nombre": "Busta Rhymes",
-     "foto": "https://image.tmdb.org/t/p/w185/f0MX6SdEsGYJYDy8vF6ghTZ25N6.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=8QGCBH_2Dck",
-   "temporadas_det": []
-  },
-  {
-   "id": "12663",
-   "titulo": "Encurtido en el tiempo",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia",
-    "Drama"
-   ],
-   "imdb": 5.7,
-   "rt": 73,
-   "duracion": "1 h 29 min",
-   "sinopsis": "Un trabajador inmigrante en una fábrica de encurtidos se conserva accidentalmente durante 100 años y se despierta en la actual Brooklyn. Se entera de que su único pariente sobreviviente es su bisnieto, un codificador de computadoras con el que no puede conectarse.",
-   "poster": "https://image.tmdb.org/t/p/w342/rLkHI9VKlzvS8kVIlW0bt9evX2I.jpg",
-   "reparto": [
-    {
-     "nombre": "Seth Rogen",
-     "foto": "https://image.tmdb.org/t/p/w185/nYl9bvQzaPQLzlf0wf75clLN6Hi.jpg"
-    },
-    {
-     "nombre": "Sarah Snook",
-     "foto": "https://image.tmdb.org/t/p/w185/w9xv72oaTISLgeT381fU4Jor9GV.jpg"
-    },
-    {
-     "nombre": "Molly Evensen",
-     "foto": "https://image.tmdb.org/t/p/w185/8PIVFVSZRyVsgCBRvxucFXAQUqj.jpg"
-    },
-    {
-     "nombre": "Eliot Glazer",
-     "foto": "https://image.tmdb.org/t/p/w185/ox2SPcgTviMxnB2SgrGpTiXIdUJ.jpg"
-    },
-    {
-     "nombre": "Kalen Allen",
-     "foto": "https://image.tmdb.org/t/p/w185/qWYhQPQCjI82EpySx7LoLCs58Ac.jpg"
-    },
-    {
-     "nombre": "Kevin O'Rourke",
-     "foto": "https://image.tmdb.org/t/p/w185/j0U6bGKY08fdfIRejRZiXJG1sBf.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=tHsqU8yK3Nc",
-   "temporadas_det": []
-  },
-  {
-   "id": "4860",
-   "titulo": "No es tan fácil",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "expiring",
-   "fecha": "2026-12-17",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia",
-    "Romance"
-   ],
-   "imdb": 6.5,
-   "rt": 59,
-   "duracion": "2 h 00 min",
-   "sinopsis": "Jane, madre de tres hijos ya adultos, es la propietaria de un restaurante-pastelería de Santa Barbara. A pesar de estar divorciada desde hace años, mantiene una amistosa relación con su ex-marido Jake. Sin embargo, cuando tienen que viajar juntos para asistir a la graduación de su hijo, su relación se estropea. Al casarse Jake con una mujer más joven, Jane se convierte de pronto en \"la otra\". Y de este embrollo no podrá librarse ni siquiera Adam, un arquitecto contratado para renovar la cocina de Jane.",
-   "poster": "https://image.tmdb.org/t/p/w342/lB2m56omtqKucDLBh75mu8LN7uE.jpg",
-   "reparto": [
-    {
-     "nombre": "Meryl Streep",
-     "foto": "https://image.tmdb.org/t/p/w185/g5cVxQBAQ3AXt3LhdBXtbbN47Uc.jpg"
-    },
-    {
-     "nombre": "Alec Baldwin",
-     "foto": "https://image.tmdb.org/t/p/w185/hzKy7x574eeUS3wt1R3yvWBRpeR.jpg"
-    },
-    {
-     "nombre": "Steve Martin",
-     "foto": "https://image.tmdb.org/t/p/w185/d0KthX8hVWU9BxTCG1QUO8FURRm.jpg"
-    },
-    {
-     "nombre": "John Krasinski",
-     "foto": "https://image.tmdb.org/t/p/w185/pmVGDb6Yl6OyFcHVGbu1EYNfyFK.jpg"
-    },
-    {
-     "nombre": "Caitlin FitzGerald",
-     "foto": "https://image.tmdb.org/t/p/w185/zwtbLjCsThiD4MlnELnYKzUKCqZ.jpg"
-    },
-    {
-     "nombre": "Hunter Parrish",
-     "foto": "https://image.tmdb.org/t/p/w185/wFJhOeUeyHJrfkU6lUuHuwDuEaf.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=mavEOkgaBl4",
-   "temporadas_det": []
-  },
-  {
-   "id": "27050",
-   "titulo": "Karakuri Circus",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-18",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Misterio",
-    "Crimen",
-    "Animación",
-    "Drama"
-   ],
-   "imdb": 5.4,
-   "rt": null,
-   "duracion": "1 temporada, 36 episodios",
-   "sinopsis": "Masaru Saiga es un niño de quinto grado que aspira a convertirse en titiritero. Después de que Sadayoshi Saiga, el CEO de Saiga, el gigante fabricante de teléfonos domésticos, y el padre de Masaru fallece, Masaru hereda 18 mil millones de yenes. Masaru es blanco de su riqueza y es salvado por dos personas. Narumi Katō es un hombre que ha estudiado Kung-Fu y tiene una extraña enfermedad llamada \"síndrome de Zonapha\", y Shirogane es una mujer de cabello plateado que controla el títere \"Arurukan\" (Arlequín). Juntos, Masaru, Narumi y Shirogane son arrojados a varias conspiraciones por aquellos que intentan robarle la fortuna a Masaru.",
-   "poster": "https://image.tmdb.org/t/p/w342/5n4QAkGDDpujWlHNDU9nDDbLMBn.jpg",
-   "reparto": [
-    {
-     "nombre": "Chihiro Ueda",
-     "foto": "https://image.tmdb.org/t/p/w185/vPVTSLPEHb9qkbNq6uDWAKYY39q.jpg"
-    },
-    {
-     "nombre": "Rikiya Koyama",
-     "foto": "https://image.tmdb.org/t/p/w185/hsZm87BORLpzhaycBaWOD5xpjVC.jpg"
-    },
-    {
-     "nombre": "Megumi Hayashibara",
-     "foto": "https://image.tmdb.org/t/p/w185/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg"
-    },
-    {
-     "nombre": "Romi Park",
-     "foto": "https://image.tmdb.org/t/p/w185/fl9vyA3HEkOyTiZBJBhAR3OSmrO.jpg"
-    },
-    {
-     "nombre": "Masahiko Tanaka",
-     "foto": "https://image.tmdb.org/t/p/w185/ozi2h5bDv82EkYLJYSazrO3dzjh.jpg"
-    },
-    {
-     "nombre": "Akio Otsuka",
-     "foto": "https://image.tmdb.org/t/p/w185/uH9oiqOOgrsz2zNnouVZ1qPzDyb.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "El Telón Se Levanta",
-       "f": "2018-10-11"
-      },
-      {
-       "n": 2,
-       "t": "Promesa",
-       "f": "2018-10-19"
-      },
-      {
-       "n": 3,
-       "t": "Abismo",
-       "f": "2018-10-26"
-      },
-      {
-       "n": 4,
-       "t": "Tigre giratorio",
-       "f": "2018-11-01"
-      },
-      {
-       "n": 5,
-       "t": "Circo - Salida",
-       "f": "2018-11-08"
-      },
-      {
-       "n": 6,
-       "t": "Infierno",
-       "f": "2018-11-15"
-      },
-      {
-       "n": 7,
-       "t": "Demoníaco",
-       "f": "2018-11-22"
-      },
-      {
-       "n": 8,
-       "t": "Momento de Inicio, Momento de Fin",
-       "f": "2018-11-29"
-      },
-      {
-       "n": 9,
-       "t": "Memorias",
-       "f": "2018-12-06"
-      },
-      {
-       "n": 10,
-       "t": "Francine",
-       "f": "2018-12-13"
-      },
-      {
-       "n": 11,
-       "t": "Trompeteo",
-       "f": "2018-12-20"
-      },
-      {
-       "n": 12,
-       "t": "El comandante sin rostro",
-       "f": "2018-12-27"
-      },
-      {
-       "n": 13,
-       "t": "Lucila",
-       "f": "2019-01-10"
-      },
-      {
-       "n": 14,
-       "t": "Junto al mar, en la oscuridad de la noche",
-       "f": "2019-01-17"
-      },
-      {
-       "n": 15,
-       "t": "De vuelta al punto de partida",
-       "f": "2019-01-24"
-      },
-      {
-       "n": 16,
-       "t": "Encuentro",
-       "f": "2019-02-07"
-      },
-      {
-       "n": 17,
-       "t": "Visitante",
-       "f": "2019-02-14"
-      },
-      {
-       "n": 18,
-       "t": "Una sonrisa",
-       "f": "2019-02-21"
-      },
-      {
-       "n": 19,
-       "t": "La verdad detrás de la sombra",
-       "f": "2019-02-28"
-      },
-      {
-       "n": 20,
-       "t": "Negro sol",
-       "f": "2019-03-07"
-      },
-      {
-       "n": 21,
-       "t": "Diosa de plata",
-       "f": "2019-03-14"
-      },
-      {
-       "n": 22,
-       "t": "¡Dirígete a Harry!",
-       "f": "2019-03-21"
-      },
-      {
-       "n": 23,
-       "t": "El regreso del demonio",
-       "f": "2019-03-28"
-      },
-      {
-       "n": 24,
-       "t": "Escapar",
-       "f": "2019-04-04"
-      },
-      {
-       "n": 25,
-       "t": "En el Monte Saint-Michel",
-       "f": "2019-04-11"
-      },
-      {
-       "n": 26,
-       "t": "Espectáculo de animales",
-       "f": "2019-04-18"
-      },
-      {
-       "n": 27,
-       "t": "Descargar",
-       "f": "2019-04-25"
-      },
-      {
-       "n": 28,
-       "t": "Pig-chan se había ido",
-       "f": "2019-05-02"
-      },
-      {
-       "n": 29,
-       "t": "Lo que hizo Shirogane",
-       "f": "2019-05-09"
-      },
-      {
-       "n": 30,
-       "t": "Piedad",
-       "f": "2019-05-16"
-      },
-      {
-       "n": 31,
-       "t": "Meteorito negro",
-       "f": "2019-05-23"
-      },
-      {
-       "n": 32,
-       "t": "Despedida",
-       "f": "2019-05-30"
-      },
-      {
-       "n": 33,
-       "t": "El trío Nakamachi contra Lady Spider",
-       "f": "2019-06-06"
-      },
-      {
-       "n": 34,
-       "t": "Retaguardia",
-       "f": "2019-06-13"
-      },
-      {
-       "n": 35,
-       "t": "Abarcar",
-       "f": "2019-06-20"
-      },
-      {
-       "n": 36,
-       "t": "Cae el telón",
-       "f": "2019-06-27"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "36089",
-   "titulo": "ma ma",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-18",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": 6.3,
-   "rt": 92,
-   "duracion": "1 h 51 min",
-   "sinopsis": "Magda es una valiente mujer que, al verse obligada a enfrentarse cara a cara con la tragedia, reacciona sacando toda la fuerza que tiene en su interior, incluso en aquellos momentos en los que le parece algo imposible de hacer.",
-   "poster": "https://image.tmdb.org/t/p/w342/ut8AkTc8shknVEkwZwaH4lSpStQ.jpg",
-   "reparto": [
-    {
-     "nombre": "Penélope Cruz",
-     "foto": "https://image.tmdb.org/t/p/w185/n5SFgmvJSENQt8poE4qYacUnKOi.jpg"
-    },
-    {
-     "nombre": "Luis Tosar",
-     "foto": "https://image.tmdb.org/t/p/w185/7ZTdhzUCpG9jhsKJeTJbGn36v5F.jpg"
-    },
-    {
-     "nombre": "Asier Etxeandia",
-     "foto": "https://image.tmdb.org/t/p/w185/pi0zU6nfgUk7tulpgZaVtVZqHBY.jpg"
-    },
-    {
-     "nombre": "Teo Planell",
-     "foto": "https://image.tmdb.org/t/p/w185/o8WLv7PDem2PuoS3uqp32l9ZWD4.jpg"
-    },
-    {
-     "nombre": "Silvia Abascal",
-     "foto": "https://image.tmdb.org/t/p/w185/eyCPRiZ96RN6dFa556d3b3trzK1.jpg"
-    },
-    {
-     "nombre": "Àlex Brendemühl",
-     "foto": "https://image.tmdb.org/t/p/w185/imQGzQ6HSoBVqfvIB0nLmhVmkNz.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=RxtB15K-nN4",
+   "trailer": "https://www.youtube.com/watch?v=u6GVb4p7oD4",
    "temporadas_det": []
   },
   {
@@ -1724,56 +96,9 @@
    "temporadas_det": []
   },
   {
-   "id": "14625902",
-   "titulo": "Una batalla tras otra",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-18",
-   "genero": "Suspense",
-   "generos": [
-    "Suspense",
-    "Crimen",
-    "Comedia"
-   ],
-   "imdb": 7.5,
-   "rt": 94,
-   "duracion": "2 h 42 min",
-   "sinopsis": "Un ex revolucionario, tras años apartado de la lucha, se ve obligado a volver a la acción para enfrentar a viejos enemigos en un ambiente cargado de tensión política, racismo y violencia militar... Adaptación modernizada de la novela 'Vineland', de Thomas Pynchon (1990), sobre los movimientos radicales de los años sesenta.",
-   "poster": "https://image.tmdb.org/t/p/w342/iZ1499F6hYxDxiqioy8oSUaxipG.jpg",
-   "reparto": [
-    {
-     "nombre": "Leonardo DiCaprio",
-     "foto": "https://image.tmdb.org/t/p/w185/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg"
-    },
-    {
-     "nombre": "Sean Penn",
-     "foto": "https://image.tmdb.org/t/p/w185/9glqNTVpFpdN1nFklKaHPUyCwR6.jpg"
-    },
-    {
-     "nombre": "Chase Infiniti",
-     "foto": "https://image.tmdb.org/t/p/w185/2goENGgg9OCz7qjMmm0HNxV9Kjj.jpg"
-    },
-    {
-     "nombre": "Benicio del Toro",
-     "foto": "https://image.tmdb.org/t/p/w185/aYomJWx0B2B8ra6Rmgt8lr0XCrw.jpg"
-    },
-    {
-     "nombre": "Regina Hall",
-     "foto": "https://image.tmdb.org/t/p/w185/jiFZ4xNrvUUZLBHnJu71CvdN4kj.jpg"
-    },
-    {
-     "nombre": "Teyana Taylor",
-     "foto": "https://image.tmdb.org/t/p/w185/5b2dAuTsBejBsdm9SkWX4F7jG9w.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=u6GVb4p7oD4",
-   "temporadas_det": []
-  },
-  {
-   "id": "12166",
-   "titulo": "Una mujer fantástica",
-   "tipo": "p",
+   "id": "10618",
+   "titulo": "Isabel",
+   "tipo": "s",
    "plataforma": "prime",
    "estado": "expiring",
    "fecha": "2026-12-18",
@@ -1781,39 +106,250 @@
    "generos": [
     "Drama"
    ],
-   "imdb": 7.0,
-   "rt": 94,
-   "duracion": "1 h 44 min",
-   "sinopsis": "Marina una joven camarera aspirante a cantante y Orlando, veinte años mayor, planean un futuro juntos. Tras una noche de fiesta, Marina lo lleva a urgencias, pero él muere al llegar al hospital. Ella debe entonces enfrentar las sospechas por su muerte. Su condición de mujer transexual supone para la familia de Orlando una completa aberración. Ella tendrá que luchar para convertirse en lo que es: una mujer fuerte, pasional… fantástica.",
-   "poster": "https://image.tmdb.org/t/p/w342/uIlx33SKoJh3Ne0QmQDi9mlcjGx.jpg",
+   "imdb": 6.0,
+   "rt": null,
+   "duracion": "3 temporadas, 39 episodios",
+   "sinopsis": "Isabel I de Castilla (Ávila, 1451-Medina del Campo, 1504), reina de Castilla​ desde 1474 hasta 1504, fue una mujer que cambió el destino de España. La reina tomó las riendas de un país al que dio estabilidad económica al tiempo que se hizo respetar como reina y como mujer.",
+   "poster": "https://image.tmdb.org/t/p/w342/hbKcDyqtyuqsU3aGxmTPV92rWXQ.jpg",
    "reparto": [
     {
-     "nombre": "Daniela Vega",
-     "foto": "https://image.tmdb.org/t/p/w185/pqiWEvi0iwtkWMq2060jtrckxpS.jpg"
+     "nombre": "Michelle Jenner",
+     "foto": "https://image.tmdb.org/t/p/w185/g3JyHqwBcV7g1ds3dHtWkDXyXqb.jpg"
     },
     {
-     "nombre": "Francisco Reyes",
-     "foto": "https://image.tmdb.org/t/p/w185/39vxTjzjqCgvA0Tf7NGGKiRsYKC.jpg"
+     "nombre": "Rodolfo Sancho",
+     "foto": "https://image.tmdb.org/t/p/w185/cZyfkakNsGpB0S2aAoWkBB8M14H.jpg"
     },
     {
-     "nombre": "Luis Gnecco",
-     "foto": "https://image.tmdb.org/t/p/w185/diVRMQ3cFRldIRWXJ6SieIuJ9Ro.jpg"
+     "nombre": "Irene Escolar",
+     "foto": "https://image.tmdb.org/t/p/w185/3u8ggZpKSQyIs56TAJoh3sSpkwU.jpg"
     },
     {
-     "nombre": "Aline Küppenheim",
-     "foto": "https://image.tmdb.org/t/p/w185/q28ocDTSuq5USf3MxYXw98mV3VU.jpg"
+     "nombre": "Raúl Mérida",
+     "foto": "https://image.tmdb.org/t/p/w185/4QmO96BljNK7oa7P1wJjRRBCYil.jpg"
     },
     {
-     "nombre": "Nicolás Saavedra",
-     "foto": "https://image.tmdb.org/t/p/w185/8EOmVvV0haFGSJ8U7sVE4Dn7bLS.jpg"
+     "nombre": "Álvaro Monje",
+     "foto": "https://image.tmdb.org/t/p/w185/yObwFH56IFBoPplBFu5tXdoxgUZ.jpg"
     },
     {
-     "nombre": "Amparo Noguera",
-     "foto": "https://image.tmdb.org/t/p/w185/9VYxx11lDsWDoj0CcbHhTcymHA1.jpg"
+     "nombre": "Héctor Carballo",
+     "foto": "https://image.tmdb.org/t/p/w185/iLjal7Wnshaw8ux7jzROaoqE5Zl.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=g4yKx1IpBZ8",
-   "temporadas_det": []
+   "trailer": "https://www.youtube.com/watch?v=W4cEc9uasrg",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Isabel, la reina",
+       "f": "2012-09-10"
+      },
+      {
+       "n": 2,
+       "t": "Campanas de boda",
+       "f": "2012-09-17"
+      },
+      {
+       "n": 3,
+       "t": "La negociación",
+       "f": "2012-09-24"
+      },
+      {
+       "n": 4,
+       "t": "Tragedia en la corte",
+       "f": "2012-10-01"
+      },
+      {
+       "n": 5,
+       "t": "El pacto de Guisando",
+       "f": "2012-10-08"
+      },
+      {
+       "n": 6,
+       "t": "La figura del rey",
+       "f": "2012-10-15"
+      },
+      {
+       "n": 7,
+       "t": "La reina puesta",
+       "f": "2012-10-22"
+      },
+      {
+       "n": 8,
+       "t": "Nueva guerra",
+       "f": "2012-10-29"
+      },
+      {
+       "n": 9,
+       "t": "Boda real",
+       "f": "2012-11-05"
+      },
+      {
+       "n": 10,
+       "t": "Nacimiento",
+       "f": "2012-11-12"
+      },
+      {
+       "n": 11,
+       "t": "El principio del fin",
+       "f": "2012-11-19"
+      },
+      {
+       "n": 12,
+       "t": "Elecciones",
+       "f": "2012-11-26"
+      },
+      {
+       "n": 13,
+       "t": "La nueva reina",
+       "f": "2012-12-03"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Desencuentros",
+       "f": "2013-09-09"
+      },
+      {
+       "n": 2,
+       "t": "Lazos",
+       "f": "2013-09-16"
+      },
+      {
+       "n": 3,
+       "t": "La paz para Castilla",
+       "f": "2013-09-23"
+      },
+      {
+       "n": 4,
+       "t": "Lealtad y deber",
+       "f": "2013-09-30"
+      },
+      {
+       "n": 5,
+       "t": "El poder de una reina",
+       "f": "2013-10-07"
+      },
+      {
+       "n": 6,
+       "t": "Sultán",
+       "f": "2013-10-14"
+      },
+      {
+       "n": 7,
+       "t": "Tiempos de Inquisición",
+       "f": "2013-10-21"
+      },
+      {
+       "n": 8,
+       "t": "Herederos de sangre",
+       "f": "2013-10-28"
+      },
+      {
+       "n": 9,
+       "t": "Lo más liviano",
+       "f": "2013-11-04"
+      },
+      {
+       "n": 10,
+       "t": "Pacta con el diablo",
+       "f": "2013-11-11"
+      },
+      {
+       "n": 11,
+       "t": "Abolengo",
+       "f": "2013-11-18"
+      },
+      {
+       "n": 12,
+       "t": "El último reino en Granada",
+       "f": "2013-11-25"
+      },
+      {
+       "n": 13,
+       "t": "Lo que no supiste defender como hombre",
+       "f": "2013-12-02"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "eps": [
+      {
+       "n": 1,
+       "t": "La fragilidad del reino",
+       "f": "2014-08-25"
+      },
+      {
+       "n": 2,
+       "t": "Gobernar con mano dura",
+       "f": "2014-09-01"
+      },
+      {
+       "n": 3,
+       "t": "Nacidos para gobernar",
+       "f": "2014-09-08"
+      },
+      {
+       "n": 4,
+       "t": "Atracción fatal",
+       "f": "2014-09-15"
+      },
+      {
+       "n": 5,
+       "t": "El drama llega a la corte",
+       "f": "2014-09-22"
+      },
+      {
+       "n": 6,
+       "t": "Reina de toda la península",
+       "f": "2014-09-29"
+      },
+      {
+       "n": 7,
+       "t": "Muere la princesa de Asturias",
+       "f": "2014-10-06"
+      },
+      {
+       "n": 8,
+       "t": "A Isabel le supera la tragedia",
+       "f": "2014-10-13"
+      },
+      {
+       "n": 9,
+       "t": "Felipe y Juana llegan a sus reinos",
+       "f": "2014-10-20"
+      },
+      {
+       "n": 10,
+       "t": "Isabel y Fernando o Juana y Felipe",
+       "f": "2014-10-27"
+      },
+      {
+       "n": 11,
+       "t": "La llamaban Juana la loca",
+       "f": "2014-11-03"
+      },
+      {
+       "n": 12,
+       "t": "¿Conservarán el legado de Isabel?",
+       "f": "2014-11-10"
+      },
+      {
+       "n": 13,
+       "t": "La muerte de Isabel",
+       "f": "2014-11-17"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "34625",
@@ -2088,6 +624,145 @@
    ]
   },
   {
+   "id": "23687",
+   "titulo": "Una villa en la Toscana",
+   "tipo": "p",
+   "plataforma": "hbo",
+   "estado": "expiring",
+   "fecha": "2026-12-18",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia",
+    "Drama"
+   ],
+   "imdb": 5.9,
+   "rt": 43,
+   "duracion": "1 h 34 min",
+   "sinopsis": "Robert es un artista bohemio de Londres que viaja a la Toscana para vender una villa que heredó tras la muerte de su esposa. En la operación también participa su hijo Jack, en pleno proceso de divorcio, con quien Robert nunca ha llegado a entenderse. Lo que tenía que ser una aventura rápida se complica por el estado lamentable de la casa. Mientras duran las obras de reforma, padre e hijo pasan tiempo juntos y se ven obligados a lidiar con las diferencias que les separan.",
+   "poster": "https://image.tmdb.org/t/p/w342/8siBqlqrjl7iAZo7dvwiBwpWl8x.jpg",
+   "reparto": [
+    {
+     "nombre": "Liam Neeson",
+     "foto": "https://image.tmdb.org/t/p/w185/sRLev3wJioBgun3ZoeAUFpkLy0D.jpg"
+    },
+    {
+     "nombre": "Micheál Richardson",
+     "foto": "https://image.tmdb.org/t/p/w185/z9uCzTIAy9pi3r3X2fDGiYuLCXK.jpg"
+    },
+    {
+     "nombre": "Valeria Bilello",
+     "foto": "https://image.tmdb.org/t/p/w185/mR2SGckkRuScBhJeD42EXeygNgc.jpg"
+    },
+    {
+     "nombre": "Lindsay Duncan",
+     "foto": "https://image.tmdb.org/t/p/w185/sgyf4vOUs5KlRmp4Uuw7UXKjU2b.jpg"
+    },
+    {
+     "nombre": "Marco Quaglia",
+     "foto": "https://image.tmdb.org/t/p/w185/w2oRqYtVa8B3ALOrBqajwp72YQf.jpg"
+    },
+    {
+     "nombre": "Gian Marco Tavani",
+     "foto": "https://image.tmdb.org/t/p/w185/poGfUrBmJ1tzafAebB2gIWyb7Q3.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=zlOmfhCO2Y4",
+   "temporadas_det": []
+  },
+  {
+   "id": "14625902",
+   "titulo": "Una batalla tras otra",
+   "tipo": "p",
+   "plataforma": "hbo",
+   "estado": "expiring",
+   "fecha": "2026-12-18",
+   "genero": "Suspense",
+   "generos": [
+    "Suspense",
+    "Crimen",
+    "Comedia"
+   ],
+   "imdb": 7.5,
+   "rt": 94,
+   "duracion": "2 h 42 min",
+   "sinopsis": "Un ex revolucionario, tras años apartado de la lucha, se ve obligado a volver a la acción para enfrentar a viejos enemigos en un ambiente cargado de tensión política, racismo y violencia militar... Adaptación modernizada de la novela 'Vineland', de Thomas Pynchon (1990), sobre los movimientos radicales de los años sesenta.",
+   "poster": "https://image.tmdb.org/t/p/w342/iZ1499F6hYxDxiqioy8oSUaxipG.jpg",
+   "reparto": [
+    {
+     "nombre": "Leonardo DiCaprio",
+     "foto": "https://image.tmdb.org/t/p/w185/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg"
+    },
+    {
+     "nombre": "Sean Penn",
+     "foto": "https://image.tmdb.org/t/p/w185/9glqNTVpFpdN1nFklKaHPUyCwR6.jpg"
+    },
+    {
+     "nombre": "Chase Infiniti",
+     "foto": "https://image.tmdb.org/t/p/w185/2goENGgg9OCz7qjMmm0HNxV9Kjj.jpg"
+    },
+    {
+     "nombre": "Benicio del Toro",
+     "foto": "https://image.tmdb.org/t/p/w185/aYomJWx0B2B8ra6Rmgt8lr0XCrw.jpg"
+    },
+    {
+     "nombre": "Regina Hall",
+     "foto": "https://image.tmdb.org/t/p/w185/jiFZ4xNrvUUZLBHnJu71CvdN4kj.jpg"
+    },
+    {
+     "nombre": "Teyana Taylor",
+     "foto": "https://image.tmdb.org/t/p/w185/5b2dAuTsBejBsdm9SkWX4F7jG9w.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=u6GVb4p7oD4",
+   "temporadas_det": []
+  },
+  {
+   "id": "97746",
+   "titulo": "María (y los demás)",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-18",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia",
+    "Drama"
+   ],
+   "imdb": 5.6,
+   "rt": null,
+   "duracion": "1 h 30 min",
+   "sinopsis": "Desde que murió su madre cuando ella tenía 15 años, María ha cuidado de su padre y de sus hermanos. Responsable y controladora, siempre ha sido el pilar de la familia, y se siente orgullosa de ello. Por eso, cuando su padre se enamora repentinamente de su enfermera y anuncia su inminente compromiso, María siente que su vida se desmorona. Con 35 años y sin novio a la vista, deberá atreverse a cambiar su destino.",
+   "poster": "https://image.tmdb.org/t/p/w342/nchyZZosuTD50Du9O42wUAdQyBb.jpg",
+   "reparto": [
+    {
+     "nombre": "Bárbara Lennie",
+     "foto": "https://image.tmdb.org/t/p/w185/pEiyonuiZbpkpfdGf5inWQ8Tr1h.jpg"
+    },
+    {
+     "nombre": "José Ángel Egido",
+     "foto": "https://image.tmdb.org/t/p/w185/wnptjnLVE7FtcekyuPNVZuHDzJ4.jpg"
+    },
+    {
+     "nombre": "Pablo Derqui",
+     "foto": "https://image.tmdb.org/t/p/w185/aqwJOsmnqbigPR5tZ6QFp4Q25XM.jpg"
+    },
+    {
+     "nombre": "Vito Sanz",
+     "foto": "https://image.tmdb.org/t/p/w185/yPgr3fd3PjekcMWCv77fLCKOgm8.jpg"
+    },
+    {
+     "nombre": "Julián Villagrán",
+     "foto": "https://image.tmdb.org/t/p/w185/fr3Srgr4Ta9okoigvY46Rj4Ht4k.jpg"
+    },
+    {
+     "nombre": "Rocío León",
+     "foto": "https://image.tmdb.org/t/p/w185/yY0lqPOYnNPBTLTcZEU3qjO2nPb.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=6kejLut83bc",
+   "temporadas_det": []
+  },
+  {
    "id": "40960",
    "titulo": "El Olivo",
    "tipo": "p",
@@ -2131,6 +806,51 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=HtyVkAHassQ",
+   "temporadas_det": []
+  },
+  {
+   "id": "89390",
+   "titulo": "Viaje al cuarto de una madre",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-18",
+   "genero": "Drama",
+   "generos": [
+    "Drama"
+   ],
+   "imdb": 5.7,
+   "rt": 100,
+   "duracion": "1 h 25 min",
+   "sinopsis": "Leonor (Anna Castillo) quiere marcharse de casa, pero no se atreve a decírselo a su madre. Estrella (Lola Dueñas) no quiere que se vaya, pero tampoco es capaz de retenerla a su lado. Madre e hija tendrán que afrontar esa nueva etapa de la vida en la que su mundo en común se tambalea.",
+   "poster": "https://image.tmdb.org/t/p/w342/nzzTJ9KCmnnEL61BCFSYH2l4Dra.jpg",
+   "reparto": [
+    {
+     "nombre": "Lola Dueñas",
+     "foto": "https://image.tmdb.org/t/p/w185/i0jGxljHTZ9PzWGhwsrBtvkcJ7f.jpg"
+    },
+    {
+     "nombre": "Anna Castillo",
+     "foto": "https://image.tmdb.org/t/p/w185/skQ9HzWM4Ya9YB6J9QSRPVgjfNG.jpg"
+    },
+    {
+     "nombre": "Pedro Casablanc",
+     "foto": "https://image.tmdb.org/t/p/w185/7oXGl8Nr2w7SaES4tbzjw4RYtF0.jpg"
+    },
+    {
+     "nombre": "Adelfa Calvo",
+     "foto": "https://image.tmdb.org/t/p/w185/uC6ZquT9cTTgZfJ1SLMTYZXrU1u.jpg"
+    },
+    {
+     "nombre": "Marisol Membrillo",
+     "foto": "https://image.tmdb.org/t/p/w185/dyhAyT1a22FEJ0Q6hp6IWpGgqNx.jpg"
+    },
+    {
+     "nombre": "Ana Mena",
+     "foto": "https://image.tmdb.org/t/p/w185/plhWraFeJQophwqUJ4H47UdLsuH.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=Ch1O2sf-BWU",
    "temporadas_det": []
   },
   {
@@ -2324,310 +1044,282 @@
    ]
   },
   {
-   "id": "97746",
-   "titulo": "María (y los demás)",
+   "id": "12166",
+   "titulo": "Una mujer fantástica",
    "tipo": "p",
    "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-18",
+   "genero": "Drama",
+   "generos": [
+    "Drama"
+   ],
+   "imdb": 7.0,
+   "rt": 94,
+   "duracion": "1 h 44 min",
+   "sinopsis": "Marina una joven camarera aspirante a cantante y Orlando, veinte años mayor, planean un futuro juntos. Tras una noche de fiesta, Marina lo lleva a urgencias, pero él muere al llegar al hospital. Ella debe entonces enfrentar las sospechas por su muerte. Su condición de mujer transexual supone para la familia de Orlando una completa aberración. Ella tendrá que luchar para convertirse en lo que es: una mujer fuerte, pasional… fantástica.",
+   "poster": "https://image.tmdb.org/t/p/w342/uIlx33SKoJh3Ne0QmQDi9mlcjGx.jpg",
+   "reparto": [
+    {
+     "nombre": "Daniela Vega",
+     "foto": "https://image.tmdb.org/t/p/w185/pqiWEvi0iwtkWMq2060jtrckxpS.jpg"
+    },
+    {
+     "nombre": "Francisco Reyes",
+     "foto": "https://image.tmdb.org/t/p/w185/39vxTjzjqCgvA0Tf7NGGKiRsYKC.jpg"
+    },
+    {
+     "nombre": "Luis Gnecco",
+     "foto": "https://image.tmdb.org/t/p/w185/diVRMQ3cFRldIRWXJ6SieIuJ9Ro.jpg"
+    },
+    {
+     "nombre": "Aline Küppenheim",
+     "foto": "https://image.tmdb.org/t/p/w185/q28ocDTSuq5USf3MxYXw98mV3VU.jpg"
+    },
+    {
+     "nombre": "Nicolás Saavedra",
+     "foto": "https://image.tmdb.org/t/p/w185/8EOmVvV0haFGSJ8U7sVE4Dn7bLS.jpg"
+    },
+    {
+     "nombre": "Amparo Noguera",
+     "foto": "https://image.tmdb.org/t/p/w185/9VYxx11lDsWDoj0CcbHhTcymHA1.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=g4yKx1IpBZ8",
+   "temporadas_det": []
+  },
+  {
+   "id": "2149",
+   "titulo": "Fracture",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-18",
+   "genero": "Suspense",
+   "generos": [
+    "Suspense"
+   ],
+   "imdb": 7.2,
+   "rt": 72,
+   "duracion": "1 h 53 min",
+   "sinopsis": "Willy Beachum es un joven y ambicioso fiscal cuya carrera está empezando a despegar. Por otra parte, Ted Crawford es un ingeniero de mediana edad que acaba de disparar a su mujer a sangre fría. El destino querrá que ambos hombres se encuentren cara a cara en un camino de destino inescrutable. Crawford resulta ser tan complejo e impredecible como el crimen que ha cometido y, así, mientras el caso perfecto de Willy comienza a desmoronarse, el futuro del joven fiscal parece destruirse con él.",
+   "poster": "https://image.tmdb.org/t/p/w342/i00vazM73IoCJ0GELWSI59OtkCA.jpg",
+   "reparto": [
+    {
+     "nombre": "Anthony Hopkins",
+     "foto": "https://image.tmdb.org/t/p/w185/iaf7SHSkGDpnyrDh1Jolilwk2TD.jpg"
+    },
+    {
+     "nombre": "Ryan Gosling",
+     "foto": "https://image.tmdb.org/t/p/w185/9VNFtyuhEe1yx2uG5ZIjF4EFbLS.jpg"
+    },
+    {
+     "nombre": "David Strathairn",
+     "foto": "https://image.tmdb.org/t/p/w185/w5YM2cGefPnkoyIXCi2UrCQW53r.jpg"
+    },
+    {
+     "nombre": "Rosamund Pike",
+     "foto": "https://image.tmdb.org/t/p/w185/8ObNklHDi2hjdz0ayzJFB9jtqzm.jpg"
+    },
+    {
+     "nombre": "Embeth Davidtz",
+     "foto": "https://image.tmdb.org/t/p/w185/nwsdu9lOsKJ5v9RwOCc7kAiuxSO.jpg"
+    },
+    {
+     "nombre": "Billy Burke",
+     "foto": "https://image.tmdb.org/t/p/w185/AoyN5a1TNRa4OCeylcXusQM1bD4.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=B9jSN5CXO-g",
+   "temporadas_det": []
+  },
+  {
+   "id": "1957",
+   "titulo": "Juego de armas",
+   "tipo": "p",
+   "plataforma": "netflix",
    "estado": "expiring",
    "fecha": "2026-12-18",
    "genero": "Comedia",
    "generos": [
     "Comedia",
+    "Crimen",
     "Drama"
    ],
-   "imdb": 5.6,
-   "rt": null,
-   "duracion": "1 h 30 min",
-   "sinopsis": "Desde que murió su madre cuando ella tenía 15 años, María ha cuidado de su padre y de sus hermanos. Responsable y controladora, siempre ha sido el pilar de la familia, y se siente orgullosa de ello. Por eso, cuando su padre se enamora repentinamente de su enfermera y anuncia su inminente compromiso, María siente que su vida se desmorona. Con 35 años y sin novio a la vista, deberá atreverse a cambiar su destino.",
-   "poster": "https://image.tmdb.org/t/p/w342/nchyZZosuTD50Du9O42wUAdQyBb.jpg",
+   "imdb": 7.0,
+   "rt": 62,
+   "duracion": "1 h 54 min",
+   "sinopsis": "Historia de dos jóvenes a los que el Pentágono pagó 300 millones de dólares para armar a los aliados americanos en Afganistán",
+   "poster": "https://image.tmdb.org/t/p/w342/jwBcQXp7WgYgrcANpnuLCCfLpkK.jpg",
    "reparto": [
     {
-     "nombre": "Bárbara Lennie",
-     "foto": "https://image.tmdb.org/t/p/w185/pEiyonuiZbpkpfdGf5inWQ8Tr1h.jpg"
+     "nombre": "Miles Teller",
+     "foto": "https://image.tmdb.org/t/p/w185/kDf3sW3USjEBDQ3Ua7lbwOfwty6.jpg"
     },
     {
-     "nombre": "José Ángel Egido",
-     "foto": "https://image.tmdb.org/t/p/w185/wnptjnLVE7FtcekyuPNVZuHDzJ4.jpg"
+     "nombre": "Jonah Hill",
+     "foto": "https://image.tmdb.org/t/p/w185/cymlWttB83MsAGR2EkTgANtjeRH.jpg"
     },
     {
-     "nombre": "Pablo Derqui",
-     "foto": "https://image.tmdb.org/t/p/w185/aqwJOsmnqbigPR5tZ6QFp4Q25XM.jpg"
+     "nombre": "Ana de Armas",
+     "foto": "https://image.tmdb.org/t/p/w185/ngHnBOofQzCO3AvMyuW3UMRWg1B.jpg"
     },
     {
-     "nombre": "Vito Sanz",
-     "foto": "https://image.tmdb.org/t/p/w185/yPgr3fd3PjekcMWCv77fLCKOgm8.jpg"
+     "nombre": "Bradley Cooper",
+     "foto": "https://image.tmdb.org/t/p/w185/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg"
     },
     {
-     "nombre": "Julián Villagrán",
-     "foto": "https://image.tmdb.org/t/p/w185/fr3Srgr4Ta9okoigvY46Rj4Ht4k.jpg"
+     "nombre": "Kevin Pollak",
+     "foto": "https://image.tmdb.org/t/p/w185/ss4vL5itVF1I2AEC64k1vb79GEq.jpg"
     },
     {
-     "nombre": "Rocío León",
-     "foto": "https://image.tmdb.org/t/p/w185/yY0lqPOYnNPBTLTcZEU3qjO2nPb.jpg"
+     "nombre": "Patrick St. Esprit",
+     "foto": "https://image.tmdb.org/t/p/w185/1yrW51oGJEElYqG3BzX0N1Ky7Rd.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=6kejLut83bc",
+   "trailer": "https://www.youtube.com/watch?v=KWs5qnZnhfo",
    "temporadas_det": []
   },
   {
-   "id": "10618",
-   "titulo": "Isabel",
-   "tipo": "s",
-   "plataforma": "prime",
+   "id": "734",
+   "titulo": "Somos los Miller",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-18",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia",
+    "Crimen"
+   ],
+   "imdb": 6.9,
+   "rt": 48,
+   "duracion": "1 h 50 min",
+   "sinopsis": "Un traficante de marihuana se crea una familia ficticia con una stripper y dos jóvenes como parte de su plan para pasar un gran cargamento de Estados Unidos a México.",
+   "poster": "https://image.tmdb.org/t/p/w342/e6ITLpsQP9FMBF4jDyvHpWUYV64.jpg",
+   "reparto": [
+    {
+     "nombre": "Jennifer Aniston",
+     "foto": "https://image.tmdb.org/t/p/w185/PBSCmHDFdCMBhjx0EbXpTw4Z94.jpg"
+    },
+    {
+     "nombre": "Jason Sudeikis",
+     "foto": "https://image.tmdb.org/t/p/w185/mtyHlptqMhIwnUhTGRQX55evvsz.jpg"
+    },
+    {
+     "nombre": "Emma Roberts",
+     "foto": "https://image.tmdb.org/t/p/w185/uywAcH9PkPgEF1tOBlNPqeqhVZL.jpg"
+    },
+    {
+     "nombre": "Will Poulter",
+     "foto": "https://image.tmdb.org/t/p/w185/9blYMaj79VGC6BHTLmJp3V5S8r3.jpg"
+    },
+    {
+     "nombre": "Ed Helms",
+     "foto": "https://image.tmdb.org/t/p/w185/gPZ8tZaNQGAc3KZRIPp9rgGbEnN.jpg"
+    },
+    {
+     "nombre": "Nick Offerman",
+     "foto": "https://image.tmdb.org/t/p/w185/f6z3mPVtaF40ewfdmZydprAjmYd.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=8ZEvRl09eiU",
+   "temporadas_det": []
+  },
+  {
+   "id": "10512",
+   "titulo": "Love Happens",
+   "tipo": "p",
+   "plataforma": "netflix",
    "estado": "expiring",
    "fecha": "2026-12-18",
    "genero": "Drama",
    "generos": [
-    "Drama"
+    "Drama",
+    "Romance"
    ],
-   "imdb": 6.0,
-   "rt": null,
-   "duracion": "3 temporadas, 39 episodios",
-   "sinopsis": "Isabel I de Castilla (Ávila, 1451-Medina del Campo, 1504), reina de Castilla​ desde 1474 hasta 1504, fue una mujer que cambió el destino de España. La reina tomó las riendas de un país al que dio estabilidad económica al tiempo que se hizo respetar como reina y como mujer.",
-   "poster": "https://image.tmdb.org/t/p/w342/hbKcDyqtyuqsU3aGxmTPV92rWXQ.jpg",
+   "imdb": 5.7,
+   "rt": 17,
+   "duracion": "1 h 49 min",
+   "sinopsis": "El viudo Burke Ryan es un exitoso autor de libros de autoayuda que enseña cómo enfrentarse al dolor, pero es incapaz de seguir sus propios consejos. De mala gana, Burke vuelve a Seattle, ciudad que abandonó tras morir su mujer, para impartir una serie de conferencias y cerrar un importante acuerdo publicitario. Allí conoce inesperadamente a Eloise Chandler, una florista algo desencantada con el amor que asiste a sus seminarios y que, poco a poco y sin proponérselo, se convierte en la única persona capaz de ayudar a Burke a ayudarse a sí mismo; a la vez que él cada vez será más indispensable para Eloise.",
+   "poster": "https://image.tmdb.org/t/p/w342/ODTuap8nZNMSDyWynCTID2lTCF.jpg",
    "reparto": [
     {
-     "nombre": "Michelle Jenner",
-     "foto": "https://image.tmdb.org/t/p/w185/g3JyHqwBcV7g1ds3dHtWkDXyXqb.jpg"
+     "nombre": "Aaron Eckhart",
+     "foto": "https://image.tmdb.org/t/p/w185/5EFQvRHlpP1Iaw2e6vjOaBny6DV.jpg"
     },
     {
-     "nombre": "Rodolfo Sancho",
-     "foto": "https://image.tmdb.org/t/p/w185/cZyfkakNsGpB0S2aAoWkBB8M14H.jpg"
+     "nombre": "Jennifer Aniston",
+     "foto": "https://image.tmdb.org/t/p/w185/PBSCmHDFdCMBhjx0EbXpTw4Z94.jpg"
     },
     {
-     "nombre": "Irene Escolar",
-     "foto": "https://image.tmdb.org/t/p/w185/3u8ggZpKSQyIs56TAJoh3sSpkwU.jpg"
+     "nombre": "Dan Fogler",
+     "foto": "https://image.tmdb.org/t/p/w185/zJWbLEjfbDthBMucq9M6L4GJXL3.jpg"
     },
     {
-     "nombre": "Raúl Mérida",
-     "foto": "https://image.tmdb.org/t/p/w185/4QmO96BljNK7oa7P1wJjRRBCYil.jpg"
+     "nombre": "John Carroll Lynch",
+     "foto": "https://image.tmdb.org/t/p/w185/cIx1HYFOHmfeAGRDBJwdFK9ZMIM.jpg"
     },
     {
-     "nombre": "Álvaro Monje",
-     "foto": "https://image.tmdb.org/t/p/w185/yObwFH56IFBoPplBFu5tXdoxgUZ.jpg"
+     "nombre": "Martin Sheen",
+     "foto": "https://image.tmdb.org/t/p/w185/m2Y3Q0uyuW6htrn2W9UWCWMkpZu.jpg"
     },
     {
-     "nombre": "Héctor Carballo",
-     "foto": "https://image.tmdb.org/t/p/w185/iLjal7Wnshaw8ux7jzROaoqE5Zl.jpg"
+     "nombre": "Judy Greer",
+     "foto": "https://image.tmdb.org/t/p/w185/pTLjIjh83R424RGxIfq4U0yx947.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=W4cEc9uasrg",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Isabel, la reina",
-       "f": "2012-09-10"
-      },
-      {
-       "n": 2,
-       "t": "Campanas de boda",
-       "f": "2012-09-17"
-      },
-      {
-       "n": 3,
-       "t": "La negociación",
-       "f": "2012-09-24"
-      },
-      {
-       "n": 4,
-       "t": "Tragedia en la corte",
-       "f": "2012-10-01"
-      },
-      {
-       "n": 5,
-       "t": "El pacto de Guisando",
-       "f": "2012-10-08"
-      },
-      {
-       "n": 6,
-       "t": "La figura del rey",
-       "f": "2012-10-15"
-      },
-      {
-       "n": 7,
-       "t": "La reina puesta",
-       "f": "2012-10-22"
-      },
-      {
-       "n": 8,
-       "t": "Nueva guerra",
-       "f": "2012-10-29"
-      },
-      {
-       "n": 9,
-       "t": "Boda real",
-       "f": "2012-11-05"
-      },
-      {
-       "n": 10,
-       "t": "Nacimiento",
-       "f": "2012-11-12"
-      },
-      {
-       "n": 11,
-       "t": "El principio del fin",
-       "f": "2012-11-19"
-      },
-      {
-       "n": 12,
-       "t": "Elecciones",
-       "f": "2012-11-26"
-      },
-      {
-       "n": 13,
-       "t": "La nueva reina",
-       "f": "2012-12-03"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Desencuentros",
-       "f": "2013-09-09"
-      },
-      {
-       "n": 2,
-       "t": "Lazos",
-       "f": "2013-09-16"
-      },
-      {
-       "n": 3,
-       "t": "La paz para Castilla",
-       "f": "2013-09-23"
-      },
-      {
-       "n": 4,
-       "t": "Lealtad y deber",
-       "f": "2013-09-30"
-      },
-      {
-       "n": 5,
-       "t": "El poder de una reina",
-       "f": "2013-10-07"
-      },
-      {
-       "n": 6,
-       "t": "Sultán",
-       "f": "2013-10-14"
-      },
-      {
-       "n": 7,
-       "t": "Tiempos de Inquisición",
-       "f": "2013-10-21"
-      },
-      {
-       "n": 8,
-       "t": "Herederos de sangre",
-       "f": "2013-10-28"
-      },
-      {
-       "n": 9,
-       "t": "Lo más liviano",
-       "f": "2013-11-04"
-      },
-      {
-       "n": 10,
-       "t": "Pacta con el diablo",
-       "f": "2013-11-11"
-      },
-      {
-       "n": 11,
-       "t": "Abolengo",
-       "f": "2013-11-18"
-      },
-      {
-       "n": 12,
-       "t": "El último reino en Granada",
-       "f": "2013-11-25"
-      },
-      {
-       "n": 13,
-       "t": "Lo que no supiste defender como hombre",
-       "f": "2013-12-02"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "La fragilidad del reino",
-       "f": "2014-08-25"
-      },
-      {
-       "n": 2,
-       "t": "Gobernar con mano dura",
-       "f": "2014-09-01"
-      },
-      {
-       "n": 3,
-       "t": "Nacidos para gobernar",
-       "f": "2014-09-08"
-      },
-      {
-       "n": 4,
-       "t": "Atracción fatal",
-       "f": "2014-09-15"
-      },
-      {
-       "n": 5,
-       "t": "El drama llega a la corte",
-       "f": "2014-09-22"
-      },
-      {
-       "n": 6,
-       "t": "Reina de toda la península",
-       "f": "2014-09-29"
-      },
-      {
-       "n": 7,
-       "t": "Muere la princesa de Asturias",
-       "f": "2014-10-06"
-      },
-      {
-       "n": 8,
-       "t": "A Isabel le supera la tragedia",
-       "f": "2014-10-13"
-      },
-      {
-       "n": 9,
-       "t": "Felipe y Juana llegan a sus reinos",
-       "f": "2014-10-20"
-      },
-      {
-       "n": 10,
-       "t": "Isabel y Fernando o Juana y Felipe",
-       "f": "2014-10-27"
-      },
-      {
-       "n": 11,
-       "t": "La llamaban Juana la loca",
-       "f": "2014-11-03"
-      },
-      {
-       "n": 12,
-       "t": "¿Conservarán el legado de Isabel?",
-       "f": "2014-11-10"
-      },
-      {
-       "n": 13,
-       "t": "La muerte de Isabel",
-       "f": "2014-11-17"
-      }
-     ]
-    }
-   ]
+   "trailer": "https://www.youtube.com/watch?v=DqUfx6C-IME",
+   "temporadas_det": []
   },
   {
-   "id": "89390",
-   "titulo": "Viaje al cuarto de una madre",
+   "id": "57322",
+   "titulo": "Pagafantas",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-18",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia"
+   ],
+   "imdb": 5.9,
+   "rt": null,
+   "duracion": "1 h 20 min",
+   "sinopsis": "Pagafantas es el pringado pegado a la chica guapa; el que no tiene ninguna posibilidad de ligársela, pero que está acechando por si cae algo. Ella lo ve como amigo y jamás se plantea que el chaval represente 'peligro' sexual alguno.",
+   "poster": "https://image.tmdb.org/t/p/w342/6ZmQLbzOkrNfcnqUhmqKWeyDps0.jpg",
+   "reparto": [
+    {
+     "nombre": "Gorka Otxoa",
+     "foto": "https://image.tmdb.org/t/p/w185/lGCe83ymAXMA9sxN5aXlaVvxERC.jpg"
+    },
+    {
+     "nombre": "Sabrina Garciarena",
+     "foto": "https://image.tmdb.org/t/p/w185/kcT0R9l0nZBSwxvdzYoR2jcRq66.jpg"
+    },
+    {
+     "nombre": "Julián López",
+     "foto": "https://image.tmdb.org/t/p/w185/aHbhMMVOvrPaN7ssIMezf2qVgHw.jpg"
+    },
+    {
+     "nombre": "Óscar Ladoire",
+     "foto": "https://image.tmdb.org/t/p/w185/wJtzFwQMQnEu4krHcnDxiUkkiDG.jpg"
+    },
+    {
+     "nombre": "Kiti Mánver",
+     "foto": "https://image.tmdb.org/t/p/w185/1hMLpxmw3HP6yx6LtH0UgMiFGmA.jpg"
+    },
+    {
+     "nombre": "María Asquerino",
+     "foto": "https://image.tmdb.org/t/p/w185/lG8aOg1fDVmoxuVT7ygmLMqvVYj.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=ULLXgbZw_-U",
+   "temporadas_det": []
+  },
+  {
+   "id": "36089",
+   "titulo": "ma ma",
    "tipo": "p",
    "plataforma": "prime",
    "estado": "expiring",
@@ -2636,38 +1328,253 @@
    "generos": [
     "Drama"
    ],
-   "imdb": 5.7,
-   "rt": 100,
-   "duracion": "1 h 25 min",
-   "sinopsis": "Leonor (Anna Castillo) quiere marcharse de casa, pero no se atreve a decírselo a su madre. Estrella (Lola Dueñas) no quiere que se vaya, pero tampoco es capaz de retenerla a su lado. Madre e hija tendrán que afrontar esa nueva etapa de la vida en la que su mundo en común se tambalea.",
-   "poster": "https://image.tmdb.org/t/p/w342/nzzTJ9KCmnnEL61BCFSYH2l4Dra.jpg",
+   "imdb": 6.3,
+   "rt": 92,
+   "duracion": "1 h 51 min",
+   "sinopsis": "Magda es una valiente mujer que, al verse obligada a enfrentarse cara a cara con la tragedia, reacciona sacando toda la fuerza que tiene en su interior, incluso en aquellos momentos en los que le parece algo imposible de hacer.",
+   "poster": "https://image.tmdb.org/t/p/w342/ut8AkTc8shknVEkwZwaH4lSpStQ.jpg",
    "reparto": [
     {
-     "nombre": "Lola Dueñas",
-     "foto": "https://image.tmdb.org/t/p/w185/i0jGxljHTZ9PzWGhwsrBtvkcJ7f.jpg"
+     "nombre": "Penélope Cruz",
+     "foto": "https://image.tmdb.org/t/p/w185/n5SFgmvJSENQt8poE4qYacUnKOi.jpg"
     },
     {
-     "nombre": "Anna Castillo",
-     "foto": "https://image.tmdb.org/t/p/w185/skQ9HzWM4Ya9YB6J9QSRPVgjfNG.jpg"
+     "nombre": "Luis Tosar",
+     "foto": "https://image.tmdb.org/t/p/w185/7ZTdhzUCpG9jhsKJeTJbGn36v5F.jpg"
     },
     {
-     "nombre": "Pedro Casablanc",
-     "foto": "https://image.tmdb.org/t/p/w185/7oXGl8Nr2w7SaES4tbzjw4RYtF0.jpg"
+     "nombre": "Asier Etxeandia",
+     "foto": "https://image.tmdb.org/t/p/w185/pi0zU6nfgUk7tulpgZaVtVZqHBY.jpg"
     },
     {
-     "nombre": "Adelfa Calvo",
-     "foto": "https://image.tmdb.org/t/p/w185/uC6ZquT9cTTgZfJ1SLMTYZXrU1u.jpg"
+     "nombre": "Teo Planell",
+     "foto": "https://image.tmdb.org/t/p/w185/o8WLv7PDem2PuoS3uqp32l9ZWD4.jpg"
     },
     {
-     "nombre": "Marisol Membrillo",
-     "foto": "https://image.tmdb.org/t/p/w185/dyhAyT1a22FEJ0Q6hp6IWpGgqNx.jpg"
+     "nombre": "Silvia Abascal",
+     "foto": "https://image.tmdb.org/t/p/w185/eyCPRiZ96RN6dFa556d3b3trzK1.jpg"
     },
     {
-     "nombre": "Ana Mena",
-     "foto": "https://image.tmdb.org/t/p/w185/plhWraFeJQophwqUJ4H47UdLsuH.jpg"
+     "nombre": "Àlex Brendemühl",
+     "foto": "https://image.tmdb.org/t/p/w185/imQGzQ6HSoBVqfvIB0nLmhVmkNz.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=Ch1O2sf-BWU",
+   "trailer": "https://www.youtube.com/watch?v=RxtB15K-nN4",
+   "temporadas_det": []
+  },
+  {
+   "id": "4121",
+   "titulo": "El mensajero del miedo",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-18",
+   "genero": "Suspense",
+   "generos": [
+    "Suspense",
+    "Misterio"
+   ],
+   "imdb": 6.5,
+   "rt": 79,
+   "duracion": "2 h 09 min",
+   "sinopsis": "En sus conferencias, el comandante norteamericano Bennett Marco habla constantemente de la emboscada que sufrió su pelotón en el desierto kuwaití y del heroísmo del sargento Raymond Shaw, que recibió la Medalla de Honor por salvar a sus compañeros. Sin embargo, una serie de pesadillas recurrentes le hacen dudar del heroísmo del sargento. Cuando Shaw, empujado por su madre, la polémica senadora Eleanor Prentiss, se presenta como candidato a la vicepresidencia de los EE.UU., las sospechas de Marco se acrecientan y, a pesar de todos los obstáculos que se le presentan, se lanza a investigar los hechos para encontrar la verdad antes de que Shaw y su equipo lleguen a la Casa Blanca.",
+   "poster": "https://image.tmdb.org/t/p/w342/xE8UfJEbcvibdKWYISofffpdiTe.jpg",
+   "reparto": [
+    {
+     "nombre": "Denzel Washington",
+     "foto": "https://image.tmdb.org/t/p/w185/jj2Gcobpopokal0YstuCQW0ldJ4.jpg"
+    },
+    {
+     "nombre": "Meryl Streep",
+     "foto": "https://image.tmdb.org/t/p/w185/g5cVxQBAQ3AXt3LhdBXtbbN47Uc.jpg"
+    },
+    {
+     "nombre": "Liev Schreiber",
+     "foto": "https://image.tmdb.org/t/p/w185/26G7QjSb5ZazgWb9XB2X6SwcILQ.jpg"
+    },
+    {
+     "nombre": "Simon McBurney",
+     "foto": "https://image.tmdb.org/t/p/w185/h0J9UH1g1C0c8T8x1mjvfUv5X5f.jpg"
+    },
+    {
+     "nombre": "Kimberly Elise",
+     "foto": "https://image.tmdb.org/t/p/w185/9Z2xlD8i8NXeT6NipPpmQfL6Mki.jpg"
+    },
+    {
+     "nombre": "Bruno Ganz",
+     "foto": "https://image.tmdb.org/t/p/w185/8bhS1PObqe8OOVcyIRxV5Rcdufd.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=H36rR1tT97M",
+   "temporadas_det": []
+  },
+  {
+   "id": "12279",
+   "titulo": "El genio del amor",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-18",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia",
+    "Drama",
+    "Romance"
+   ],
+   "imdb": 6.1,
+   "rt": 44,
+   "duracion": "1 h 35 min",
+   "sinopsis": "El legendario científico Albert Einstein abandona por un tiempo sus teorías físicas para encontrar a un hombre perfecto para su intelectual sobrina, Catherine. El elegido es Ed, un atractivo mecánico lector habitual de revistas de ciencia. Sin embargo, la chica, que ya está prometida, no muestra ningún interés por Ed. Así que Einstein, con la ayuda de sus colegas científicos, hará todo lo posible para convertir al mecánico en una eminencia en física.",
+   "poster": "https://image.tmdb.org/t/p/w342/n9gSZQwzTY77z57aOCmwB8qbKz1.jpg",
+   "reparto": [
+    {
+     "nombre": "Tim Robbins",
+     "foto": "https://image.tmdb.org/t/p/w185/djLVFETFTvPyVUdrd7aLVykobof.jpg"
+    },
+    {
+     "nombre": "Meg Ryan",
+     "foto": "https://image.tmdb.org/t/p/w185/pxfTSfJ4yJWq52uomSWKzigngOa.jpg"
+    },
+    {
+     "nombre": "Walter Matthau",
+     "foto": "https://image.tmdb.org/t/p/w185/oAMxqfGR0C5Ru5vER9Y4OP6P0xR.jpg"
+    },
+    {
+     "nombre": "Lou Jacobi",
+     "foto": "https://image.tmdb.org/t/p/w185/xCm6ntT3faWFIr5IagDdeHtvRlv.jpg"
+    },
+    {
+     "nombre": "Gene Saks",
+     "foto": "https://image.tmdb.org/t/p/w185/eycEUe3kyD4SLBlTE3suUHmQhcd.jpg"
+    },
+    {
+     "nombre": "Joseph Maher",
+     "foto": "https://image.tmdb.org/t/p/w185/fdwV2XY41qJ7U4aO9xAZkJpJwXe.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=1lF2BkLl0yQ",
+   "temporadas_det": []
+  },
+  {
+   "id": "94150",
+   "titulo": "Boost",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "new",
+   "fecha": "2026-12-17",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Drama",
+    "Crimen"
+   ],
+   "imdb": 4.1,
+   "rt": null,
+   "duracion": "1 h 39 min",
+   "sinopsis": "Un hombre encuentra un riñón humano en el maletero de su coche tras el último viaje que había realizado. Ahora se encuentra inmerso en una oleada de violencia y una carrera contra el reloj para salvar la vida de una niña.",
+   "poster": "https://image.tmdb.org/t/p/w342/aFE9loQYUkbgEvGtPKms8UBn7Ii.jpg",
+   "reparto": [
+    {
+     "nombre": "Danny Trejo",
+     "foto": "https://image.tmdb.org/t/p/w185/7JrUkRGBscZ1Hy5JinaaXjjzSCF.jpg"
+    },
+    {
+     "nombre": "Danay García",
+     "foto": "https://image.tmdb.org/t/p/w185/iS4vwXHoPhOdwUQS7J9kplitvlh.jpg"
+    },
+    {
+     "nombre": "Trent Garrett",
+     "foto": "https://image.tmdb.org/t/p/w185/r0Z0INNm3Z9NWcwv6dbkhuGTptu.jpg"
+    },
+    {
+     "nombre": "Justin Dray",
+     "foto": "https://image.tmdb.org/t/p/w185/saHYHPsi2FfIrLrNB3MBJUTZvov.jpg"
+    },
+    {
+     "nombre": "Rob Nagle",
+     "foto": "https://image.tmdb.org/t/p/w185/8yxTYVAnNtgqba8yQS2dqZyLUwj.jpg"
+    },
+    {
+     "nombre": "Jonathan LaVallee",
+     "foto": "https://image.tmdb.org/t/p/w185/dOXNdsXqiUDoGhMPaAZt3wkSLW3.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=dOTSkvuppwg",
+   "temporadas_det": []
+  },
+  {
+   "id": "25375570",
+   "titulo": "Eco",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "new",
+   "fecha": "2026-12-17",
+   "genero": "Drama",
+   "generos": [
+    "Drama"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "25 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/2K90Y6QJfarjVgotvnBUvmN5JAp.jpg",
+   "reparto": [
+    {
+     "nombre": "Ilenia Barbera",
+     "foto": null
+    },
+    {
+     "nombre": "Santa Grillea",
+     "foto": null
+    },
+    {
+     "nombre": "Elia Longo",
+     "foto": null
+    },
+    {
+     "nombre": "Sieva Vsevolod",
+     "foto": null
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "25914465",
+   "titulo": "Alma quebrada",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "new",
+   "fecha": "2026-12-17",
+   "genero": "Drama",
+   "generos": [
+    "Drama",
+    "Documental"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 h 15 min",
+   "sinopsis": "Una directora de cine viaja en la búsqueda de locaciones para su próxima película. Intenta construiruna historia en la que se mezclen su propia historia y la de un cantaor con quien tuvo una relación en el pasado.",
+   "poster": "https://image.tmdb.org/t/p/w342/bTM4BLKzOnUvMxas9AiIS9sPq6t.jpg",
+   "reparto": [
+    {
+     "nombre": "Selina del Rio",
+     "foto": null
+    },
+    {
+     "nombre": "José de los Camarones",
+     "foto": null
+    },
+    {
+     "nombre": "Nagot Picón",
+     "foto": null
+    },
+    {
+     "nombre": "Laura Marchal",
+     "foto": null
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=Fj5In7LAGXI",
    "temporadas_det": []
   },
   {
@@ -5796,2073 +4703,99 @@
    ]
   },
   {
-   "id": "188",
-   "titulo": "Mad Max: Furia en la carretera",
+   "id": "24859049",
+   "titulo": "Tiempo de victoria",
    "tipo": "p",
-   "plataforma": "netflix",
+   "plataforma": "prime",
    "estado": "new",
-   "fecha": "2026-12-17",
-   "genero": "Acción",
+   "fecha": "2026-12-18",
+   "genero": "Suspense",
    "generos": [
-    "Acción",
-    "Aventura",
-    "Ciencia ficción"
-   ],
-   "imdb": 7.9,
-   "rt": 97,
-   "duracion": "2 h 00 min",
-   "sinopsis": "Perseguido por su turbulento pasado, Mad Max cree que la mejor forma de sobrevivir es ir solo por el mundo. Sin embargo, se ve arrastrado a formar parte de un grupo que huye a través del desierto en un War Rig conducido por una Emperatriz de élite: Furiosa. Escapan de una Ciudadela tiranizada por Immortan Joe, a quien han arrebatado algo irreemplazable. Enfurecido, el Señor de la Guerra moviliza a todas sus bandas y persigue implacablemente a los rebeldes en una 'guerra de la carretera' de altas revoluciones.",
-   "poster": "https://image.tmdb.org/t/p/w342/fnY0VRsb31A5RLVCBjuR6EFUlo2.jpg",
-   "reparto": [
-    {
-     "nombre": "Tom Hardy",
-     "foto": "https://image.tmdb.org/t/p/w185/d81K0RH8UX7tZj49tZaQhZ9ewH.jpg"
-    },
-    {
-     "nombre": "Charlize Theron",
-     "foto": "https://image.tmdb.org/t/p/w185/gd7ShD0yt4bsR2STeQ19KQ6hvXL.jpg"
-    },
-    {
-     "nombre": "Nicholas Hoult",
-     "foto": "https://image.tmdb.org/t/p/w185/pXm8GWTm9eIA8pUGOjvmYjlxamu.jpg"
-    },
-    {
-     "nombre": "Hugh Keays-Byrne",
-     "foto": "https://image.tmdb.org/t/p/w185/7XSPjKNwmyEPMnmoVSQ42ykMz6M.jpg"
-    },
-    {
-     "nombre": "Josh Helman",
-     "foto": "https://image.tmdb.org/t/p/w185/1thwLjrgvFv7ifjyVtTKQh23OCh.jpg"
-    },
-    {
-     "nombre": "Nathan Jones",
-     "foto": "https://image.tmdb.org/t/p/w185/hlu4qYy9JGPxGn0wT8Ea6mTWR8R.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=UyqFAle_4aE",
-   "temporadas_det": []
-  },
-  {
-   "id": "27784497",
-   "titulo": "Cunk on Earth",
-   "tipo": "s",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-17",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia"
+    "Suspense",
+    "Historia",
+    "Bélica"
    ],
    "imdb": 7.3,
-   "rt": null,
-   "duracion": "1 temporada, 1 episodios",
-   "sinopsis": "",
-   "poster": "https://cdn.movieofthenight.com/show/27784497/poster/vertical/en/240.jpg?Expires=1827397021&Signature=QZW2RI9QBLrd5U17CZ~u2SmIYwvuFAMYTsHTndDx23epyY2kC9lYbrg1lNN9cXjGmlfycKdVteSERhv8-ZbBxS-ACI7Qjm8V7brCi7s06UTNIKT4TvAXeJTdieWqNjV9vtvCTFKnvfia8-1OHGH5G2ijZ0q90hNZtHf3rdhF4-8DjIS6BF8b9F9ao6BgW3gKRfkbCEba2EMKWEUYD627XbNd7rhxIxehDFClQh-LFqjmyGHxfTNPCv8Vk-h1vGDAQDy2md76rDVJuemU92M2OXXfHm9NWkGpRPu1ndxt-Zx3owln2WeAVbMunbvvnq7cYAYl2PY3x8LV7xaRPKQbmA__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "6587",
-   "titulo": "Runner Runner",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-17",
-   "genero": "Crimen",
-   "generos": [
-    "Crimen",
-    "Suspense",
-    "Drama"
-   ],
-   "imdb": 5.6,
-   "rt": 8,
-   "duracion": "1 h 32 min",
-   "sinopsis": "Richie Furst (Justin Timberlake) es un estudiante de la Universidad de Princeton que pierde el dinero que necesitaba para su matrícula al apostarlo en un juego de póker online. Cuando descubre que el sitio web está alojado en una isla remota, va a enfrentar a su dueño, el millonario Ivan Block (Ben Affleck), pero termina convirtiéndose en su discípulo y mano derecha. La relación entre ambos alcanza el punto de ebullición mientras un agente del FBI (Anthony Mackie) intenta utilizar a Furst para detener a Block.",
-   "poster": "https://image.tmdb.org/t/p/w342/edrGmSLukjUEqYUxeDCV4zuyyyS.jpg",
+   "rt": 89,
+   "duracion": "1 h 41 min",
+   "sinopsis": "Quedan 72 horas para el Día D y todo está listo salvo un elemento clave: el tiempo. El capitán James Stagg, jefe del servicio meteorológico británico, recibe el encargo de elaborar el pronóstico más trascendental de la historia. Unas condiciones climáticas adversas podrían arruinar la mayor invasión marítima de la historia, mientras que cualquier retraso podría suponer que los servicios de inteligencia alemanes descubran sus intenciones. El general Dwight D. Eisenhower deberá tomar la decisión que determine el destino de la Segunda Guerra Mundial.",
+   "poster": "https://image.tmdb.org/t/p/w342/byKFPj2xvKkqMKQ4i0Ayq6N7Z9E.jpg",
    "reparto": [
     {
-     "nombre": "Justin Timberlake",
-     "foto": "https://image.tmdb.org/t/p/w185/6Yk5t9RwkdkAT8Qv45934Eez2CA.jpg"
+     "nombre": "Andrew Scott",
+     "foto": "https://image.tmdb.org/t/p/w185/4F8XpjyQCvtuu21WFm5d8RF5Rl.jpg"
     },
     {
-     "nombre": "Ben Affleck",
-     "foto": "https://image.tmdb.org/t/p/w185/aTcqu8cI4wMohU17xTdqmXKTGrw.jpg"
+     "nombre": "Brendan Fraser",
+     "foto": "https://image.tmdb.org/t/p/w185/tFj5PaWWQbb8rHBBhu1EHklznph.jpg"
     },
     {
-     "nombre": "Gemma Arterton",
-     "foto": "https://image.tmdb.org/t/p/w185/Alfm28oyHNiYweNCUaMmrVjVMAT.jpg"
+     "nombre": "Kerry Condon",
+     "foto": "https://image.tmdb.org/t/p/w185/bLP627Ar30kSqy5ZIYVJioCprOH.jpg"
     },
     {
-     "nombre": "Anthony Mackie",
-     "foto": "https://image.tmdb.org/t/p/w185/vecvTm7SimizluJkyIwBxeLbvRm.jpg"
+     "nombre": "Chris Messina",
+     "foto": "https://image.tmdb.org/t/p/w185/l9DbQTK5pI6SOGpmfbADGLhdOYS.jpg"
     },
     {
-     "nombre": "Michael Esper",
-     "foto": "https://image.tmdb.org/t/p/w185/ri6OmRuEnbF3pcirudq3Gvc0oI5.jpg"
+     "nombre": "Damian Lewis",
+     "foto": "https://image.tmdb.org/t/p/w185/puOXtVatFnAxoOmsFO8z7KTfyJW.jpg"
     },
     {
-     "nombre": "Oliver Cooper",
-     "foto": "https://image.tmdb.org/t/p/w185/dZyCpnWaW7gkTWOyhGUgg1xy19y.jpg"
+     "nombre": "Tamsin Topolski",
+     "foto": "https://image.tmdb.org/t/p/w185/fsOY0Fe3KX8zseeaYjzOy5htLUl.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=rlgDQZyOrsY",
+   "trailer": "https://www.youtube.com/watch?v=jjdOSchcobk",
    "temporadas_det": []
   },
   {
-   "id": "27719264",
-   "titulo": "¡Ay, mamá!",
+   "id": "2833",
+   "titulo": "Kung Fu Panda 3",
    "tipo": "p",
    "plataforma": "netflix",
    "estado": "new",
-   "fecha": "2026-12-17",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia",
-    "Drama",
-    "Suspense"
-   ],
-   "imdb": 5.6,
-   "rt": 77,
-   "duracion": "2 h 07 min",
-   "sinopsis": "Ante un problema inesperado, una madre y sus hijas, a las que no ve mucho, intentan encubrir un crimen en un vecindario lleno de cotillas donde no hay quien guarde un secreto.",
-   "poster": "https://image.tmdb.org/t/p/w342/7dMgVI5JqbjLloknsF1Vhchenir.jpg",
-   "reparto": [
-    {
-     "nombre": "Madhuri Dixit",
-     "foto": "https://image.tmdb.org/t/p/w185/gxQjVzLxpxiu5gncrmtGiAaULUi.jpg"
-    },
-    {
-     "nombre": "Triptii Dimri",
-     "foto": "https://image.tmdb.org/t/p/w185/d4eKm8PqGPHdInHB6zzFDclJbxc.jpg"
-    },
-    {
-     "nombre": "Dharna Durga",
-     "foto": "https://image.tmdb.org/t/p/w185/nVNhprIE4MTOpiDBi9938lwOXll.jpg"
-    },
-    {
-     "nombre": "Ravi Kishan",
-     "foto": "https://image.tmdb.org/t/p/w185/rkUTRk0tuA98RepP9jhgcCbhHqy.jpg"
-    },
-    {
-     "nombre": "Paresh Rawal",
-     "foto": "https://image.tmdb.org/t/p/w185/xFVHMvDC8s4Ab2sLXrdVxMxZ33b.jpg"
-    },
-    {
-     "nombre": "Jatin Sarna",
-     "foto": "https://image.tmdb.org/t/p/w185/bnKqppKcRxSiEPiq2Fmbriibf5N.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "163124",
-   "titulo": "Crazy Horse, Paris with Dita Von Teese",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-17",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": 4.9,
-   "rt": null,
-   "duracion": "56 min",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/2UWI1OebBVMu0qO8PxL6b2LVjNN.jpg",
-   "reparto": [
-    {
-     "nombre": "Dita Von Teese",
-     "foto": "https://image.tmdb.org/t/p/w185/psHx5FVIFO2mtYF7snbtdqTMD3w.jpg"
-    },
-    {
-     "nombre": "Baby Light",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "24977553",
-   "titulo": "In Waves",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-18",
    "genero": "Animación",
    "generos": [
     "Animación",
-    "Romance",
-    "Drama"
-   ],
-   "imdb": 5.6,
-   "rt": 86,
-   "duracion": "1 h 31 min",
-   "sinopsis": "Amid the sun-soaked surf culture of Southern California, two lovestruck teens face a tragic twist of fate but find strength in friends and the ocean.",
-   "poster": "https://image.tmdb.org/t/p/w342/3Tv7InnAULXTS76B7apoZ5oYJXD.jpg",
-   "reparto": [
-    {
-     "nombre": "Rio Vega",
-     "foto": "https://image.tmdb.org/t/p/w185/lpYtXVBSVVvnLOgu2Fu2RWV99gl.jpg"
-    },
-    {
-     "nombre": "Lyna Khoudri",
-     "foto": "https://image.tmdb.org/t/p/w185/jYnaHKrATeLl4GMlvhTDazkIr5o.jpg"
-    },
-    {
-     "nombre": "Paul Kircher",
-     "foto": "https://image.tmdb.org/t/p/w185/13tZrN9FfyNLosr9M4TszzUaGC3.jpg"
-    },
-    {
-     "nombre": "Birane Ba",
-     "foto": "https://image.tmdb.org/t/p/w185/qGyxGJWINhKSStB3kbFQ3sJK7Zb.jpg"
-    },
-    {
-     "nombre": "Gauthier Battoue",
-     "foto": "https://image.tmdb.org/t/p/w185/3PooWwDmyJMF5wP8LLajgWs4lwB.jpg"
-    },
-    {
-     "nombre": "Taiana Tully",
-     "foto": "https://image.tmdb.org/t/p/w185/86qoudZZAgrmZaVuze4Vk7ykRWT.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=pzg0OkKku2M",
-   "temporadas_det": []
-  },
-  {
-   "id": "300605",
-   "titulo": "Die Unsichtbaren",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-17",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 18 min",
-   "sinopsis": "Stranded in a reception center, three asylum seekers face an uncertain future in Germany.",
-   "poster": "https://image.tmdb.org/t/p/w342/iuxJsc1AAbh59fpSCPQDyuptc48.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "27518206",
-   "titulo": "KPop Demon Hunters PLAYlist",
-   "tipo": "s",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-17",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Infantil"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "3 temporadas, 13 episodios",
-   "sinopsis": "Play along with your favorite \"KPop Demon Hunters\" characters in this imaginative series of short-form stories, stop-motion fun and hands-on adventures.",
-   "poster": "https://cdn.movieofthenight.com/show/27518206/poster/vertical/en/240.jpg?Expires=1826561089&Signature=EzUHk4nIf5zuqsK1S4IvSN5DAogdIOuIpKazoTKOCJYoN9kK9LnhLW6mcY95u2f1RPwCuANBxyzBy-NnIxh~aJ8lT2cQiy1Wbyby28E2VnQY1-BJKQXZtIUTresLxdTRU-R2gDp~1GEwZyXEIAEwN~dOCHyZSUYgWH98BWOxnDJoYsH9KyN11B-kD2r04TLrxy9RbYrRRRdWjaZPBY5QZcJYRU3NagyzFGvFKDptAsTWlRCgaH0jHBP69tFP6x~X04oiRvmh3A3QQdsN1~oicNuzvs8HXNMEDP94eTjhyBNLx9CXr0jwl5aLzkRB5yG3zI1V5i-EOqAF6vSTehVIJQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2026-11-02"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2026-11-02"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2026-11-02"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2026-11-02"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2026-11-02"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2026-11-02"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2026-11-02"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2026-11-02"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2026-11-02"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2026-11-02"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2026-11-02"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2026-11-02"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2026-11-02"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "4155",
-   "titulo": "La quinta ola",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-17",
-   "genero": "Ciencia ficción",
-   "generos": [
-    "Ciencia ficción",
+    "Acción",
     "Aventura",
-    "Acción"
-   ],
-   "imdb": 5.3,
-   "rt": 16,
-   "duracion": "1 h 52 min",
-   "sinopsis": "Tras una planificada invasión extraterrestre de la Tierra en 4 oleadas que ha acabado casi con toda la humanidad, la joven Cassie Sullivan intenta encontrar a su hermano pequeño mientras trata de sobrevivir junto a otros supervivientes.",
-   "poster": "https://image.tmdb.org/t/p/w342/6uM9vb68EcEHJ6DCOBTKUpwtvoO.jpg",
-   "reparto": [
-    {
-     "nombre": "Chloë Grace Moretz",
-     "foto": "https://image.tmdb.org/t/p/w185/yq4rYmaTRC5degaOYmJQFpaiho1.jpg"
-    },
-    {
-     "nombre": "Nick Robinson",
-     "foto": "https://image.tmdb.org/t/p/w185/w0eRVqmfdLs3zHogvF0CHDSak5S.jpg"
-    },
-    {
-     "nombre": "Alex Roe",
-     "foto": "https://image.tmdb.org/t/p/w185/n3EVRACN3XEuOzrWK3TTn791gWo.jpg"
-    },
-    {
-     "nombre": "Zackary Arthur",
-     "foto": "https://image.tmdb.org/t/p/w185/sRTBA9DC8TOn7Mu0jtPFszW254c.jpg"
-    },
-    {
-     "nombre": "Ron Livingston",
-     "foto": "https://image.tmdb.org/t/p/w185/pr5CjWnkaf5WKTIYh8wtNufjmyb.jpg"
-    },
-    {
-     "nombre": "Maggie Siff",
-     "foto": "https://image.tmdb.org/t/p/w185/ufiWZMq4z5yra0At3NlYvyZ72ws.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=kmxLybfGNC4",
-   "temporadas_det": []
-  },
-  {
-   "id": "19068136",
-   "titulo": "Bad Hombres",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-17",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 26 min",
-   "sinopsis": "Follow a Dutch reporter to the world’s most trafficked migration route, from Guatemala to the U.S., to meet those risking everything for a new life.",
-   "poster": "https://image.tmdb.org/t/p/w342/hVBi4TMfHxgae0xkEFqyerkf8ae.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "34906",
-   "titulo": "El intermedio",
-   "tipo": "s",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-17",
-   "genero": "Comedia",
-   "generos": [
     "Comedia",
-    "Noticias"
-   ],
-   "imdb": 4.9,
-   "rt": null,
-   "duracion": "16 temporadas, 149 episodios",
-   "sinopsis": "'El Intermedio' es un programa de actualidad y humor presentado por El Gran Wyoming. Con la frase 'Ya conocen las noticias, ahora les contaremos la verdad' aborda junto a sus colaboradores, las noticias más importantes de la jornada que han aparecido en los medios de comunicación.",
-   "poster": "https://image.tmdb.org/t/p/w342/ruISTMgsh8HfDelml44LbWVLcLq.jpg",
-   "reparto": [
-    {
-     "nombre": "El Gran Wyoming",
-     "foto": "https://image.tmdb.org/t/p/w185/1rh6oWrhBDzKEPfXNDRITWSqddf.jpg"
-    },
-    {
-     "nombre": "Thais Villas",
-     "foto": "https://image.tmdb.org/t/p/w185/1ZgsXkW7Pfnpghvz8mb8Ff1KT10.jpg"
-    },
-    {
-     "nombre": "Sandra Sabatés",
-     "foto": "https://image.tmdb.org/t/p/w185/AbjUTqotFnpgfHPA8yuI94WZBBW.jpg"
-    },
-    {
-     "nombre": "Ismael Juárez",
-     "foto": "https://image.tmdb.org/t/p/w185/uROztFFZ7OVPeTT7mvWMw9Bu8wj.jpg"
-    },
-    {
-     "nombre": "Dani Mateo",
-     "foto": "https://image.tmdb.org/t/p/w185/tOZgPrzIBqHdPKok2ZfJXbUp7Se.jpg"
-    },
-    {
-     "nombre": "Andrea Ropero",
-     "foto": "https://image.tmdb.org/t/p/w185/b2BoOfnIFRrge4RqFPXuVIgKcTG.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2006-03-30"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": []
-    },
-    {
-     "n": 3,
-     "eps": []
-    },
-    {
-     "n": 4,
-     "eps": []
-    },
-    {
-     "n": 5,
-     "eps": []
-    },
-    {
-     "n": 6,
-     "eps": []
-    },
-    {
-     "n": 7,
-     "eps": []
-    },
-    {
-     "n": 8,
-     "eps": []
-    },
-    {
-     "n": 9,
-     "eps": []
-    },
-    {
-     "n": 10,
-     "eps": []
-    },
-    {
-     "n": 11,
-     "eps": [
-      {
-       "n": 1,
-       "t": "(05-09-16) ¿Cómo piensan evitar las terceras elecciones?",
-       "f": "2016-09-05"
-      },
-      {
-       "n": 2,
-       "t": "(06-09-16) La vuelta judicial a España",
-       "f": "2016-09-06"
-      },
-      {
-       "n": 3,
-       "t": "(07-09-16) 'Anatomía de una renuncia'",
-       "f": "2016-09-07"
-      },
-      {
-       "n": 4,
-       "t": "(08-09-16) Gran Wyoming hace un 'Men in Black'",
-       "f": "2016-09-08"
-      },
-      {
-       "n": 5,
-       "t": "(12-09-16) Grande-Marlaska",
-       "f": "2016-09-12"
-      },
-      {
-       "n": 6,
-       "t": "(13-09-16) De los creadores de 'Narcos'… llega 'Charcos', un recorrido por los 'marrones' de Jaume Matas",
-       "f": "2016-09-13"
-      },
-      {
-       "n": 7,
-       "t": "(14-09-16) Wyoming captura un 'Soriachu' en el PPMon GO",
-       "f": "2016-09-14"
-      },
-      {
-       "n": 8,
-       "t": "(15-09-16) 'Juan de Dios D2, el robot nacido en 'Zahara de los Androides' que informa al ritmo de sevillanas",
-       "f": "2016-09-15"
-      },
-      {
-       "n": 9,
-       "t": "(19-09-16) Sami Naïr denuncia el trato a los refugiados",
-       "f": "2016-09-19"
-      },
-      {
-       "n": 10,
-       "t": "(20-09-16) Nueva entrega de 'La reacción de los mercados'",
-       "f": "2016-09-20"
-      },
-      {
-       "n": 11,
-       "t": "(21-09-16) Pokémons Sin Fronteras",
-       "f": "2016-09-21"
-      },
-      {
-       "n": 12,
-       "t": "(22-09-16) ¡Debate de altura! con Thais Villas",
-       "f": "2016-09-22"
-      },
-      {
-       "n": 13,
-       "t": "(26-09-16) Wyoming sigue los pasos del 'reverendo Iceta'",
-       "f": "2016-09-26"
-      },
-      {
-       "n": 14,
-       "t": "(27-09-16) Wyoming celebra el regreso de Barberá al Senado",
-       "f": "2016-09-27"
-      },
-      {
-       "n": 15,
-       "t": "(28-09-16) Un romance llamado 'La guerra de la rosa'",
-       "f": "2016-09-28"
-      },
-      {
-       "n": 16,
-       "t": "(29-09-16) Wyoming visita la tumba de Zapatero en plena crisis del PSOE",
-       "f": "2016-09-29"
-      },
-      {
-       "n": 17,
-       "t": "(03-10-16) Josep Borrell y la crisis del PSOE",
-       "f": "2016-10-03"
-      },
-      {
-       "n": 18,
-       "t": "(04-10-16) 'Hoy no me dejan blanquear', el musical basado en la trama Gürtel",
-       "f": "2016-10-04"
-      },
-      {
-       "n": 19,
-       "t": "(05-10-16) 'Abstenerse o no abstenerse, esa es la cuestión'",
-       "f": "2016-10-05"
-      },
-      {
-       "n": 20,
-       "t": "(06-10-16) José Luis Peñas",
-       "f": "2016-10-06"
-      },
-      {
-       "n": 21,
-       "t": "(10-10-16) Baltasar Garzón",
-       "f": "2016-10-10"
-      },
-      {
-       "n": 22,
-       "t": "(11-10-16) La decadencia de la mina del Carbón",
-       "f": "2016-10-11"
-      },
-      {
-       "n": 23,
-       "t": "(12-10-16) Jóvenes españoles de padres inmigrantes",
-       "f": "2016-10-12"
-      },
-      {
-       "n": 24,
-       "t": "(13-10-16) Jordi Évole y Óscar Camps explican sus experiencias sobre los rescates de los inmigrantes",
-       "f": "2016-10-13"
-      },
-      {
-       "n": 25,
-       "t": "(17-10-16) Las tarjetas black en 'Petit Comité'",
-       "f": "2016-10-17"
-      },
-      {
-       "n": 26,
-       "t": "(18-10-16) ¿Quién es la 'X' de la Gürtel para Ignacio Escolar?",
-       "f": "2016-10-18"
-      },
-      {
-       "n": 27,
-       "t": "(19-10-16) Roberto: \"Soy ludópata y lo voy a ser toda la vida\"",
-       "f": "2016-10-19"
-      },
-      {
-       "n": 28,
-       "t": "(20-10-16) Gonzo consigue entrar por primera vez en Génova",
-       "f": "2016-10-20"
-      },
-      {
-       "n": 29,
-       "t": "(24-10-16) Ignacio Sánchez Cuenca",
-       "f": "2016-10-24"
-      },
-      {
-       "n": 30,
-       "t": "(25-10-16) Ada Colau",
-       "f": "2016-10-25"
-      }
-     ]
-    },
-    {
-     "n": 12,
-     "eps": []
-    },
-    {
-     "n": 13,
-     "eps": [
-      {
-       "n": 1,
-       "t": "(03-09-18) Wyoming acoge en plató los 'restos' de Franco",
-       "f": "2018-09-03"
-      },
-      {
-       "n": 2,
-       "t": "(04-09-18) Sin brazos y por el suelo, Wyoming y Dani Mateo se cargan la momia de Franco",
-       "f": "2018-09-04"
-      },
-      {
-       "n": 3,
-       "t": "(05-09-18) Thais entrevista a Franco: En España no tendría que haber rey",
-       "f": "2018-09-05"
-      },
-      {
-       "n": 4,
-       "t": "(06-09-18) ¡Dani Mateo le arranca la cabeza a Franco!",
-       "f": "2018-09-06"
-      },
-      {
-       "n": 5,
-       "t": "(10-09-18) Hayat sobre la mutilación genital femenina: Mi madre lloró al saber que yo era mujer y tuvo claro que nadie iba a decidir por mí",
-       "f": "2018-09-10"
-      },
-      {
-       "n": 6,
-       "t": "(11-09-18) Lola García: Torra es un romántico de la independencia. Va a intentar el diálogo con el Gobierno español para buscar un referéndum",
-       "f": "2018-09-11"
-      },
-      {
-       "n": 7,
-       "t": "(12-09-18) Independentistas Vs Constitucionalistas, ¿con quién tendrían una noche de pasión?",
-       "f": "2018-09-12"
-      },
-      {
-       "n": 8,
-       "t": "(13-09-18) El jovencito Franconstein y su ayudante Wyor tratan de 'resucitar' a Franco: ¡Viva el caudillo! Pero viva, literalmente",
-       "f": "2018-09-13"
-      },
-      {
-       "n": 9,
-       "t": "(17-09-18) Un catedrático analiza las diferencias entre universidades españolas y estadounidenses",
-       "f": "2018-09-17"
-      },
-      {
-       "n": 10,
-       "t": "(18-09-18) Thais Villas analiza las diferencias gastronómicas entre un barrio rico y un barrio obrero",
-       "f": "2018-09-18"
-      },
-      {
-       "n": 11,
-       "t": "(19-09-18) La pregunta que puso en apuros a Errejón e Iglesias: ¿sois un partido de apoyo al Gobierno o de la oposición?",
-       "f": "2018-09-19"
-      },
-      {
-       "n": 12,
-       "t": "(20-09-18) La crítica reflexión del escritor Eduardo Mendoza sobre los políticos en España",
-       "f": "2018-09-20"
-      },
-      {
-       "n": 13,
-       "t": "(24-09-18) Ahed Tamimi, símbolo de la causa palestina contra Israel: Somos un pueblo al que le gusta la vida, queremos vivir",
-       "f": "2018-09-24"
-      },
-      {
-       "n": 14,
-       "t": "(25-09-18) Este es el rap de Rivera-Casado, la pelea de gallos entre dos chicos malos, liberales, jóvenes y guapos",
-       "f": "2018-09-25"
-      },
-      {
-       "n": 15,
-       "t": "(26-09-18) Thais Villas pone en forma a los políticos",
-       "f": "2018-09-26"
-      },
-      {
-       "n": 16,
-       "t": "(27-09-18) Dani Mateo saca de paseo a Franco por Madrid para mostrarle cómo ha cambiado España",
-       "f": "2018-09-27"
-      },
-      {
-       "n": 17,
-       "t": "(01-10-18) Joaquín Reyes imita a Pablo Casado, la baba de caracol del PP y un millennial conservador",
-       "f": "2018-10-01"
-      },
-      {
-       "n": 18,
-       "t": "(02-10-18) El 'papa Wyoming' y el 'monaguillo Mateo' leen las sagradas escrituras del dios Jose Mari",
-       "f": "2018-10-02"
-      },
-      {
-       "n": 19,
-       "t": "(03-10-18) El irónico dardo a Colau y Carmena por dar facilidades a los manteros",
-       "f": "2018-10-03"
-      },
-      {
-       "n": 20,
-       "t": "(04-10-18) Miguel Ángel Aguilar explica cómo vivió los últimos fusilamientos de la dictadura",
-       "f": "2018-10-04"
-      },
-      {
-       "n": 21,
-       "t": "(08-10-18) Madeleine Albright, sobre el auge de la ultra derecha: La gente no tiene que sucumbir ante los líderes demagógicos que dicen tener las respuestas",
-       "f": "2018-10-08"
-      },
-      {
-       "n": 22,
-       "t": "(09-10-18) Thais Villas hace bailar 'La Macarena' a James Costos, exembajador de Estados Unidos en España",
-       "f": "2018-10-09"
-      },
-      {
-       "n": 23,
-       "t": "(10-10-18) El terrible relato de Rosa García Alcón sobre las torturas de ‘Billy el Niño’",
-       "f": "2018-10-10"
-      },
-      {
-       "n": 24,
-       "t": "(11-10-18) Isabel López Calzada y la discriminación por ser mujer y directora de orquesta: Te sientes cuestionada",
-       "f": "2018-10-11"
-      },
-      {
-       "n": 25,
-       "t": "(15-10-18) El indignante chantaje a Diana y José para doblarles el precio de alquiler",
-       "f": "2018-10-15"
-      },
-      {
-       "n": 26,
-       "t": "(16-10-18) El día que Thais Villas puso a la diputada Susana Sumelzo a cocinar para una familia",
-       "f": "2018-10-16"
-      },
-      {
-       "n": 27,
-       "t": "(17-10-18) El Intermedio incinera en directo a la momia de Franco: Hay que poner punto y final a este embrollo",
-       "f": "2018-10-17"
-      },
-      {
-       "n": 28,
-       "t": "(18-10-18) Brexit, ¿sí o no?: El Intermedio celebra su propio referéndum en una calle de Londres",
-       "f": "2018-10-18"
-      },
-      {
-       "n": 29,
-       "t": "(22-10-18) Las diferencias de patrimonio entre un barrio rico y un barrio obrero: Pagaba de hipoteca 3.500 euros, ahora van para ropa",
-       "f": "2018-10-22"
-      },
-      {
-       "n": 30,
-       "t": "(23-10-18) La historia de Nadya Tolokonnikova, activista de 'Pussy Riot',: Pasábamos 16 horas en un campo de trabajo sin agua caliente ni comida normal",
-       "f": "2018-10-23"
-      },
-      {
-       "n": 31,
-       "t": "(24-10-18) Wyoming le hace un 'fact check' a Pablo Casado: ¿Qué dice el polígrafo de Sandrita?",
-       "f": "2018-10-24"
-      },
-      {
-       "n": 32,
-       "t": "(25-10-18) La lucha de Ángel para que su mujer, con esclerósis múltiple, muera dignamente: Si me pide ayuda, yo le presto mis manos",
-       "f": "2018-10-25"
-      },
-      {
-       "n": 33,
-       "t": "(29-10-18) Así es el 'facha-rap' de Franco: Habla el jefe del Estado, el que tengo aquí colgado",
-       "f": "2018-10-29"
-      },
-      {
-       "n": 34,
-       "t": "(30-10-18) Maillo reta a Errejón en plena calle a bailar el 'Swish Swish'",
-       "f": "2018-10-30"
-      },
-      {
-       "n": 35,
-       "t": "(31-10-18) Wyoming presenta al ritmo de mariachis el altar de los políticos difuntos",
-       "f": "2018-10-31"
-      },
-      {
-       "n": 36,
-       "t": "(05-11-18) El Intermedio se pronuncia tras la polémica por el 'sketch' de Dani Mateo: Nuestra intención no era ofender",
-       "f": "2018-11-05"
-      },
-      {
-       "n": 37,
-       "t": "(06-11-18) Jorge Ramos analiza la crisis migratoria en la era Trump: Nos llaman violadores, nos atacan en las redes sociales, hay un clima antimigrantes como nunca había visto",
-       "f": "2018-11-06"
-      },
-      {
-       "n": 38,
-       "t": "(07-11-18) Wyoming desmonta las exageradas críticas de Casado sobre los migrantes",
-       "f": "2018-11-07"
-      },
-      {
-       "n": 39,
-       "t": "(08-11-18) Rosalía Arteaga: Cuando llegué a la presidencia me cortaron las patas de la silla para que pareciera más pequeña que el presidente",
-       "f": "2018-11-08"
-      },
-      {
-       "n": 40,
-       "t": "(12-11-18) Joaquín Reyes imita a Pedro Sánchez al ritmo de 'Me duele la cara de ser tan guapo'",
-       "f": "2018-11-12"
-      },
-      {
-       "n": 41,
-       "t": "(13-11-18) La 'antientrevista' de Burque al coordinador de Ecologistas en Acción",
-       "f": "2018-11-13"
-      },
-      {
-       "n": 42,
-       "t": "(14-11-18) De la llamada de Rajoy a recoger cacas de perro: así fue el 'Servicio Público' de Maíllo con Thais al ritmo de Clavelitos",
-       "f": "2018-11-14"
-      },
-      {
-       "n": 43,
-       "t": "(15-11-18) El papa Wyoming y el monaguillo Mateo repasan los mandamientos de la iglesia aznariana",
-       "f": "2018-11-15"
-      },
-      {
-       "n": 44,
-       "t": "(19-11-18) 'La casa de los papeles': Lo único legal de esta trama es que el chófer de Bárcenas había pasado la ITV",
-       "f": "2018-11-19"
-      },
-      {
-       "n": 45,
-       "t": "(20-11-18) Isaías Lafuente: Es indigno que Casado le diga a los nietos de las víctimas del franquismo que desenterrar a su abuelo de la cuneta es cosa de carcas",
-       "f": "2018-11-20"
-      },
-      {
-       "n": 46,
-       "t": "(21-11-18) El duro testimonio de una de las refugiadas que espera la cita para pedir asilo: Esto es inhumano, pero lo prefiero a una bala en mi cabeza",
-       "f": "2018-11-21"
-      },
-      {
-       "n": 47,
-       "t": "(22-11-18) Ana María Pérez del Campo, contra el terrorismo machista en España: Casi 2.000 mujeres quemadas, apuñaladas, estranguladas y asesinadas de las peores formas",
-       "f": "2018-11-22"
-      },
-      {
-       "n": 48,
-       "t": "(26-11-18) La explicación definitiva de Dani Mateo sobre su 'sketch' por la bandera de España",
-       "f": "2018-11-26"
-      },
-      {
-       "n": 49,
-       "t": "(27-11-18) El 'papa Wyoming' y el 'monaguillo Mateo' leen las enseñanzas del 'Aznarismo'",
-       "f": "2018-11-27"
-      },
-      {
-       "n": 50,
-       "t": "(28-11-18) 'Winnie the Pooh' estalla tras la visita del presidente Chino",
-       "f": "2018-11-28"
-      },
-      {
-       "n": 51,
-       "t": "(29-11-18) Con cerdos y lechones: así es el cuento de Dani Mateo que explica lo que está ocurriendo en Cataluña",
-       "f": "2018-11-29"
-      },
-      {
-       "n": 52,
-       "t": "(03-12-18) El franquismo no fue una dictadura: repasamos las declaraciones de los diputados de Vox por Andalucía",
-       "f": "2018-12-03"
-      },
-      {
-       "n": 53,
-       "t": "(04-12-18) François Musseau analiza el movimiento de los 'chalecos amarillos': Forman parte de una clase empobrecida y encolerizada que siente que el Estado no se preocupa por ellos",
-       "f": "2018-12-04"
-      },
-      {
-       "n": 54,
-       "t": "(05-12-18) El contundente mensaje de Sandra Sabatés sobre la violencia machista",
-       "f": "2018-12-05"
-      },
-      {
-       "n": 55,
-       "t": "(10-12-18) Habla el alcalde de Linares, el kilómetro cero del paro en España: El problema es depender de esa puñetera Sevilla",
-       "f": "2018-12-10"
-      },
-      {
-       "n": 56,
-       "t": "(11-12-18) Bob Woodward, periodista del 'Washington Post': Los asesores de Trump le roban documentos de su despacho por miedo a lo que pueda firmar",
-       "f": "2018-12-11"
-      },
-      {
-       "n": 57,
-       "t": "(12-12-18) El divertido lapsus de El Gran Wyoming con Sandra Sabatés por culpa de su pasado y la movida madrileña",
-       "f": "2018-12-12"
-      },
-      {
-       "n": 58,
-       "t": "(13-12-18) Thais Villas pone a prueba a los españoles con el 'machistómetro'",
-       "f": "2018-12-13"
-      },
-      {
-       "n": 59,
-       "t": "(17-12-18) Cordero de Vox que quitas el pecado del mundo: la homilía de Wyoming en honor a Aznar",
-       "f": "2018-12-17"
-      },
-      {
-       "n": 60,
-       "t": "(18-12-18) Joaquín Reyes se convierte en Francisco, el papa más querido de la historia",
-       "f": "2018-12-18"
-      },
-      {
-       "n": 61,
-       "t": "(19-12-18) Habla la cómica Patricia Sornosa sobre la desigualdad de género en el humor",
-       "f": "2018-12-19"
-      },
-      {
-       "n": 62,
-       "t": "(20-12-18) El bañador de Rato, las cremas de Cifuentes o el TFM de Casado: los objetos donados por los políticos para el telemaratón solidario de El Intermedio",
-       "f": "2018-12-20"
-      },
-      {
-       "n": 63,
-       "t": "(07-01-19) Elige tu propia investidura: El capítulo interactivo de El Intermedio en el que tú decides sobre las negociaciones del PP",
-       "f": "2019-01-07"
-      },
-      {
-       "n": 64,
-       "t": "(08-01-19) La reflexión de Wyoming: El futuro político de Vox es el pasado político de España",
-       "f": "2019-01-08"
-      },
-      {
-       "n": 65,
-       "t": "(09-01-19) Guillermo Fesser desmonta las mentiras de Trump sobre los migrantes en Estados Unidos",
-       "f": "2019-01-09"
-      },
-      {
-       "n": 66,
-       "t": "(10-01-19) De ser un pardillo a convertirse en un Jedi que pacta con el lado oscuro: el análisis de Dani Mateo sobre Juanma Moreno",
-       "f": "2019-01-10"
-      },
-      {
-       "n": 67,
-       "t": "(14-01-19) Dani Mateo y Wyoming se cuelan en el despacho de Susana Díaz",
-       "f": "2019-01-14"
-      },
-      {
-       "n": 68,
-       "t": "(15-01-19) Gonzo pone contra las cuerdas a Francisco Serrano (Vox)",
-       "f": "2019-01-15"
-      }
-     ]
-    },
-    {
-     "n": 14,
-     "eps": []
-    },
-    {
-     "n": 15,
-     "eps": [
-      {
-       "n": 1,
-       "t": "(07-09-20) La íntima 'conversación' entre Wyoming y el rey Juan Carlos en Abu Dhabi: \"¿Qué es eso de trabajar?\"",
-       "f": "2020-09-07"
-      },
-      {
-       "n": 2,
-       "t": "(08-09-20) 'Los Miserables', la secuela de 'El Intermedio' que explica la Operación Kitchen",
-       "f": "2020-09-08"
-      },
-      {
-       "n": 3,
-       "t": "(09-09-20) La tajante respuesta de Wyoming a Abascal: \"¿Se ha olvidado de la dictadura que vivió España o se ha quitado la careta?\"",
-       "f": "2020-09-09"
-      },
-      {
-       "n": 4,
-       "t": "(10-09-20) Así sería un día normal en la trama 'Kitchen' con 'La Pequeñita', 'La Cospe', 'El Polla' y 'El Barbas'",
-       "f": "2020-09-10"
-      },
-      {
-       "n": 5,
-       "t": "(14-09-20) El análisis de Wyoming sobre por qué a Ayuso \"le da igual arrasar con la Sanidad y la Educación en Madrid\"",
-       "f": "2020-09-14"
-      },
-      {
-       "n": 6,
-       "t": "(15-09-20) Dani Mateo desmonta a la Fundación Francisco Franco tras \"amenazar con irse a un país libre\" ante su posible ilegalización",
-       "f": "2020-09-15"
-      },
-      {
-       "n": 7,
-       "t": "(16-09-20) ¿Estamos condenados a repetir la historia?: paralelismos entre la gripe española y el coronavirus",
-       "f": "2020-09-16"
-      },
-      {
-       "n": 8,
-       "t": "(17-09-20) Wyoming pide a Sánchez que actúe ante los rebrotes en Madrid: \"Do your fucking homeworks, mister president\"",
-       "f": "2020-09-17"
-      },
-      {
-       "n": 9,
-       "t": "(21-09-20) El análisis de Wyoming sobre la reunión entre Sánchez y Ayuso",
-       "f": "2020-09-21"
-      },
-      {
-       "n": 10,
-       "t": "(22-09-20) El vídeo que 'desvela' cómo se preparó Ayuso para hablar junto a Sánchez",
-       "f": "2020-09-22"
-      },
-      {
-       "n": 124,
-       "t": "(10-05-21) El duro relato de una madre de dos menores afectada por la vivienda pública: \"Intenté quitarme la vida y acabé en un psiquiátrico\"",
-       "f": "2021-05-10"
-      },
-      {
-       "n": 125,
-       "t": "(11-05-21) Wyoming condena tajante los insultos de \"marica\" a Marlaska: \"Estaban en las cavernas y hoy hacen gala de su propia barbarie\"",
-       "f": "2021-05-11"
-      },
-      {
-       "n": 126,
-       "t": "(12-05-21) Wyoming presenta en plató \"la coleta incorrupta de Pablo Iglesias\": \"¡Admiremos la reliquia, no sabéis lo que me ha costado!\"",
-       "f": "2021-05-12"
-      },
-      {
-       "n": 127,
-       "t": "(13-05-21) El ataque de risa de Thais Villas cuando Gabriel Rufián le confiesa que duerme en pelotas",
-       "f": "2021-05-13"
-      }
-     ]
-    },
-    {
-     "n": 21,
-     "eps": [
-      {
-       "n": 1,
-       "t": "\"Las ideas de la ultraderecha son como el reguetón\"",
-       "f": "2026-09-07"
-      },
-      {
-       "n": 2,
-       "t": "Wyoming se pone una mascarilla para evitar contagiarse \"del virus del odio\": \"Llega a afectar, incluso al cerebro\"",
-       "f": "2026-09-08"
-      },
-      {
-       "n": 3,
-       "t": "Wyoming reflexiona sobre los desastrosos resultados del informe PISA: \"Habrá que implementar cambios en los sistemas educativos\"",
-       "f": "2026-09-09"
-      },
-      {
-       "n": 4,
-       "t": "Wyoming reflexiona sobre las predicciones apocalípticas sobre la IA: \"¿Por qué acabaría con nosotros? Si ya lo hacemos de puta madre solos\"",
-       "f": "2026-09-10"
-      },
-      {
-       "n": 5,
-       "t": "Entrevista en exclusiva a Pedro Sánchez",
-       "f": "2026-09-14"
-      },
-      {
-       "n": 6,
-       "t": "Wyoming, sobre el escándalo de las listas de espera sanitarias en Madrid: \"Es jugar de forma irresponsable con la salud\"",
-       "f": "2026-09-15"
-      },
-      {
-       "n": 7,
-       "t": "Wyoming pide a las administraciones que hagan su trabajo en Ceuta: \"Hay 1.000 menores migrantes sin tutelar viviendo en sus calles\"",
-       "f": "2026-09-16"
-      },
-      {
-       "n": 8,
-       "t": "Wyoming, ante el nuevo retraso en el envío de los ES-Alert: \"Convendría hacer menos caso de nuestras percepciones y más de los científicos\"",
-       "f": "2026-09-17"
-      },
-      {
-       "n": 9,
-       "t": "Wyoming advierte sobre los \"estribillos llenos de odio\" sobre Ceuta: \"Algunos llevan dos meses sin parar de cantar que nos han invadido\"",
-       "f": "2026-09-21"
-      },
-      {
-       "n": 10,
-       "t": "El tirón de orejas de Wyoming al Gobierno con el caso Fergie Chambers: \"El compromiso se demuestra con hechos\"",
-       "f": "2026-09-22"
-      },
-      {
-       "n": 11,
-       "t": "Wyoming, sobre la falta de apoyo de PP y Vox en torno al desahucio de Maricarmen: \"¿Acaso ella no es prioridad nacional?\"",
-       "f": "2026-09-23"
-      },
-      {
-       "n": 12,
-       "t": "Wyoming pide a la derecha que diga la verdad sobre la vivienda: \"La mayoría está más cerca de que su casa se la quede un fondo de inversión que un okupa\"",
-       "f": "2026-09-24"
-      },
-      {
-       "n": 13,
-       "t": "Wyoming reflexiona sobre la acampada en Sol por la vivienda: \"La crisis de 2009 se cerró, pero solo para unos pocos\"",
-       "f": "2026-09-28"
-      },
-      {
-       "n": 14,
-       "t": "Wyoming afirma que hay que seguir movilizándose para conseguir el 'decreto Bad Bunny': \"Garantizará una casita para todos\"",
-       "f": "2026-09-29"
-      },
-      {
-       "n": 15,
-       "t": "Wyoming, sobre el no de Feijóo al acuerdo de amistad entre España y Francia: \"¿Qué pretende? ¿Que no nos llevemos bien?\"",
-       "f": "2026-09-30"
-      },
-      {
-       "n": 16,
-       "t": "El mensaje de Wyoming a pocas horas de votarse los decretos de vivienda: \"Cero regulación es igual a cero protección para los inquilinos\"",
-       "f": "2026-10-01"
-      },
-      {
-       "n": 17,
-       "t": "Tras la confirmación del adelanto electoral, Wyoming arranca la 'campaña' para las generales recordando los recortes sociales y las medidas xenófobas y homófobas de Vox y PP",
-       "f": "2026-10-05"
-      },
-      {
-       "n": 18,
-       "t": "La reflexión de Wyoming sobre la vuelta de Puigdemont a España: \"Es claramente incómodo para Sánchez, pero también para Feijóo\"",
-       "f": "2026-10-06"
-      },
-      {
-       "n": 19,
-       "t": "Wyoming lamenta la muerte de Maricarmen y manda un mensaje a quienes provocaron su desahucio: \"¿De verdad creen que ha merecido la pena?\"",
-       "f": "2026-10-07"
-      },
-      {
-       "n": 20,
-       "t": "Wyoming eleva a Maricarmen a la categoría de símbolo: \"Ha sacado a la luz a las 45 familias que cada día sufren un desahucio en este país\"",
-       "f": "2026-10-08"
-      },
-      {
-       "n": 21,
-       "t": "Wyoming, a los jóvenes que añoran a Franco: \"En esa España sí había migrantes, los millones de españoles que tuvieron que emigrar\"",
-       "f": "2026-10-13"
-      },
-      {
-       "n": 22,
-       "t": "Wyoming responde a Ayuso tras criticar la huelga educativa: \"Luchar por una educación pública es política, buena política\"",
-       "f": "2026-10-14"
-      },
-      {
-       "n": 23,
-       "t": "Wyoming, sobre los audios en los que militares se jactan de apalizar migrantes: \"Sabemos que estos comportamientos son minoritarios, pero existen\"",
-       "f": "2026-10-15"
-      },
-      {
-       "n": 24,
-       "t": "Wyoming, sobre la gestión de la DANA Adam: \"Ya ha dejado en evidencia a Carlos Mazón\"",
-       "f": "2026-10-19"
-      },
-      {
-       "n": 25,
-       "t": "Wyoming, sobre la derecha en el aniversario del fin de la violencia de ETA: \"Están empeñados en no decir que llevamos 15 años viviendo en paz\"",
-       "f": "2026-10-20"
-      },
-      {
-       "n": 26,
-       "t": "Wyoming lanza la campaña #Ismanosetoca tras la bochornosa respuesta de Milei: \"¿Pero qué se ha creído este señor?\"",
-       "f": "2026-10-21"
-      },
-      {
-       "n": 27,
-       "t": "Wyoming reflexiona sobre la \"guerra abierta\" entre el Supremo y el Constitucional y prevé un control conservador \"del poder judicial en su totalidad\"",
-       "f": "2026-10-22"
-      },
-      {
-       "n": 28,
-       "t": "Wyoming celebra la reacción de Brasil a la \"oleada ultra\" con la victoria de Lula: \"No hay que resignarse a vivir en un mundo peor porque digan que no hay alternativa\"",
-       "f": "2026-10-26"
-      },
-      {
-       "n": 29,
-       "t": "Wyoming, tras los disturbios provocados por la gira del \"cantamañanas\" Vito Quiles en Bilbao: \"¿Por qué el PP le tiene en tan alta estima?\"",
-       "f": "2026-10-26"
-      },
-      {
-       "n": 30,
-       "t": "Wyoming pide \"que los responsables políticos asuman sus responsabilidades\" tras el accidente de Toledo: \"Viajar en tren no debería ser una lotería\"",
-       "f": "2026-10-29"
-      },
-      {
-       "n": 31,
-       "t": "Wyoming carga contra las subidas de precios en el transporte tras la tragedia de Urda: \"El capitalismo necesita leyes, las empresas no tienen corazón\"",
-       "f": "2026-11-02"
-      },
-      {
-       "n": 32,
-       "t": "Wyoming asegura que Puente \"ha tomado la decisión correcta\" al dimitir: \"Las familias de las víctimas necesitaban un gesto\"",
-       "f": "2026-11-03"
-      },
-      {
-       "n": 33,
-       "t": "Wyoming compara la dimisión de Puente con la continuidad de Mazón tras la DANA: \"Feijóo le ovacionó y ahora dice que fue muy crítico con él\"",
-       "f": "2026-11-04"
-      },
-      {
-       "n": 34,
-       "t": "Wyoming comunica su jubilación desde el 'pico de la mesa': \"Solo he tardado 71 años en conseguir tumbarme a la bartola\"",
-       "f": "2026-11-05"
-      },
-      {
-       "n": 35,
-       "t": "Wyoming critica los vínculos del PP con Tel Aviv: \"Israel es a la paz lo que el rey emérito a la fidelidad conyugal\"",
-       "f": "2026-11-09"
-      },
-      {
-       "n": 36,
-       "t": "Wyoming pide el cierre de TikTok tras el escándalo de los casos de abuso sexual: \"¿A qué esperan para hacerlo?\"",
-       "f": "2026-11-10"
-      },
-      {
-       "n": 37,
-       "t": "Wyoming, sobre la huelga general: \"Lo importante no es contra quién iba, sino que fue un éxito y millones de trabajadores pararon\"",
-       "f": "2026-11-12"
-      },
-      {
-       "n": 38,
-       "t": "Wyoming tira de Santa Bárbara para cargar contra los negacionistas del cambio climático: \"Seguro que nos salva de Vox\"",
-       "f": "2026-11-16"
-      },
-      {
-       "n": 39,
-       "t": "Wyoming habla de la \"carcoma ultraderechista\" que promueve políticas como enviar a migrantes a Ruanda",
-       "f": "2026-11-17"
-      },
-      {
-       "n": 40,
-       "t": "Wyoming saca la calculadora con el sueldo de Garamendi y carga contra su petición de bajar el SMI: \"Cobra casi 30.000 euros al mes\"",
-       "f": "2026-11-18"
-      },
-      {
-       "n": 41,
-       "t": "Wyoming, sobre la \"relatividad\" en los procesos judiciales: \"En los que afectan al PSOE los jueces van a toda mecha, en los del PP no tienen prisa\"",
-       "f": "2026-11-23"
-      },
-      {
-       "n": 42,
-       "t": "Wyoming advierte del \"mimo con el que la Junta Electoral trata a Vox\" tras los últimos expedientes sancionadores abiertos",
-       "f": "2026-11-24"
-      },
-      {
-       "n": 43,
-       "t": "El alegato por los derechos humanos de Wyoming ante la crisis migratoria de El Hierro: \"Es vital que se aborde desde la empatía\"",
-       "f": "2026-11-25"
-      },
-      {
-       "n": 44,
-       "t": "Wyoming ironiza sobre la probable llegada de Vox al Gobierno: \"El salario mínimo hará honor a su nombre y la bandera rojigualda ondeará en todas nuestras rotondas\"",
-       "f": "2026-11-30"
-      },
-      {
-       "n": 45,
-       "t": "Wyoming, sobre la ola reaccionaria que se extiende por Europa: \"Es más difícil encontrar un gobierno de izquierdas que un calcetín limpio en un piso Erasmus\"",
-       "f": "2026-12-01"
-      },
-      {
-       "n": 46,
-       "t": "Wyoming critica la \"orden de neutralidad\" de Ayuso a los profesores: \"Para ella, explicar los derechos es adoctrinar pero llamar hijo de puta a Sánchez no lo es\"",
-       "f": "2026-12-02"
-      },
-      {
-       "n": 47,
-       "t": "Wyoming critica la xenofobia de Vox: \"Ha llegado al poder hablando de expulsar a migrantes como si fueran cosas sin derecho ni dignidad\"",
-       "f": "2026-12-03"
-      },
-      {
-       "n": 48,
-       "t": "Wyoming pide \"una Sanidad capaz de dar una respuesta eficaz\" tras conocerse que hay 900.000 españoles en listas de espera: \"La rapidez no es un capricho\"",
-       "f": "2026-12-07"
-      },
-      {
-       "n": 49,
-       "t": "Wyoming, sobre Feijóo y Abascal: \"Es probable que compartan un 100% del ADN político de la extrema derecha española\"",
-       "f": "2026-12-08"
-      },
-      {
-       "n": 50,
-       "t": "Wyoming pide acabar con la \"corrupción sistémica\" en la RFEF tras conocerse el supuesto sobresueldo de Louzán: \"Esperemos que el CSD aplique el VAR a esta jugada\"",
-       "f": "2026-12-09"
-      },
-      {
-       "n": 51,
-       "t": "Wyoming reivindica la figura de Pasqual Maragall frente a la ultraderecha: \"Optó por integrar identidades diferentes sin convertirlas en motivo de enfrentamiento\"",
-       "f": "2026-12-10"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "27826081",
-   "titulo": "Academia de gladiadores: la película",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-17",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
     "Familia"
    ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 15 min",
-   "sinopsis": "Los pequeños Hocus, Fracas, Rumpus y Arena acuden al Coliseo a ver luchar a su tío Deviatus, el mejor gladiador de Roma. Cuando descubren que le han tendido una trampa y está en peligro, no dudan un momento en lanzarse a la arena a luchar con él. El espectáculo de los cuatro niños es tan sorprendente que, cuando vencen, el Emperador les da como premio una isla, Cornucopia. Años después deciden fundar en ella una academia de gladiadores. El nuevo emperador romano teme que los cornucopianos puedan eclipsar sus juegos, así que los tienden una trampa… Las aventuras comienzan con el grito de los gladiadores Ave Cornucopia, los que van a morir… de risa ¡Te saludan!",
-   "poster": "https://image.tmdb.org/t/p/w342/bHDtm49WLTsKc5A5wXwdg26sPKv.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "10460",
-   "titulo": "Mis dobles, mi mujer y yo",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-17",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia",
-    "Fantasía",
-    "Ciencia ficción",
-    "Romance"
-   ],
-   "imdb": 6.1,
-   "rt": 49,
-   "duracion": "1 h 57 min",
-   "sinopsis": "Doug Kinney tiene un serio problema: no dispone de tiempo suficiente para dedicarse a su trabajo, a su esposa, a su hija e, incluso, a sí mismo. Conciliar su vida personal y profesional se ha transformado en algo imposible. Un experto en genética, el doctor Owen Leeds, le ofrecerá la solución definitiva a su problema: la clonación.",
-   "poster": "https://image.tmdb.org/t/p/w342/1IvIZFSKR5rMhg5Nm1UaNY2qwY4.jpg",
-   "reparto": [
-    {
-     "nombre": "Michael Keaton",
-     "foto": "https://image.tmdb.org/t/p/w185/tYSja1KByFnZ4Hkp3stPqkKHnNL.jpg"
-    },
-    {
-     "nombre": "Andie MacDowell",
-     "foto": "https://image.tmdb.org/t/p/w185/akeheO4i3cR1HpSU8yu9HrLcsKm.jpg"
-    },
-    {
-     "nombre": "Harris Yulin",
-     "foto": "https://image.tmdb.org/t/p/w185/3W758yxhdphzblpgDz4wKgLCriB.jpg"
-    },
-    {
-     "nombre": "Eugene Levy",
-     "foto": "https://image.tmdb.org/t/p/w185/epZE1ZohKhEFCdCKYFyvtJEj0I7.jpg"
-    },
-    {
-     "nombre": "Zack Duhame",
-     "foto": "https://image.tmdb.org/t/p/w185/mI6sdZQaeHDi3jXinS4g1jizywk.jpg"
-    },
-    {
-     "nombre": "Katie Schlossberg",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=SH2XDPI5664",
-   "temporadas_det": []
-  },
-  {
-   "id": "3793",
-   "titulo": "Barbarian",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-17",
-   "genero": "Terror",
-   "generos": [
-    "Terror",
-    "Misterio",
-    "Suspense"
-   ],
-   "imdb": 6.9,
-   "rt": 92,
-   "duracion": "1 h 43 min",
-   "sinopsis": "Una joven que viaja a Detroit para una entrevista de trabajo alquila una casa para pasar la noche. Pero cuando llega a altas horas de la noche, descubre que la casa está doblemente reservada y que un hombre extraño ya se está quedando allí. En contra de su buen juicio, decide pasar la noche allí, pero pronto descubre que hay mucho más que temer que un invitado inesperado.",
-   "poster": "https://image.tmdb.org/t/p/w342/1YyGqOsEkWjdkBMeUrxhtiLRvlD.jpg",
-   "reparto": [
-    {
-     "nombre": "Georgina Campbell",
-     "foto": "https://image.tmdb.org/t/p/w185/kgXHKjI728Nv7FLVf38S9QzHU2n.jpg"
-    },
-    {
-     "nombre": "Justin Long",
-     "foto": "https://image.tmdb.org/t/p/w185/7TGXeHw4o86IBm6xknQotpludXK.jpg"
-    },
-    {
-     "nombre": "Bill Skarsgård",
-     "foto": "https://image.tmdb.org/t/p/w185/xBXLx1m0uzhXIbY3wN8lmPGeUHl.jpg"
-    },
-    {
-     "nombre": "Richard Brake",
-     "foto": "https://image.tmdb.org/t/p/w185/JwsiErANShzPSdYsNoiNYdrSg1.jpg"
-    },
-    {
-     "nombre": "Matthew Patrick Davis",
-     "foto": "https://image.tmdb.org/t/p/w185/nBPGFdDyrlewIgiU5XFOIvNm08.jpg"
-    },
-    {
-     "nombre": "Jaymes Butler",
-     "foto": "https://image.tmdb.org/t/p/w185/i22INNLIiq0h3W26UwdcLed1O4N.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Dr89pmKrqkI",
-   "temporadas_det": []
-  },
-  {
-   "id": "27890422",
-   "titulo": "U2 Touch Down",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-17",
-   "genero": "Música",
-   "generos": [
-    "Música"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "9 min",
-   "sinopsis": "Legendary rockers U2 top off a football feast with a special live performance at halftime of the NFL's first-ever Thanksgiving Eve game in Los Angeles.",
-   "poster": "https://image.tmdb.org/t/p/w342/zbsnf1PuY3GRbLGK3mkrDanoXIb.jpg",
-   "reparto": [
-    {
-     "nombre": "Bono",
-     "foto": "https://image.tmdb.org/t/p/w185/p0TED4bMzyw00fxjiMnOARQOKvp.jpg"
-    },
-    {
-     "nombre": "The Edge",
-     "foto": "https://image.tmdb.org/t/p/w185/xPg1WGuLLCKzXhzzgd0r57d8GG5.jpg"
-    },
-    {
-     "nombre": "Adam Clayton",
-     "foto": "https://image.tmdb.org/t/p/w185/7YMNUrUte44ZajlvYbflpOKLZQo.jpg"
-    },
-    {
-     "nombre": "Larry Mullen Jr.",
-     "foto": "https://image.tmdb.org/t/p/w185/zL4CxIHJSeBeL324fBLraEPkbDN.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=ZNoRfvmTXSI",
-   "temporadas_det": []
-  },
-  {
-   "id": "27833748",
-   "titulo": "Hawaiian Gardens",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-17",
-   "genero": "Crimen",
-   "generos": [
-    "Crimen",
-    "Drama",
-    "Romance",
-    "Comedia"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 53 min",
-   "sinopsis": "Rosa, a high school student and avid reader, works in her parents taco joint. She falls in love with a visiting young German internet gangster, Baldi. Against the advice of her old mentor, the cult writer Shulzov, she follows Baldi into a dark forest in Germany where Baldi hides his big business.",
-   "poster": "https://image.tmdb.org/t/p/w342/lcsTttT8gAGgyy5KWycnbdVOTaN.jpg",
-   "reparto": [
-    {
-     "nombre": "André Eisermann",
-     "foto": "https://image.tmdb.org/t/p/w185/7yg9uAvBPhUWYpsCqJ4L6HUIb4a.jpg"
-    },
-    {
-     "nombre": "Valeria Hernandez",
-     "foto": "https://image.tmdb.org/t/p/w185/eE4r8J7TfVbdxxtFWU1RRanIHWy.jpg"
-    },
-    {
-     "nombre": "Richard Bradford",
-     "foto": "https://image.tmdb.org/t/p/w185/kGCq5DdgmhK5tL9P87SwmsJigPz.jpg"
-    },
-    {
-     "nombre": "Shareen Mitchell",
-     "foto": "https://image.tmdb.org/t/p/w185/wwJXzPFSHbLs1o4j5s7KEAkVjrt.jpg"
-    },
-    {
-     "nombre": "Tzi Ma",
-     "foto": "https://image.tmdb.org/t/p/w185/x4fz0LCIiBNGdil3nBYO22W7QJ0.jpg"
-    },
-    {
-     "nombre": "Richard Roundtree",
-     "foto": "https://image.tmdb.org/t/p/w185/9yZseMTfcRuQYp4Nt0qB7kBdEov.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "1086",
-   "titulo": "Salidos de cuentas",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-17",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia",
-    "Drama"
-   ],
-   "imdb": 6.4,
-   "rt": 39,
+   "imdb": 7.0,
+   "rt": 87,
    "duracion": "1 h 35 min",
-   "sinopsis": "Desesperado por llegar a casa para acompañar a su esposa embarazada, un arquitecto viaja desde Atlanta hasta Los Ángeles junto a un excéntrico e irritante desconocido.",
-   "poster": "https://image.tmdb.org/t/p/w342/dAGRc6NevtcsSFIkBjVn1GYRBdy.jpg",
+   "sinopsis": "Cuando el durante mucho tiempo perdido padre de Po aparece de repente, el dúo ya reunido viaja a un paraíso secreto de pandas para conocer a montones de nuevos e hilarantes osos. Pero cuando el villano sobrenatural Kai comienza a recorrer toda China venciendo a todos los maestros de kung fu, Po deberá hacer lo imposible: aprender a entrenar a una comunidad repleta de divertidos y torpes hermanos para formar el equipo definitivo de Kung Fu Pandas.",
+   "poster": "https://image.tmdb.org/t/p/w342/t11f8palNbICK9Ip5QLrUfhLJYq.jpg",
    "reparto": [
     {
-     "nombre": "Robert Downey Jr.",
-     "foto": "https://image.tmdb.org/t/p/w185/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
+     "nombre": "Jack Black",
+     "foto": "https://image.tmdb.org/t/p/w185/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
     },
     {
-     "nombre": "Zach Galifianakis",
-     "foto": "https://image.tmdb.org/t/p/w185/qsDfoUlRnXHUiqZeBPWHzmgmKGX.jpg"
+     "nombre": "Bryan Cranston",
+     "foto": "https://image.tmdb.org/t/p/w185/kNyTXGkiSP8W4Gs60hF7UoxZnWN.jpg"
     },
     {
-     "nombre": "Michelle Monaghan",
-     "foto": "https://image.tmdb.org/t/p/w185/z5j4HVHEYf1RR9eiz1QkcxaSExZ.jpg"
+     "nombre": "Dustin Hoffman",
+     "foto": "https://image.tmdb.org/t/p/w185/yFjTzJHE6AFbwQifOlnNDzmiwlq.jpg"
     },
     {
-     "nombre": "Jamie Foxx",
-     "foto": "https://image.tmdb.org/t/p/w185/zD8Nsy4Xrghp7WunwpCj5JKBPeU.jpg"
+     "nombre": "Angelina Jolie",
+     "foto": "https://image.tmdb.org/t/p/w185/bXNxIKcJ5cNNW8QFrBPWcfTSu9x.jpg"
     },
     {
-     "nombre": "Juliette Lewis",
-     "foto": "https://image.tmdb.org/t/p/w185/sSGCW01aUsYlVQhuk3XSY7cl6Ww.jpg"
+     "nombre": "J.K. Simmons",
+     "foto": "https://image.tmdb.org/t/p/w185/ScmKoJ9eiSUOthAt1PDNLi8Fkw.jpg"
     },
     {
-     "nombre": "Danny McBride",
-     "foto": "https://image.tmdb.org/t/p/w185/sVFPzl2t5QlGudQKWAszIWZCXZv.jpg"
+     "nombre": "Jackie Chan",
+     "foto": "https://image.tmdb.org/t/p/w185/nraZoTzwJQPHspAVsKfgl3RXKKa.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=hEtu68oxBfc",
-   "temporadas_det": []
-  },
-  {
-   "id": "68685",
-   "titulo": "Masterchef Junior España",
-   "tipo": "s",
-   "plataforma": "disney",
-   "estado": "upcoming",
-   "fecha": "2026-12-18",
-   "genero": "Reality",
-   "generos": [
-    "Reality"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "12 temporadas, 64 episodios",
-   "sinopsis": "Llega a Televisión Española 'MasterChef Junior', un programa emocionante, positivo e inspirador para los amantes de la cocina más pequeños. Tras el éxito de MasterChef, TVE prepara la versión de niños para encontrar a los mejores mini-cocineros de España. En 'MasterChef Junior', los niños de entre 8 y 12 años demostrarán que en la cocina no importa la edad. Talento, trabajo en equipo, pasión por la cocina y ganas de aprender serán lo más importante. Jordi Cruz, Pepe Rodríguez y Samantha repiten como jurado.",
-   "poster": "https://image.tmdb.org/t/p/w342/qW0l2WCnd9AgyxgqMSHa7T3VPf0.jpg",
-   "reparto": [
-    {
-     "nombre": "Samantha Vallejo-Nágera",
-     "foto": "https://image.tmdb.org/t/p/w185/3lHpLvIOmELG5VKBJrunYvvvz0J.jpg"
-    },
-    {
-     "nombre": "Pepe Rodríguez",
-     "foto": "https://image.tmdb.org/t/p/w185/aYgZX1YvMrhPwmS5Q9228QQaxee.jpg"
-    },
-    {
-     "nombre": "Jordi Cruz",
-     "foto": "https://image.tmdb.org/t/p/w185/x99xs9Cd3BHFI5FmjsILZKihNEY.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2013-12-23"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2013-12-25"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2013-12-30"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2014-01-06"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2014-12-30"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2015-01-06"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2015-01-13"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2015-01-20"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2015-01-27"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2015-02-03"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Gala 1 Parte I",
-       "f": "2015-12-01"
-      },
-      {
-       "n": 2,
-       "t": "Gala 1 Parte II",
-       "f": "2015-12-08"
-      },
-      {
-       "n": 3,
-       "t": "Gala 2",
-       "f": "2015-12-15"
-      },
-      {
-       "n": 4,
-       "t": "Gala 3 Parte I",
-       "f": "2015-12-22"
-      },
-      {
-       "n": 5,
-       "t": "Gala 3 Parte II",
-       "f": "2015-12-29"
-      },
-      {
-       "n": 6,
-       "t": "Gala 4",
-       "f": "2016-01-05"
-      },
-      {
-       "n": 7,
-       "t": "Gala 5",
-       "f": "2016-01-12"
-      },
-      {
-       "n": 8,
-       "t": "Gala 6",
-       "f": "2016-01-19"
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2016-12-20"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2012-12-25"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2012-12-27"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2016-12-03"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2016-01-10"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2016-01-17"
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2017-12-20"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2017-12-27"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2017-12-30"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2018-01-03"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2018-01-06"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2018-01-10"
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Programa 1",
-       "f": "2018-12-30"
-      },
-      {
-       "n": 2,
-       "t": "Programa 2",
-       "f": "2018-12-25"
-      },
-      {
-       "n": 3,
-       "t": "Programa 3",
-       "f": "2019-01-06"
-      },
-      {
-       "n": 4,
-       "t": "Programa 4",
-       "f": "2019-01-01"
-      },
-      {
-       "n": 5,
-       "t": "Programa  5 Semifinal",
-       "f": "2019-01-06"
-      },
-      {
-       "n": 6,
-       "t": "Programa 6 Final",
-       "f": "2019-01-13"
-      }
-     ]
-    },
-    {
-     "n": 7,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2019-12-23"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2019-12-25"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2020-01-03"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2020-01-10"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2020-01-17"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2020-01-24"
-      }
-     ]
-    },
-    {
-     "n": 8,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2020-12-15"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2020-12-22"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2020-12-29"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2021-01-05"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2021-01-12"
-      }
-     ]
-    },
-    {
-     "n": 9,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Programa 1",
-       "f": "2021-12-20"
-      },
-      {
-       "n": 2,
-       "t": "Programa 2",
-       "f": "2021-12-27"
-      },
-      {
-       "n": 3,
-       "t": "Programa 3",
-       "f": "2022-01-03"
-      },
-      {
-       "n": 4,
-       "t": "Programa 4",
-       "f": "2022-01-06"
-      }
-     ]
-    },
-    {
-     "n": 10,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Programa 1",
-       "f": "2023-12-11"
-      },
-      {
-       "n": 2,
-       "t": "Programa 2",
-       "f": "2023-12-12"
-      },
-      {
-       "n": 3,
-       "t": "Programa 3",
-       "f": "2023-12-18"
-      },
-      {
-       "n": 4,
-       "t": "Programa 4",
-       "f": "2023-12-26"
-      },
-      {
-       "n": 5,
-       "t": "Programa 5",
-       "f": "2024-01-02"
-      },
-      {
-       "n": 6,
-       "t": "Programa 6 - Final",
-       "f": "2024-01-03"
-      }
-     ]
-    },
-    {
-     "n": 11,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Programa 1",
-       "f": "2024-12-26"
-      },
-      {
-       "n": 2,
-       "t": "Programa 2",
-       "f": "2024-12-27"
-      },
-      {
-       "n": 3,
-       "t": "Programa 3",
-       "f": "2024-12-29"
-      },
-      {
-       "n": 4,
-       "t": "Programa 4",
-       "f": "2025-01-01"
-      },
-      {
-       "n": 5,
-       "t": "Programa 5",
-       "f": "2025-01-06"
-      },
-      {
-       "n": 6,
-       "t": "Programa 6",
-       "f": "2025-01-09"
-      }
-     ]
-    },
-    {
-     "n": 12,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Programa 1",
-       "f": "2026-12-18"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "24602067",
-   "titulo": "Super Troopers 3",
-   "tipo": "p",
-   "plataforma": "disney",
-   "estado": "upcoming",
-   "fecha": "2026-12-18",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia",
-    "Crimen",
-    "Misterio"
-   ],
-   "imdb": 5.8,
-   "rt": null,
-   "duracion": "1 h 44 min",
-   "sinopsis": "Siempre ávidos de acción, cinco policías del Estado de Vermont, demasiado entusiastas pero nada reconocidos, hacen de las suyas en la autopista.",
-   "poster": "https://image.tmdb.org/t/p/w342/VVU42nqsEmUtFpH1d9MHj5BIpF.jpg",
-   "reparto": [
-    {
-     "nombre": "Jay Chandrasekhar",
-     "foto": "https://image.tmdb.org/t/p/w185/kPBrBwm6BzUZhYPzdYcRwMPkgPf.jpg"
-    },
-    {
-     "nombre": "Kevin Heffernan",
-     "foto": "https://image.tmdb.org/t/p/w185/2FgG3oPF1A7d6W4KaNNZV7kJ83g.jpg"
-    },
-    {
-     "nombre": "Steve Lemme",
-     "foto": "https://image.tmdb.org/t/p/w185/iQnIsjeUA34B2w4EuM8mR1TglJZ.jpg"
-    },
-    {
-     "nombre": "Paul Soter",
-     "foto": "https://image.tmdb.org/t/p/w185/avsOygcEmFUB5INWGoexgaTJ2u0.jpg"
-    },
-    {
-     "nombre": "Erik Stolhanske",
-     "foto": "https://image.tmdb.org/t/p/w185/eVMov7majKwNO8eOMcwweaAnBJj.jpg"
-    },
-    {
-     "nombre": "Hannah Simone",
-     "foto": "https://image.tmdb.org/t/p/w185/vF2K5xd73ZvRhBjFuIfiSTLMNYB.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=cYFevn5frf0",
+   "trailer": "https://www.youtube.com/watch?v=yqN7nHM1YTA",
    "temporadas_det": []
   },
   {
@@ -9682,6 +6615,135 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=300JHUrEhN4",
    "temporadas_det": []
+  },
+  {
+   "id": "5072",
+   "titulo": "El informe Pelícano",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "upcoming",
+   "fecha": "2026-12-30",
+   "genero": "Suspense",
+   "generos": [
+    "Suspense",
+    "Drama"
+   ],
+   "imdb": 6.6,
+   "rt": null,
+   "duracion": "2 h 25 min",
+   "sinopsis": "Darby Shaw, una estudiante de Derecho, escribe un informe en el que analiza las posibles razones del reciente asesinato de dos jueces del Tribunal Supremo. Su informe, en principio descabellado, parece que toca material \"sensible\", pues pronto será objeto de una implacable persecución, de la que saldrá con vida gracias a la ayuda de un periodista que también quiere descubrir quiénes están detrás de esos asesinatos.",
+   "poster": "https://image.tmdb.org/t/p/w342/jZmGx7EST8HglBHeumXYqhNtrTo.jpg",
+   "reparto": [
+    {
+     "nombre": "Julia Roberts",
+     "foto": "https://image.tmdb.org/t/p/w185/fQacAdIa1WUNChQ6FgEko13eqOA.jpg"
+    },
+    {
+     "nombre": "Denzel Washington",
+     "foto": "https://image.tmdb.org/t/p/w185/jj2Gcobpopokal0YstuCQW0ldJ4.jpg"
+    },
+    {
+     "nombre": "Sam Shepard",
+     "foto": "https://image.tmdb.org/t/p/w185/mVR3Le1rSGIbQmld3Ve42RVFcyI.jpg"
+    },
+    {
+     "nombre": "John Heard",
+     "foto": "https://image.tmdb.org/t/p/w185/zjhcxrCFK4q0C1gtVmeN8FeqCw0.jpg"
+    },
+    {
+     "nombre": "Tony Goldwyn",
+     "foto": "https://image.tmdb.org/t/p/w185/A3hXimbzDtFxQ1PXNo8gG7RZeN4.jpg"
+    },
+    {
+     "nombre": "James B. Sikking",
+     "foto": "https://image.tmdb.org/t/p/w185/vovQGuc3Lcw6h7xECd2OhBCx78q.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=stABLuz3uds",
+   "temporadas_det": []
+  },
+  {
+   "id": "26597015",
+   "titulo": "Catedrales",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "upcoming",
+   "fecha": "2026-12-31",
+   "genero": "Drama",
+   "generos": [
+    "Drama",
+    "Crimen",
+    "Misterio"
+   ],
+   "imdb": 5.8,
+   "rt": null,
+   "duracion": "1 temporada, 6 episodios",
+   "sinopsis": "Una joven de 17 años es hallada quemada y descuartizada en un baldío de un barrio de clase media de Santiago de Chile. Por impericia policial el crimen queda impune hasta que treinta años más tarde la familia consigue organizar el rompecabezas del asesinato que les revela una relación prohibida y una cruel verdad.",
+   "poster": "https://image.tmdb.org/t/p/w342/7LQKFR1iOlIZkbDLbhcLOBWfmXk.jpg",
+   "reparto": [
+    {
+     "nombre": "Alfredo Castro",
+     "foto": "https://image.tmdb.org/t/p/w185/Rmp7RMej76wPBRK4KcSfD57H5z.jpg"
+    },
+    {
+     "nombre": "Paulina García",
+     "foto": "https://image.tmdb.org/t/p/w185/tNlCDdvzkGyvdv2SbWzkQdpV5xA.jpg"
+    },
+    {
+     "nombre": "Octavia Bernasconi",
+     "foto": "https://image.tmdb.org/t/p/w185/5m315lpoMJVeu5PKXX6AHJ52NVK.jpg"
+    },
+    {
+     "nombre": "Ignacia Baeza",
+     "foto": "https://image.tmdb.org/t/p/w185/5ZVEGrqmAsfsVD2dsJl7AGfS5KV.jpg"
+    },
+    {
+     "nombre": "Vivianne Dietz",
+     "foto": "https://image.tmdb.org/t/p/w185/i6rJiDXMKFNI4E8sC6ASBufLovZ.jpg"
+    },
+    {
+     "nombre": "Amparo Noguera",
+     "foto": "https://image.tmdb.org/t/p/w185/9VYxx11lDsWDoj0CcbHhTcymHA1.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "UNO",
+       "f": "2026-09-16"
+      },
+      {
+       "n": 2,
+       "t": "DOS",
+       "f": "2026-09-16"
+      },
+      {
+       "n": 3,
+       "t": "TRES",
+       "f": "2026-09-16"
+      },
+      {
+       "n": 4,
+       "t": "CUATRO",
+       "f": "2026-09-16"
+      },
+      {
+       "n": 5,
+       "t": "CINCO",
+       "f": "2026-09-16"
+      },
+      {
+       "n": 6,
+       "t": "SEIS",
+       "f": "2026-09-16"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
