@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T04:37:48+00:00",
+ "generado": "2026-12-19T11:44:12+00:00",
  "pais": "ES",
  "items": [
   {
@@ -1398,7 +1398,7 @@
    "imdb": null,
    "rt": null,
    "duracion": "1 h 22 min",
-   "sinopsis": "",
+   "sinopsis": "Labeled a charlatan by some and a healer by others, Dr. Anatoly Kashpirovsky captivated millions across 1980s and 90s Eastern Europe.",
    "poster": "https://image.tmdb.org/t/p/w342/9rBjNLh2rJccUOcNZRC5kUbG3LY.jpg",
    "reparto": [
     {
@@ -3589,98 +3589,6 @@
    "temporadas_det": []
   },
   {
-   "id": "14625902",
-   "titulo": "Una batalla tras otra",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-19",
-   "genero": "Suspense",
-   "generos": [
-    "Suspense",
-    "Crimen",
-    "Comedia"
-   ],
-   "imdb": 7.5,
-   "rt": null,
-   "duracion": "2 h 42 min",
-   "sinopsis": "Un ex revolucionario, tras años apartado de la lucha, se ve obligado a volver a la acción para enfrentar a viejos enemigos en un ambiente cargado de tensión política, racismo y violencia militar... Adaptación modernizada de la novela 'Vineland', de Thomas Pynchon (1990), sobre los movimientos radicales de los años sesenta.",
-   "poster": "https://image.tmdb.org/t/p/w342/iZ1499F6hYxDxiqioy8oSUaxipG.jpg",
-   "reparto": [
-    {
-     "nombre": "Leonardo DiCaprio",
-     "foto": "https://image.tmdb.org/t/p/w185/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg"
-    },
-    {
-     "nombre": "Sean Penn",
-     "foto": "https://image.tmdb.org/t/p/w185/9glqNTVpFpdN1nFklKaHPUyCwR6.jpg"
-    },
-    {
-     "nombre": "Chase Infiniti",
-     "foto": "https://image.tmdb.org/t/p/w185/2goENGgg9OCz7qjMmm0HNxV9Kjj.jpg"
-    },
-    {
-     "nombre": "Benicio del Toro",
-     "foto": "https://image.tmdb.org/t/p/w185/aYomJWx0B2B8ra6Rmgt8lr0XCrw.jpg"
-    },
-    {
-     "nombre": "Regina Hall",
-     "foto": "https://image.tmdb.org/t/p/w185/jiFZ4xNrvUUZLBHnJu71CvdN4kj.jpg"
-    },
-    {
-     "nombre": "Teyana Taylor",
-     "foto": "https://image.tmdb.org/t/p/w185/5b2dAuTsBejBsdm9SkWX4F7jG9w.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=u6GVb4p7oD4",
-   "temporadas_det": []
-  },
-  {
-   "id": "3086",
-   "titulo": "Brüno",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-19",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia"
-   ],
-   "imdb": 5.8,
-   "rt": null,
-   "duracion": "1 h 21 min",
-   "sinopsis": "Sacha Baron Cohen interpreta a Brüno, un reportero gay con cierta obsesión por la moda y por el culto al cuerpo. Brüno no sólo sembrará el caos y la controversia en el mundo de la moda para sacar a la luz sus miserias, sino que también ha dirigido sus cáusticos dardos hacia otros aspectos, caso de las estrellas que adoptan niños de otros continentes, los militares o las prácticas sadomaso.",
-   "poster": "https://image.tmdb.org/t/p/w342/wcUc7TYtsb72dHVb51sYaGIvQsr.jpg",
-   "reparto": [
-    {
-     "nombre": "Sacha Baron Cohen",
-     "foto": "https://image.tmdb.org/t/p/w185/bGzXHu8zwWqUY5gEExSh3deQd2j.jpg"
-    },
-    {
-     "nombre": "Gustaf Hammarsten",
-     "foto": "https://image.tmdb.org/t/p/w185/aDiOyuZzeyWc1WZLog5qO1nssBS.jpg"
-    },
-    {
-     "nombre": "Clifford Bañagale",
-     "foto": "https://image.tmdb.org/t/p/w185/r7ZO6aDxIXcoPxsWaoP9yNl1EMx.jpg"
-    },
-    {
-     "nombre": "Josh Meyers",
-     "foto": "https://image.tmdb.org/t/p/w185/WhY4Lr9d6QikXlrYeaFdyMmo1i.jpg"
-    },
-    {
-     "nombre": "Toby Holguin",
-     "foto": "https://image.tmdb.org/t/p/w185/4jjsgFJYudtaIaX7ITxiFoBEQlo.jpg"
-    },
-    {
-     "nombre": "Robert Huerta",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=79dJSf38D10",
-   "temporadas_det": []
-  },
-  {
    "id": "27919740",
    "titulo": "Untold: One Giant Upset",
    "tipo": "p",
@@ -5821,6 +5729,212 @@
      ]
     }
    ]
+  },
+  {
+   "id": "16245748",
+   "titulo": "YAIBA: Samurai Legend",
+   "tipo": "s",
+   "plataforma": "netflix",
+   "estado": "upcoming",
+   "fecha": "2027-01-01",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Animación",
+    "Ciencia ficción",
+    "Fantasía",
+    "Comedia"
+   ],
+   "imdb": 5.6,
+   "rt": null,
+   "duracion": "1 temporada, 24 episodios",
+   "sinopsis": "El viaje de un chico para convertirse en un verdadero samurái lo lleva desde su hogar en el bosque hasta una ajetreada ciudad llena de rivales, amistades y poderes ancestrales.",
+   "poster": "https://image.tmdb.org/t/p/w342/1jltcsz17CkfyhpcsSlmVC6pQGh.jpg",
+   "reparto": [
+    {
+     "nombre": "Minami Takayama",
+     "foto": "https://image.tmdb.org/t/p/w185/4Gunxt2UWnAX74ZoXKtqK2rI0e.jpg"
+    },
+    {
+     "nombre": "Manaka Iwami",
+     "foto": "https://image.tmdb.org/t/p/w185/leKMaCBswXG8u4mfQNQ7J3y6Xow.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=vanJ-gn2dQc",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "La presentación de Yaiba",
+       "f": "2025-04-05"
+      },
+      {
+       "n": 2,
+       "t": "Fujinken renacida",
+       "f": "2025-04-12"
+      },
+      {
+       "n": 3,
+       "t": "Otra espada mágica",
+       "f": "2025-04-19"
+      },
+      {
+       "n": 4,
+       "t": "El ataque de los Ocho Onis",
+       "f": "2025-04-26"
+      },
+      {
+       "n": 5,
+       "t": "Diversión en el Onsen",
+       "f": "2025-05-03"
+      },
+      {
+       "n": 6,
+       "t": "El hombre murciélago inesperado",
+       "f": "2025-05-10"
+      },
+      {
+       "n": 7,
+       "t": "La resurrección de Kojiro",
+       "f": "2025-05-17"
+      },
+      {
+       "n": 8,
+       "t": "La batalla de Ganryujima",
+       "f": "2025-05-24"
+      },
+      {
+       "n": 9,
+       "t": "El nacimiento del Corte del Trueno",
+       "f": "2025-05-31"
+      },
+      {
+       "n": 10,
+       "t": "Los reyes demonios de Onimaru",
+       "f": "2025-06-07"
+      },
+      {
+       "n": 11,
+       "t": "Raijinken vs. Fujinken",
+       "f": "2025-06-14"
+      },
+      {
+       "n": 12,
+       "t": "La llegada de Yamato Nadeshiko",
+       "f": "2025-06-21"
+      },
+      {
+       "n": 13,
+       "t": "En busca del orbe del Dios Dragón",
+       "f": "2025-06-28"
+      },
+      {
+       "n": 14,
+       "t": "La aparición del ninja Kotaro",
+       "f": "2025-07-12"
+      },
+      {
+       "n": 15,
+       "t": "¡El duelo! El mago contra Yaiba",
+       "f": "2025-07-19"
+      },
+      {
+       "n": 16,
+       "t": "Duelo de gigantes",
+       "f": "2025-07-26"
+      },
+      {
+       "n": 17,
+       "t": "El hombre de la escuela de la Sombra de Yagyu",
+       "f": "2025-08-02"
+      },
+      {
+       "n": 18,
+       "t": "Duelo épico en Kawanakajima",
+       "f": "2025-08-09"
+      },
+      {
+       "n": 19,
+       "t": "Entrenamiento especial para escapar del Orbe de la Oscuridad",
+       "f": "2025-08-16"
+      },
+      {
+       "n": 20,
+       "t": "Las artimañas del mono Basho",
+       "f": "2025-08-23"
+      },
+      {
+       "n": 21,
+       "t": "Esperando en la cima del monte Fuji",
+       "f": "2025-09-06"
+      },
+      {
+       "n": 22,
+       "t": "La encrucijada del corazón",
+       "f": "2025-09-13"
+      },
+      {
+       "n": 23,
+       "t": "¡Resurrección! El orbe del Dios Dragón",
+       "f": "2025-09-20"
+      },
+      {
+       "n": 24,
+       "t": "La invasora de la Luna",
+       "f": "2025-09-27"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8855837",
+   "titulo": "Cuestión de principios",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "upcoming",
+   "fecha": "2027-01-01",
+   "genero": "Suspense",
+   "generos": [
+    "Suspense",
+    "Drama"
+   ],
+   "imdb": 5.5,
+   "rt": null,
+   "duracion": "1 h 35 min",
+   "sinopsis": "2012, John Dalli, Comisario Europeo de Salud, es acusado de corrupción y tráfico de influencias en relación con la industria tabacalera. El eurodiputado francés José Bové, político inconformista y figura destacada del partido ecologista, sospecha de una trampa del fabricante de tabaco Swedish Match en la que podría estar implicado el presidente de la Comisión Europea, José Barroso. Solo contra todo pronóstico, decide investigar y desentrañar esta historia que sacudió los cimientos de todas las instituciones europeas.",
+   "poster": "https://image.tmdb.org/t/p/w342/mRAiHcDDhxyLeeZBTzwdJUQOkiM.jpg",
+   "reparto": [
+    {
+     "nombre": "Bouli Lanners",
+     "foto": "https://image.tmdb.org/t/p/w185/b5RO3EEJoLWyj5np5bGQBikAP3q.jpg"
+    },
+    {
+     "nombre": "Thomas VDB",
+     "foto": "https://image.tmdb.org/t/p/w185/8eGEk7cI7ZGrxOi6vdexZtMt9SX.jpg"
+    },
+    {
+     "nombre": "Céleste Brunnquell",
+     "foto": "https://image.tmdb.org/t/p/w185/cFupALXnIkDOOJPjqq0Vm1XJNp2.jpg"
+    },
+    {
+     "nombre": "Wim Willaert",
+     "foto": "https://image.tmdb.org/t/p/w185/wJrWt3jPitmSTlXtb2xDVl3fNAt.jpg"
+    },
+    {
+     "nombre": "Lisa Karlström",
+     "foto": "https://image.tmdb.org/t/p/w185/y9Auvm6APZZ9OenFzr3uLmkfazd.jpg"
+    },
+    {
+     "nombre": "Klaus Schreiber",
+     "foto": "https://image.tmdb.org/t/p/w185/qK80fIV5MHG6TEsiigEODoV2sFe.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
   }
  ]
 }
