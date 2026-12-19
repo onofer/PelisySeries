@@ -1,53 +1,7 @@
 {
- "generado": "2026-12-19T16:48:04+00:00",
+ "generado": "2026-12-19T21:02:33+00:00",
  "pais": "ES",
  "items": [
-  {
-   "id": "295",
-   "titulo": "Sin City: Ciudad del pecado",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-19",
-   "genero": "Crimen",
-   "generos": [
-    "Crimen",
-    "Suspense"
-   ],
-   "imdb": 7.8,
-   "rt": 76,
-   "duracion": "1 h 59 min",
-   "sinopsis": "Bienvenidos a Sin City, ciudad de policías corruptos, atractivas damas y vigilantes desesperados. Unos buscan venganza, otros redención, y algunos, buscan ambas cosas. Un universo de héroes inverosímiles que intentan hacer lo correcto. Sin City es una ciudad que vive entre la luz y la oscuridad, llena de personajes singulares.",
-   "poster": "https://image.tmdb.org/t/p/w342/u4MK2f3AgG6nlJdJPxtJKiCN3G6.jpg",
-   "reparto": [
-    {
-     "nombre": "Bruce Willis",
-     "foto": "https://image.tmdb.org/t/p/w185/w3aXr1e7gQCn8MSp1vW4sXHn99P.jpg"
-    },
-    {
-     "nombre": "Jessica Alba",
-     "foto": "https://image.tmdb.org/t/p/w185/hPoy6FRfiCIxguX3w2CoBbDoaEV.jpg"
-    },
-    {
-     "nombre": "Clive Owen",
-     "foto": "https://image.tmdb.org/t/p/w185/xlWpuLgwxMnZEVgV9OID1TkUNtP.jpg"
-    },
-    {
-     "nombre": "Mickey Rourke",
-     "foto": "https://image.tmdb.org/t/p/w185/i6vXukUwRsJa7S9yhZgoKt9xLDv.jpg"
-    },
-    {
-     "nombre": "Rutger Hauer",
-     "foto": "https://image.tmdb.org/t/p/w185/xyag0LbjocTwx2Ht7B3RofvCNMT.jpg"
-    },
-    {
-     "nombre": "Benicio del Toro",
-     "foto": "https://image.tmdb.org/t/p/w185/aYomJWx0B2B8ra6Rmgt8lr0XCrw.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=-kN3rEbRvGw",
-   "temporadas_det": []
-  },
   {
    "id": "27050",
    "titulo": "Karakuri Circus",
@@ -283,6 +237,52 @@
      ]
     }
    ]
+  },
+  {
+   "id": "295",
+   "titulo": "Sin City: Ciudad del pecado",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-19",
+   "genero": "Crimen",
+   "generos": [
+    "Crimen",
+    "Suspense"
+   ],
+   "imdb": 7.8,
+   "rt": 76,
+   "duracion": "1 h 59 min",
+   "sinopsis": "Bienvenidos a Sin City, ciudad de policías corruptos, atractivas damas y vigilantes desesperados. Unos buscan venganza, otros redención, y algunos, buscan ambas cosas. Un universo de héroes inverosímiles que intentan hacer lo correcto. Sin City es una ciudad que vive entre la luz y la oscuridad, llena de personajes singulares.",
+   "poster": "https://image.tmdb.org/t/p/w342/u4MK2f3AgG6nlJdJPxtJKiCN3G6.jpg",
+   "reparto": [
+    {
+     "nombre": "Bruce Willis",
+     "foto": "https://image.tmdb.org/t/p/w185/w3aXr1e7gQCn8MSp1vW4sXHn99P.jpg"
+    },
+    {
+     "nombre": "Jessica Alba",
+     "foto": "https://image.tmdb.org/t/p/w185/hPoy6FRfiCIxguX3w2CoBbDoaEV.jpg"
+    },
+    {
+     "nombre": "Clive Owen",
+     "foto": "https://image.tmdb.org/t/p/w185/xlWpuLgwxMnZEVgV9OID1TkUNtP.jpg"
+    },
+    {
+     "nombre": "Mickey Rourke",
+     "foto": "https://image.tmdb.org/t/p/w185/i6vXukUwRsJa7S9yhZgoKt9xLDv.jpg"
+    },
+    {
+     "nombre": "Rutger Hauer",
+     "foto": "https://image.tmdb.org/t/p/w185/xyag0LbjocTwx2Ht7B3RofvCNMT.jpg"
+    },
+    {
+     "nombre": "Benicio del Toro",
+     "foto": "https://image.tmdb.org/t/p/w185/aYomJWx0B2B8ra6Rmgt8lr0XCrw.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=-kN3rEbRvGw",
+   "temporadas_det": []
   },
   {
    "id": "295",
@@ -4125,20 +4125,20 @@
    "plataforma": "prime",
    "estado": "new",
    "fecha": "2026-12-19",
-   "genero": "Acción",
+   "genero": "Comedia",
    "generos": [
-    "Acción",
-    "Comedia"
+    "Comedia",
+    "Acción"
    ],
    "imdb": null,
    "rt": null,
    "duracion": "14 min",
    "sinopsis": "A hilarious comedy caper. A cab driver is stuck in a rut so when his friend offers him a job that's too good to be true, he seizes the opportunity.",
-   "poster": "https://cdn.movieofthenight.com/show/8656224/poster/vertical/en/240.jpg?Expires=1820731971&Signature=ZJA2FSZ1LZwsT3zsU9rjoPS902ZPvlDfkVnBVRB1hNsx67~gLJ2RzmzoR8j1w2ZpWjwjwGgF3-0TTJi6F4Mm2nFfGDtCC5LaYRFuU6KCFZa~YvHNw4guscE3FFsaEmwXZ5kruoofVhIVPHCf8VnRaliXF57RpotVOJ-POvwIXX3uoQAfVRL5O2S0bSOKsOOUgEMjdC5zM8llP-HKGRsZqUSnys4eWHd8ULjwyRPLTGDx31WwHPJpZ49lL6gaXBNhMBndk9JkR5ARYpBhac4-vcvRLou99HNRPo36yNIhxss7~3gkcNxCHYYugbrWA4Doaeaofq9T3SbnNv6asJjLug__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "poster": "https://image.tmdb.org/t/p/w342/vWPg7Ps4IWcYZhNPHDvboFpSGUf.jpg",
    "reparto": [
     {
      "nombre": "Michel Biel",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/ergeo2Drf1L5MkZOve9j2BowKPP.jpg"
     },
     {
      "nombre": "Anton Cisaruk",
@@ -4146,11 +4146,11 @@
     },
     {
      "nombre": "Ouassini Embarek",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/52wWbIrMi1KcsGB1UL6ydBGHNED.jpg"
     },
     {
      "nombre": "Anne Serra",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/iDMpTYv5YkxUiT03lzgKv1AsWWl.jpg"
     }
    ],
    "trailer": null,
@@ -4158,7 +4158,7 @@
   },
   {
    "id": "78510",
-   "titulo": "Terminal Island",
+   "titulo": "La isla sin retorno",
    "tipo": "p",
    "plataforma": "prime",
    "estado": "new",
@@ -4167,40 +4167,41 @@
    "generos": [
     "Acción",
     "Drama",
-    "Suspense"
+    "Suspense",
+    "Crimen"
    ],
    "imdb": 5.2,
    "rt": null,
    "duracion": "1 h 28 min",
-   "sinopsis": "An action thriller about convicted California killers who get sent to an island to die of natural causes when the death penalty is abolished.",
-   "poster": "https://cdn.movieofthenight.com/show/78510/poster/vertical/en/240.jpg?Expires=1820673688&Signature=aSwtYFCsMpg3z4hlgXc4lssChIhA2aZ5GcS2p9zNedGB8AalSnqGeTtoubFvWEcKen5ezrQHWnRfaCvKokfG8Chgwh0KXKrYpjNBMzQpu8YggQf0oM15XktzhIoQpvY2VUTykbmx4m1XKIAbNVcS3FxAsEO6C4PUZSzBCc23IFMKgnce0J5FkPF3zScHqwX2ACw6KCcpKV-McT3XHkhtcdDzQYUYw5B8pTuUI9g4HwbFCJX3IAMIwMkM1~Aqhrw1V1P1XUa0Uscl8tY2tAqANA9ofZH98rsCroZkcrwnorl12OI1vbOqwCABxP7KFbZV-4T1j3lHS8Tqi3Fx1THMWw__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "sinopsis": "Hombres y mujeres condenados de por vida por asesinato son abandonados a su suerte por el gobierno en una isla de donde es imposible salir. La terrible lucha por el poder, dentro de este getto produce las aberrantes situaciones.",
+   "poster": "https://image.tmdb.org/t/p/w342/kOn8fA4w2K6MKkRD4fZ6sJOQGJQ.jpg",
    "reparto": [
     {
      "nombre": "Don Marshall",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/qe4vytoKr8f3wNz4unWYNOC7YjB.jpg"
     },
     {
      "nombre": "Phyllis Davis",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/4eKwUoWSPW4PuMwIXwKWjNtnCcj.jpg"
     },
     {
      "nombre": "Ena Hartman",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/7vrkesabHY2i30eZFdxYa6BVExR.jpg"
     },
     {
      "nombre": "Marta Kristen",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/AuGTCrE9UqJ6QK9dmhbkMsLJTvj.jpg"
     },
     {
      "nombre": "Barbara Leigh",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/8MuZ8K2GhXSG48qILbEuXTtJh5z.jpg"
     },
     {
      "nombre": "Randy Boone",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/nBCvyXTg8N9jka6wQ0mJGoYggko.jpg"
     }
    ],
-   "trailer": null,
+   "trailer": "https://www.youtube.com/watch?v=f78XcIxAzfU",
    "temporadas_det": []
   },
   {
@@ -4210,18 +4211,54 @@
    "plataforma": "prime",
    "estado": "new",
    "fecha": "2026-12-19",
-   "genero": "Animación",
+   "genero": "Familia",
    "generos": [
-    "Animación"
+    "Familia"
    ],
    "imdb": null,
    "rt": null,
    "duracion": "1 temporada, 6 episodios",
    "sinopsis": "Pumuckl hält es nicht länger allein in der Werkstatt aus. Neugierig bricht der Kobold zu einem Abenteuer auf und landet nach einer unfreiwilligen Bootsfahrt auf der Isar mitten in München. Vom Englischen Garten beginnt seine turbulente Reise zurück. Auf der Suche sorgt Pumuckl für Trubel, Streiche und überraschende Begegnungen - verspielt, frech und doch immer mit Herz und Sinn für Gerechtigkeit.",
-   "poster": "https://cdn.movieofthenight.com/show/24973864/poster/vertical/en/240.jpg?Expires=1844985775&Signature=bIDLSOPjtIE7WLmApyxPq9B~3g8CY9Le0wPxO-op4-cWbyPyFqB8Lj4FN2MjPJtnbh2EpzrbpqZkbMCQ9X~ZTNDugv2xe2CEN2Pcrk~pc37hegIBBu4Rff1Dz8yUVWzwlwvppGPlyT7nQxYDex4toQXjaV6dU0sVQ~tbAYI0ZF-50qlUuAOKaWd2OarAoxJ0hFx6uzRFFhhAsi0xj7i1WuSffVHfIXAX5UTit4bi3-2RpaSLwDCxShglPWmoNqu1RVtQ7LzMHpyrhA~GNcD8g-KbkkjUrcw2x1frRe5-myxeYvqtXdgKHS6RGUiNSg4uQuhIiwn3eaEvyRIWvLrSsg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "poster": "https://image.tmdb.org/t/p/w342/nvzAiBWYmfGYDnSfD7iPh7dFutk.jpg",
    "reparto": [],
    "trailer": null,
-   "temporadas_det": []
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2026-04-01"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2026-04-01"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2026-04-01"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2026-04-01"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2026-04-01"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2026-04-01"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "244123",
@@ -4230,19 +4267,22 @@
    "plataforma": "prime",
    "estado": "new",
    "fecha": "2026-12-19",
-   "genero": "Drama",
+   "genero": "Música",
    "generos": [
+    "Música",
+    "Película de TV",
+    "Comedia",
     "Drama"
    ],
    "imdb": null,
    "rt": null,
-   "duracion": "1 h 12 min",
-   "sinopsis": "A simple-minded man on the outs with his wife and her family must take a large amount of his father-in-law's hard-earned money to buy a house, in the belief that home-ownership will make him responsible and respectable. Instead, he throws it away on a mad spending spree with his daughter.",
-   "poster": "https://cdn.movieofthenight.com/show/244123/poster/vertical/en/240.jpg?Expires=1821977904&Signature=YPn6ue01xqK~2LvktuNUHQKJbguI9VYuklttIDQA2iim-U7nnOM-oASs-RAym~wNI13~pQ2tSqSlgrhDkKgxWs1oKHM1oqPLTAFMB5aDVtBdGEUjzrVzg40zK5IN~OkxENQIebBcTO3yavd5SpNI1PO-5UmGwd1TB-jtBJbFbRv3zCEaKP0QwBxlvF55JBsCm8kKCAxNA9w80Jl1-oPuh~iwNuraMQidD1daVcGjxNTgi7qRNHGEzfLYT8PRgFVLf8gAS4sk4MLIthnoMbVPXajZJEeu5dI-KTcUTAuwZ4QrIjuxMy6ib8AQxj3WEl~zOoxek5HFc5QmhFj9-OA3Uw__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "duracion": "1 h 10 min",
+   "sinopsis": "Mavis sueña con tener su casa propia, y el sueño parece finalmente al alcance, cuando su padre le presta los ahorros de toda su vida para el depósito. Sin embargo, su esposo Arthur tiene otros sueños y decide pasar con su hija Emmy un día fantástico, descubriendo que prefiere unas horas de felicidad a una vida llena de convencionalismos. Telefilme producido como parte de la serie británica 'The Wednesday Play' un ciclo de antologías dramáticas de la BBC para la cual Loach dirigió 10 producciones (telefilmes o episodios independientes) antes de dar el salto definitivo al cine comercial.",
+   "poster": "https://image.tmdb.org/t/p/w342/72Ty2RnF406Hq3AliaRFpXwqglq.jpg",
    "reparto": [
     {
      "nombre": "Ken Jones",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/5az42cjAysih1ht5kZK4Lvc9wp5.jpg"
     },
     {
      "nombre": "Maureen Ampleford",
@@ -4262,7 +4302,7 @@
     },
     {
      "nombre": "Janie Booth",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/5IQYb1JtUsHDgSOsgEPdlGUO58i.jpg"
     }
    ],
    "trailer": null,
@@ -4270,38 +4310,40 @@
   },
   {
    "id": "27807496",
-   "titulo": "The Bolshoi Ballet: Swan Lake",
+   "titulo": "Большой Театр: балет Лебединое озеро",
    "tipo": "p",
    "plataforma": "prime",
    "estado": "new",
    "fecha": "2026-12-19",
-   "genero": "",
-   "generos": [],
+   "genero": "Música",
+   "generos": [
+    "Música"
+   ],
    "imdb": null,
    "rt": null,
-   "duracion": "2 h 04 min",
-   "sinopsis": "",
-   "poster": "https://cdn.movieofthenight.com/show/27807496/poster/vertical/en/240.jpg?Expires=1828209044&Signature=LU-VDXvuBzWbez33bY9~x~a1u2buovprGvgjhOBo8LSZ9eGSYobdm5-lSD-X1kugl5lztUTWjg2Rgwdp0zNfYtfgiZiAjShMvFWBsEpzTKAYQYX1goe24nPZ8Z5bPAMmT8sx1jeaau0BkYhGu-VZtyVnUAcLIEnB6oFAeTTHM6dhLMWT3T0z6odd2Ae800dz6JkE54z-fZ579K0BoR9-HTea2RqiKvj1Ygu4SbhCRClI2r4SpkxgApzVb07Hg-blk9J6r-imtXisPI~fHZeJJUKQGXt4l-LIbFi445TP5w~q0HTf01L9nwDHT594j2x0-17Oug8jGET5JZCQPeFF8g__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "duracion": "2 h 05 min",
+   "sinopsis": "Con la famosa y líricamente conmovedora partitura de Tchaikovsky, la querida obra maestra que representa el amor trágico del Lago de los Cisnes es interpretada a la perfección por el virtuosismo incomparable del gran Ballet Bolshoi de Rusia con la Orquesta del Teatro Bolshoi. Grabada a principios de 2015, esta presentación en vivo brinda la oportunidad de ver la manifestación moderna de esta legendaria compañía de ballet con la bailarina principal Svetlana Zakharova junto con Denis Rodkin y Artemy Belyakov, entre otros, presentándonos a la nueva generación del Bolshoi.",
+   "poster": "https://image.tmdb.org/t/p/w342/lRIdr6tRGzJ9CyRIRTufX3QRNab.jpg",
    "reparto": [
     {
      "nombre": "Svetlana Zakharova",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/5zKnggtdk1ylWnBwwOQEkuOGlcY.jpg"
     },
     {
      "nombre": "Denis Rodkin",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/sQcOthoRQrfrYCIJHuJ1mgKIJHf.jpg"
     },
     {
      "nombre": "Artemy Belyakov",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/fCImVDYABYnzZJVMeWsLnyxJC6s.jpg"
     },
     {
-     "nombre": "Igor Tsvirko",
-     "foto": null
+     "nombre": "Игорь Цвирко",
+     "foto": "https://image.tmdb.org/t/p/w185/ihgJHW2wy5VplYovm6M7ujuRry8.jpg"
     },
     {
      "nombre": "Alexei Loparevich",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/XTv3i3hAkIeEPEChimvNDhLM9z.jpg"
     },
     {
      "nombre": "Bolshoi Theatre Orchestra",
@@ -4326,11 +4368,11 @@
    "rt": null,
    "duracion": "1 h 05 min",
    "sinopsis": "",
-   "poster": "https://cdn.movieofthenight.com/show/25374590/poster/vertical/en/240.jpg?Expires=1814608895&Signature=HkVDU16Volnoml~u3Wt9lj9XyVwY74sKMxvNSDGRmpfHjkMerBe9gYLHb1gZMH3FokqimgWiBmgJpZlZuC~wKgJ8etVmT5CBevnAuJmYBHiFwIZBCqq6ntgimkjQmWi9O8Jin8e72sjdzzBZTZ2yACGAgF5OwLPcITIrNyv7lvRtdXXBIb-e4D9OO~-1yXp48GZokZK9OA9nEMsUho4p2jYo~4z9efsUivNGT6SeV64T-09jOEy6bEuETI7nTt5jKPxYqh7GjDFTZNX30iPiVoDme5NMmP0ea~Hv-oL2DdHZ6xz6UdX7lVdMb6Fi7CdfvaOkjzV0ql~lMF7qy14N5A__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "poster": "https://image.tmdb.org/t/p/w342/eWjUbRJHRNlnT3I2ndwQYQimNtt.jpg",
    "reparto": [
     {
      "nombre": "Gabriel Murillo",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/ySPVaR34JXw5Ni5UAxPVM8twyNM.jpg"
     }
    ],
    "trailer": null,
@@ -4338,73 +4380,95 @@
   },
   {
    "id": "27889",
-   "titulo": "Blue Hawaii",
+   "titulo": "Amor en Hawai",
    "tipo": "p",
    "plataforma": "prime",
    "estado": "new",
    "fecha": "2026-12-19",
-   "genero": "Comedia",
+   "genero": "Música",
    "generos": [
-    "Comedia"
+    "Música",
+    "Comedia",
+    "Romance"
    ],
    "imdb": 6.0,
-   "rt": null,
-   "duracion": "1 h 37 min",
-   "sinopsis": "A pineapple tycoon's rebellious son turns into an island tour guide with his girlfriend.",
-   "poster": "https://cdn.movieofthenight.com/show/27889/poster/vertical/en/240.jpg?Expires=1820726178&Signature=hyZdr8MpljgA9F~b0LnFNL5PIm9zMjdQgOBMk~XgeWKv5r6g4zLNf8pnnanDtsChRPm0n7t9BAJz~SiWdTCsFqNnpkVuK-zJB9c6VmaTXpumJ-2-qY97kZdn--OxK8M0thZKHqHe0FEHRL6ciskmIcf1jFy3qHdczAR6Qla9pgE7YuYkzF-TvxyI7shOABcJokLDZJKoQba8klrAhQwv1V4KvALZ2bPQyXnOFmxFSM5qp5YNVsUPFw9HUeQ2-zPQQ-pfuCrgAuUfCq4zsEPeXk399Caq87KgznXOc~QaFVwBMvSNRvFhEfn7PavFOKxra7MupFjHbICXMMD4GkXR-Q__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "rt": 30,
+   "duracion": "1 h 42 min",
+   "sinopsis": "Tras servir al ejército de su país, el joven Chad Gates regresa a Honolulu. Chad demuestra muy poco interés en el negocio familiar, él prefiere trabajar como guía turístico. Esto le permite cantar y bailar, que es lo que a él le gusta, y sobre todo, estar junto a las mujeres más hermosas de Hawai.",
+   "poster": "https://image.tmdb.org/t/p/w342/ycfTBVoefr1oDxwd9aQWN0xCiJQ.jpg",
    "reparto": [
     {
      "nombre": "Elvis Presley",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/psf1wJUw48ALsfV3tN31FX0mDW5.jpg"
     },
     {
      "nombre": "Joan Blackman",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/1XRmJcQIlUp5V0MWxvPwxkb4A0T.jpg"
     },
     {
      "nombre": "Angela Lansbury",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/gGAWbfMqhJnXzC8dRLeOSXOo9vO.jpg"
     },
     {
      "nombre": "Nancy Walters",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/bY65JindgaZFFiuopZfGrS5eQ8C.jpg"
     },
     {
      "nombre": "Roland Winters",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/3dZQ2NzZwvgOVODs3WxmqrtfWU3.jpg"
     },
     {
      "nombre": "John Archer",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/jPAC6lUpT4aHIW9vIMpZsHAMd1c.jpg"
     }
    ],
-   "trailer": null,
+   "trailer": "https://www.youtube.com/watch?v=tlGa7L_fqy0",
    "temporadas_det": []
   },
   {
    "id": "19840455",
-   "titulo": "In the Name of the Father",
+   "titulo": "Be-Shem Ha-Av",
    "tipo": "s",
    "plataforma": "prime",
    "estado": "new",
    "fecha": "2026-12-19",
-   "genero": "Crimen",
+   "genero": "Documental",
    "generos": [
-    "Crimen",
     "Documental"
    ],
    "imdb": null,
    "rt": null,
    "duracion": "1 temporada, 3 episodios",
    "sinopsis": "",
-   "poster": "https://cdn.movieofthenight.com/show/19840455/poster/vertical/en/240.jpg?Expires=1821548074&Signature=Dd85yS7PLNAO6Mm7gLjX72eh5xDnt88kBbfMhoz51gU4auPmk26EYpbh7qIegFQdqXOvfw4mAHokYu1gDV4sNv60qDarGEc-PXunkXtE~0yAXS6sgwjUhYRjUZLImrx4EG1cppdmW6dn4CuDr~fAJPHx4pRCii5RA8Ucqvw7xYdN5M8JDUQRIDYE9Ee9rqg380ClT5B5HlCK7~g1JXliKAy2gIYqRLjkQxNh-nu2V-tSX~RBurJmabVwhadrykD4ybY-oF-KeEf4pRDX~YPXMdBqUej7a8x~YPrYm~usfGB~OyRBRdV2typfU7es1XwxhJgGCpqSelfOskDNDIeNxQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "poster": "https://image.tmdb.org/t/p/w342/jzIPFrURwT8R90vAyMyRRg10Q2x.jpg",
    "reparto": [],
    "trailer": null,
-   "temporadas_det": []
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2023-03-15"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2023-03-22"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2023-03-29"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "32431",
-   "titulo": "Save the Last Dance 2",
+   "titulo": "Espera al último baile 2",
    "tipo": "p",
    "plataforma": "prime",
    "estado": "new",
@@ -4412,26 +4476,26 @@
    "genero": "Drama",
    "generos": [
     "Drama",
-    "Música",
+    "Familia",
     "Romance"
    ],
    "imdb": 5.2,
    "rt": null,
-   "duracion": "1 h 31 min",
-   "sinopsis": "Sara follows her dream and becomes a star student at Juilliard, but is torn between her love for traditional ballet and her passion for hip-hop, complicated further by her new love, hip-hop musician Miles. (Drama Movies)",
-   "poster": "https://cdn.movieofthenight.com/show/32431/poster/vertical/en/240.jpg?Expires=1821966029&Signature=ZecTCoQgAqTVzbLjZpo72Fzjoq6Vp7GB-9onbtD5~NlFj0e~ePrY-vcoLWlx4qfmjMhJf43W3mv3W8kJ0GSIZ0YEUSICvPK60RAwn~N4oxy~oLv064~RxUv5hYjpdkuXkr1A~YrpuXy-6npmu23lt0kMuzCo~VeaUEApdSzqlyUrxXWpzGmuYm54oCd9ByniuGRZquf1wCe2Smh7ecmrTK7Ebc~i67JFhbalJxbc~SOwM~wnzPTogdSMBgjinAItM0oAMfit~~3nVQi-xRvcypBBGwPKDBRPBZUc8TsKbkeW~yOH4DRbWugk1R0mSKIzQY-WdE4aDlQv8RwqpgLwxg__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "duracion": "1 h 30 min",
+   "sinopsis": "La continuación del \"Espera al último baile\" tiene lugar en Nueva York, cuando Sarah (Izabella Miko) se encuentra a punto de convertir en realidad sus sueños. Su entrega se pone a prueba cuando se enfrenta a un dilema: su talento por la danza clásica o su gran pasión por el hip-hop urbano... ¿Ha de seguir el consejo del sexy e inteligente músico Miles Sultana (Columbus Short) o los de su instructora Monique Delacroix (Jacqueline Bisset)?",
+   "poster": "https://image.tmdb.org/t/p/w342/izlmAKALLh1GeKyo4iYAK5S0t0B.jpg",
    "reparto": [
     {
      "nombre": "Izabella Miko",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/yTf0iElNuezeDf3EF1SqF91Un8e.jpg"
     },
     {
      "nombre": "Columbus Short",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/rUHCNAvu9xOmBP7i9jAABR7j5cg.jpg"
     },
     {
      "nombre": "Jacqueline Bisset",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/oFAb5GVuP5mE2yEUZ6m70YiGIPw.jpg"
     },
     {
      "nombre": "Maria Brooks",
@@ -4439,14 +4503,14 @@
     },
     {
      "nombre": "Aubrey Dollar",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/peTaoNxX0YR9uv6xHdBAMfCq34N.jpg"
     },
     {
      "nombre": "Ian Brennan",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/vTlp8Ho8imcf3IB03dqp9S1HmXC.jpg"
     }
    ],
-   "trailer": null,
+   "trailer": "https://www.youtube.com/watch?v=MjSRcCPTfGU",
    "temporadas_det": []
   },
   {
@@ -4456,44 +4520,45 @@
    "plataforma": "prime",
    "estado": "new",
    "fecha": "2026-12-19",
-   "genero": "Drama",
+   "genero": "Música",
    "generos": [
-    "Drama",
     "Música",
+    "Drama",
+    "Familia",
     "Romance"
    ],
    "imdb": 5.5,
    "rt": null,
-   "duracion": "1 h 36 min",
-   "sinopsis": "After losing her place at a prestigious academy, a struggling dancer puts friends, family and faith on the line to produce an innovative hip hop ballet. Adrenalin fueled performances take the classic setting of Romeo and Juliet from the hot streets of Verona to urban New York. Directed by Bille Woodruff, \"Honey 3\" stars Cassie Ventura.",
-   "poster": "https://cdn.movieofthenight.com/show/67214/poster/vertical/en/240.jpg?Expires=1820730934&Signature=DXKx3TJ0DQTxLKSs6hEUiAvoUH1ZGidzHlhYevXKmQDgHER~oLA8h2ci21sqUcN-vynUA8IOvmFkujw4gyKpbAfrRnWUxa1oBKIVrx4g1jmHZJBE98uG1NhRP9V-AhwKH7euLRho0~PgP3zbpGvZm7mNgv2ime35bN6PZP-VZBabgfU30yqsxca61cpWDo3RTDN0mess4OkK4pHY-qTzPhNxBann52bPfd~Zy8skqf1yOOXtSqlFUR9VI1d22FKr2W63Yad8~JPpVUbZLX2vyP6dc0XKZRzSfBCKpK-2MxOW-6PPKTiVZHtGmB~k1H7R2HrLqYxNGMsW6354yri6GQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "duracion": "1 h 37 min",
+   "sinopsis": "Mientras asiste a la universidad en Cape Town, Melea Martin se siente limitada por las estrictas políticas de la escuela, y decide establecerse por su cuenta. Buscando una manera de utilizar su talento como bailarina e inspirar a la comunidad de su alrededor, Melea entra en un teatro…",
+   "poster": "https://image.tmdb.org/t/p/w342/8wYOCz5vUgvFcpSRxHMK60PvIBY.jpg",
    "reparto": [
     {
      "nombre": "Cassie Ventura",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/hrKZTgQyvPJBh2t9WvBWgpdaqE8.jpg"
     },
     {
      "nombre": "Kenny Wormald",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/d6rZAX2jea3HUjv1bBbXdLCipR.jpg"
     },
     {
      "nombre": "Dena Kaplan",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/c9KwgfHAvh3rab6uF4XJ9pYTg5h.jpg"
     },
     {
      "nombre": "Bobby Lockwood",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/umELfjA9r3N6YXwREFvUcXHQJt2.jpg"
     },
     {
      "nombre": "Sibongile Mlambo",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/qRLKTs8ZlEV7zIAdKnVmbx4giV4.jpg"
     },
     {
      "nombre": "Sivuyile Ngesi",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/9TGcHzxGHWcQUTq2oAEaJbbqrj9.jpg"
     }
    ],
-   "trailer": null,
+   "trailer": "https://www.youtube.com/watch?v=JyZQLpqtOVc",
    "temporadas_det": []
   },
   {
@@ -4509,9 +4574,9 @@
    ],
    "imdb": null,
    "rt": null,
-   "duracion": "1 h 52 min",
+   "duracion": "1 h 54 min",
    "sinopsis": "To win the girl and a major talent show, a teen beatmaker must team up with a masked janitor-DJ after his attempt to go viral goes horribly wrong.",
-   "poster": "https://cdn.movieofthenight.com/show/25912328/poster/vertical/en/240.jpg?Expires=1820622894&Signature=TGnU9M~tX2eieagq5uZOhoyVbVOsCfN~QqSdtAT5tGkBcnGYMSbV94Htch8BMvp5A5tuYniszUtOh7slFPvxBRZ8cuJ4Mzf3Qd4cjWJgS5XKVkkisGzbL22sSOojPIyIpBRUQlYptdgzgIlvuWOsNWXiaEU3MAtggrkk9siZNOClr~0GP9nOgPiUnP5MsC2Naq~SFi7RWCCj6rv4MfuhBa9aOPbPYDd2lu9ZK2DjN7PDmm0jDTTTkXJtf0Dr~a2G2GdETjyPoiWrMR6rBvt7O-qJ2FuvQDXUw8QIsDmD3AleVZyMl~rON7ifQ4UxyNGPtjDJFOzI4RB62pfgUVEI~g__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "poster": "https://image.tmdb.org/t/p/w342/mQKlUX1YmCoKMjcdv9B11oUN3ad.jpg",
    "reparto": [
     {
      "nombre": "Felipe Albors",
@@ -4519,7 +4584,7 @@
     },
     {
      "nombre": "Didi Romero",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/n62A8oHw8dqTeBwqGFb7SeZnrj5.jpg"
     },
     {
      "nombre": "Adan Allende",
@@ -4527,7 +4592,7 @@
     },
     {
      "nombre": "Fernando Allende",
-     "foto": null
+     "foto": "https://image.tmdb.org/t/p/w185/i1iAWnOWrkqj7uo5315DEAlfWai.jpg"
     },
     {
      "nombre": "Junior Alvarez",
@@ -4538,53 +4603,7 @@
      "foto": null
     }
    ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "23913",
-   "titulo": "Joyful Noise",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia",
-    "Música"
-   ],
-   "imdb": 5.9,
-   "rt": null,
-   "duracion": "1 h 57 min",
-   "sinopsis": "To win a national competition, a church musical director must learn to work with an opinionated widow and shake up the choir’s musical approach.",
-   "poster": "https://cdn.movieofthenight.com/show/23913/poster/vertical/en/240.jpg?Expires=1844942446&Signature=BRXKE6d7DPA51BkIxBUwBz5N0vxd-eeJBEsKDS3piVA6jDbb1uvuS-YfJ2pXwQ-934kQA40kX1LmmZzFZqsnlJXP-2S44yWr~2h2bDJig4UhQ8AQ0-iqTtFWFRQPcc1uV4DhRoULh~2lktdgm-ZZXiYPQf81KRYox9IX3YxSl0AdGqeO6oqDr0e2DvpPgqmSh3hSy2cXoqullqEbBeZVT~f7g00~YR2QvnWmzjC8t0EydutaX7gKqKlW~uE~5F3lONcjEc0xXHEyP3C1kh-mM2Dj1Tbl6q283IzfZ1bFxh4PgKmqpT0qfpV6kcypd8961jMOjC9hoAQ3-R1-gOhDGg__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "reparto": [
-    {
-     "nombre": "Queen Latifah",
-     "foto": null
-    },
-    {
-     "nombre": "Dolly Parton",
-     "foto": null
-    },
-    {
-     "nombre": "Keke Palmer",
-     "foto": null
-    },
-    {
-     "nombre": "Jeremy Jordan",
-     "foto": null
-    },
-    {
-     "nombre": "Dexter Darden",
-     "foto": null
-    },
-    {
-     "nombre": "Courtney B. Vance",
-     "foto": null
-    }
-   ],
-   "trailer": null,
+   "trailer": "https://www.youtube.com/watch?v=byLMDKJxhAk",
    "temporadas_det": []
   },
   {
