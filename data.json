@@ -1,143 +1,7 @@
 {
- "generado": "2026-12-20T17:03:42+00:00",
+ "generado": "2026-12-20T21:19:37+00:00",
  "pais": "ES",
  "items": [
-  {
-   "id": "20442",
-   "titulo": "Terror en el pueblo fantasma",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Misterio",
-   "generos": [
-    "Misterio",
-    "Documental",
-    "Reality"
-   ],
-   "imdb": 5.7,
-   "rt": null,
-   "duracion": "2 temporadas, 12 episodios",
-   "sinopsis": "Los investigadores paranormales Tim Wood y Sapphire Sandalo buscan la verdad que hay detrás de una aparición en un rancho inhóspito de Montana.",
-   "poster": "https://image.tmdb.org/t/p/w342/nE2XSq6uKwHcd8SmJUFTDguh8zQ.jpg",
-   "reparto": [
-    {
-     "nombre": "Sapphire Sandalo",
-     "foto": null
-    },
-    {
-     "nombre": "Tim Wood",
-     "foto": "https://image.tmdb.org/t/p/w185/pjmb58La6uIFzmhekdSzCat5eA4.jpg"
-    },
-    {
-     "nombre": "Sarah Lemos",
-     "foto": "https://image.tmdb.org/t/p/w185/y3WiQC5PJ8SSBE6usluGof2iBGb.jpg"
-    },
-    {
-     "nombre": "Scott Di Lalla",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=cV9nQg2ZuKc",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2022-03-11"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2022-03-18"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2022-03-25"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2022-04-01"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2022-04-08"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2022-04-15"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2023-09-28"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2023-10-05"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2023-10-12"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2023-10-19"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2023-10-26"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2023-11-02"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "27773743",
-   "titulo": "Andrew Tate: Icon or Toxic? A Faking It Special",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Documental",
-   "generos": [
-    "Documental",
-    "Crimen"
-   ],
-   "imdb": 4.7,
-   "rt": null,
-   "duracion": "44 min",
-   "sinopsis": "Analysing the disturbing secrets of the world’s most controversial influencer, as he faces charges of rape and human trafficking.",
-   "poster": "https://image.tmdb.org/t/p/w342/bdhDYT3A6bu8hiI9acmj3YM77Ey.jpg",
-   "reparto": [
-    {
-     "nombre": "Andrew Tate",
-     "foto": "https://image.tmdb.org/t/p/w185/ssWtttZktmgfdZl976bV9AHMVm4.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
   {
    "id": "109243",
    "titulo": "La isla del tesoro",
@@ -180,235 +44,6 @@
     {
      "nombre": "Christopher Benjamin",
      "foto": "https://image.tmdb.org/t/p/w185/q5n2itp6aUHnGU4tBRSwVyL6ta7.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "22532718",
-   "titulo": "Lively vs Baldoni: Enfrentamiento en Hollywood",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": 5.1,
-   "rt": null,
-   "duracion": "51 min",
-   "sinopsis": "Lively y Baldoni en crisis tras demandas y acusaciones. ¿Es Lively una víctima que se defiende o es Baldoni el blanco de una narrativa premeditada?",
-   "poster": "https://image.tmdb.org/t/p/w342/9yAPZYBgC2uIGiEigx41h5uzcrb.jpg",
-   "reparto": [
-    {
-     "nombre": "Blake Lively",
-     "foto": "https://image.tmdb.org/t/p/w185/oWQG50XE8uTYYskUOs5LLj4dMZS.jpg"
-    },
-    {
-     "nombre": "Justin Baldoni",
-     "foto": "https://image.tmdb.org/t/p/w185/a7Z3lA96nyZswEc80nXAKCWfXn1.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=tZe-Ti9TsGw",
-   "temporadas_det": []
-  },
-  {
-   "id": "7543526",
-   "titulo": "Reforma en la granja",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Reality",
-   "generos": [
-    "Reality"
-   ],
-   "imdb": 5.4,
-   "rt": null,
-   "duracion": "3 temporadas, 22 episodios",
-   "sinopsis": "Jonathan, que ha renovado más de 200 casas, preserva cuidadosamente paso a paso la artesanía original y el encanto histórico de las casas clásicas, al mismo tiempo que moderniza los diseños, actualiza los interiores y brinda a sus clientes infinitas razones para alegrarse.",
-   "poster": "https://image.tmdb.org/t/p/w342/5mzyRe2JdrDYaQ7OLIBdU3x7uux.jpg",
-   "reparto": [
-    {
-     "nombre": "Jonathan Knight",
-     "foto": "https://image.tmdb.org/t/p/w185/mItoYNUaFLAG6U9cjnoqoN1XSV2.jpg"
-    },
-    {
-     "nombre": "Kristina Crestin",
-     "foto": "https://image.tmdb.org/t/p/w185/9eqKGKvhWvEoDaIbAufqvsvyfsv.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Zi-At7AjaLU",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2021-03-03"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2021-03-10"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2021-03-17"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2021-03-24"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2021-03-31"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2021-04-07"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2022-08-24"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2022-08-31"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2022-09-07"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2022-09-14"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2022-09-21"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2022-09-28"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2022-10-05"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2022-10-12"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2024-04-23"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2024-04-30"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2024-05-07"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2024-05-14"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2024-05-21"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2024-05-28"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2024-06-04"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2024-06-11"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "99611",
-   "titulo": "La historia de Ronda Rousey: A través de los ojos de mi padre",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": 5.6,
-   "rt": null,
-   "duracion": "1 h 44 min",
-   "sinopsis": "Este documental narra el ascenso de Ronda Rousey, exolímpica y campeona de la UFC, a la categoría de icono del mundo de las artes marciales mixtas.",
-   "poster": "https://image.tmdb.org/t/p/w342/wc8dRp07HrUjjbkexdo5wij8vip.jpg",
-   "reparto": [
-    {
-     "nombre": "Ronda Rousey",
-     "foto": "https://image.tmdb.org/t/p/w185/hA0eakCSGlXnQRTaZUY0W4yUmMq.jpg"
-    },
-    {
-     "nombre": "Pete Antico",
-     "foto": "https://image.tmdb.org/t/p/w185/eG7VI6yLvSfPxTGKsv3vRaNCCHl.jpg"
-    },
-    {
-     "nombre": "Gary Stretch",
-     "foto": "https://image.tmdb.org/t/p/w185/4J4nE44FVP6DMOKcDkWid5kWhO8.jpg"
-    },
-    {
-     "nombre": "Gene LeBell",
-     "foto": "https://image.tmdb.org/t/p/w185/f5p6gWqunqhK4clAgG1agI3Xzhp.jpg"
-    },
-    {
-     "nombre": "Lucia Rijker",
-     "foto": "https://image.tmdb.org/t/p/w185/6v7Ec32c70aJWJqkuq4UrMxxEj7.jpg"
-    },
-    {
-     "nombre": "John McCarthy",
-     "foto": "https://image.tmdb.org/t/p/w185/zD3DRaqAnWfuEH75D7E3VqqiWf.jpg"
     }
    ],
    "trailer": null,
@@ -1296,6 +931,171 @@
    ]
   },
   {
+   "id": "20442",
+   "titulo": "Terror en el pueblo fantasma",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-20",
+   "genero": "Misterio",
+   "generos": [
+    "Misterio",
+    "Documental",
+    "Reality"
+   ],
+   "imdb": 5.7,
+   "rt": null,
+   "duracion": "2 temporadas, 12 episodios",
+   "sinopsis": "Los investigadores paranormales Tim Wood y Sapphire Sandalo buscan la verdad que hay detrás de una aparición en un rancho inhóspito de Montana.",
+   "poster": "https://image.tmdb.org/t/p/w342/nE2XSq6uKwHcd8SmJUFTDguh8zQ.jpg",
+   "reparto": [
+    {
+     "nombre": "Sapphire Sandalo",
+     "foto": null
+    },
+    {
+     "nombre": "Tim Wood",
+     "foto": "https://image.tmdb.org/t/p/w185/pjmb58La6uIFzmhekdSzCat5eA4.jpg"
+    },
+    {
+     "nombre": "Sarah Lemos",
+     "foto": "https://image.tmdb.org/t/p/w185/y3WiQC5PJ8SSBE6usluGof2iBGb.jpg"
+    },
+    {
+     "nombre": "Scott Di Lalla",
+     "foto": null
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=cV9nQg2ZuKc",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2022-03-11"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2022-03-18"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2022-03-25"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2022-04-01"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2022-04-08"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2022-04-15"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2023-09-28"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2023-10-05"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2023-10-12"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2023-10-19"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2023-10-26"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2023-11-02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "27773743",
+   "titulo": "Andrew Tate: Icon or Toxic? A Faking It Special",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-20",
+   "genero": "Documental",
+   "generos": [
+    "Documental",
+    "Crimen"
+   ],
+   "imdb": 4.7,
+   "rt": null,
+   "duracion": "44 min",
+   "sinopsis": "Analysing the disturbing secrets of the world’s most controversial influencer, as he faces charges of rape and human trafficking.",
+   "poster": "https://image.tmdb.org/t/p/w342/bdhDYT3A6bu8hiI9acmj3YM77Ey.jpg",
+   "reparto": [
+    {
+     "nombre": "Andrew Tate",
+     "foto": "https://image.tmdb.org/t/p/w185/ssWtttZktmgfdZl976bV9AHMVm4.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "22532718",
+   "titulo": "Lively vs Baldoni: Enfrentamiento en Hollywood",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-20",
+   "genero": "Documental",
+   "generos": [
+    "Documental"
+   ],
+   "imdb": 5.1,
+   "rt": null,
+   "duracion": "51 min",
+   "sinopsis": "Lively y Baldoni en crisis tras demandas y acusaciones. ¿Es Lively una víctima que se defiende o es Baldoni el blanco de una narrativa premeditada?",
+   "poster": "https://image.tmdb.org/t/p/w342/9yAPZYBgC2uIGiEigx41h5uzcrb.jpg",
+   "reparto": [
+    {
+     "nombre": "Blake Lively",
+     "foto": "https://image.tmdb.org/t/p/w185/oWQG50XE8uTYYskUOs5LLj4dMZS.jpg"
+    },
+    {
+     "nombre": "Justin Baldoni",
+     "foto": "https://image.tmdb.org/t/p/w185/a7Z3lA96nyZswEc80nXAKCWfXn1.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=tZe-Ti9TsGw",
+   "temporadas_det": []
+  },
+  {
    "id": "16254426",
    "titulo": "Harpoon Hunters",
    "tipo": "s",
@@ -1361,6 +1161,206 @@
        "n": 9,
        "t": "Episodio 9",
        "f": "2025-03-21"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "99611",
+   "titulo": "La historia de Ronda Rousey: A través de los ojos de mi padre",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-20",
+   "genero": "Documental",
+   "generos": [
+    "Documental"
+   ],
+   "imdb": 5.6,
+   "rt": null,
+   "duracion": "1 h 44 min",
+   "sinopsis": "Este documental narra el ascenso de Ronda Rousey, exolímpica y campeona de la UFC, a la categoría de icono del mundo de las artes marciales mixtas.",
+   "poster": "https://image.tmdb.org/t/p/w342/wc8dRp07HrUjjbkexdo5wij8vip.jpg",
+   "reparto": [
+    {
+     "nombre": "Ronda Rousey",
+     "foto": "https://image.tmdb.org/t/p/w185/hA0eakCSGlXnQRTaZUY0W4yUmMq.jpg"
+    },
+    {
+     "nombre": "Pete Antico",
+     "foto": "https://image.tmdb.org/t/p/w185/eG7VI6yLvSfPxTGKsv3vRaNCCHl.jpg"
+    },
+    {
+     "nombre": "Gary Stretch",
+     "foto": "https://image.tmdb.org/t/p/w185/4J4nE44FVP6DMOKcDkWid5kWhO8.jpg"
+    },
+    {
+     "nombre": "Gene LeBell",
+     "foto": "https://image.tmdb.org/t/p/w185/f5p6gWqunqhK4clAgG1agI3Xzhp.jpg"
+    },
+    {
+     "nombre": "Lucia Rijker",
+     "foto": "https://image.tmdb.org/t/p/w185/6v7Ec32c70aJWJqkuq4UrMxxEj7.jpg"
+    },
+    {
+     "nombre": "John McCarthy",
+     "foto": "https://image.tmdb.org/t/p/w185/zD3DRaqAnWfuEH75D7E3VqqiWf.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "7543526",
+   "titulo": "Reforma en la granja",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-20",
+   "genero": "Reality",
+   "generos": [
+    "Reality"
+   ],
+   "imdb": 5.4,
+   "rt": null,
+   "duracion": "3 temporadas, 22 episodios",
+   "sinopsis": "Jonathan, que ha renovado más de 200 casas, preserva cuidadosamente paso a paso la artesanía original y el encanto histórico de las casas clásicas, al mismo tiempo que moderniza los diseños, actualiza los interiores y brinda a sus clientes infinitas razones para alegrarse.",
+   "poster": "https://image.tmdb.org/t/p/w342/5mzyRe2JdrDYaQ7OLIBdU3x7uux.jpg",
+   "reparto": [
+    {
+     "nombre": "Jonathan Knight",
+     "foto": "https://image.tmdb.org/t/p/w185/mItoYNUaFLAG6U9cjnoqoN1XSV2.jpg"
+    },
+    {
+     "nombre": "Kristina Crestin",
+     "foto": "https://image.tmdb.org/t/p/w185/9eqKGKvhWvEoDaIbAufqvsvyfsv.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=Zi-At7AjaLU",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2021-03-03"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2021-03-10"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2021-03-17"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2021-03-24"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2021-03-31"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2021-04-07"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2022-08-24"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2022-08-31"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2022-09-07"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2022-09-14"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2022-09-21"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2022-09-28"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2022-10-05"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2022-10-12"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2024-04-23"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2024-04-30"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2024-05-07"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2024-05-14"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2024-05-21"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2024-05-28"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2024-06-04"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2024-06-11"
       }
      ]
     }
@@ -6567,189 +6567,6 @@
    "temporadas_det": []
   },
   {
-   "id": "232792",
-   "titulo": "Tarzán y el arco iris",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Aventura",
-   "generos": [
-    "Aventura"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 27 min",
-   "sinopsis": "Dos guerreros se disputan la elección de la jefatura de la tribu. Para ser elegidos tendrán que traer a la tribu el Gran Dios Verde, una estatua que se encuentra oculta. Tarzán ayuda al hijo del jefe, enfrentándose a los cazadores malvados que también andan trás la estatua. (FILMAFFINITY)",
-   "poster": "https://image.tmdb.org/t/p/w342/hTDT4zuczw7nU3Dnh1FhVXDptBZ.jpg",
-   "reparto": [
-    {
-     "nombre": "Steve Hawkes",
-     "foto": "https://image.tmdb.org/t/p/w185/6D2KgYIohIOpAcCKc8cgVULyKIm.jpg"
-    },
-    {
-     "nombre": "Kitty Swan",
-     "foto": "https://image.tmdb.org/t/p/w185/lV7b0jiw1gRX72mtuIktg9N4Dao.jpg"
-    },
-    {
-     "nombre": "Robin Aristorenas",
-     "foto": null
-    },
-    {
-     "nombre": "Peter Lee Lawrence",
-     "foto": null
-    },
-    {
-     "nombre": "Ángel del Pozo",
-     "foto": "https://image.tmdb.org/t/p/w185/npNdAhldYxaFX0WuqL0cydFznr2.jpg"
-    },
-    {
-     "nombre": "Agata Flori",
-     "foto": "https://image.tmdb.org/t/p/w185/g6pgSsHnQv2xnRI7U6fXmGFeBrf.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=F2IdPeuOyN4",
-   "temporadas_det": []
-  },
-  {
-   "id": "30900",
-   "titulo": "Hombres de élite",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Acción",
-    "Suspense"
-   ],
-   "imdb": 5.3,
-   "rt": 0,
-   "duracion": "1 h 37 min",
-   "sinopsis": "Un equipo de electricistas de alta tensión es de repente alcanzado por una terrible tormenta mientras se encuentran reparando un complejo eléctrico.",
-   "poster": "https://image.tmdb.org/t/p/w342/r2kCUYGvzoEsWKGWGMOoSzOzgex.jpg",
-   "reparto": [
-    {
-     "nombre": "John Travolta",
-     "foto": "https://image.tmdb.org/t/p/w185/ap8eEYfBKTLixmVVpRlq4NslDD5.jpg"
-    },
-    {
-     "nombre": "Kate Bosworth",
-     "foto": "https://image.tmdb.org/t/p/w185/ezaM2jsyrxXWVFN1SbH3UfAgZaG.jpg"
-    },
-    {
-     "nombre": "Devon Sawa",
-     "foto": "https://image.tmdb.org/t/p/w185/yvMbpZ0UFQ1IBwlWm8quCA6fNc5.jpg"
-    },
-    {
-     "nombre": "Julie Benz",
-     "foto": "https://image.tmdb.org/t/p/w185/4rLq98jWRAOJIMzGZW0bB5Y6fGX.jpg"
-    },
-    {
-     "nombre": "Ryan Robbins",
-     "foto": "https://image.tmdb.org/t/p/w185/kZrq5a760JU1kHuxQ7Q8YCgsOr6.jpg"
-    },
-    {
-     "nombre": "Matt Bellefleur",
-     "foto": "https://image.tmdb.org/t/p/w185/6cNOcXhcmL6Uhq2dYriMfpGSjBs.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=nEz8Z_G8SBk",
-   "temporadas_det": []
-  },
-  {
-   "id": "222411",
-   "titulo": "Los esclavos más fuertes del mundo",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Historia",
-   "generos": [
-    "Historia",
-    "Aventura"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 36 min",
-   "sinopsis": "La odisea de un tribuno perseguido injustamente, y la lucha que emprende en pos de su reivindicación pública.",
-   "poster": "https://image.tmdb.org/t/p/w342/m7b6II1tfq7J0NQUt5w5r7iWY8X.jpg",
-   "reparto": [
-    {
-     "nombre": "Roger Browne",
-     "foto": "https://image.tmdb.org/t/p/w185/uCPBoKih2RQDmPn9oN5htdoMz7B.jpg"
-    },
-    {
-     "nombre": "Gordon Mitchell",
-     "foto": "https://image.tmdb.org/t/p/w185/egzMP5LPg6WiO45nSGlOyfhaTsb.jpg"
-    },
-    {
-     "nombre": "Arnaldo Fabrizio",
-     "foto": null
-    },
-    {
-     "nombre": "Scilla Gabel",
-     "foto": "https://image.tmdb.org/t/p/w185/eDhCJ0doSLLr0LkXyl4ouRVQLGW.jpg"
-    },
-    {
-     "nombre": "Aldo Pini",
-     "foto": "https://image.tmdb.org/t/p/w185/5Uio1LdiyuTjtLO9GUOAi9WwjVr.jpg"
-    },
-    {
-     "nombre": "Alfredo Rizzo",
-     "foto": "https://image.tmdb.org/t/p/w185/zXk9W7YeOtbdR3UzNYQAMu4paHh.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "212475",
-   "titulo": "Duelo en el Amazonas",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Aventura",
-   "generos": [
-    "Aventura"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 31 min",
-   "sinopsis": "Un piloto de una línea comercial brasileña desaparece en la selva. Dos amigos suyos organizan una expedición para encontrarlo. Por si fueran pocos los peligros de la selva amazónica, tres miembros de la expedición tienen otro objetivo: robar una diosa de oro. (FILMAFFINITY)",
-   "poster": "https://image.tmdb.org/t/p/w342/6dRo9uoOQSFY5XBvgQRcTFBP1us.jpg",
-   "reparto": [
-    {
-     "nombre": "Pierre Brice",
-     "foto": "https://image.tmdb.org/t/p/w185/fJGOEJ6udYxiRFXQIoUqdoTz1Yw.jpg"
-    },
-    {
-     "nombre": "Gillian Hills",
-     "foto": "https://image.tmdb.org/t/p/w185/cVgJcjHZgsjfifZBJzelwS90l3G.jpg"
-    },
-    {
-     "nombre": "René Deltgen",
-     "foto": "https://image.tmdb.org/t/p/w185/A18Utvlx9obkdhKdoMEACcKG8JQ.jpg"
-    },
-    {
-     "nombre": "Harald Juhnke",
-     "foto": "https://image.tmdb.org/t/p/w185/6anvIqLF53VKmFe5t41Mqj4bOC2.jpg"
-    },
-    {
-     "nombre": "Emma Penella",
-     "foto": "https://image.tmdb.org/t/p/w185/fEFQvO6BW6AZADRweewrTmWbeAq.jpg"
-    },
-    {
-     "nombre": "Hans von Borsody",
-     "foto": "https://image.tmdb.org/t/p/w185/lcSF4eJJO4ynZMrKmNUO8mPBq6h.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
    "id": "24600749",
    "titulo": "Frutos prohibidos",
    "tipo": "p",
@@ -7063,7 +6880,7 @@
     "Suspense",
     "Crimen"
    ],
-   "imdb": 7.4,
+   "imdb": 7.3,
    "rt": null,
    "duracion": "2 h 21 min",
    "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
