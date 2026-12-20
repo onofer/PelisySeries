@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T11:51:26+00:00",
+ "generado": "2026-12-20T17:03:42+00:00",
  "pais": "ES",
  "items": [
   {
@@ -113,77 +113,6 @@
    ]
   },
   {
-   "id": "16254426",
-   "titulo": "Harpoon Hunters",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Reality",
-   "generos": [
-    "Reality"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 temporada, 9 episodios",
-   "sinopsis": "It's one man, one spear, versus one of the fastest fish in the ocean: the bluefin tuna. Off Cape Cod's shores, multi-generational fishermen fight to support their families in America's last derby fishery -- a single bluefin can earn upwards of $10,000.",
-   "poster": "https://image.tmdb.org/t/p/w342/1VUYNNqhofHnBd716qA8Xe8G1IA.jpg",
-   "reparto": [],
-   "trailer": "https://www.youtube.com/watch?v=1Q3fA0pNhjo",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2025-01-24"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2025-01-31"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2025-02-07"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2025-02-14"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2025-02-21"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2025-02-28"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2025-03-07"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2025-03-14"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2025-03-21"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "27773743",
    "titulo": "Andrew Tate: Icon or Toxic? A Faking It Special",
    "tipo": "p",
@@ -207,6 +136,82 @@
     }
    ],
    "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "109243",
+   "titulo": "La isla del tesoro",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-20",
+   "genero": "Aventura",
+   "generos": [
+    "Aventura",
+    "Familia",
+    "Acción"
+   ],
+   "imdb": 5.1,
+   "rt": 31,
+   "duracion": "1 h 31 min",
+   "sinopsis": "Adaptación de la célebre novela de aventuras de Robert Louis Stevenson (1850-1894), que fue publicada en 1883. Jim Hawkins es un muchacho que trabaja en la posada de sus padres. Un día aparece por allí Bill Brown, un viejo marinero que huye de sus antiguos camaradas. Tiene una cicatriz en el rostro y un viejo cofre que contiene el plano de un tesoro. Al morir, se lo entrega a Jim.",
+   "poster": "https://image.tmdb.org/t/p/w342/lgLwBnRIXpj4f7Yz1cQp7He0ZQB.jpg",
+   "reparto": [
+    {
+     "nombre": "Jack Palance",
+     "foto": "https://image.tmdb.org/t/p/w185/sRr2YPa1IElRE1vG1PQcgLrS9om.jpg"
+    },
+    {
+     "nombre": "Kevin Zegers",
+     "foto": "https://image.tmdb.org/t/p/w185/zRjasG4NXxKbe6e1c4enivAvfcH.jpg"
+    },
+    {
+     "nombre": "Sarah Holland",
+     "foto": null
+    },
+    {
+     "nombre": "Pax Lohan",
+     "foto": null
+    },
+    {
+     "nombre": "Anthony Booth",
+     "foto": "https://image.tmdb.org/t/p/w185/qKdk7EFxFRkurP56fXmqkQqQlDm.jpg"
+    },
+    {
+     "nombre": "Christopher Benjamin",
+     "foto": "https://image.tmdb.org/t/p/w185/q5n2itp6aUHnGU4tBRSwVyL6ta7.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "22532718",
+   "titulo": "Lively vs Baldoni: Enfrentamiento en Hollywood",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-20",
+   "genero": "Documental",
+   "generos": [
+    "Documental"
+   ],
+   "imdb": 5.1,
+   "rt": null,
+   "duracion": "51 min",
+   "sinopsis": "Lively y Baldoni en crisis tras demandas y acusaciones. ¿Es Lively una víctima que se defiende o es Baldoni el blanco de una narrativa premeditada?",
+   "poster": "https://image.tmdb.org/t/p/w342/9yAPZYBgC2uIGiEigx41h5uzcrb.jpg",
+   "reparto": [
+    {
+     "nombre": "Blake Lively",
+     "foto": "https://image.tmdb.org/t/p/w185/oWQG50XE8uTYYskUOs5LLj4dMZS.jpg"
+    },
+    {
+     "nombre": "Justin Baldoni",
+     "foto": "https://image.tmdb.org/t/p/w185/a7Z3lA96nyZswEc80nXAKCWfXn1.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=tZe-Ti9TsGw",
    "temporadas_det": []
   },
   {
@@ -404,129 +409,6 @@
     {
      "nombre": "John McCarthy",
      "foto": "https://image.tmdb.org/t/p/w185/zD3DRaqAnWfuEH75D7E3VqqiWf.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "111025",
-   "titulo": "Nico, el unicornio",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Fantasía",
-   "generos": [
-    "Fantasía",
-    "Familia",
-    "Aventura"
-   ],
-   "imdb": 5.3,
-   "rt": null,
-   "duracion": "1 h 38 min",
-   "sinopsis": "La historia se centra en Billy Hastings, un chico de once años cuya vida da un giro de 180 grados cuando su pierna sufre un daño irreversible por culpa del golpe de un conductor borracho. Billy y su madre, Julie, se mudan a una nueva ciudad, con la esperanza de escapar de los malos recuerdos que les trae el accidente",
-   "poster": "https://image.tmdb.org/t/p/w342/uWcRYM0GIAYPRvCoPEfI8RH3m7p.jpg",
-   "reparto": [
-    {
-     "nombre": "Kevin Zegers",
-     "foto": "https://image.tmdb.org/t/p/w185/zRjasG4NXxKbe6e1c4enivAvfcH.jpg"
-    },
-    {
-     "nombre": "Anne Archer",
-     "foto": "https://image.tmdb.org/t/p/w185/y1uFANprVvJ9cCqVKSl0umIpIXw.jpg"
-    },
-    {
-     "nombre": "Elisha Cuthbert",
-     "foto": "https://image.tmdb.org/t/p/w185/qvBpzq3BjIexYKoJD8kpcT0JrTE.jpg"
-    },
-    {
-     "nombre": "Pierre Chagnon",
-     "foto": "https://image.tmdb.org/t/p/w185/iqdvHnF92IvhLfiT7ZcKpYiK5u8.jpg"
-    },
-    {
-     "nombre": "Martin Neufeld",
-     "foto": "https://image.tmdb.org/t/p/w185/vFgAPMZEMyaRMcbBDwrEteXqGUv.jpg"
-    },
-    {
-     "nombre": "Johnny Morina",
-     "foto": "https://image.tmdb.org/t/p/w185/aCkyW20QjhzJGXTF1Bgb6IZ8Wyr.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "22532718",
-   "titulo": "Lively vs Baldoni: Enfrentamiento en Hollywood",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": 5.1,
-   "rt": null,
-   "duracion": "51 min",
-   "sinopsis": "Lively y Baldoni en crisis tras demandas y acusaciones. ¿Es Lively una víctima que se defiende o es Baldoni el blanco de una narrativa premeditada?",
-   "poster": "https://image.tmdb.org/t/p/w342/9yAPZYBgC2uIGiEigx41h5uzcrb.jpg",
-   "reparto": [
-    {
-     "nombre": "Blake Lively",
-     "foto": "https://image.tmdb.org/t/p/w185/oWQG50XE8uTYYskUOs5LLj4dMZS.jpg"
-    },
-    {
-     "nombre": "Justin Baldoni",
-     "foto": "https://image.tmdb.org/t/p/w185/a7Z3lA96nyZswEc80nXAKCWfXn1.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=tZe-Ti9TsGw",
-   "temporadas_det": []
-  },
-  {
-   "id": "109243",
-   "titulo": "La isla del tesoro",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Aventura",
-   "generos": [
-    "Aventura",
-    "Familia",
-    "Acción"
-   ],
-   "imdb": 5.1,
-   "rt": 31,
-   "duracion": "1 h 31 min",
-   "sinopsis": "Adaptación de la célebre novela de aventuras de Robert Louis Stevenson (1850-1894), que fue publicada en 1883. Jim Hawkins es un muchacho que trabaja en la posada de sus padres. Un día aparece por allí Bill Brown, un viejo marinero que huye de sus antiguos camaradas. Tiene una cicatriz en el rostro y un viejo cofre que contiene el plano de un tesoro. Al morir, se lo entrega a Jim.",
-   "poster": "https://image.tmdb.org/t/p/w342/lgLwBnRIXpj4f7Yz1cQp7He0ZQB.jpg",
-   "reparto": [
-    {
-     "nombre": "Jack Palance",
-     "foto": "https://image.tmdb.org/t/p/w185/sRr2YPa1IElRE1vG1PQcgLrS9om.jpg"
-    },
-    {
-     "nombre": "Kevin Zegers",
-     "foto": "https://image.tmdb.org/t/p/w185/zRjasG4NXxKbe6e1c4enivAvfcH.jpg"
-    },
-    {
-     "nombre": "Sarah Holland",
-     "foto": null
-    },
-    {
-     "nombre": "Pax Lohan",
-     "foto": null
-    },
-    {
-     "nombre": "Anthony Booth",
-     "foto": "https://image.tmdb.org/t/p/w185/qKdk7EFxFRkurP56fXmqkQqQlDm.jpg"
-    },
-    {
-     "nombre": "Christopher Benjamin",
-     "foto": "https://image.tmdb.org/t/p/w185/q5n2itp6aUHnGU4tBRSwVyL6ta7.jpg"
     }
    ],
    "trailer": null,
@@ -1412,6 +1294,124 @@
      ]
     }
    ]
+  },
+  {
+   "id": "16254426",
+   "titulo": "Harpoon Hunters",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-20",
+   "genero": "Reality",
+   "generos": [
+    "Reality"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 temporada, 9 episodios",
+   "sinopsis": "It's one man, one spear, versus one of the fastest fish in the ocean: the bluefin tuna. Off Cape Cod's shores, multi-generational fishermen fight to support their families in America's last derby fishery -- a single bluefin can earn upwards of $10,000.",
+   "poster": "https://image.tmdb.org/t/p/w342/1VUYNNqhofHnBd716qA8Xe8G1IA.jpg",
+   "reparto": [],
+   "trailer": "https://www.youtube.com/watch?v=1Q3fA0pNhjo",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2025-01-24"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2025-01-31"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2025-02-07"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2025-02-14"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2025-02-21"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2025-02-28"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2025-03-07"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2025-03-14"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2025-03-21"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "111025",
+   "titulo": "Nico, el unicornio",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-20",
+   "genero": "Fantasía",
+   "generos": [
+    "Fantasía",
+    "Familia",
+    "Aventura"
+   ],
+   "imdb": 5.3,
+   "rt": null,
+   "duracion": "1 h 38 min",
+   "sinopsis": "La historia se centra en Billy Hastings, un chico de once años cuya vida da un giro de 180 grados cuando su pierna sufre un daño irreversible por culpa del golpe de un conductor borracho. Billy y su madre, Julie, se mudan a una nueva ciudad, con la esperanza de escapar de los malos recuerdos que les trae el accidente",
+   "poster": "https://image.tmdb.org/t/p/w342/uWcRYM0GIAYPRvCoPEfI8RH3m7p.jpg",
+   "reparto": [
+    {
+     "nombre": "Kevin Zegers",
+     "foto": "https://image.tmdb.org/t/p/w185/zRjasG4NXxKbe6e1c4enivAvfcH.jpg"
+    },
+    {
+     "nombre": "Anne Archer",
+     "foto": "https://image.tmdb.org/t/p/w185/y1uFANprVvJ9cCqVKSl0umIpIXw.jpg"
+    },
+    {
+     "nombre": "Elisha Cuthbert",
+     "foto": "https://image.tmdb.org/t/p/w185/qvBpzq3BjIexYKoJD8kpcT0JrTE.jpg"
+    },
+    {
+     "nombre": "Pierre Chagnon",
+     "foto": "https://image.tmdb.org/t/p/w185/iqdvHnF92IvhLfiT7ZcKpYiK5u8.jpg"
+    },
+    {
+     "nombre": "Martin Neufeld",
+     "foto": "https://image.tmdb.org/t/p/w185/vFgAPMZEMyaRMcbBDwrEteXqGUv.jpg"
+    },
+    {
+     "nombre": "Johnny Morina",
+     "foto": "https://image.tmdb.org/t/p/w185/aCkyW20QjhzJGXTF1Bgb6IZ8Wyr.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
   },
   {
    "id": "17473",
@@ -4315,7 +4315,7 @@
     "Familia",
     "Ciencia ficción"
    ],
-   "imdb": 5.3,
+   "imdb": 5.4,
    "rt": 23,
    "duracion": "1 h 33 min",
    "sinopsis": "Un simpático y despistado científico que trabaja en una universidad que está a punto de cerrar por falta de dinero hace un sorprendente descubrimiento que puede evitar el cierre del centro: Flubber, una sustancia voladora que produce energía y que se mueve a velocidades supersónicas.",
@@ -6747,92 +6747,6 @@
     }
    ],
    "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "8656224",
-   "titulo": "Un job en Or",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia",
-    "Acción"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "14 min",
-   "sinopsis": "A hilarious comedy caper. A cab driver is stuck in a rut so when his friend offers him a job that's too good to be true, he seizes the opportunity.",
-   "poster": "https://image.tmdb.org/t/p/w342/vWPg7Ps4IWcYZhNPHDvboFpSGUf.jpg",
-   "reparto": [
-    {
-     "nombre": "Michel Biel",
-     "foto": "https://image.tmdb.org/t/p/w185/ergeo2Drf1L5MkZOve9j2BowKPP.jpg"
-    },
-    {
-     "nombre": "Anton Cisaruk",
-     "foto": null
-    },
-    {
-     "nombre": "Ouassini Embarek",
-     "foto": "https://image.tmdb.org/t/p/w185/52wWbIrMi1KcsGB1UL6ydBGHNED.jpg"
-    },
-    {
-     "nombre": "Anne Serra",
-     "foto": "https://image.tmdb.org/t/p/w185/iDMpTYv5YkxUiT03lzgKv1AsWWl.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "78510",
-   "titulo": "La isla sin retorno",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Drama",
-    "Suspense",
-    "Crimen"
-   ],
-   "imdb": 5.2,
-   "rt": null,
-   "duracion": "1 h 28 min",
-   "sinopsis": "Hombres y mujeres condenados de por vida por asesinato son abandonados a su suerte por el gobierno en una isla de donde es imposible salir. La terrible lucha por el poder, dentro de este getto produce las aberrantes situaciones.",
-   "poster": "https://image.tmdb.org/t/p/w342/kOn8fA4w2K6MKkRD4fZ6sJOQGJQ.jpg",
-   "reparto": [
-    {
-     "nombre": "Don Marshall",
-     "foto": "https://image.tmdb.org/t/p/w185/qe4vytoKr8f3wNz4unWYNOC7YjB.jpg"
-    },
-    {
-     "nombre": "Phyllis Davis",
-     "foto": "https://image.tmdb.org/t/p/w185/4eKwUoWSPW4PuMwIXwKWjNtnCcj.jpg"
-    },
-    {
-     "nombre": "Ena Hartman",
-     "foto": "https://image.tmdb.org/t/p/w185/7vrkesabHY2i30eZFdxYa6BVExR.jpg"
-    },
-    {
-     "nombre": "Marta Kristen",
-     "foto": "https://image.tmdb.org/t/p/w185/AuGTCrE9UqJ6QK9dmhbkMsLJTvj.jpg"
-    },
-    {
-     "nombre": "Barbara Leigh",
-     "foto": "https://image.tmdb.org/t/p/w185/8MuZ8K2GhXSG48qILbEuXTtJh5z.jpg"
-    },
-    {
-     "nombre": "Randy Boone",
-     "foto": "https://image.tmdb.org/t/p/w185/nBCvyXTg8N9jka6wQ0mJGoYggko.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=f78XcIxAzfU",
    "temporadas_det": []
   },
   {
