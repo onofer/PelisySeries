@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T04:26:24+00:00",
+ "generado": "2026-12-20T11:51:26+00:00",
  "pais": "ES",
  "items": [
   {
@@ -113,51 +113,6 @@
    ]
   },
   {
-   "id": "99611",
-   "titulo": "La historia de Ronda Rousey: A través de los ojos de mi padre",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": 5.6,
-   "rt": null,
-   "duracion": "1 h 44 min",
-   "sinopsis": "Este documental narra el ascenso de Ronda Rousey, exolímpica y campeona de la UFC, a la categoría de icono del mundo de las artes marciales mixtas.",
-   "poster": "https://image.tmdb.org/t/p/w342/wc8dRp07HrUjjbkexdo5wij8vip.jpg",
-   "reparto": [
-    {
-     "nombre": "Ronda Rousey",
-     "foto": "https://image.tmdb.org/t/p/w185/hA0eakCSGlXnQRTaZUY0W4yUmMq.jpg"
-    },
-    {
-     "nombre": "Pete Antico",
-     "foto": "https://image.tmdb.org/t/p/w185/eG7VI6yLvSfPxTGKsv3vRaNCCHl.jpg"
-    },
-    {
-     "nombre": "Gary Stretch",
-     "foto": "https://image.tmdb.org/t/p/w185/4J4nE44FVP6DMOKcDkWid5kWhO8.jpg"
-    },
-    {
-     "nombre": "Gene LeBell",
-     "foto": "https://image.tmdb.org/t/p/w185/f5p6gWqunqhK4clAgG1agI3Xzhp.jpg"
-    },
-    {
-     "nombre": "Lucia Rijker",
-     "foto": "https://image.tmdb.org/t/p/w185/6v7Ec32c70aJWJqkuq4UrMxxEj7.jpg"
-    },
-    {
-     "nombre": "John McCarthy",
-     "foto": "https://image.tmdb.org/t/p/w185/zD3DRaqAnWfuEH75D7E3VqqiWf.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
    "id": "16254426",
    "titulo": "Harpoon Hunters",
    "tipo": "s",
@@ -252,129 +207,6 @@
     }
    ],
    "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "111025",
-   "titulo": "Nico, el unicornio",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Fantasía",
-   "generos": [
-    "Fantasía",
-    "Familia",
-    "Aventura"
-   ],
-   "imdb": 5.3,
-   "rt": null,
-   "duracion": "1 h 38 min",
-   "sinopsis": "La historia se centra en Billy Hastings, un chico de once años cuya vida da un giro de 180 grados cuando su pierna sufre un daño irreversible por culpa del golpe de un conductor borracho. Billy y su madre, Julie, se mudan a una nueva ciudad, con la esperanza de escapar de los malos recuerdos que les trae el accidente",
-   "poster": "https://image.tmdb.org/t/p/w342/uWcRYM0GIAYPRvCoPEfI8RH3m7p.jpg",
-   "reparto": [
-    {
-     "nombre": "Kevin Zegers",
-     "foto": "https://image.tmdb.org/t/p/w185/zRjasG4NXxKbe6e1c4enivAvfcH.jpg"
-    },
-    {
-     "nombre": "Anne Archer",
-     "foto": "https://image.tmdb.org/t/p/w185/y1uFANprVvJ9cCqVKSl0umIpIXw.jpg"
-    },
-    {
-     "nombre": "Elisha Cuthbert",
-     "foto": "https://image.tmdb.org/t/p/w185/qvBpzq3BjIexYKoJD8kpcT0JrTE.jpg"
-    },
-    {
-     "nombre": "Pierre Chagnon",
-     "foto": "https://image.tmdb.org/t/p/w185/iqdvHnF92IvhLfiT7ZcKpYiK5u8.jpg"
-    },
-    {
-     "nombre": "Martin Neufeld",
-     "foto": "https://image.tmdb.org/t/p/w185/vFgAPMZEMyaRMcbBDwrEteXqGUv.jpg"
-    },
-    {
-     "nombre": "Johnny Morina",
-     "foto": "https://image.tmdb.org/t/p/w185/aCkyW20QjhzJGXTF1Bgb6IZ8Wyr.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "109243",
-   "titulo": "La isla del tesoro",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Aventura",
-   "generos": [
-    "Aventura",
-    "Familia",
-    "Acción"
-   ],
-   "imdb": 5.1,
-   "rt": 31,
-   "duracion": "1 h 31 min",
-   "sinopsis": "Adaptación de la célebre novela de aventuras de Robert Louis Stevenson (1850-1894), que fue publicada en 1883. Jim Hawkins es un muchacho que trabaja en la posada de sus padres. Un día aparece por allí Bill Brown, un viejo marinero que huye de sus antiguos camaradas. Tiene una cicatriz en el rostro y un viejo cofre que contiene el plano de un tesoro. Al morir, se lo entrega a Jim.",
-   "poster": "https://image.tmdb.org/t/p/w342/lgLwBnRIXpj4f7Yz1cQp7He0ZQB.jpg",
-   "reparto": [
-    {
-     "nombre": "Jack Palance",
-     "foto": "https://image.tmdb.org/t/p/w185/sRr2YPa1IElRE1vG1PQcgLrS9om.jpg"
-    },
-    {
-     "nombre": "Kevin Zegers",
-     "foto": "https://image.tmdb.org/t/p/w185/zRjasG4NXxKbe6e1c4enivAvfcH.jpg"
-    },
-    {
-     "nombre": "Sarah Holland",
-     "foto": null
-    },
-    {
-     "nombre": "Pax Lohan",
-     "foto": null
-    },
-    {
-     "nombre": "Anthony Booth",
-     "foto": "https://image.tmdb.org/t/p/w185/qKdk7EFxFRkurP56fXmqkQqQlDm.jpg"
-    },
-    {
-     "nombre": "Christopher Benjamin",
-     "foto": "https://image.tmdb.org/t/p/w185/q5n2itp6aUHnGU4tBRSwVyL6ta7.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "22532718",
-   "titulo": "Lively vs Baldoni: Enfrentamiento en Hollywood",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": 5.1,
-   "rt": null,
-   "duracion": "51 min",
-   "sinopsis": "Lively y Baldoni en crisis tras demandas y acusaciones. ¿Es Lively una víctima que se defiende o es Baldoni el blanco de una narrativa premeditada?",
-   "poster": "https://image.tmdb.org/t/p/w342/9yAPZYBgC2uIGiEigx41h5uzcrb.jpg",
-   "reparto": [
-    {
-     "nombre": "Blake Lively",
-     "foto": "https://image.tmdb.org/t/p/w185/oWQG50XE8uTYYskUOs5LLj4dMZS.jpg"
-    },
-    {
-     "nombre": "Justin Baldoni",
-     "foto": "https://image.tmdb.org/t/p/w185/a7Z3lA96nyZswEc80nXAKCWfXn1.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=tZe-Ti9TsGw",
    "temporadas_det": []
   },
   {
@@ -533,497 +365,172 @@
    ]
   },
   {
-   "id": "17473",
-   "titulo": "Un fantasma en la familia",
-   "tipo": "s",
-   "plataforma": "hbo",
+   "id": "99611",
+   "titulo": "La historia de Ronda Rousey: A través de los ojos de mi padre",
+   "tipo": "p",
+   "plataforma": "prime",
    "estado": "expiring",
    "fecha": "2026-12-20",
-   "genero": "Reality",
+   "genero": "Documental",
    "generos": [
-    "Reality",
-    "Ciencia ficción",
-    "Fantasía"
+    "Documental"
    ],
-   "imdb": 5.8,
+   "imdb": 5.6,
    "rt": null,
-   "duracion": "7 temporadas, 73 episodios",
-   "sinopsis": "Amy Bruni Adam Berry visita a personas que creen que sus casas están embrujadas. Intentan contactar con los espíritus y obtener pruebas de una presencia paranormal.",
-   "poster": "https://image.tmdb.org/t/p/w342/1iWu5nDiY3YHTE6o5P3gVvDax2d.jpg",
+   "duracion": "1 h 44 min",
+   "sinopsis": "Este documental narra el ascenso de Ronda Rousey, exolímpica y campeona de la UFC, a la categoría de icono del mundo de las artes marciales mixtas.",
+   "poster": "https://image.tmdb.org/t/p/w342/wc8dRp07HrUjjbkexdo5wij8vip.jpg",
    "reparto": [
     {
-     "nombre": "Adam Berry",
-     "foto": "https://image.tmdb.org/t/p/w185/2K6pyl9s8QI8MMQoMyLjOoqOLor.jpg"
+     "nombre": "Ronda Rousey",
+     "foto": "https://image.tmdb.org/t/p/w185/hA0eakCSGlXnQRTaZUY0W4yUmMq.jpg"
     },
     {
-     "nombre": "Amy Bruni",
-     "foto": "https://image.tmdb.org/t/p/w185/4rQDv3gNApwaHbPJD6L2uoJd6qj.jpg"
+     "nombre": "Pete Antico",
+     "foto": "https://image.tmdb.org/t/p/w185/eG7VI6yLvSfPxTGKsv3vRaNCCHl.jpg"
     },
     {
-     "nombre": "Chip Coffey",
-     "foto": "https://image.tmdb.org/t/p/w185/A7nR5DLsPMwoWQHGHsWSH0Arfp3.jpg"
+     "nombre": "Gary Stretch",
+     "foto": "https://image.tmdb.org/t/p/w185/4J4nE44FVP6DMOKcDkWid5kWhO8.jpg"
+    },
+    {
+     "nombre": "Gene LeBell",
+     "foto": "https://image.tmdb.org/t/p/w185/f5p6gWqunqhK4clAgG1agI3Xzhp.jpg"
+    },
+    {
+     "nombre": "Lucia Rijker",
+     "foto": "https://image.tmdb.org/t/p/w185/6v7Ec32c70aJWJqkuq4UrMxxEj7.jpg"
+    },
+    {
+     "nombre": "John McCarthy",
+     "foto": "https://image.tmdb.org/t/p/w185/zD3DRaqAnWfuEH75D7E3VqqiWf.jpg"
     }
    ],
    "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2016-10-21"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2016-10-28"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2016-11-04"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2016-11-11"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2016-11-18"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2016-11-25"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2016-12-02"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2016-12-09"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2017-09-15"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2017-09-22"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2017-09-29"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2017-10-06"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2017-10-13"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2017-10-20"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2017-10-20"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2017-10-27"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2017-10-27"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2017-12-01"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2018-01-15"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2018-01-22"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2019-01-24"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2019-01-31"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2019-02-07"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2019-02-14"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2019-02-21"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2019-02-28"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2019-03-07"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2019-03-14"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2019-03-21"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2019-03-28"
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2020-01-03"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2020-01-10"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2020-01-17"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2020-01-24"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2020-01-31"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2020-02-07"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2020-02-14"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2020-02-21"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2020-02-28"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2020-03-06"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2020-03-13"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2020-03-20"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2020-03-27"
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2021-01-02"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2021-01-09"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2021-01-16"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2021-01-23"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2021-01-30"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2021-02-06"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2021-02-13"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2021-02-20"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2021-02-27"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2021-03-06"
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2021-12-18"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2021-12-25"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2022-01-01"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2022-01-08"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2022-01-15"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2022-01-22"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2022-01-29"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2022-02-05"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2022-02-12"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2022-02-19"
-      }
-     ]
-    },
-    {
-     "n": 7,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2023-01-20"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2023-01-27"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2023-02-03"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2023-02-10"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2023-02-17"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2023-02-24"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2023-03-03"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2023-03-10"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2023-03-17"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2023-03-24"
-      }
-     ]
-    }
-   ]
+   "temporadas_det": []
   },
   {
-   "id": "15843402",
-   "titulo": "Mentes Asesinas",
-   "tipo": "s",
-   "plataforma": "hbo",
+   "id": "111025",
+   "titulo": "Nico, el unicornio",
+   "tipo": "p",
+   "plataforma": "prime",
    "estado": "expiring",
    "fecha": "2026-12-20",
-   "genero": "Crimen",
+   "genero": "Fantasía",
    "generos": [
-    "Crimen",
+    "Fantasía",
+    "Familia",
+    "Aventura"
+   ],
+   "imdb": 5.3,
+   "rt": null,
+   "duracion": "1 h 38 min",
+   "sinopsis": "La historia se centra en Billy Hastings, un chico de once años cuya vida da un giro de 180 grados cuando su pierna sufre un daño irreversible por culpa del golpe de un conductor borracho. Billy y su madre, Julie, se mudan a una nueva ciudad, con la esperanza de escapar de los malos recuerdos que les trae el accidente",
+   "poster": "https://image.tmdb.org/t/p/w342/uWcRYM0GIAYPRvCoPEfI8RH3m7p.jpg",
+   "reparto": [
+    {
+     "nombre": "Kevin Zegers",
+     "foto": "https://image.tmdb.org/t/p/w185/zRjasG4NXxKbe6e1c4enivAvfcH.jpg"
+    },
+    {
+     "nombre": "Anne Archer",
+     "foto": "https://image.tmdb.org/t/p/w185/y1uFANprVvJ9cCqVKSl0umIpIXw.jpg"
+    },
+    {
+     "nombre": "Elisha Cuthbert",
+     "foto": "https://image.tmdb.org/t/p/w185/qvBpzq3BjIexYKoJD8kpcT0JrTE.jpg"
+    },
+    {
+     "nombre": "Pierre Chagnon",
+     "foto": "https://image.tmdb.org/t/p/w185/iqdvHnF92IvhLfiT7ZcKpYiK5u8.jpg"
+    },
+    {
+     "nombre": "Martin Neufeld",
+     "foto": "https://image.tmdb.org/t/p/w185/vFgAPMZEMyaRMcbBDwrEteXqGUv.jpg"
+    },
+    {
+     "nombre": "Johnny Morina",
+     "foto": "https://image.tmdb.org/t/p/w185/aCkyW20QjhzJGXTF1Bgb6IZ8Wyr.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "22532718",
+   "titulo": "Lively vs Baldoni: Enfrentamiento en Hollywood",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-20",
+   "genero": "Documental",
+   "generos": [
     "Documental"
    ],
-   "imdb": 4.9,
+   "imdb": 5.1,
    "rt": null,
-   "duracion": "1 temporada, 6 episodios",
-   "sinopsis": "Sometimes, the only way to stop a madman before he kills again is to get inside the mind of a monster and think like he does. Cops go head-to-head with the most dangerous and deadly criminals in one-on-one battles of wits, and only one of them will win.",
-   "poster": "https://image.tmdb.org/t/p/w342/sKlXaK3BZvobJp2sm94wF10VLob.jpg",
-   "reparto": [],
-   "trailer": "https://www.youtube.com/watch?v=xoynelP7mJU",
-   "temporadas_det": [
+   "duracion": "51 min",
+   "sinopsis": "Lively y Baldoni en crisis tras demandas y acusaciones. ¿Es Lively una víctima que se defiende o es Baldoni el blanco de una narrativa premeditada?",
+   "poster": "https://image.tmdb.org/t/p/w342/9yAPZYBgC2uIGiEigx41h5uzcrb.jpg",
+   "reparto": [
     {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2024-11-03"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2024-11-10"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2024-11-17"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2024-11-24"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2024-12-01"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2024-12-08"
-      }
-     ]
+     "nombre": "Blake Lively",
+     "foto": "https://image.tmdb.org/t/p/w185/oWQG50XE8uTYYskUOs5LLj4dMZS.jpg"
+    },
+    {
+     "nombre": "Justin Baldoni",
+     "foto": "https://image.tmdb.org/t/p/w185/a7Z3lA96nyZswEc80nXAKCWfXn1.jpg"
     }
-   ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=tZe-Ti9TsGw",
+   "temporadas_det": []
+  },
+  {
+   "id": "109243",
+   "titulo": "La isla del tesoro",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-20",
+   "genero": "Aventura",
+   "generos": [
+    "Aventura",
+    "Familia",
+    "Acción"
+   ],
+   "imdb": 5.1,
+   "rt": 31,
+   "duracion": "1 h 31 min",
+   "sinopsis": "Adaptación de la célebre novela de aventuras de Robert Louis Stevenson (1850-1894), que fue publicada en 1883. Jim Hawkins es un muchacho que trabaja en la posada de sus padres. Un día aparece por allí Bill Brown, un viejo marinero que huye de sus antiguos camaradas. Tiene una cicatriz en el rostro y un viejo cofre que contiene el plano de un tesoro. Al morir, se lo entrega a Jim.",
+   "poster": "https://image.tmdb.org/t/p/w342/lgLwBnRIXpj4f7Yz1cQp7He0ZQB.jpg",
+   "reparto": [
+    {
+     "nombre": "Jack Palance",
+     "foto": "https://image.tmdb.org/t/p/w185/sRr2YPa1IElRE1vG1PQcgLrS9om.jpg"
+    },
+    {
+     "nombre": "Kevin Zegers",
+     "foto": "https://image.tmdb.org/t/p/w185/zRjasG4NXxKbe6e1c4enivAvfcH.jpg"
+    },
+    {
+     "nombre": "Sarah Holland",
+     "foto": null
+    },
+    {
+     "nombre": "Pax Lohan",
+     "foto": null
+    },
+    {
+     "nombre": "Anthony Booth",
+     "foto": "https://image.tmdb.org/t/p/w185/qKdk7EFxFRkurP56fXmqkQqQlDm.jpg"
+    },
+    {
+     "nombre": "Christopher Benjamin",
+     "foto": "https://image.tmdb.org/t/p/w185/q5n2itp6aUHnGU4tBRSwVyL6ta7.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
   },
   {
    "id": "26598",
@@ -1901,6 +1408,499 @@
        "n": 14,
        "t": "Episodio 14",
        "f": "2025-06-11"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "17473",
+   "titulo": "Un fantasma en la familia",
+   "tipo": "s",
+   "plataforma": "hbo",
+   "estado": "expiring",
+   "fecha": "2026-12-20",
+   "genero": "Reality",
+   "generos": [
+    "Reality",
+    "Ciencia ficción",
+    "Fantasía"
+   ],
+   "imdb": 5.8,
+   "rt": null,
+   "duracion": "7 temporadas, 73 episodios",
+   "sinopsis": "Amy Bruni Adam Berry visita a personas que creen que sus casas están embrujadas. Intentan contactar con los espíritus y obtener pruebas de una presencia paranormal.",
+   "poster": "https://image.tmdb.org/t/p/w342/1iWu5nDiY3YHTE6o5P3gVvDax2d.jpg",
+   "reparto": [
+    {
+     "nombre": "Adam Berry",
+     "foto": "https://image.tmdb.org/t/p/w185/2K6pyl9s8QI8MMQoMyLjOoqOLor.jpg"
+    },
+    {
+     "nombre": "Amy Bruni",
+     "foto": "https://image.tmdb.org/t/p/w185/4rQDv3gNApwaHbPJD6L2uoJd6qj.jpg"
+    },
+    {
+     "nombre": "Chip Coffey",
+     "foto": "https://image.tmdb.org/t/p/w185/A7nR5DLsPMwoWQHGHsWSH0Arfp3.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2016-10-21"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2016-10-28"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2016-11-04"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2016-11-11"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2016-11-18"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2016-11-25"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2016-12-02"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2016-12-09"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2017-09-15"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2017-09-22"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2017-09-29"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2017-10-06"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2017-10-13"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2017-10-20"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2017-10-20"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2017-10-27"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2017-10-27"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2017-12-01"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2018-01-15"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2018-01-22"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2019-01-24"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2019-01-31"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2019-02-07"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2019-02-14"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2019-02-21"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2019-02-28"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2019-03-07"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2019-03-14"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2019-03-21"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2019-03-28"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2020-01-03"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2020-01-10"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2020-01-17"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2020-01-24"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2020-01-31"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2020-02-07"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2020-02-14"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2020-02-21"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2020-02-28"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2020-03-06"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2020-03-13"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2020-03-20"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2020-03-27"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2021-01-02"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2021-01-09"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2021-01-16"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2021-01-23"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2021-01-30"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2021-02-06"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2021-02-13"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2021-02-20"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2021-02-27"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2021-03-06"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2021-12-18"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2021-12-25"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2022-01-01"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2022-01-08"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2022-01-15"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2022-01-22"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2022-01-29"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2022-02-05"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2022-02-12"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2022-02-19"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2023-01-20"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2023-01-27"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2023-02-03"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2023-02-10"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2023-02-17"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2023-02-24"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2023-03-03"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2023-03-10"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2023-03-17"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2023-03-24"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "15843402",
+   "titulo": "Mentes Asesinas",
+   "tipo": "s",
+   "plataforma": "hbo",
+   "estado": "expiring",
+   "fecha": "2026-12-20",
+   "genero": "Crimen",
+   "generos": [
+    "Crimen",
+    "Documental"
+   ],
+   "imdb": 4.9,
+   "rt": null,
+   "duracion": "1 temporada, 6 episodios",
+   "sinopsis": "Sometimes, the only way to stop a madman before he kills again is to get inside the mind of a monster and think like he does. Cops go head-to-head with the most dangerous and deadly criminals in one-on-one battles of wits, and only one of them will win.",
+   "poster": "https://image.tmdb.org/t/p/w342/sKlXaK3BZvobJp2sm94wF10VLob.jpg",
+   "reparto": [],
+   "trailer": "https://www.youtube.com/watch?v=xoynelP7mJU",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2024-11-03"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2024-11-10"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2024-11-17"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2024-11-24"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2024-12-01"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2024-12-08"
       }
      ]
     }
