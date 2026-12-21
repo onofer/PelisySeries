@@ -1,1910 +1,825 @@
 {
- "generado": "2026-12-20T21:19:37+00:00",
+ "generado": "2026-12-21T04:52:52+00:00",
  "pais": "ES",
  "items": [
   {
-   "id": "109243",
-   "titulo": "La isla del tesoro",
+   "id": "402",
+   "titulo": "Spider-Man: Homecoming",
    "tipo": "p",
    "plataforma": "prime",
    "estado": "expiring",
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-21",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Ciencia ficción"
+   ],
+   "imdb": 7.3,
+   "rt": 92,
+   "duracion": "2 h 13 min",
+   "sinopsis": "Peter Parker intenta llevar una vida normal como cualquier adolescente, compaginando los estudios y sus amistades con sus responsabilidades como Spider-Man. Tras su experiencia junto a los Vengadores, regresa a casa con ganas de demostrar que está preparado para convertirse en un auténtico superhéroe. Sin embargo, Tony Stark, su mentor, le aconseja mantener un perfil bajo y alejarse de los problemas. Todo cambia cuando aparece el Buitre, un peligroso enemigo que amenaza la ciudad y pone en riesgo a las personas que Peter más quiere. Decidido a demostrar su valía, deberá aprender que ser un verdadero héroe va mucho más allá de tener superpoderes.",
+   "poster": "https://image.tmdb.org/t/p/w342/bRl6C6FwzTndk0MBGZZ68nRFlw3.jpg",
+   "reparto": [
+    {
+     "nombre": "Tom Holland",
+     "foto": "https://image.tmdb.org/t/p/w185/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
+    },
+    {
+     "nombre": "Michael Keaton",
+     "foto": "https://image.tmdb.org/t/p/w185/tYSja1KByFnZ4Hkp3stPqkKHnNL.jpg"
+    },
+    {
+     "nombre": "Robert Downey Jr.",
+     "foto": "https://image.tmdb.org/t/p/w185/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
+    },
+    {
+     "nombre": "Marisa Tomei",
+     "foto": "https://image.tmdb.org/t/p/w185/fj6t3XEXFTfA3mxicQAK3uZDdow.jpg"
+    },
+    {
+     "nombre": "Jon Favreau",
+     "foto": "https://image.tmdb.org/t/p/w185/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg"
+    },
+    {
+     "nombre": "Gwyneth Paltrow",
+     "foto": "https://image.tmdb.org/t/p/w185/r4wbWWEEjmtRFZ0GU10XbLTgp47.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=8lI3_UpQyYA",
+   "temporadas_det": []
+  },
+  {
+   "id": "576",
+   "titulo": "Spider-Man: Un nuevo universo",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-21",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Acción",
+    "Aventura",
+    "Ciencia ficción"
+   ],
+   "imdb": 8.4,
+   "rt": 97,
+   "duracion": "1 h 56 min",
+   "sinopsis": "Miles Morales es un adolescente de Brooklyn cuya vida cambia por completo cuando una misteriosa araña le otorga increíbles superpoderes. Mientras intenta compaginar su nueva identidad de Spider-Man con su vida en el instituto, conocerá a Peter Parker, quien se convertirá en su mentor y le enseñará a dominar sus habilidades. Sin embargo, pronto descubrirá que no es el único Hombre Araña, ya que existen diferentes versiones del superhéroe procedentes de otros universos. Juntos deberán unir fuerzas para enfrentarse a una amenaza que pone en peligro el equilibrio de todas las realidades y demostrar que cualquiera puede llevar la máscara de Spider-Man.",
+   "poster": "https://image.tmdb.org/t/p/w342/xRMZikjAHNFebD1FLRqgDZeGV4a.jpg",
+   "reparto": [
+    {
+     "nombre": "Shameik Moore",
+     "foto": "https://image.tmdb.org/t/p/w185/ovUKfVOwJ7CadEHaG3NDsfA5xRq.jpg"
+    },
+    {
+     "nombre": "Jake Johnson",
+     "foto": "https://image.tmdb.org/t/p/w185/3UNfW2qZgRkW81neNVfQvaRC92K.jpg"
+    },
+    {
+     "nombre": "Hailee Steinfeld",
+     "foto": "https://image.tmdb.org/t/p/w185/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
+    },
+    {
+     "nombre": "Mahershala Ali",
+     "foto": "https://image.tmdb.org/t/p/w185/j0c8X3ieYolm9UgOMDV4Ty5kf5M.jpg"
+    },
+    {
+     "nombre": "Brian Tyree Henry",
+     "foto": "https://image.tmdb.org/t/p/w185/2MsJh0bpyzwvOUnXOltHp3j85Pb.jpg"
+    },
+    {
+     "nombre": "Lily Tomlin",
+     "foto": "https://image.tmdb.org/t/p/w185/eoFMSqRykiaXMGCiz7Kxehfqy1W.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=qLObEn9IK20",
+   "temporadas_det": []
+  },
+  {
+   "id": "6754423",
+   "titulo": "Freaky Tales",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-21",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Crimen",
+    "Comedia"
+   ],
+   "imdb": 6.2,
+   "rt": 75,
+   "duracion": "1 h 47 min",
+   "sinopsis": "Cuatro historias interconectadas ambientadas en 1987 en Oakland, California, relatan el amor por la música, el cine, la gente, los lugares y los recuerdos más allá de nuestro universo conocido.",
+   "poster": "https://image.tmdb.org/t/p/w342/z17yqLUxfyNUGE75uJxFPTCOmvV.jpg",
+   "reparto": [
+    {
+     "nombre": "Jay Ellis",
+     "foto": "https://image.tmdb.org/t/p/w185/78JH7CfMrWrI3Vx2XLbx0GW4c2X.jpg"
+    },
+    {
+     "nombre": "Pedro Pascal",
+     "foto": "https://image.tmdb.org/t/p/w185/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
+    },
+    {
+     "nombre": "Ben Mendelsohn",
+     "foto": "https://image.tmdb.org/t/p/w185/uRB2ufOpCNun8G1LPsZJPnfhavb.jpg"
+    },
+    {
+     "nombre": "Normani",
+     "foto": "https://image.tmdb.org/t/p/w185/IrtjTOdCtD9gCeJvWrF28JpjuR.jpg"
+    },
+    {
+     "nombre": "Dominique Thorne",
+     "foto": "https://image.tmdb.org/t/p/w185/tuLlp79SfYc4mLzzjdC2ekLI7qd.jpg"
+    },
+    {
+     "nombre": "Jack Champion",
+     "foto": "https://image.tmdb.org/t/p/w185/7qgRRgap16cVI85WsBdzFLOzYiP.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=NSPLdUUAl6U",
+   "temporadas_det": []
+  },
+  {
+   "id": "305",
+   "titulo": "Spider-Man: No Way Home",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-21",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Ciencia ficción"
+   ],
+   "imdb": 8.0,
+   "rt": 93,
+   "duracion": "2 h 28 min",
+   "sinopsis": "Peter Parker es desenmascarado y por tanto no es capaz de separar su vida normal de los enormes riesgos que conlleva ser un súper héroe. Cuando pide ayuda a Doctor Strange, los riesgos pasan a ser aún más peligrosos, obligándole a descubrir lo que realmente significa ser Spider-Man.",
+   "poster": "https://image.tmdb.org/t/p/w342/accAPImdjUwgNgocDNWXCGFEcvL.jpg",
+   "reparto": [
+    {
+     "nombre": "Tom Holland",
+     "foto": "https://image.tmdb.org/t/p/w185/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
+    },
+    {
+     "nombre": "Zendaya",
+     "foto": "https://image.tmdb.org/t/p/w185/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
+    },
+    {
+     "nombre": "Benedict Cumberbatch",
+     "foto": "https://image.tmdb.org/t/p/w185/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
+    },
+    {
+     "nombre": "Jacob Batalon",
+     "foto": "https://image.tmdb.org/t/p/w185/53YhaL4xw4Sb1ssoHkeSSBaO29c.jpg"
+    },
+    {
+     "nombre": "Jon Favreau",
+     "foto": "https://image.tmdb.org/t/p/w185/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg"
+    },
+    {
+     "nombre": "Jamie Foxx",
+     "foto": "https://image.tmdb.org/t/p/w185/zD8Nsy4Xrghp7WunwpCj5JKBPeU.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=1mTjfMFyPi8",
+   "temporadas_det": []
+  },
+  {
+   "id": "4588192",
+   "titulo": "The Equalizer 3",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-21",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Suspense",
+    "Crimen"
+   ],
+   "imdb": 6.9,
+   "rt": 76,
+   "duracion": "1 h 49 min",
+   "sinopsis": "Desde que renunció a su vida como asesino del gobierno, Robert McCall ha luchado para reconciliarse con las cosas horribles que ha hecho en el pasado y encuentra un extraño consuelo en hacer justicia en nombre de los oprimidos. Mientras se encuentra en su casa en el sur de Italia, descubre que sus nuevos amigos están bajo el control de los jefes del crimen local. A medida que los acontecimientos comienzan a complicarse, McCall entiende lo que tiene que hacer, convertirse en el protector de sus amigos enfrentándose a la temida mafia.",
+   "poster": "https://image.tmdb.org/t/p/w342/eJKmexmCLwuxOxlAURSMnBVkfmY.jpg",
+   "reparto": [
+    {
+     "nombre": "Denzel Washington",
+     "foto": "https://image.tmdb.org/t/p/w185/jj2Gcobpopokal0YstuCQW0ldJ4.jpg"
+    },
+    {
+     "nombre": "Dakota Fanning",
+     "foto": "https://image.tmdb.org/t/p/w185/hwcO08SVWkelfvgfIa5HsTMxsK8.jpg"
+    },
+    {
+     "nombre": "Eugenio Mastrandrea",
+     "foto": "https://image.tmdb.org/t/p/w185/tFvgQP7j3F0ATXxzLS2yOaeU05Q.jpg"
+    },
+    {
+     "nombre": "David Denman",
+     "foto": "https://image.tmdb.org/t/p/w185/4I06ZD8SQ6pU1QYShiUXb711fJW.jpg"
+    },
+    {
+     "nombre": "Gaia Scodellaro",
+     "foto": "https://image.tmdb.org/t/p/w185/5hk50qopSbFHDqWlHzBeN7crEVj.jpg"
+    },
+    {
+     "nombre": "Remo Girone",
+     "foto": "https://image.tmdb.org/t/p/w185/gRS90yn20ZMlq4pvVQjtUM5DLqN.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=fQfrzHFmVe8",
+   "temporadas_det": []
+  },
+  {
+   "id": "305",
+   "titulo": "Spider-Man: No Way Home",
+   "tipo": "p",
+   "plataforma": "hbo",
+   "estado": "expiring",
+   "fecha": "2026-12-21",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Ciencia ficción"
+   ],
+   "imdb": 8.0,
+   "rt": 93,
+   "duracion": "2 h 28 min",
+   "sinopsis": "Peter Parker es desenmascarado y por tanto no es capaz de separar su vida normal de los enormes riesgos que conlleva ser un súper héroe. Cuando pide ayuda a Doctor Strange, los riesgos pasan a ser aún más peligrosos, obligándole a descubrir lo que realmente significa ser Spider-Man.",
+   "poster": "https://image.tmdb.org/t/p/w342/accAPImdjUwgNgocDNWXCGFEcvL.jpg",
+   "reparto": [
+    {
+     "nombre": "Tom Holland",
+     "foto": "https://image.tmdb.org/t/p/w185/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
+    },
+    {
+     "nombre": "Zendaya",
+     "foto": "https://image.tmdb.org/t/p/w185/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
+    },
+    {
+     "nombre": "Benedict Cumberbatch",
+     "foto": "https://image.tmdb.org/t/p/w185/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
+    },
+    {
+     "nombre": "Jacob Batalon",
+     "foto": "https://image.tmdb.org/t/p/w185/53YhaL4xw4Sb1ssoHkeSSBaO29c.jpg"
+    },
+    {
+     "nombre": "Jon Favreau",
+     "foto": "https://image.tmdb.org/t/p/w185/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg"
+    },
+    {
+     "nombre": "Jamie Foxx",
+     "foto": "https://image.tmdb.org/t/p/w185/zD8Nsy4Xrghp7WunwpCj5JKBPeU.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=1mTjfMFyPi8",
+   "temporadas_det": []
+  },
+  {
+   "id": "576",
+   "titulo": "Spider-Man: Un nuevo universo",
+   "tipo": "p",
+   "plataforma": "hbo",
+   "estado": "expiring",
+   "fecha": "2026-12-21",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Acción",
+    "Aventura",
+    "Ciencia ficción"
+   ],
+   "imdb": 8.4,
+   "rt": 97,
+   "duracion": "1 h 56 min",
+   "sinopsis": "Miles Morales es un adolescente de Brooklyn cuya vida cambia por completo cuando una misteriosa araña le otorga increíbles superpoderes. Mientras intenta compaginar su nueva identidad de Spider-Man con su vida en el instituto, conocerá a Peter Parker, quien se convertirá en su mentor y le enseñará a dominar sus habilidades. Sin embargo, pronto descubrirá que no es el único Hombre Araña, ya que existen diferentes versiones del superhéroe procedentes de otros universos. Juntos deberán unir fuerzas para enfrentarse a una amenaza que pone en peligro el equilibrio de todas las realidades y demostrar que cualquiera puede llevar la máscara de Spider-Man.",
+   "poster": "https://image.tmdb.org/t/p/w342/xRMZikjAHNFebD1FLRqgDZeGV4a.jpg",
+   "reparto": [
+    {
+     "nombre": "Shameik Moore",
+     "foto": "https://image.tmdb.org/t/p/w185/ovUKfVOwJ7CadEHaG3NDsfA5xRq.jpg"
+    },
+    {
+     "nombre": "Jake Johnson",
+     "foto": "https://image.tmdb.org/t/p/w185/3UNfW2qZgRkW81neNVfQvaRC92K.jpg"
+    },
+    {
+     "nombre": "Hailee Steinfeld",
+     "foto": "https://image.tmdb.org/t/p/w185/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
+    },
+    {
+     "nombre": "Mahershala Ali",
+     "foto": "https://image.tmdb.org/t/p/w185/j0c8X3ieYolm9UgOMDV4Ty5kf5M.jpg"
+    },
+    {
+     "nombre": "Brian Tyree Henry",
+     "foto": "https://image.tmdb.org/t/p/w185/2MsJh0bpyzwvOUnXOltHp3j85Pb.jpg"
+    },
+    {
+     "nombre": "Lily Tomlin",
+     "foto": "https://image.tmdb.org/t/p/w185/eoFMSqRykiaXMGCiz7Kxehfqy1W.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=qLObEn9IK20",
+   "temporadas_det": []
+  },
+  {
+   "id": "402",
+   "titulo": "Spider-Man: Homecoming",
+   "tipo": "p",
+   "plataforma": "hbo",
+   "estado": "expiring",
+   "fecha": "2026-12-21",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Ciencia ficción"
+   ],
+   "imdb": 7.3,
+   "rt": 92,
+   "duracion": "2 h 13 min",
+   "sinopsis": "Peter Parker intenta llevar una vida normal como cualquier adolescente, compaginando los estudios y sus amistades con sus responsabilidades como Spider-Man. Tras su experiencia junto a los Vengadores, regresa a casa con ganas de demostrar que está preparado para convertirse en un auténtico superhéroe. Sin embargo, Tony Stark, su mentor, le aconseja mantener un perfil bajo y alejarse de los problemas. Todo cambia cuando aparece el Buitre, un peligroso enemigo que amenaza la ciudad y pone en riesgo a las personas que Peter más quiere. Decidido a demostrar su valía, deberá aprender que ser un verdadero héroe va mucho más allá de tener superpoderes.",
+   "poster": "https://image.tmdb.org/t/p/w342/bRl6C6FwzTndk0MBGZZ68nRFlw3.jpg",
+   "reparto": [
+    {
+     "nombre": "Tom Holland",
+     "foto": "https://image.tmdb.org/t/p/w185/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
+    },
+    {
+     "nombre": "Michael Keaton",
+     "foto": "https://image.tmdb.org/t/p/w185/tYSja1KByFnZ4Hkp3stPqkKHnNL.jpg"
+    },
+    {
+     "nombre": "Robert Downey Jr.",
+     "foto": "https://image.tmdb.org/t/p/w185/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
+    },
+    {
+     "nombre": "Marisa Tomei",
+     "foto": "https://image.tmdb.org/t/p/w185/fj6t3XEXFTfA3mxicQAK3uZDdow.jpg"
+    },
+    {
+     "nombre": "Jon Favreau",
+     "foto": "https://image.tmdb.org/t/p/w185/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg"
+    },
+    {
+     "nombre": "Gwyneth Paltrow",
+     "foto": "https://image.tmdb.org/t/p/w185/r4wbWWEEjmtRFZ0GU10XbLTgp47.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=8lI3_UpQyYA",
+   "temporadas_det": []
+  },
+  {
+   "id": "644",
+   "titulo": "Spider-Man: Lejos de Casa",
+   "tipo": "p",
+   "plataforma": "hbo",
+   "estado": "expiring",
+   "fecha": "2026-12-21",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Ciencia ficción"
+   ],
+   "imdb": 7.3,
+   "rt": 91,
+   "duracion": "2 h 09 min",
+   "sinopsis": "Peter Parker decide tomarse un descanso de su vida como Spider-Man y disfrutar de unas vacaciones por Europa junto a sus amigos del instituto. Sin embargo, sus planes se ven interrumpidos cuando Nick Furia aparece para pedirle ayuda ante una misteriosa amenaza: los Elementales, unas poderosas criaturas capaces de controlar los elementos naturales que están sembrando el caos por todo el continente. Con la ayuda de Mysterio, un misterioso héroe llegado de otra dimensión, Peter deberá enfrentarse a nuevos peligros mientras intenta proteger a sus amigos. Además, tendrá que asumir la responsabilidad de ocupar el vacío dejado por Tony Stark y demostrar que está preparado para convertirse en el héroe que el mundo necesita.",
+   "poster": "https://image.tmdb.org/t/p/w342/vcNJAiJCD1VVpyVgjwlHXUM5sIy.jpg",
+   "reparto": [
+    {
+     "nombre": "Tom Holland",
+     "foto": "https://image.tmdb.org/t/p/w185/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
+    },
+    {
+     "nombre": "Jake Gyllenhaal",
+     "foto": "https://image.tmdb.org/t/p/w185/ct2Gh2sJSxd4yaMrSsqSt1HpIC3.jpg"
+    },
+    {
+     "nombre": "Samuel L. Jackson",
+     "foto": "https://image.tmdb.org/t/p/w185/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg"
+    },
+    {
+     "nombre": "Marisa Tomei",
+     "foto": "https://image.tmdb.org/t/p/w185/fj6t3XEXFTfA3mxicQAK3uZDdow.jpg"
+    },
+    {
+     "nombre": "Jon Favreau",
+     "foto": "https://image.tmdb.org/t/p/w185/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg"
+    },
+    {
+     "nombre": "Zendaya",
+     "foto": "https://image.tmdb.org/t/p/w185/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=Sz-CfAthSVk",
+   "temporadas_det": []
+  },
+  {
+   "id": "389979",
+   "titulo": "Hairsucker",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-21",
+   "genero": "Terror",
+   "generos": [
+    "Terror"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "4 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/eImfiGMCVYMxo6s9yye3qGrufmB.jpg",
+   "reparto": [
+    {
+     "nombre": "Samantha Pearce",
+     "foto": null
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "136786",
+   "titulo": "Belle à croquer",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-21",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia"
+   ],
+   "imdb": 5.2,
+   "rt": null,
+   "duracion": "15 min",
+   "sinopsis": "A surreally hilarious comedy featuring Oscar nominee Catherine Deneuve. A discerning cannibal falls for his enchanting neighbour, but the romance could be doomed as she is a vegetarian.",
+   "poster": "https://image.tmdb.org/t/p/w342/ompFhCOMrrYWE8tOrymJI4MvWYE.jpg",
+   "reparto": [
+    {
+     "nombre": "Sylvain Dieuaide",
+     "foto": "https://image.tmdb.org/t/p/w185/rMxvbObOTxh9mLXRnHcQeZWsW83.jpg"
+    },
+    {
+     "nombre": "Lou de Laâge",
+     "foto": "https://image.tmdb.org/t/p/w185/fhQlsnS5v5T9gCyjWvOWQxvDyKJ.jpg"
+    },
+    {
+     "nombre": "Ophélia Kolb",
+     "foto": "https://image.tmdb.org/t/p/w185/90jLuYsywTxMGiRvrAmQ2aJgcHJ.jpg"
+    },
+    {
+     "nombre": "Catherine Deneuve",
+     "foto": "https://image.tmdb.org/t/p/w185/7NS1KuwxTIzyMcpNGKBGlSV0Hqo.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "2943",
+   "titulo": "El padre",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-21",
+   "genero": "Drama",
+   "generos": [
+    "Drama"
+   ],
+   "imdb": 8.1,
+   "rt": 98,
+   "duracion": "1 h 37 min",
+   "sinopsis": "Anthony, un hombre de 80 años mordaz, algo travieso y que tercamente ha decidido vivir solo, rechaza todos y cada uno de las cuidadoras que su hija Anne intenta contratar para que le ayuden en casa. Está desesperada porque ya no puede visitarle a diario y siente que la mente de su padre empieza a fallar y se desconecta cada vez más de la realidad. Anne sufre la paulatina pérdida de su padre a medida que la mente de éste se deteriora, pero también se aferra al derecho a vivir su propia vida.",
+   "poster": "https://image.tmdb.org/t/p/w342/oOYti9KmH3MP5R2rtXrRL06t8i0.jpg",
+   "reparto": [
+    {
+     "nombre": "Anthony Hopkins",
+     "foto": "https://image.tmdb.org/t/p/w185/cbFWUHhk6pZKTEm48OKVM5awNNn.jpg"
+    },
+    {
+     "nombre": "Olivia Colman",
+     "foto": "https://image.tmdb.org/t/p/w185/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
+    },
+    {
+     "nombre": "Mark Gatiss",
+     "foto": "https://image.tmdb.org/t/p/w185/rkZKKDRbnGqqg2fjd5iPYDS4syy.jpg"
+    },
+    {
+     "nombre": "Olivia Williams",
+     "foto": "https://image.tmdb.org/t/p/w185/gnL7XGfLiAbhqIjV4jAGIZgySJh.jpg"
+    },
+    {
+     "nombre": "Imogen Poots",
+     "foto": "https://image.tmdb.org/t/p/w185/7uMFX0ecPZT2tc8L5DFFNbUckc9.jpg"
+    },
+    {
+     "nombre": "Rufus Sewell",
+     "foto": "https://image.tmdb.org/t/p/w185/yc2EWyg45GO03YqDttaEhjvegiE.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=WdapbGVGjo0",
+   "temporadas_det": []
+  },
+  {
+   "id": "316057",
+   "titulo": "O",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-21",
+   "genero": "Terror",
+   "generos": [
+    "Terror",
+    "Suspense"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "14 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/9o02W9pdreVw2R5rcd8us0TgcSn.jpg",
+   "reparto": [
+    {
+     "nombre": "Nadine Scheidecker",
+     "foto": null
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "5728583",
+   "titulo": "Mikolo",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-21",
    "genero": "Aventura",
    "generos": [
     "Aventura",
     "Familia",
-    "Acción"
-   ],
-   "imdb": 5.1,
-   "rt": 31,
-   "duracion": "1 h 31 min",
-   "sinopsis": "Adaptación de la célebre novela de aventuras de Robert Louis Stevenson (1850-1894), que fue publicada en 1883. Jim Hawkins es un muchacho que trabaja en la posada de sus padres. Un día aparece por allí Bill Brown, un viejo marinero que huye de sus antiguos camaradas. Tiene una cicatriz en el rostro y un viejo cofre que contiene el plano de un tesoro. Al morir, se lo entrega a Jim.",
-   "poster": "https://image.tmdb.org/t/p/w342/lgLwBnRIXpj4f7Yz1cQp7He0ZQB.jpg",
-   "reparto": [
-    {
-     "nombre": "Jack Palance",
-     "foto": "https://image.tmdb.org/t/p/w185/sRr2YPa1IElRE1vG1PQcgLrS9om.jpg"
-    },
-    {
-     "nombre": "Kevin Zegers",
-     "foto": "https://image.tmdb.org/t/p/w185/zRjasG4NXxKbe6e1c4enivAvfcH.jpg"
-    },
-    {
-     "nombre": "Sarah Holland",
-     "foto": null
-    },
-    {
-     "nombre": "Pax Lohan",
-     "foto": null
-    },
-    {
-     "nombre": "Anthony Booth",
-     "foto": "https://image.tmdb.org/t/p/w185/qKdk7EFxFRkurP56fXmqkQqQlDm.jpg"
-    },
-    {
-     "nombre": "Christopher Benjamin",
-     "foto": "https://image.tmdb.org/t/p/w185/q5n2itp6aUHnGU4tBRSwVyL6ta7.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "26598",
-   "titulo": "Chapa y pintura",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Reality",
-   "generos": [
-    "Reality"
-   ],
-   "imdb": 5.4,
-   "rt": null,
-   "duracion": "11 temporadas, 160 episodios",
-   "sinopsis": "Follow Dave Kindig and his crew at Kindig-It Design in Salt Lake City as they turn out one-of-a-kind vehicles for their demanding clientele.",
-   "poster": "https://image.tmdb.org/t/p/w342/k6UtetRatIOnBu4OnbHX34igjNP.jpg",
-   "reparto": [
-    {
-     "nombre": "Dave Kindig",
-     "foto": "https://image.tmdb.org/t/p/w185/uFV43KBt6myvaCyxluREohb6wsE.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=g0T7ryZclRI",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2014-09-02"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2014-09-09"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2014-09-16"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2014-09-23"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2014-09-30"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2014-10-07"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2014-10-14"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2014-10-21"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2014-10-28"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2014-10-28"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2015-09-29"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2015-10-06"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2015-10-13"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2015-10-20"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2015-10-27"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2015-11-03"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2015-11-10"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2015-11-17"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2015-11-17"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2015-11-24"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2015-12-01"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2015-12-01"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2016-10-12"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2016-10-11"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2016-10-18"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2016-10-25"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2016-11-01"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2016-11-15"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2016-11-22"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2016-11-29"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2016-12-06"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2016-12-13"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2016-12-20"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2016-12-27"
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2017-10-03"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2017-10-03"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2017-10-10"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2017-10-17"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2017-10-24"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2017-10-31"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2017-11-07"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2017-11-14"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2017-11-21"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2017-11-28"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2017-12-05"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2017-12-12"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2017-12-19"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2017-12-26"
-      },
-      {
-       "n": 15,
-       "t": "Episodio 15",
-       "f": "2018-01-02"
-      },
-      {
-       "n": 16,
-       "t": "Episodio 16",
-       "f": "2018-01-09"
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2018-10-09"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2018-10-16"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2018-10-23"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2018-10-30"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2018-11-06"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2018-11-13"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2018-11-20"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2018-11-27"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2018-12-04"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2018-12-11"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2018-12-18"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2019-01-07"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2019-01-21"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2019-01-28"
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2019-09-25"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2019-10-02"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2019-10-09"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2019-10-16"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2019-10-23"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2019-10-30"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2019-11-06"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2019-11-20"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2019-11-27"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2019-12-04"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2019-12-11"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2020-01-02"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2020-01-16"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2020-01-23"
-      }
-     ]
-    },
-    {
-     "n": 7,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2020-10-21"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2020-10-28"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2020-11-04"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2020-11-11"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2020-11-19"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2020-11-26"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2020-12-03"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2020-12-10"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2020-12-17"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2021-01-07"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2021-01-14"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2021-02-04"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2021-02-11"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2021-02-18"
-      }
-     ]
-    },
-    {
-     "n": 8,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2021-09-28"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2021-10-05"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2021-10-19"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2021-10-26"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2021-11-02"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2021-11-09"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2021-11-16"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2021-11-23"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2021-11-30"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2021-12-07"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2021-12-14"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2021-12-21"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2021-12-28"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2022-01-04"
-      }
-     ]
-    },
-    {
-     "n": 9,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2022-10-04"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2022-10-11"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2022-10-18"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2022-10-25"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2022-11-01"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2022-11-08"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2022-11-15"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2022-11-22"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2022-11-22"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2022-11-29"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2022-11-29"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2022-12-06"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2022-12-06"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2022-12-13"
-      },
-      {
-       "n": 15,
-       "t": "Episodio 15",
-       "f": "2022-12-13"
-      },
-      {
-       "n": 16,
-       "t": "Episodio 16",
-       "f": "2022-12-20"
-      },
-      {
-       "n": 17,
-       "t": "Episodio 17",
-       "f": "2022-12-20"
-      },
-      {
-       "n": 18,
-       "t": "Episodio 18",
-       "f": "2022-12-27"
-      },
-      {
-       "n": 19,
-       "t": "Episodio 19",
-       "f": "2022-12-27"
-      },
-      {
-       "n": 20,
-       "t": "Episodio 20",
-       "f": "2023-01-03"
-      }
-     ]
-    },
-    {
-     "n": 10,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2023-10-03"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2023-10-10"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2023-10-10"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2023-10-17"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2023-10-17"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2023-10-24"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2023-10-24"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2023-10-31"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2023-10-31"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2023-11-07"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2023-11-07"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2023-11-14"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2023-11-14"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2023-11-21"
-      },
-      {
-       "n": 15,
-       "t": "Episodio 15",
-       "f": "2023-11-28"
-      },
-      {
-       "n": 16,
-       "t": "Episodio 16",
-       "f": "2023-12-05"
-      },
-      {
-       "n": 17,
-       "t": "Episodio 17",
-       "f": "2023-12-12"
-      },
-      {
-       "n": 18,
-       "t": "Episodio 18",
-       "f": "2023-12-19"
-      },
-      {
-       "n": 19,
-       "t": "Episodio 19",
-       "f": "2023-12-26"
-      },
-      {
-       "n": 20,
-       "t": "Episodio 20",
-       "f": "2024-01-02"
-      }
-     ]
-    },
-    {
-     "n": 11,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2025-03-12"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2025-03-19"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2025-03-26"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2025-04-02"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2025-04-09"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2025-04-16"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2025-04-23"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2025-04-30"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2025-05-07"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2025-05-14"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2025-05-21"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2025-05-28"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2025-06-04"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2025-06-11"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "20442",
-   "titulo": "Terror en el pueblo fantasma",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Misterio",
-   "generos": [
-    "Misterio",
-    "Documental",
-    "Reality"
-   ],
-   "imdb": 5.7,
-   "rt": null,
-   "duracion": "2 temporadas, 12 episodios",
-   "sinopsis": "Los investigadores paranormales Tim Wood y Sapphire Sandalo buscan la verdad que hay detrás de una aparición en un rancho inhóspito de Montana.",
-   "poster": "https://image.tmdb.org/t/p/w342/nE2XSq6uKwHcd8SmJUFTDguh8zQ.jpg",
-   "reparto": [
-    {
-     "nombre": "Sapphire Sandalo",
-     "foto": null
-    },
-    {
-     "nombre": "Tim Wood",
-     "foto": "https://image.tmdb.org/t/p/w185/pjmb58La6uIFzmhekdSzCat5eA4.jpg"
-    },
-    {
-     "nombre": "Sarah Lemos",
-     "foto": "https://image.tmdb.org/t/p/w185/y3WiQC5PJ8SSBE6usluGof2iBGb.jpg"
-    },
-    {
-     "nombre": "Scott Di Lalla",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=cV9nQg2ZuKc",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2022-03-11"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2022-03-18"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2022-03-25"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2022-04-01"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2022-04-08"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2022-04-15"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2023-09-28"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2023-10-05"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2023-10-12"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2023-10-19"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2023-10-26"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2023-11-02"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "27773743",
-   "titulo": "Andrew Tate: Icon or Toxic? A Faking It Special",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Documental",
-   "generos": [
-    "Documental",
-    "Crimen"
-   ],
-   "imdb": 4.7,
-   "rt": null,
-   "duracion": "44 min",
-   "sinopsis": "Analysing the disturbing secrets of the world’s most controversial influencer, as he faces charges of rape and human trafficking.",
-   "poster": "https://image.tmdb.org/t/p/w342/bdhDYT3A6bu8hiI9acmj3YM77Ey.jpg",
-   "reparto": [
-    {
-     "nombre": "Andrew Tate",
-     "foto": "https://image.tmdb.org/t/p/w185/ssWtttZktmgfdZl976bV9AHMVm4.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "22532718",
-   "titulo": "Lively vs Baldoni: Enfrentamiento en Hollywood",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": 5.1,
-   "rt": null,
-   "duracion": "51 min",
-   "sinopsis": "Lively y Baldoni en crisis tras demandas y acusaciones. ¿Es Lively una víctima que se defiende o es Baldoni el blanco de una narrativa premeditada?",
-   "poster": "https://image.tmdb.org/t/p/w342/9yAPZYBgC2uIGiEigx41h5uzcrb.jpg",
-   "reparto": [
-    {
-     "nombre": "Blake Lively",
-     "foto": "https://image.tmdb.org/t/p/w185/oWQG50XE8uTYYskUOs5LLj4dMZS.jpg"
-    },
-    {
-     "nombre": "Justin Baldoni",
-     "foto": "https://image.tmdb.org/t/p/w185/a7Z3lA96nyZswEc80nXAKCWfXn1.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=tZe-Ti9TsGw",
-   "temporadas_det": []
-  },
-  {
-   "id": "16254426",
-   "titulo": "Harpoon Hunters",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Reality",
-   "generos": [
-    "Reality"
+    "Fantasía"
    ],
    "imdb": null,
    "rt": null,
-   "duracion": "1 temporada, 9 episodios",
-   "sinopsis": "It's one man, one spear, versus one of the fastest fish in the ocean: the bluefin tuna. Off Cape Cod's shores, multi-generational fishermen fight to support their families in America's last derby fishery -- a single bluefin can earn upwards of $10,000.",
-   "poster": "https://image.tmdb.org/t/p/w342/1VUYNNqhofHnBd716qA8Xe8G1IA.jpg",
-   "reparto": [],
-   "trailer": "https://www.youtube.com/watch?v=1Q3fA0pNhjo",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2025-01-24"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2025-01-31"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2025-02-07"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2025-02-14"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2025-02-21"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2025-02-28"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2025-03-07"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2025-03-14"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2025-03-21"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "99611",
-   "titulo": "La historia de Ronda Rousey: A través de los ojos de mi padre",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": 5.6,
-   "rt": null,
-   "duracion": "1 h 44 min",
-   "sinopsis": "Este documental narra el ascenso de Ronda Rousey, exolímpica y campeona de la UFC, a la categoría de icono del mundo de las artes marciales mixtas.",
-   "poster": "https://image.tmdb.org/t/p/w342/wc8dRp07HrUjjbkexdo5wij8vip.jpg",
+   "duracion": "1 h 50 min",
+   "sinopsis": "Mikolo, filmed in Ondo State, Nigeria, is a captivating family adventure. Two children, visiting their grandmother, discover the enchanted Irumole forest and a magical creature follows them home without their knowledge, leading to a thrilling holiday filled with unexpected events.",
+   "poster": "https://image.tmdb.org/t/p/w342/G9CEyyOsKycvCK1GCzrR0Gi54U.jpg",
    "reparto": [
     {
-     "nombre": "Ronda Rousey",
-     "foto": "https://image.tmdb.org/t/p/w185/hA0eakCSGlXnQRTaZUY0W4yUmMq.jpg"
+     "nombre": "Femi Adebayo",
+     "foto": "https://image.tmdb.org/t/p/w185/c1E2OtlgwSjx2cHEPHEY8wIDYjA.jpg"
     },
     {
-     "nombre": "Pete Antico",
-     "foto": "https://image.tmdb.org/t/p/w185/eG7VI6yLvSfPxTGKsv3vRaNCCHl.jpg"
+     "nombre": "Fiyinfoluwa Asenuga",
+     "foto": "https://image.tmdb.org/t/p/w185/cbpJQ5ohejHQxMzwOQQLEEctHao.jpg"
     },
     {
-     "nombre": "Gary Stretch",
-     "foto": "https://image.tmdb.org/t/p/w185/4J4nE44FVP6DMOKcDkWid5kWhO8.jpg"
+     "nombre": "Pamilerin Ayodeji",
+     "foto": null
     },
     {
-     "nombre": "Gene LeBell",
-     "foto": "https://image.tmdb.org/t/p/w185/f5p6gWqunqhK4clAgG1agI3Xzhp.jpg"
+     "nombre": "Riyo David",
+     "foto": "https://image.tmdb.org/t/p/w185/mPzjyI4MHsK14u32tOLJkS1YSuP.jpg"
     },
     {
-     "nombre": "Lucia Rijker",
-     "foto": "https://image.tmdb.org/t/p/w185/6v7Ec32c70aJWJqkuq4UrMxxEj7.jpg"
+     "nombre": "Daniel Etim Effiong",
+     "foto": "https://image.tmdb.org/t/p/w185/ncSAyw09lOOI5FzcrfM0dAVthfJ.jpg"
     },
     {
-     "nombre": "John McCarthy",
-     "foto": "https://image.tmdb.org/t/p/w185/zD3DRaqAnWfuEH75D7E3VqqiWf.jpg"
+     "nombre": "Yemi Elesho",
+     "foto": null
     }
    ],
    "trailer": null,
    "temporadas_det": []
   },
   {
-   "id": "7543526",
-   "titulo": "Reforma en la granja",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Reality",
-   "generos": [
-    "Reality"
-   ],
-   "imdb": 5.4,
-   "rt": null,
-   "duracion": "3 temporadas, 22 episodios",
-   "sinopsis": "Jonathan, que ha renovado más de 200 casas, preserva cuidadosamente paso a paso la artesanía original y el encanto histórico de las casas clásicas, al mismo tiempo que moderniza los diseños, actualiza los interiores y brinda a sus clientes infinitas razones para alegrarse.",
-   "poster": "https://image.tmdb.org/t/p/w342/5mzyRe2JdrDYaQ7OLIBdU3x7uux.jpg",
-   "reparto": [
-    {
-     "nombre": "Jonathan Knight",
-     "foto": "https://image.tmdb.org/t/p/w185/mItoYNUaFLAG6U9cjnoqoN1XSV2.jpg"
-    },
-    {
-     "nombre": "Kristina Crestin",
-     "foto": "https://image.tmdb.org/t/p/w185/9eqKGKvhWvEoDaIbAufqvsvyfsv.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Zi-At7AjaLU",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2021-03-03"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2021-03-10"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2021-03-17"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2021-03-24"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2021-03-31"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2021-04-07"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2022-08-24"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2022-08-31"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2022-09-07"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2022-09-14"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2022-09-21"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2022-09-28"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2022-10-05"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2022-10-12"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2024-04-23"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2024-04-30"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2024-05-07"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2024-05-14"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2024-05-21"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2024-05-28"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2024-06-04"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2024-06-11"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "111025",
-   "titulo": "Nico, el unicornio",
+   "id": "18555120",
+   "titulo": "Lamb",
    "tipo": "p",
    "plataforma": "prime",
    "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Fantasía",
+   "fecha": "2026-12-21",
+   "genero": "Drama",
    "generos": [
+    "Drama",
     "Fantasía",
-    "Familia",
-    "Aventura"
+    "Terror"
+   ],
+   "imdb": 6.3,
+   "rt": 86,
+   "duracion": "1 h 45 min",
+   "sinopsis": "Una pareja islandesa vive con su rebaño de ovejas en una hermosa pero remota granja. Cuando descubren un misterioso recién nacido en su tierra, deciden quedárselo y criarlo como propio. Este acontecimiento inesperado, y la perspectiva de una nueva familia, les trae mucha alegría antes de destruirlos en última instancia.",
+   "poster": "https://image.tmdb.org/t/p/w342/dQ9TOgcTpVuhEwXEyS2OOaPZndG.jpg",
+   "reparto": [
+    {
+     "nombre": "Noomi Rapace",
+     "foto": "https://image.tmdb.org/t/p/w185/m0J6ZqEyNljqF1DXBoC9DcMStHP.jpg"
+    },
+    {
+     "nombre": "Hilmir Snær Guðnason",
+     "foto": "https://image.tmdb.org/t/p/w185/iq5hffgLNz7JEqqUIWdNCV3aegx.jpg"
+    },
+    {
+     "nombre": "Björn Hlynur Haraldsson",
+     "foto": "https://image.tmdb.org/t/p/w185/o3Th2T9TewVBg87jFqtnyHBKSd6.jpg"
+    },
+    {
+     "nombre": "Ingvar E. Sigurðsson",
+     "foto": "https://image.tmdb.org/t/p/w185/m7pllSNc0HRorwZmT6flaR3LdRE.jpg"
+    },
+    {
+     "nombre": "Ester Bibi",
+     "foto": "https://image.tmdb.org/t/p/w185/b1Mf7pkJFevxjF6HLfreb53ceaa.jpg"
+    },
+    {
+     "nombre": "Sigurður Elvar Viðarson",
+     "foto": null
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=o7inbBuT6z8",
+   "temporadas_det": []
+  },
+  {
+   "id": "132416",
+   "titulo": "Nursery Rhymes",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-21",
+   "genero": "Drama",
+   "generos": [
+    "Drama"
    ],
    "imdb": 5.3,
    "rt": null,
-   "duracion": "1 h 38 min",
-   "sinopsis": "La historia se centra en Billy Hastings, un chico de once años cuya vida da un giro de 180 grados cuando su pierna sufre un daño irreversible por culpa del golpe de un conductor borracho. Billy y su madre, Julie, se mudan a una nueva ciudad, con la esperanza de escapar de los malos recuerdos que les trae el accidente",
-   "poster": "https://image.tmdb.org/t/p/w342/uWcRYM0GIAYPRvCoPEfI8RH3m7p.jpg",
+   "duracion": "5 min",
+   "sinopsis": "Pocoyo and his friends love music and enjoy singing and dancing; enjoy the best children's songs with Pocoyo, Elly, Pato and Nina.",
+   "poster": "https://image.tmdb.org/t/p/w342/9ngS59AmJkt67gpUiN3secbgyUm.jpg",
    "reparto": [
     {
-     "nombre": "Kevin Zegers",
-     "foto": "https://image.tmdb.org/t/p/w185/zRjasG4NXxKbe6e1c4enivAvfcH.jpg"
+     "nombre": "Toby Wallace",
+     "foto": "https://image.tmdb.org/t/p/w185/asGIAIa5T7pH4KEgwEXYF52MsWf.jpg"
     },
     {
-     "nombre": "Anne Archer",
-     "foto": "https://image.tmdb.org/t/p/w185/y1uFANprVvJ9cCqVKSl0umIpIXw.jpg"
+     "nombre": "Sara West",
+     "foto": "https://image.tmdb.org/t/p/w185/vnhiPCLJTLfyk0auOm3WOww7zRJ.jpg"
     },
     {
-     "nombre": "Elisha Cuthbert",
-     "foto": "https://image.tmdb.org/t/p/w185/qvBpzq3BjIexYKoJD8kpcT0JrTE.jpg"
+     "nombre": "Lucie Cleuet",
+     "foto": null
     },
     {
-     "nombre": "Pierre Chagnon",
-     "foto": "https://image.tmdb.org/t/p/w185/iqdvHnF92IvhLfiT7ZcKpYiK5u8.jpg"
+     "nombre": "Braithe Selby",
+     "foto": null
     },
     {
-     "nombre": "Martin Neufeld",
-     "foto": "https://image.tmdb.org/t/p/w185/vFgAPMZEMyaRMcbBDwrEteXqGUv.jpg"
+     "nombre": "Stef Smith",
+     "foto": null
     },
     {
-     "nombre": "Johnny Morina",
-     "foto": "https://image.tmdb.org/t/p/w185/aCkyW20QjhzJGXTF1Bgb6IZ8Wyr.jpg"
+     "nombre": "Wade Keighran",
+     "foto": null
     }
    ],
    "trailer": null,
    "temporadas_det": []
   },
   {
-   "id": "17473",
-   "titulo": "Un fantasma en la familia",
-   "tipo": "s",
-   "plataforma": "hbo",
+   "id": "231890",
+   "titulo": "Inherent",
+   "tipo": "p",
+   "plataforma": "prime",
    "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Reality",
+   "fecha": "2026-12-21",
+   "genero": "Terror",
    "generos": [
-    "Reality",
-    "Ciencia ficción",
-    "Fantasía"
+    "Terror"
    ],
-   "imdb": 5.8,
+   "imdb": null,
    "rt": null,
-   "duracion": "7 temporadas, 73 episodios",
-   "sinopsis": "Amy Bruni Adam Berry visita a personas que creen que sus casas están embrujadas. Intentan contactar con los espíritus y obtener pruebas de una presencia paranormal.",
-   "poster": "https://image.tmdb.org/t/p/w342/1iWu5nDiY3YHTE6o5P3gVvDax2d.jpg",
+   "duracion": "16 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/iYXNdNS0BIYKhMUIRISg3iEBztn.jpg",
    "reparto": [
     {
-     "nombre": "Adam Berry",
-     "foto": "https://image.tmdb.org/t/p/w185/2K6pyl9s8QI8MMQoMyLjOoqOLor.jpg"
+     "nombre": "Sandra Guldberg Kampp",
+     "foto": "https://image.tmdb.org/t/p/w185/z3pdqhsGrgEEMA1dTnuGXS3Wn6M.jpg"
     },
     {
-     "nombre": "Amy Bruni",
-     "foto": "https://image.tmdb.org/t/p/w185/4rQDv3gNApwaHbPJD6L2uoJd6qj.jpg"
-    },
-    {
-     "nombre": "Chip Coffey",
-     "foto": "https://image.tmdb.org/t/p/w185/A7nR5DLsPMwoWQHGHsWSH0Arfp3.jpg"
+     "nombre": "Noah Skovgaard Skands",
+     "foto": "https://image.tmdb.org/t/p/w185/qFFnepVwUzSSEpXthIEqTutKuIU.jpg"
     }
    ],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2016-10-21"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2016-10-28"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2016-11-04"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2016-11-11"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2016-11-18"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2016-11-25"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2016-12-02"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2016-12-09"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2017-09-15"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2017-09-22"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2017-09-29"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2017-10-06"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2017-10-13"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2017-10-20"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2017-10-20"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2017-10-27"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2017-10-27"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2017-12-01"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2018-01-15"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2018-01-22"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2019-01-24"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2019-01-31"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2019-02-07"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2019-02-14"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2019-02-21"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2019-02-28"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2019-03-07"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2019-03-14"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2019-03-21"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2019-03-28"
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2020-01-03"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2020-01-10"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2020-01-17"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2020-01-24"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2020-01-31"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2020-02-07"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2020-02-14"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2020-02-21"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2020-02-28"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2020-03-06"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2020-03-13"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2020-03-20"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2020-03-27"
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2021-01-02"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2021-01-09"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2021-01-16"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2021-01-23"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2021-01-30"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2021-02-06"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2021-02-13"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2021-02-20"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2021-02-27"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2021-03-06"
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2021-12-18"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2021-12-25"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2022-01-01"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2022-01-08"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2022-01-15"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2022-01-22"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2022-01-29"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2022-02-05"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2022-02-12"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2022-02-19"
-      }
-     ]
-    },
-    {
-     "n": 7,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2023-01-20"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2023-01-27"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2023-02-03"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2023-02-10"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2023-02-17"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2023-02-24"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2023-03-03"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2023-03-10"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2023-03-17"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2023-03-24"
-      }
-     ]
-    }
-   ]
+   "trailer": "https://www.youtube.com/watch?v=TYixzh9iSMc",
+   "temporadas_det": []
   },
   {
-   "id": "15843402",
-   "titulo": "Mentes Asesinas",
-   "tipo": "s",
-   "plataforma": "hbo",
+   "id": "6287",
+   "titulo": "Cuestión de justicia",
+   "tipo": "p",
+   "plataforma": "netflix",
    "estado": "expiring",
-   "fecha": "2026-12-20",
-   "genero": "Crimen",
+   "fecha": "2026-12-21",
+   "genero": "Drama",
    "generos": [
+    "Drama",
     "Crimen",
-    "Documental"
+    "Historia"
    ],
-   "imdb": 4.9,
-   "rt": null,
-   "duracion": "1 temporada, 6 episodios",
-   "sinopsis": "Sometimes, the only way to stop a madman before he kills again is to get inside the mind of a monster and think like he does. Cops go head-to-head with the most dangerous and deadly criminals in one-on-one battles of wits, and only one of them will win.",
-   "poster": "https://image.tmdb.org/t/p/w342/sKlXaK3BZvobJp2sm94wF10VLob.jpg",
-   "reparto": [],
-   "trailer": "https://www.youtube.com/watch?v=xoynelP7mJU",
-   "temporadas_det": [
+   "imdb": 7.6,
+   "rt": 85,
+   "duracion": "2 h 20 min",
+   "sinopsis": "Cuenta la historia real del joven abogado Bryan Stevenson y de su histórica batalla por la justicia. Después de licenciarse en Harvard, Bryan recibe ofertas de trabajo muy lucrativas. Pero él prefiere poner rumbo a Alabama para defender a personas que han sido condenadas erróneamente o que carecían de recursos para tener una representación legal adecuada, y lo hace con el apoyo de la activista local Eva Ansley. Uno de sus primeros y más turbulentos casos es el de Walter McMillian, que en 1987 fue sentenciado a la pena muerte por el asesinato de una chica de 18 años, a pesar de que las pruebas demostraban ostensiblemente su inocencia. En los años posteriores, Bryan se ve envuelto en un laberinto de maniobras legales y políticas y de un racismo abierto y descarado mientras lucha por Walter y otros como él, a pesar de tenerlo todo en su contra, incluido el sistema legal.",
+   "poster": "https://image.tmdb.org/t/p/w342/sk6EhhB6vOmVGr60dEKrk0fcg9f.jpg",
+   "reparto": [
     {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2024-11-03"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2024-11-10"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2024-11-17"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2024-11-24"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2024-12-01"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2024-12-08"
-      }
-     ]
+     "nombre": "Michael B. Jordan",
+     "foto": "https://image.tmdb.org/t/p/w185/515xNvaMC6xOEOlo0sFqW69ZqUH.jpg"
+    },
+    {
+     "nombre": "Brie Larson",
+     "foto": "https://image.tmdb.org/t/p/w185/xSGvMwNNJcEQvVcjiIUTyxyMfkZ.jpg"
+    },
+    {
+     "nombre": "Jamie Foxx",
+     "foto": "https://image.tmdb.org/t/p/w185/zD8Nsy4Xrghp7WunwpCj5JKBPeU.jpg"
+    },
+    {
+     "nombre": "O'Shea Jackson Jr.",
+     "foto": "https://image.tmdb.org/t/p/w185/kXJ02sXvnExbGNJ11piC6d6WMOc.jpg"
+    },
+    {
+     "nombre": "Rafe Spall",
+     "foto": "https://image.tmdb.org/t/p/w185/zcqUqAvO7RQnitcCNNfTVPaiQtS.jpg"
+    },
+    {
+     "nombre": "Rob Morgan",
+     "foto": "https://image.tmdb.org/t/p/w185/ps6wR3JZnk6MY9tbtOLORgadqs6.jpg"
     }
-   ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=IuvjuVv30rI",
+   "temporadas_det": []
+  },
+  {
+   "id": "231477",
+   "titulo": "Princess 'Daya' Reese",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-21",
+   "genero": "Romance",
+   "generos": [
+    "Romance",
+    "Comedia"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 h 55 min",
+   "sinopsis": "Romance blossoms after a princess offers her look-alike a large amount of money to switch places with her.",
+   "poster": "https://image.tmdb.org/t/p/w342/zJkAV3FLge3k2IASQESYJCmKCBk.jpg",
+   "reparto": [
+    {
+     "nombre": "Maymay Entrata",
+     "foto": "https://image.tmdb.org/t/p/w185/if4VozZeroomnMaEc83hYzSeLzL.jpg"
+    },
+    {
+     "nombre": "Edward Barber",
+     "foto": "https://image.tmdb.org/t/p/w185/iAOhsAYhjfbRVQLA4X3QihovEAh.jpg"
+    },
+    {
+     "nombre": "Snooky Serna",
+     "foto": "https://image.tmdb.org/t/p/w185/yYZVk67MBFt1bRtyz6fb3uWBO1j.jpg"
+    },
+    {
+     "nombre": "Epy Quizon",
+     "foto": "https://image.tmdb.org/t/p/w185/7eS7NWjtkAuOEjZexdAaJhVYEV7.jpg"
+    },
+    {
+     "nombre": "Pepe Herrera",
+     "foto": "https://image.tmdb.org/t/p/w185/h6dPnuDR1y0IIO52S6CtFaFwTDP.jpg"
+    },
+    {
+     "nombre": "Chie Filomeno",
+     "foto": "https://image.tmdb.org/t/p/w185/qGZba12UC8Ho73q49WkWyPftmjr.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=85csJ8aEQyA",
+   "temporadas_det": []
   },
   {
    "id": "27050",
@@ -1912,7 +827,7 @@
    "tipo": "s",
    "plataforma": "prime",
    "estado": "expiring",
-   "fecha": "2026-12-21",
+   "fecha": "2026-12-22",
    "genero": "Acción",
    "generos": [
     "Acción",
@@ -2143,822 +1058,3078 @@
    ]
   },
   {
-   "id": "231890",
-   "titulo": "Inherent",
+   "id": "7878472",
+   "titulo": "Muchachos, la película de la gente",
    "tipo": "p",
    "plataforma": "prime",
    "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Terror",
+   "fecha": "2026-12-22",
+   "genero": "Documental",
    "generos": [
-    "Terror"
+    "Documental"
    ],
-   "imdb": null,
+   "imdb": 5.9,
    "rt": null,
-   "duracion": "16 min",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/iYXNdNS0BIYKhMUIRISg3iEBztn.jpg",
+   "duracion": "1 h 40 min",
+   "sinopsis": "“Muchachos, la película de la gente”, narrada por Guillermo Francella y basada en un cuento de Hernán Casciari -autor de “La valija de Messi”- invita a los espectadores a sumergirse en el corazón de la hinchada argentina y volver a sufrir, reír, llorar y revivir los siete partidos del Mundial y sus festejos.",
+   "poster": "https://image.tmdb.org/t/p/w342/4lb7Lpwzu908fbph9enKN0axiYy.jpg",
    "reparto": [
     {
-     "nombre": "Sandra Guldberg Kampp",
-     "foto": "https://image.tmdb.org/t/p/w185/z3pdqhsGrgEEMA1dTnuGXS3Wn6M.jpg"
+     "nombre": "Guillermo Francella",
+     "foto": "https://image.tmdb.org/t/p/w185/tqHvc1MaEzZHp52EeOagmBzaTn8.jpg"
     },
     {
-     "nombre": "Noah Skovgaard Skands",
-     "foto": "https://image.tmdb.org/t/p/w185/qFFnepVwUzSSEpXthIEqTutKuIU.jpg"
+     "nombre": "Facundo Alessandri",
+     "foto": "https://image.tmdb.org/t/p/w185/S3nssbgGvkOalNzVPMcymiW19R.jpg"
+    },
+    {
+     "nombre": "Kai Molinelli",
+     "foto": "https://image.tmdb.org/t/p/w185/26M9qGLz4Vi2K0Xb7SbemjWxTKw.jpg"
+    },
+    {
+     "nombre": "Matías Castillo",
+     "foto": "https://image.tmdb.org/t/p/w185/13Bo8N65wM8MY7FtWrldMLdLccr.jpg"
+    },
+    {
+     "nombre": "Martín Duella",
+     "foto": "https://image.tmdb.org/t/p/w185/bBU5kfwkrBXPN923uaMlZO27FAF.jpg"
+    },
+    {
+     "nombre": "Lionel Messi",
+     "foto": "https://image.tmdb.org/t/p/w185/nm01BgtgwhOm3zDrnlV4vG8Q4FC.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=TYixzh9iSMc",
+   "trailer": "https://www.youtube.com/watch?v=vTtpk_EvOS8",
    "temporadas_det": []
   },
   {
-   "id": "136786",
-   "titulo": "Belle à croquer",
-   "tipo": "p",
+   "id": "38554",
+   "titulo": "Boys",
+   "tipo": "s",
    "plataforma": "prime",
    "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Comedia",
+   "fecha": "2026-12-22",
+   "genero": "Drama",
    "generos": [
-    "Comedia"
+    "Drama",
+    "Crimen"
    ],
    "imdb": 5.2,
    "rt": null,
-   "duracion": "15 min",
-   "sinopsis": "A surreally hilarious comedy featuring Oscar nominee Catherine Deneuve. A discerning cannibal falls for his enchanting neighbour, but the romance could be doomed as she is a vegetarian.",
-   "poster": "https://image.tmdb.org/t/p/w342/ompFhCOMrrYWE8tOrymJI4MvWYE.jpg",
+   "duracion": "1 temporada, 7 episodios",
+   "sinopsis": "Todos los domingos por la mañana, diez jóvenes en Silkeborg, Dinamarca, se reúnen para cantar en el coro de una iglesia. A lo largo de los años, el grupo ha formado un vínculo estrecho y, después de que las luces se apagan, se reúnen para superar sus límites y probar los placeres prohibidos de la vida adulta. Pero todo da un giro cuando uno de los chicos se ahoga en misteriosas circunstancias. A partir de ese momento, la unidad y lealtad del grupo se pondrán más a prueba que nunca.",
+   "poster": "https://image.tmdb.org/t/p/w342/xnf0ZJ3IVRW9GXGemRrU4zi567P.jpg",
    "reparto": [
     {
-     "nombre": "Sylvain Dieuaide",
-     "foto": "https://image.tmdb.org/t/p/w185/rMxvbObOTxh9mLXRnHcQeZWsW83.jpg"
+     "nombre": "Sylvester Byder",
+     "foto": "https://image.tmdb.org/t/p/w185/ewLL5xvFYxdKbRwDzW5yZVPtKak.jpg"
     },
     {
-     "nombre": "Lou de Laâge",
-     "foto": "https://image.tmdb.org/t/p/w185/fhQlsnS5v5T9gCyjWvOWQxvDyKJ.jpg"
+     "nombre": "Viktor Hjelmsø",
+     "foto": "https://image.tmdb.org/t/p/w185/4q8WfvtLK7fP5tyPqu0leJneXeb.jpg"
     },
     {
-     "nombre": "Ophélia Kolb",
-     "foto": "https://image.tmdb.org/t/p/w185/90jLuYsywTxMGiRvrAmQ2aJgcHJ.jpg"
+     "nombre": "Dar Salim",
+     "foto": "https://image.tmdb.org/t/p/w185/mqIH4exzdXXU47ykPohDTAkZ8tN.jpg"
     },
     {
-     "nombre": "Catherine Deneuve",
-     "foto": "https://image.tmdb.org/t/p/w185/7NS1KuwxTIzyMcpNGKBGlSV0Hqo.jpg"
+     "nombre": "Karoline Hamm",
+     "foto": "https://image.tmdb.org/t/p/w185/1job2eDnrfIPIniPZSdU0582wJ3.jpg"
+    },
+    {
+     "nombre": "Julie Christiansen",
+     "foto": "https://image.tmdb.org/t/p/w185/7PqzPhHDagHwQ1nEqZKvoX99qyx.jpg"
+    },
+    {
+     "nombre": "Zoe Bryan Hertz",
+     "foto": "https://image.tmdb.org/t/p/w185/2JctUvZMAqthnXJRbjLSTHtZMow.jpg"
     }
    ],
    "trailer": null,
-   "temporadas_det": []
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Adiós amigo mío",
+       "f": "2022-08-14"
+      },
+      {
+       "n": 2,
+       "t": "Noches embrujadas",
+       "f": "2022-08-14"
+      },
+      {
+       "n": 3,
+       "t": "Tiempo de confesión",
+       "f": "2022-08-14"
+      },
+      {
+       "n": 4,
+       "t": "El ritual",
+       "f": "2022-08-14"
+      },
+      {
+       "n": 5,
+       "t": "La división",
+       "f": "2022-08-14"
+      },
+      {
+       "n": 6,
+       "t": "El delirio de noviembre",
+       "f": "2022-08-14"
+      },
+      {
+       "n": 7,
+       "t": "Perdón",
+       "f": "2022-08-14"
+      }
+     ]
+    }
+   ]
   },
   {
-   "id": "4588192",
-   "titulo": "The Equalizer 3",
+   "id": "9296494",
+   "titulo": "El jockey",
    "tipo": "p",
    "plataforma": "prime",
    "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Acción",
+   "fecha": "2026-12-22",
+   "genero": "Comedia",
    "generos": [
-    "Acción",
-    "Suspense",
-    "Crimen"
+    "Comedia",
+    "Crimen",
+    "Drama"
    ],
-   "imdb": 6.9,
-   "rt": 76,
-   "duracion": "1 h 49 min",
-   "sinopsis": "Desde que renunció a su vida como asesino del gobierno, Robert McCall ha luchado para reconciliarse con las cosas horribles que ha hecho en el pasado y encuentra un extraño consuelo en hacer justicia en nombre de los oprimidos. Mientras se encuentra en su casa en el sur de Italia, descubre que sus nuevos amigos están bajo el control de los jefes del crimen local. A medida que los acontecimientos comienzan a complicarse, McCall entiende lo que tiene que hacer, convertirse en el protector de sus amigos enfrentándose a la temida mafia.",
-   "poster": "https://image.tmdb.org/t/p/w342/eJKmexmCLwuxOxlAURSMnBVkfmY.jpg",
+   "imdb": 6.4,
+   "rt": 85,
+   "duracion": "1 h 37 min",
+   "sinopsis": "Narra la historia de Remo, el mejor jockey de su generación, cuyas adicciones, sin embargo, han ensombrecido poco a poco su gloria. Al igual que Abril, otra jockey que se debate entre tener un hijo o el atractivo de la fama, Remo se vincula con Sirena, un poderoso mafioso que le ha salvado la vida en el pasado. Remo tiene un accidente que mata a un valioso caballo y se pierde en las calles de Buenos Aires. Cuando Sirena lanza una persecución por toda la ciudad, Abril intenta encontrarlo antes de que sea demasiado tarde. Pero algo en Remo ha cambiado para siempre.",
+   "poster": "https://image.tmdb.org/t/p/w342/lDQYDhoScX4txsXacE4nG62pYdd.jpg",
    "reparto": [
     {
-     "nombre": "Denzel Washington",
-     "foto": "https://image.tmdb.org/t/p/w185/jj2Gcobpopokal0YstuCQW0ldJ4.jpg"
+     "nombre": "Nahuel Pérez Biscayart",
+     "foto": "https://image.tmdb.org/t/p/w185/27JLQmsKTwKO3WbIVJyBE4iI7za.jpg"
     },
     {
-     "nombre": "Dakota Fanning",
-     "foto": "https://image.tmdb.org/t/p/w185/hwcO08SVWkelfvgfIa5HsTMxsK8.jpg"
+     "nombre": "Úrsula Corberó",
+     "foto": "https://image.tmdb.org/t/p/w185/cmH8Z459tw9YkR61QfxlCSlZw9P.jpg"
     },
     {
-     "nombre": "Eugenio Mastrandrea",
-     "foto": "https://image.tmdb.org/t/p/w185/tFvgQP7j3F0ATXxzLS2yOaeU05Q.jpg"
+     "nombre": "Daniel Giménez Cacho",
+     "foto": "https://image.tmdb.org/t/p/w185/4sM4fbDAyjDcEcxRqVWpUF35IrL.jpg"
     },
     {
-     "nombre": "David Denman",
-     "foto": "https://image.tmdb.org/t/p/w185/4I06ZD8SQ6pU1QYShiUXb711fJW.jpg"
+     "nombre": "Mariana di Girolamo",
+     "foto": "https://image.tmdb.org/t/p/w185/li0q6nr0SvaBlTKxVUWXoGs4I0P.jpg"
     },
     {
-     "nombre": "Gaia Scodellaro",
-     "foto": "https://image.tmdb.org/t/p/w185/5hk50qopSbFHDqWlHzBeN7crEVj.jpg"
+     "nombre": "Daniel Fanego",
+     "foto": "https://image.tmdb.org/t/p/w185/z71Gn5UcrY4KVnzXJClFEzMfUi9.jpg"
     },
     {
-     "nombre": "Remo Girone",
-     "foto": "https://image.tmdb.org/t/p/w185/gRS90yn20ZMlq4pvVQjtUM5DLqN.jpg"
+     "nombre": "Osmar Núñez",
+     "foto": "https://image.tmdb.org/t/p/w185/scODqr97rvxp7m6QIAqVKvXznRZ.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=fQfrzHFmVe8",
+   "trailer": "https://www.youtube.com/watch?v=bKDPrhkG4LI",
    "temporadas_det": []
   },
   {
-   "id": "316057",
-   "titulo": "O",
+   "id": "1692412",
+   "titulo": "Posesión infernal: El despertar",
    "tipo": "p",
    "plataforma": "prime",
    "estado": "expiring",
-   "fecha": "2026-12-21",
+   "fecha": "2026-12-22",
    "genero": "Terror",
    "generos": [
     "Terror",
     "Suspense"
    ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "14 min",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/9o02W9pdreVw2R5rcd8us0TgcSn.jpg",
+   "imdb": 6.6,
+   "rt": 85,
+   "duracion": "1 h 36 min",
+   "sinopsis": "Historia de dos hermanas separadas cuyo reencuentro se ve interrumpido por el surgimiento de demonios poseedores de carne, empujándolos a una batalla por la supervivencia mientras se enfrentan a la versión de familia más aterradora que se pueda imaginar. Secuela de la trilogía original de 'Evil Dead'.",
+   "poster": "https://image.tmdb.org/t/p/w342/ioMtng0qHbwNjR1fuxYZsRf1kjm.jpg",
    "reparto": [
     {
-     "nombre": "Nadine Scheidecker",
-     "foto": null
+     "nombre": "Lily Sullivan",
+     "foto": "https://image.tmdb.org/t/p/w185/sLjxpxV2JX8k3k9VWoIPrzqlh5J.jpg"
+    },
+    {
+     "nombre": "Alyssa Sutherland",
+     "foto": "https://image.tmdb.org/t/p/w185/tPxURKufpOddRYTgg5FuBwNK4iT.jpg"
+    },
+    {
+     "nombre": "Morgan Davies",
+     "foto": "https://image.tmdb.org/t/p/w185/tRo3puQuNnfXtV0N6VAuSpSq5FB.jpg"
+    },
+    {
+     "nombre": "Gabrielle Echols",
+     "foto": "https://image.tmdb.org/t/p/w185/1f7Yk5VU2NsY5hZ4cqf4PxnZqdd.jpg"
+    },
+    {
+     "nombre": "Nell Fisher",
+     "foto": "https://image.tmdb.org/t/p/w185/2x3jmnaWn8usaozAXjf08jKcKlL.jpg"
+    },
+    {
+     "nombre": "Mark Mitchinson",
+     "foto": "https://image.tmdb.org/t/p/w185/dBnuglswEEKSQk6kxbSd6D1uS5j.jpg"
     }
    ],
-   "trailer": null,
+   "trailer": "https://www.youtube.com/watch?v=sI2JcVku4Gk",
    "temporadas_det": []
   },
   {
-   "id": "6754423",
-   "titulo": "Freaky Tales",
-   "tipo": "p",
+   "id": "324",
+   "titulo": "Navy: Investigación criminal",
+   "tipo": "s",
    "plataforma": "prime",
    "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Acción",
+   "fecha": "2026-12-22",
+   "genero": "Crimen",
    "generos": [
-    "Acción",
     "Crimen",
-    "Comedia"
-   ],
-   "imdb": 6.2,
-   "rt": 75,
-   "duracion": "1 h 47 min",
-   "sinopsis": "Cuatro historias interconectadas ambientadas en 1987 en Oakland, California, relatan el amor por la música, el cine, la gente, los lugares y los recuerdos más allá de nuestro universo conocido.",
-   "poster": "https://image.tmdb.org/t/p/w342/z17yqLUxfyNUGE75uJxFPTCOmvV.jpg",
-   "reparto": [
-    {
-     "nombre": "Jay Ellis",
-     "foto": "https://image.tmdb.org/t/p/w185/78JH7CfMrWrI3Vx2XLbx0GW4c2X.jpg"
-    },
-    {
-     "nombre": "Pedro Pascal",
-     "foto": "https://image.tmdb.org/t/p/w185/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
-    },
-    {
-     "nombre": "Ben Mendelsohn",
-     "foto": "https://image.tmdb.org/t/p/w185/uRB2ufOpCNun8G1LPsZJPnfhavb.jpg"
-    },
-    {
-     "nombre": "Normani",
-     "foto": "https://image.tmdb.org/t/p/w185/IrtjTOdCtD9gCeJvWrF28JpjuR.jpg"
-    },
-    {
-     "nombre": "Dominique Thorne",
-     "foto": "https://image.tmdb.org/t/p/w185/tuLlp79SfYc4mLzzjdC2ekLI7qd.jpg"
-    },
-    {
-     "nombre": "Jack Champion",
-     "foto": "https://image.tmdb.org/t/p/w185/7qgRRgap16cVI85WsBdzFLOzYiP.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=NSPLdUUAl6U",
-   "temporadas_det": []
-  },
-  {
-   "id": "18555120",
-   "titulo": "Lamb",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Drama",
-   "generos": [
     "Drama",
-    "Fantasía",
-    "Terror"
-   ],
-   "imdb": 6.3,
-   "rt": 86,
-   "duracion": "1 h 45 min",
-   "sinopsis": "Una pareja islandesa vive con su rebaño de ovejas en una hermosa pero remota granja. Cuando descubren un misterioso recién nacido en su tierra, deciden quedárselo y criarlo como propio. Este acontecimiento inesperado, y la perspectiva de una nueva familia, les trae mucha alegría antes de destruirlos en última instancia.",
-   "poster": "https://image.tmdb.org/t/p/w342/dQ9TOgcTpVuhEwXEyS2OOaPZndG.jpg",
-   "reparto": [
-    {
-     "nombre": "Noomi Rapace",
-     "foto": "https://image.tmdb.org/t/p/w185/m0J6ZqEyNljqF1DXBoC9DcMStHP.jpg"
-    },
-    {
-     "nombre": "Hilmir Snær Guðnason",
-     "foto": "https://image.tmdb.org/t/p/w185/iq5hffgLNz7JEqqUIWdNCV3aegx.jpg"
-    },
-    {
-     "nombre": "Björn Hlynur Haraldsson",
-     "foto": "https://image.tmdb.org/t/p/w185/o3Th2T9TewVBg87jFqtnyHBKSd6.jpg"
-    },
-    {
-     "nombre": "Ingvar E. Sigurðsson",
-     "foto": "https://image.tmdb.org/t/p/w185/m7pllSNc0HRorwZmT6flaR3LdRE.jpg"
-    },
-    {
-     "nombre": "Ester Bibi",
-     "foto": "https://image.tmdb.org/t/p/w185/b1Mf7pkJFevxjF6HLfreb53ceaa.jpg"
-    },
-    {
-     "nombre": "Sigurður Elvar Viðarson",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=o7inbBuT6z8",
-   "temporadas_det": []
-  },
-  {
-   "id": "2943",
-   "titulo": "El padre",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": 8.1,
-   "rt": 98,
-   "duracion": "1 h 37 min",
-   "sinopsis": "Anthony, un hombre de 80 años mordaz, algo travieso y que tercamente ha decidido vivir solo, rechaza todos y cada uno de las cuidadoras que su hija Anne intenta contratar para que le ayuden en casa. Está desesperada porque ya no puede visitarle a diario y siente que la mente de su padre empieza a fallar y se desconecta cada vez más de la realidad. Anne sufre la paulatina pérdida de su padre a medida que la mente de éste se deteriora, pero también se aferra al derecho a vivir su propia vida.",
-   "poster": "https://image.tmdb.org/t/p/w342/oOYti9KmH3MP5R2rtXrRL06t8i0.jpg",
-   "reparto": [
-    {
-     "nombre": "Anthony Hopkins",
-     "foto": "https://image.tmdb.org/t/p/w185/cbFWUHhk6pZKTEm48OKVM5awNNn.jpg"
-    },
-    {
-     "nombre": "Olivia Colman",
-     "foto": "https://image.tmdb.org/t/p/w185/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
-    },
-    {
-     "nombre": "Mark Gatiss",
-     "foto": "https://image.tmdb.org/t/p/w185/rkZKKDRbnGqqg2fjd5iPYDS4syy.jpg"
-    },
-    {
-     "nombre": "Olivia Williams",
-     "foto": "https://image.tmdb.org/t/p/w185/gnL7XGfLiAbhqIjV4jAGIZgySJh.jpg"
-    },
-    {
-     "nombre": "Imogen Poots",
-     "foto": "https://image.tmdb.org/t/p/w185/7uMFX0ecPZT2tc8L5DFFNbUckc9.jpg"
-    },
-    {
-     "nombre": "Rufus Sewell",
-     "foto": "https://image.tmdb.org/t/p/w185/yc2EWyg45GO03YqDttaEhjvegiE.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=WdapbGVGjo0",
-   "temporadas_det": []
-  },
-  {
-   "id": "576",
-   "titulo": "Spider-Man: Un nuevo universo",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
     "Acción",
-    "Aventura",
-    "Ciencia ficción"
+    "Aventura"
    ],
-   "imdb": 8.4,
-   "rt": 97,
-   "duracion": "1 h 56 min",
-   "sinopsis": "Miles Morales es un adolescente de Brooklyn cuya vida cambia por completo cuando una misteriosa araña le otorga increíbles superpoderes. Mientras intenta compaginar su nueva identidad de Spider-Man con su vida en el instituto, conocerá a Peter Parker, quien se convertirá en su mentor y le enseñará a dominar sus habilidades. Sin embargo, pronto descubrirá que no es el único Hombre Araña, ya que existen diferentes versiones del superhéroe procedentes de otros universos. Juntos deberán unir fuerzas para enfrentarse a una amenaza que pone en peligro el equilibrio de todas las realidades y demostrar que cualquiera puede llevar la máscara de Spider-Man.",
-   "poster": "https://image.tmdb.org/t/p/w342/xRMZikjAHNFebD1FLRqgDZeGV4a.jpg",
+   "imdb": 7.7,
+   "rt": null,
+   "duracion": "24 temporadas, 527 episodios",
+   "sinopsis": "Gibbs, agente especial del servicio de investigación criminal de la armada, dirige un equipo extravagante para resolver crímenes que van desde el terrorismo y el espionaje.",
+   "poster": "https://image.tmdb.org/t/p/w342/rkWK3hcCiFwtIhLYnTPKjcZwTTN.jpg",
    "reparto": [
     {
-     "nombre": "Shameik Moore",
-     "foto": "https://image.tmdb.org/t/p/w185/ovUKfVOwJ7CadEHaG3NDsfA5xRq.jpg"
+     "nombre": "Sean Murray",
+     "foto": "https://image.tmdb.org/t/p/w185/r1kuDqWZbPR35Y2Ab7wQi72fgVk.jpg"
     },
     {
-     "nombre": "Jake Johnson",
-     "foto": "https://image.tmdb.org/t/p/w185/3UNfW2qZgRkW81neNVfQvaRC92K.jpg"
+     "nombre": "Michael Weatherly",
+     "foto": "https://image.tmdb.org/t/p/w185/o4UqLl3mx7SvFhr9xrpFv7VLpCS.jpg"
     },
     {
-     "nombre": "Hailee Steinfeld",
-     "foto": "https://image.tmdb.org/t/p/w185/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
+     "nombre": "Wilmer Valderrama",
+     "foto": "https://image.tmdb.org/t/p/w185/ApA03vxxobrGauXmQ3LpGM5EKjD.jpg"
     },
     {
-     "nombre": "Mahershala Ali",
-     "foto": "https://image.tmdb.org/t/p/w185/j0c8X3ieYolm9UgOMDV4Ty5kf5M.jpg"
+     "nombre": "Katrina Law",
+     "foto": "https://image.tmdb.org/t/p/w185/y7LzCN8BaoPPSXDBo0UwPQ4UwSB.jpg"
     },
     {
-     "nombre": "Brian Tyree Henry",
-     "foto": "https://image.tmdb.org/t/p/w185/2MsJh0bpyzwvOUnXOltHp3j85Pb.jpg"
+     "nombre": "Brian Dietzen",
+     "foto": "https://image.tmdb.org/t/p/w185/6InzzajCfokI9a5nRLyuvpfdmXS.jpg"
     },
     {
-     "nombre": "Lily Tomlin",
-     "foto": "https://image.tmdb.org/t/p/w185/eoFMSqRykiaXMGCiz7Kxehfqy1W.jpg"
+     "nombre": "Diona Reasonover",
+     "foto": "https://image.tmdb.org/t/p/w185/eor8QzQjERWozp1iv7Tgw6TYnAG.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=qLObEn9IK20",
-   "temporadas_det": []
+   "trailer": "https://www.youtube.com/watch?v=BhtDgn31XZo",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "El yanki",
+       "f": "2003-09-23"
+      },
+      {
+       "n": 2,
+       "t": "El paracaídas",
+       "f": "2003-09-30"
+      },
+      {
+       "n": 3,
+       "t": "Lobo de mar",
+       "f": "2003-10-07"
+      },
+      {
+       "n": 4,
+       "t": "Los inmortales",
+       "f": "2003-10-14"
+      },
+      {
+       "n": 5,
+       "t": "La maldición",
+       "f": "2003-10-28"
+      },
+      {
+       "n": 6,
+       "t": "En alta mar",
+       "f": "2003-11-04"
+      },
+      {
+       "n": 7,
+       "t": "El submarino",
+       "f": "2003-11-18"
+      },
+      {
+       "n": 8,
+       "t": "Mínima seguridad",
+       "f": "2003-11-25"
+      },
+      {
+       "n": 9,
+       "t": "Marine abatido",
+       "f": "2003-12-16"
+      },
+      {
+       "n": 10,
+       "t": "Dada por muerta",
+       "f": "2004-01-06"
+      },
+      {
+       "n": 11,
+       "t": "Veo veo",
+       "f": "2004-01-13"
+      },
+      {
+       "n": 12,
+       "t": "Mi otro pie izquierdo",
+       "f": "2004-02-03"
+      },
+      {
+       "n": 13,
+       "t": "El francotirador",
+       "f": "2004-02-10"
+      },
+      {
+       "n": 14,
+       "t": "El buen samaritano",
+       "f": "2004-02-17"
+      },
+      {
+       "n": 15,
+       "t": "Enigma",
+       "f": "2004-02-24"
+      },
+      {
+       "n": 16,
+       "t": "Bête noire",
+       "f": "2004-03-02"
+      },
+      {
+       "n": 17,
+       "t": "La verdad esta ahí fuera",
+       "f": "2004-03-16"
+      },
+      {
+       "n": 18,
+       "t": "El fugitivo",
+       "f": "2004-04-06"
+      },
+      {
+       "n": 19,
+       "t": "El muerto que habla",
+       "f": "2004-04-27"
+      },
+      {
+       "n": 20,
+       "t": "Desaparecido",
+       "f": "2004-05-04"
+      },
+      {
+       "n": 21,
+       "t": "Decisión dividida",
+       "f": "2004-05-11"
+      },
+      {
+       "n": 22,
+       "t": "El eslabón débil",
+       "f": "2004-05-18"
+      },
+      {
+       "n": 23,
+       "t": "El despertar",
+       "f": "2004-05-25"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "eps": [
+      {
+       "n": 1,
+       "t": "No ver la maldad",
+       "f": "2004-09-28"
+      },
+      {
+       "n": 2,
+       "t": "El club de las buenas esposas",
+       "f": "2004-10-05"
+      },
+      {
+       "n": 3,
+       "t": "Esfumado",
+       "f": "2004-10-12"
+      },
+      {
+       "n": 4,
+       "t": "Teniente desconocida",
+       "f": "2004-10-19"
+      },
+      {
+       "n": 5,
+       "t": "Depósito de huesos",
+       "f": "2004-10-26"
+      },
+      {
+       "n": 6,
+       "t": "Permiso terminal",
+       "f": "2004-11-16"
+      },
+      {
+       "n": 7,
+       "t": "Toque de queda",
+       "f": "2004-11-23"
+      },
+      {
+       "n": 8,
+       "t": "El corazón roto",
+       "f": "2004-11-30"
+      },
+      {
+       "n": 9,
+       "t": "Entrada forzada",
+       "f": "2004-12-07"
+      },
+      {
+       "n": 10,
+       "t": "Encadenados",
+       "f": "2004-12-14"
+      },
+      {
+       "n": 11,
+       "t": "Agua negra",
+       "f": "2005-01-11"
+      },
+      {
+       "n": 12,
+       "t": "Doppelgänger",
+       "f": "2005-01-18"
+      },
+      {
+       "n": 13,
+       "t": "Puzzle de carne",
+       "f": "2005-02-08"
+      },
+      {
+       "n": 14,
+       "t": "Testigo",
+       "f": "2005-02-15"
+      },
+      {
+       "n": 15,
+       "t": "Atrapado en una cinta",
+       "f": "2005-02-22"
+      },
+      {
+       "n": 16,
+       "t": "Estrella del Pop",
+       "f": "2005-03-01"
+      },
+      {
+       "n": 17,
+       "t": "Ojo por ojo",
+       "f": "2005-03-22"
+      },
+      {
+       "n": 18,
+       "t": "Cera para bikinis",
+       "f": "2005-03-29"
+      },
+      {
+       "n": 19,
+       "t": "Teoría de la conspiración",
+       "f": "2005-04-12"
+      },
+      {
+       "n": 20,
+       "t": "Célula roja",
+       "f": "2005-04-26"
+      },
+      {
+       "n": 21,
+       "t": "El héroe local",
+       "f": "2005-05-03"
+      },
+      {
+       "n": 22,
+       "t": "Sellado con un beso",
+       "f": "2005-05-10"
+      },
+      {
+       "n": 23,
+       "t": "Penumbra",
+       "f": "2005-05-24"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Matar a Ari 1",
+       "f": "2005-09-20"
+      },
+      {
+       "n": 2,
+       "t": "Matar a Ari 2",
+       "f": "2005-09-27"
+      },
+      {
+       "n": 3,
+       "t": "Juegos mentales",
+       "f": "2005-10-04"
+      },
+      {
+       "n": 4,
+       "t": "La guerra de plata",
+       "f": "2005-10-11"
+      },
+      {
+       "n": 5,
+       "t": "Cambio",
+       "f": "2005-10-18"
+      },
+      {
+       "n": 6,
+       "t": "La web vouyer",
+       "f": "2005-10-25"
+      },
+      {
+       "n": 7,
+       "t": "Código de honor",
+       "f": "2005-11-01"
+      },
+      {
+       "n": 8,
+       "t": "Bajo las mantas",
+       "f": "2005-11-08"
+      },
+      {
+       "n": 9,
+       "t": "Trampa",
+       "f": "2005-11-22"
+      },
+      {
+       "n": 10,
+       "t": "El novato",
+       "f": "2005-11-29"
+      },
+      {
+       "n": 11,
+       "t": "Comportamiento modelo",
+       "f": "2005-12-13"
+      },
+      {
+       "n": 12,
+       "t": "Encerrados",
+       "f": "2006-01-10"
+      },
+      {
+       "n": 13,
+       "t": "Engaño",
+       "f": "2006-01-17"
+      },
+      {
+       "n": 14,
+       "t": "Durmiente",
+       "f": "2006-01-24"
+      },
+      {
+       "n": 15,
+       "t": "El caso de la cabeza",
+       "f": "2006-02-07"
+      },
+      {
+       "n": 16,
+       "t": "Secretos de familia",
+       "f": "2006-02-28"
+      },
+      {
+       "n": 17,
+       "t": "Voraz",
+       "f": "2006-03-07"
+      },
+      {
+       "n": 18,
+       "t": "Cebo",
+       "f": "2006-03-14"
+      },
+      {
+       "n": 19,
+       "t": "Congelado",
+       "f": "2006-04-04"
+      },
+      {
+       "n": 20,
+       "t": "Intocable",
+       "f": "2006-04-18"
+      },
+      {
+       "n": 21,
+       "t": "Baño de sangre",
+       "f": "2006-04-25"
+      },
+      {
+       "n": 22,
+       "t": "Riesgo",
+       "f": "2006-05-02"
+      },
+      {
+       "n": 23,
+       "t": "Hiatus 1",
+       "f": "2006-05-09"
+      },
+      {
+       "n": 24,
+       "t": "Hiatus 2",
+       "f": "2006-05-16"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Shalom",
+       "f": "2006-09-19"
+      },
+      {
+       "n": 2,
+       "t": "Fugado",
+       "f": "2006-09-26"
+      },
+      {
+       "n": 3,
+       "t": "Escogida",
+       "f": "2006-10-03"
+      },
+      {
+       "n": 4,
+       "t": "Fingiendo",
+       "f": "2006-10-10"
+      },
+      {
+       "n": 5,
+       "t": "Muerto y desenterrado",
+       "f": "2006-10-17"
+      },
+      {
+       "n": 6,
+       "t": "Caza de brujas",
+       "f": "2006-10-31"
+      },
+      {
+       "n": 7,
+       "t": "Explosión en la arena",
+       "f": "2006-11-07"
+      },
+      {
+       "n": 8,
+       "t": "Una vez un héroe",
+       "f": "2006-11-14"
+      },
+      {
+       "n": 9,
+       "t": "La hermana",
+       "f": "2006-11-21"
+      },
+      {
+       "n": 10,
+       "t": "Ahumado",
+       "f": "2006-11-28"
+      },
+      {
+       "n": 11,
+       "t": "Conducido",
+       "f": "2006-12-12"
+      },
+      {
+       "n": 12,
+       "t": "Sospecha",
+       "f": "2007-01-16"
+      },
+      {
+       "n": 13,
+       "t": "Sharif vuelve",
+       "f": "2007-01-23"
+      },
+      {
+       "n": 14,
+       "t": "Retroceso",
+       "f": "2007-02-06"
+      },
+      {
+       "n": 15,
+       "t": "Amigos y amantes",
+       "f": "2007-02-13"
+      },
+      {
+       "n": 16,
+       "t": "Muerto ambulante",
+       "f": "2007-02-20"
+      },
+      {
+       "n": 17,
+       "t": "Esqueletos",
+       "f": "2007-02-27"
+      },
+      {
+       "n": 18,
+       "t": "Hombre de hielo",
+       "f": "2007-03-20"
+      },
+      {
+       "n": 19,
+       "t": "Período de gracia",
+       "f": "2007-04-03"
+      },
+      {
+       "n": 20,
+       "t": "Historia de portada",
+       "f": "2007-04-10"
+      },
+      {
+       "n": 21,
+       "t": "Hermanos de sangre",
+       "f": "2007-04-24"
+      },
+      {
+       "n": 22,
+       "t": "En la oscuridad",
+       "f": "2007-05-01"
+      },
+      {
+       "n": 23,
+       "t": "Caballo de Troya",
+       "f": "2007-05-08"
+      },
+      {
+       "n": 24,
+       "t": "El ángel de la muerte",
+       "f": "2007-05-22"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Entierra a tus muertos",
+       "f": "2007-09-25"
+      },
+      {
+       "n": 2,
+       "t": "Familia",
+       "f": "2007-10-02"
+      },
+      {
+       "n": 3,
+       "t": "Expediente Ex",
+       "f": "2007-10-09"
+      },
+      {
+       "n": 4,
+       "t": "Crisis de identidad",
+       "f": "2007-10-16"
+      },
+      {
+       "n": 5,
+       "t": "Salto de fe",
+       "f": "2007-10-23"
+      },
+      {
+       "n": 6,
+       "t": "Quimera",
+       "f": "2007-10-30"
+      },
+      {
+       "n": 7,
+       "t": "Réquiem",
+       "f": "2007-11-06"
+      },
+      {
+       "n": 8,
+       "t": "Objetivo señalado",
+       "f": "2007-11-13"
+      },
+      {
+       "n": 9,
+       "t": "Perdido y encontrado",
+       "f": "2007-11-20"
+      },
+      {
+       "n": 10,
+       "t": "Castigo corporal",
+       "f": "2007-11-27"
+      },
+      {
+       "n": 11,
+       "t": "Tribus",
+       "f": "2008-01-15"
+      },
+      {
+       "n": 12,
+       "t": "Vigilancia",
+       "f": "2008-04-08"
+      },
+      {
+       "n": 13,
+       "t": "Chapas de perro",
+       "f": "2008-04-15"
+      },
+      {
+       "n": 14,
+       "t": "Asuntos internos",
+       "f": "2008-04-22"
+      },
+      {
+       "n": 15,
+       "t": "En la zona",
+       "f": "2008-04-29"
+      },
+      {
+       "n": 16,
+       "t": "Retroceso",
+       "f": "2008-05-06"
+      },
+      {
+       "n": 17,
+       "t": "Cuestión de cara",
+       "f": "2008-05-13"
+      },
+      {
+       "n": 18,
+       "t": "Día del juicio final (1)",
+       "f": "2008-05-20"
+      },
+      {
+       "n": 19,
+       "t": "Día del juicio final (2)",
+       "f": "2008-05-20"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "eps": [
+      {
+       "n": 1,
+       "t": "El último hombre en pie",
+       "f": "2008-09-23"
+      },
+      {
+       "n": 2,
+       "t": "Agente a bordo",
+       "f": "2008-09-30"
+      },
+      {
+       "n": 3,
+       "t": "Ofensa capital",
+       "f": "2008-10-07"
+      },
+      {
+       "n": 4,
+       "t": "Zona de influencia",
+       "f": "2008-10-14"
+      },
+      {
+       "n": 5,
+       "t": "Nueve vidas",
+       "f": "2008-10-21"
+      },
+      {
+       "n": 6,
+       "t": "Asesinato 2.0",
+       "f": "2008-10-28"
+      },
+      {
+       "n": 7,
+       "t": "Daños colaterales",
+       "f": "2008-11-11"
+      },
+      {
+       "n": 8,
+       "t": "Encubrimiento",
+       "f": "2008-11-18"
+      },
+      {
+       "n": 9,
+       "t": "Daga",
+       "f": "2008-11-25"
+      },
+      {
+       "n": 10,
+       "t": "Atropello",
+       "f": "2008-12-02"
+      },
+      {
+       "n": 11,
+       "t": "Noche de Paz",
+       "f": "2008-12-16"
+      },
+      {
+       "n": 12,
+       "t": "Enjaulados",
+       "f": "2009-01-06"
+      },
+      {
+       "n": 13,
+       "t": "Pájaro roto",
+       "f": "2009-01-13"
+      },
+      {
+       "n": 14,
+       "t": "Amor y guerra",
+       "f": "2009-01-27"
+      },
+      {
+       "n": 15,
+       "t": "Liberación",
+       "f": "2009-02-10"
+      },
+      {
+       "n": 16,
+       "t": "Rebote",
+       "f": "2009-02-17"
+      },
+      {
+       "n": 17,
+       "t": "Sur sudoeste",
+       "f": "2009-02-24"
+      },
+      {
+       "n": 18,
+       "t": "Fuera de combate",
+       "f": "2009-03-17"
+      },
+      {
+       "n": 19,
+       "t": "El escondite",
+       "f": "2009-03-24"
+      },
+      {
+       "n": 20,
+       "t": "Cálculo de posición",
+       "f": "2009-03-31"
+      },
+      {
+       "n": 21,
+       "t": "Tóxico",
+       "f": "2009-04-07"
+      },
+      {
+       "n": 22,
+       "t": "Leyenda (1)",
+       "f": "2009-04-28"
+      },
+      {
+       "n": 23,
+       "t": "Leyenda (2)",
+       "f": "2009-05-05"
+      },
+      {
+       "n": 24,
+       "t": "Semper Fidelis",
+       "f": "2009-05-12"
+      },
+      {
+       "n": 25,
+       "t": "Aliyah",
+       "f": "2009-05-19"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Verdad o consecuencia",
+       "f": "2009-09-22"
+      },
+      {
+       "n": 2,
+       "t": "Reunión",
+       "f": "2009-09-29"
+      },
+      {
+       "n": 3,
+       "t": "El hombre de dentro",
+       "f": "2009-10-06"
+      },
+      {
+       "n": 4,
+       "t": "Poli bueno, poli malo",
+       "f": "2009-10-13"
+      },
+      {
+       "n": 5,
+       "t": "Código de conducta",
+       "f": "2009-10-20"
+      },
+      {
+       "n": 6,
+       "t": "Fuera de la ley y dentro de la ley",
+       "f": "2009-11-03"
+      },
+      {
+       "n": 7,
+       "t": "Jugada final",
+       "f": "2009-11-10"
+      },
+      {
+       "n": 8,
+       "t": "Apagón",
+       "f": "2009-11-17"
+      },
+      {
+       "n": 9,
+       "t": "Juego de niños",
+       "f": "2009-11-24"
+      },
+      {
+       "n": 10,
+       "t": "Fe",
+       "f": "2009-12-15"
+      },
+      {
+       "n": 11,
+       "t": "Ignición",
+       "f": "2010-01-05"
+      },
+      {
+       "n": 12,
+       "t": "Carne y sangre",
+       "f": "2010-01-12"
+      },
+      {
+       "n": 13,
+       "t": "Jetlag",
+       "f": "2010-01-26"
+      },
+      {
+       "n": 14,
+       "t": "Mascarada",
+       "f": "2010-02-02"
+      },
+      {
+       "n": 15,
+       "t": "Navaja",
+       "f": "2010-02-09"
+      },
+      {
+       "n": 16,
+       "t": "Día de la madre",
+       "f": "2010-03-02"
+      },
+      {
+       "n": 17,
+       "t": "Doble identidad",
+       "f": "2010-03-09"
+      },
+      {
+       "n": 18,
+       "t": "Jurisdicción",
+       "f": "2010-03-16"
+      },
+      {
+       "n": 19,
+       "t": "Placer culpable",
+       "f": "2010-04-06"
+      },
+      {
+       "n": 20,
+       "t": "Pluriempleo",
+       "f": "2010-04-27"
+      },
+      {
+       "n": 21,
+       "t": "Obsesión",
+       "f": "2010-05-04"
+      },
+      {
+       "n": 22,
+       "t": "Línea divisoria",
+       "f": "2010-05-11"
+      },
+      {
+       "n": 23,
+       "t": "Patriota caído",
+       "f": "2010-05-18"
+      },
+      {
+       "n": 24,
+       "t": "Regla cincuenta y uno",
+       "f": "2010-05-25"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "eps": [
+      {
+       "n": 1,
+       "t": "La araña y la mosca",
+       "f": "2010-09-21"
+      },
+      {
+       "n": 2,
+       "t": "La peor pesadilla",
+       "f": "2010-09-28"
+      },
+      {
+       "n": 3,
+       "t": "Mecha corta",
+       "f": "2010-10-05"
+      },
+      {
+       "n": 4,
+       "t": "Reales y leales",
+       "f": "2010-10-12"
+      },
+      {
+       "n": 5,
+       "t": "Tiempo muerto",
+       "f": "2010-10-19"
+      },
+      {
+       "n": 6,
+       "t": "Chalada",
+       "f": "2010-10-26"
+      },
+      {
+       "n": 7,
+       "t": "Flecha rota",
+       "f": "2010-11-09"
+      },
+      {
+       "n": 8,
+       "t": "Enemigos exteriores",
+       "f": "2010-11-16"
+      },
+      {
+       "n": 9,
+       "t": "Enemigos interiores",
+       "f": "2010-11-23"
+      },
+      {
+       "n": 10,
+       "t": "Falso testigo",
+       "f": "2010-12-14"
+      },
+      {
+       "n": 11,
+       "t": "Barcos en la noche",
+       "f": "2011-01-11"
+      },
+      {
+       "n": 12,
+       "t": "Reclutado",
+       "f": "2011-01-18"
+      },
+      {
+       "n": 13,
+       "t": "Libertad",
+       "f": "2011-02-01"
+      },
+      {
+       "n": 14,
+       "t": "Un hombre entra en un bar...",
+       "f": "2011-02-08"
+      },
+      {
+       "n": 15,
+       "t": "Desafío",
+       "f": "2011-02-15"
+      },
+      {
+       "n": 16,
+       "t": "Pantalla de la muerte",
+       "f": "2011-02-22"
+      },
+      {
+       "n": 17,
+       "t": "Un último golpe",
+       "f": "2011-03-01"
+      },
+      {
+       "n": 18,
+       "t": "Salir del fuego",
+       "f": "2011-03-22"
+      },
+      {
+       "n": 19,
+       "t": "Cuéntalo todo",
+       "f": "2011-03-29"
+      },
+      {
+       "n": 20,
+       "t": "Dos caras",
+       "f": "2011-04-05"
+      },
+      {
+       "n": 21,
+       "t": "Reflexiones mortales",
+       "f": "2011-04-12"
+      },
+      {
+       "n": 22,
+       "t": "Baltimore",
+       "f": "2011-05-03"
+      },
+      {
+       "n": 23,
+       "t": "El canto del cisne",
+       "f": "2011-05-10"
+      },
+      {
+       "n": 24,
+       "t": "Pirámide",
+       "f": "2011-05-17"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "eps": [
+      {
+       "n": 1,
+       "t": "La naturaleza de la bestia",
+       "f": "2011-09-20"
+      },
+      {
+       "n": 2,
+       "t": "Inquieta",
+       "f": "2011-09-27"
+      },
+      {
+       "n": 3,
+       "t": "Los papeles de Penélope",
+       "f": "2011-10-04"
+      },
+      {
+       "n": 4,
+       "t": "Enemigo en el capitolio",
+       "f": "2011-10-11"
+      },
+      {
+       "n": 5,
+       "t": "Puerto seguro",
+       "f": "2011-10-18"
+      },
+      {
+       "n": 6,
+       "t": "Sed",
+       "f": "2011-10-25"
+      },
+      {
+       "n": 7,
+       "t": "El triángulo del diablo",
+       "f": "2011-11-01"
+      },
+      {
+       "n": 8,
+       "t": "Comprometido 1",
+       "f": "2011-11-08"
+      },
+      {
+       "n": 9,
+       "t": "Comprometido 2",
+       "f": "2011-11-15"
+      },
+      {
+       "n": 10,
+       "t": "Los pecados del padre",
+       "f": "2011-11-22"
+      },
+      {
+       "n": 11,
+       "t": "Nuevo rey nacido",
+       "f": "2011-12-13"
+      },
+      {
+       "n": 12,
+       "t": "Trabajo doméstico",
+       "f": "2012-01-03"
+      },
+      {
+       "n": 13,
+       "t": "Un hombre desesperado",
+       "f": "2012-01-10"
+      },
+      {
+       "n": 14,
+       "t": "La vida ante sus ojos",
+       "f": "2012-02-07"
+      },
+      {
+       "n": 15,
+       "t": "Secretos",
+       "f": "2012-02-14"
+      },
+      {
+       "n": 16,
+       "t": "Desestabilizar",
+       "f": "2012-02-21"
+      },
+      {
+       "n": 17,
+       "t": "Necesidad de saber",
+       "f": "2012-02-28"
+      },
+      {
+       "n": 18,
+       "t": "El indicio",
+       "f": "2012-03-20"
+      },
+      {
+       "n": 19,
+       "t": "El buen hijo",
+       "f": "2012-03-27"
+      },
+      {
+       "n": 20,
+       "t": "La posición del misionero",
+       "f": "2012-04-10"
+      },
+      {
+       "n": 21,
+       "t": "Reavivar",
+       "f": "2012-04-17"
+      },
+      {
+       "n": 22,
+       "t": "Jugando con fuego",
+       "f": "2012-05-01"
+      },
+      {
+       "n": 23,
+       "t": "Quemarse",
+       "f": "2012-05-08"
+      },
+      {
+       "n": 24,
+       "t": "Hasta que la muerte nos separe",
+       "f": "2012-05-15"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Ultimas consecuencias",
+       "f": "2012-09-25"
+      },
+      {
+       "n": 2,
+       "t": "Recuperación",
+       "f": "2012-10-02"
+      },
+      {
+       "n": 3,
+       "t": "Fénix",
+       "f": "2012-10-09"
+      },
+      {
+       "n": 4,
+       "t": "Perdidos en el mar",
+       "f": "2012-10-23"
+      },
+      {
+       "n": 5,
+       "t": "El tocayo",
+       "f": "2012-10-30"
+      },
+      {
+       "n": 6,
+       "t": "Estrés de combate (1)",
+       "f": "2012-11-13"
+      },
+      {
+       "n": 7,
+       "t": "Estrés de combate (2)",
+       "f": "2012-11-20"
+      },
+      {
+       "n": 8,
+       "t": "Desaparecida",
+       "f": "2012-11-27"
+      },
+      {
+       "n": 9,
+       "t": "El trío del diablo",
+       "f": "2012-12-11"
+      },
+      {
+       "n": 10,
+       "t": "Más vale estar alerta",
+       "f": "2012-12-18"
+      },
+      {
+       "n": 11,
+       "t": "Shabbat Shalom",
+       "f": "2013-01-08"
+      },
+      {
+       "n": 12,
+       "t": "Shiva",
+       "f": "2013-01-15"
+      },
+      {
+       "n": 13,
+       "t": "Impacto y fuga",
+       "f": "2013-01-29"
+      },
+      {
+       "n": 14,
+       "t": "Canario",
+       "f": "2013-02-05"
+      },
+      {
+       "n": 15,
+       "t": "A partir de ahora",
+       "f": "2013-02-19"
+      },
+      {
+       "n": 16,
+       "t": "Desvío",
+       "f": "2013-02-26"
+      },
+      {
+       "n": 17,
+       "t": "Principal sospechoso",
+       "f": "2013-03-05"
+      },
+      {
+       "n": 18,
+       "t": "Búsqueda",
+       "f": "2013-03-19"
+      },
+      {
+       "n": 19,
+       "t": "Borrasca",
+       "f": "2013-03-26"
+      },
+      {
+       "n": 20,
+       "t": "Persiguiendo fantasmas",
+       "f": "2013-04-09"
+      },
+      {
+       "n": 21,
+       "t": "Berlín",
+       "f": "2013-04-23"
+      },
+      {
+       "n": 22,
+       "t": "Venganza",
+       "f": "2013-04-30"
+      },
+      {
+       "n": 23,
+       "t": "Doble ciego",
+       "f": "2013-05-07"
+      },
+      {
+       "n": 24,
+       "t": "Malo si lo haces",
+       "f": "2013-05-14"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Whisky, Tango, Foxtrot",
+       "f": "2013-09-24"
+      },
+      {
+       "n": 2,
+       "t": "Pasado, presente, futuro",
+       "f": "2013-10-01"
+      },
+      {
+       "n": 3,
+       "t": "Bajo el radar",
+       "f": "2013-10-08"
+      },
+      {
+       "n": 4,
+       "t": "Anónimo era una mujer",
+       "f": "2013-10-15"
+      },
+      {
+       "n": 5,
+       "t": "Antes maleante",
+       "f": "2013-10-22"
+      },
+      {
+       "n": 6,
+       "t": "Petróleo y agua",
+       "f": "2013-10-29"
+      },
+      {
+       "n": 7,
+       "t": "Ángeles mejores",
+       "f": "2013-11-05"
+      },
+      {
+       "n": 8,
+       "t": "Coartada",
+       "f": "2013-11-12"
+      },
+      {
+       "n": 9,
+       "t": "Prueba de instinto",
+       "f": "2013-11-19"
+      },
+      {
+       "n": 10,
+       "t": "La triada del diablo",
+       "f": "2013-12-10"
+      },
+      {
+       "n": 11,
+       "t": "Nostalgia del hogar",
+       "f": "2013-12-17"
+      },
+      {
+       "n": 12,
+       "t": "Cadena de muertes",
+       "f": "2014-01-07"
+      },
+      {
+       "n": 13,
+       "t": "Vuelta atrás",
+       "f": "2014-01-14"
+      },
+      {
+       "n": 14,
+       "t": "Monstruos y hombres",
+       "f": "2014-02-04"
+      },
+      {
+       "n": 15,
+       "t": "A prueba de balas",
+       "f": "2014-02-25"
+      },
+      {
+       "n": 16,
+       "t": "Vestido para matar",
+       "f": "2014-03-04"
+      },
+      {
+       "n": 17,
+       "t": "Entre la espada y la pared",
+       "f": "2014-03-18"
+      },
+      {
+       "n": 18,
+       "t": "La ciudad de la media Luna (1)",
+       "f": "2014-03-25"
+      },
+      {
+       "n": 19,
+       "t": "La ciudad de la media Luna (2)",
+       "f": "2014-04-01"
+      },
+      {
+       "n": 20,
+       "t": "Página no encontrada",
+       "f": "2014-04-08"
+      },
+      {
+       "n": 21,
+       "t": "Presunto",
+       "f": "2014-04-15"
+      },
+      {
+       "n": 22,
+       "t": "Tirador",
+       "f": "2014-04-29"
+      },
+      {
+       "n": 23,
+       "t": "La hija del Almirante",
+       "f": "2014-05-06"
+      },
+      {
+       "n": 24,
+       "t": "Honrarás a tu padre",
+       "f": "2014-05-13"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Veinte kilómetros",
+       "f": "2014-09-23"
+      },
+      {
+       "n": 2,
+       "t": "Matar al mensajero",
+       "f": "2014-09-30"
+      },
+      {
+       "n": 3,
+       "t": "Así son las cosas",
+       "f": "2014-10-07"
+      },
+      {
+       "n": 4,
+       "t": "Llave de estrangulación",
+       "f": "2014-10-14"
+      },
+      {
+       "n": 5,
+       "t": "El San Dominick",
+       "f": "2014-10-21"
+      },
+      {
+       "n": 6,
+       "t": "Se sugiere orientación parental",
+       "f": "2014-10-28"
+      },
+      {
+       "n": 7,
+       "t": "Los buscadores",
+       "f": "2014-11-11"
+      },
+      {
+       "n": 8,
+       "t": "Semper Fortis",
+       "f": "2014-11-18"
+      },
+      {
+       "n": 9,
+       "t": "En tierra",
+       "f": "2014-11-25"
+      },
+      {
+       "n": 10,
+       "t": "Reglas de la casa",
+       "f": "2014-12-16"
+      },
+      {
+       "n": 11,
+       "t": "Jaque",
+       "f": "2015-01-06"
+      },
+      {
+       "n": 12,
+       "t": "El enemigo interno",
+       "f": "2015-01-13"
+      },
+      {
+       "n": 13,
+       "t": "Construimos, luchamos",
+       "f": "2015-02-03"
+      },
+      {
+       "n": 14,
+       "t": "Cadencia",
+       "f": "2015-02-10"
+      },
+      {
+       "n": 15,
+       "t": "Claustrofobia",
+       "f": "2015-02-17"
+      },
+      {
+       "n": 16,
+       "t": "Reencuentro con el pasado",
+       "f": "2015-02-24"
+      },
+      {
+       "n": 17,
+       "t": "La hábil tramposa",
+       "f": "2015-03-10"
+      },
+      {
+       "n": 18,
+       "t": "Información actualizada",
+       "f": "2015-03-24"
+      },
+      {
+       "n": 19,
+       "t": "Paciencia",
+       "f": "2015-03-31"
+      },
+      {
+       "n": 20,
+       "t": "Ninguna buena acción",
+       "f": "2015-04-07"
+      },
+      {
+       "n": 21,
+       "t": "Perdido en la traducción",
+       "f": "2015-04-14"
+      },
+      {
+       "n": 22,
+       "t": "Duende",
+       "f": "2015-04-28"
+      },
+      {
+       "n": 23,
+       "t": "Los niños perdidos",
+       "f": "2015-05-05"
+      },
+      {
+       "n": 24,
+       "t": "La tierra de nunca jamás",
+       "f": "2015-05-12"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Parad la hemorragia",
+       "f": "2015-09-22"
+      },
+      {
+       "n": 2,
+       "t": "Día de asuntos propios",
+       "f": "2015-09-29"
+      },
+      {
+       "n": 3,
+       "t": "Incógnito",
+       "f": "2015-10-06"
+      },
+      {
+       "n": 4,
+       "t": "Problema doble",
+       "f": "2015-10-13"
+      },
+      {
+       "n": 5,
+       "t": "Aislamiento",
+       "f": "2015-10-20"
+      },
+      {
+       "n": 6,
+       "t": "Viral",
+       "f": "2015-10-27"
+      },
+      {
+       "n": 7,
+       "t": "16 años",
+       "f": "2015-11-03"
+      },
+      {
+       "n": 8,
+       "t": "Salvadores",
+       "f": "2015-11-10"
+      },
+      {
+       "n": 9,
+       "t": "Día en el tribunal",
+       "f": "2015-11-17"
+      },
+      {
+       "n": 10,
+       "t": "Hermanos de sangre",
+       "f": "2015-11-24"
+      },
+      {
+       "n": 11,
+       "t": "Rueda giratoria",
+       "f": "2015-12-15"
+      },
+      {
+       "n": 12,
+       "t": "Ciudad hermana (I)",
+       "f": "2016-01-05"
+      },
+      {
+       "n": 13,
+       "t": "Deja vú",
+       "f": "2016-01-19"
+      },
+      {
+       "n": 14,
+       "t": "Descomprimido",
+       "f": "2016-02-09"
+      },
+      {
+       "n": 15,
+       "t": "Reaccionar",
+       "f": "2016-02-16"
+      },
+      {
+       "n": 16,
+       "t": "Tiro por la culata",
+       "f": "2016-02-23"
+      },
+      {
+       "n": 17,
+       "t": "Después de hora",
+       "f": "2016-03-01"
+      },
+      {
+       "n": 18,
+       "t": "Alcance",
+       "f": "2016-03-15"
+      },
+      {
+       "n": 19,
+       "t": "Dudas razonables",
+       "f": "2016-03-22"
+      },
+      {
+       "n": 20,
+       "t": "Farsa",
+       "f": "2016-04-05"
+      },
+      {
+       "n": 21,
+       "t": "Devolver al remitente",
+       "f": "2016-04-19"
+      },
+      {
+       "n": 22,
+       "t": "Frente interno",
+       "f": "2016-05-03"
+      },
+      {
+       "n": 23,
+       "t": "Carta para la muerte",
+       "f": "2016-05-10"
+      },
+      {
+       "n": 24,
+       "t": "La familia primero",
+       "f": "2016-05-17"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Por libre",
+       "f": "2016-09-20"
+      },
+      {
+       "n": 2,
+       "t": "Siendo malo",
+       "f": "2016-09-27"
+      },
+      {
+       "n": 3,
+       "t": "Información privilegiada",
+       "f": "2016-10-04"
+      },
+      {
+       "n": 4,
+       "t": "La nave del amor",
+       "f": "2016-10-11"
+      },
+      {
+       "n": 5,
+       "t": "Philly",
+       "f": "2016-10-18"
+      },
+      {
+       "n": 6,
+       "t": "Trile",
+       "f": "2016-10-25"
+      },
+      {
+       "n": 7,
+       "t": "El hogar de los valientes",
+       "f": "2016-11-15"
+      },
+      {
+       "n": 8,
+       "t": "Enemigo combatiente",
+       "f": "2016-11-22"
+      },
+      {
+       "n": 9,
+       "t": "Paga por jugar",
+       "f": "2016-12-06"
+      },
+      {
+       "n": 10,
+       "t": "El lazo que une",
+       "f": "2016-12-13"
+      },
+      {
+       "n": 11,
+       "t": "Willoughby",
+       "f": "2017-01-03"
+      },
+      {
+       "n": 12,
+       "t": "Fuera del mapa",
+       "f": "2017-01-17"
+      },
+      {
+       "n": 13,
+       "t": "Sigue adelante",
+       "f": "2017-01-24"
+      },
+      {
+       "n": 14,
+       "t": "Sin parar",
+       "f": "2017-02-07"
+      },
+      {
+       "n": 15,
+       "t": "La caja de Pandora (I)",
+       "f": "2017-02-14"
+      },
+      {
+       "n": 16,
+       "t": "Algo maravilloso",
+       "f": "2017-02-21"
+      },
+      {
+       "n": 17,
+       "t": "Lo que está encima",
+       "f": "2017-03-07"
+      },
+      {
+       "n": 18,
+       "t": "Desaparecido en combate",
+       "f": "2017-03-14"
+      },
+      {
+       "n": 19,
+       "t": "El muro",
+       "f": "2017-03-28"
+      },
+      {
+       "n": 20,
+       "t": "Un cuenco de cerezas",
+       "f": "2017-04-04"
+      },
+      {
+       "n": 21,
+       "t": "Un libro, dos tapas",
+       "f": "2017-04-18"
+      },
+      {
+       "n": 22,
+       "t": "El Señor de las Bestias",
+       "f": "2017-05-02"
+      },
+      {
+       "n": 23,
+       "t": "Algo azul",
+       "f": "2017-05-09"
+      },
+      {
+       "n": 24,
+       "t": "Encuentro",
+       "f": "2017-05-16"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Hogar dividido",
+       "f": "2017-09-26"
+      },
+      {
+       "n": 2,
+       "t": "Dos por uno",
+       "f": "2017-10-03"
+      },
+      {
+       "n": 3,
+       "t": "Estrategia de retirada",
+       "f": "2017-10-10"
+      },
+      {
+       "n": 4,
+       "t": "Tripulación reducida",
+       "f": "2017-10-17"
+      },
+      {
+       "n": 5,
+       "t": "¿Fingir hasta lograrlo?",
+       "f": "2017-10-24"
+      },
+      {
+       "n": 6,
+       "t": "Atrapado",
+       "f": "2017-10-31"
+      },
+      {
+       "n": 7,
+       "t": "La carga de la prueba",
+       "f": "2017-11-07"
+      },
+      {
+       "n": 8,
+       "t": "Voces",
+       "f": "2017-11-14"
+      },
+      {
+       "n": 9,
+       "t": "Preparados o no",
+       "f": "2017-11-21"
+      },
+      {
+       "n": 10,
+       "t": "Doble o nada",
+       "f": "2017-12-12"
+      },
+      {
+       "n": 11,
+       "t": "Marea alta",
+       "f": "2018-01-02"
+      },
+      {
+       "n": 12,
+       "t": "Oscuros secretos",
+       "f": "2018-01-09"
+      },
+      {
+       "n": 13,
+       "t": "Mentiras de familia",
+       "f": "2018-01-23"
+      },
+      {
+       "n": 14,
+       "t": "Mantén cerca a tus amigos",
+       "f": "2018-02-06"
+      },
+      {
+       "n": 15,
+       "t": "Sepárate aún menos de tus enemigos",
+       "f": "2018-02-27"
+      },
+      {
+       "n": 16,
+       "t": "Tratar con cuidado",
+       "f": "2018-03-06"
+      },
+      {
+       "n": 17,
+       "t": "La basura de un hombre",
+       "f": "2018-03-13"
+      },
+      {
+       "n": 18,
+       "t": "Muerte desde lo alto",
+       "f": "2018-03-27"
+      },
+      {
+       "n": 19,
+       "t": "El límite numérico",
+       "f": "2018-04-03"
+      },
+      {
+       "n": 20,
+       "t": "Visión invisible",
+       "f": "2018-04-17"
+      },
+      {
+       "n": 21,
+       "t": "Un paso adelante",
+       "f": "2018-05-01"
+      },
+      {
+       "n": 22,
+       "t": "Dos pasos atrás",
+       "f": "2018-05-08"
+      },
+      {
+       "n": 23,
+       "t": "Consecuencias",
+       "f": "2018-05-15"
+      },
+      {
+       "n": 24,
+       "t": "Cita con el destino",
+       "f": "2018-05-22"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Hijo del destino",
+       "f": "2018-09-25"
+      },
+      {
+       "n": 2,
+       "t": "Ama a tu vecino",
+       "f": "2018-10-02"
+      },
+      {
+       "n": 3,
+       "t": "Boom",
+       "f": "2018-10-09"
+      },
+      {
+       "n": 4,
+       "t": "Tercera rueda",
+       "f": "2018-10-16"
+      },
+      {
+       "n": 5,
+       "t": "Fragmentos",
+       "f": "2018-10-23"
+      },
+      {
+       "n": 6,
+       "t": "Bajo la superficie",
+       "f": "2018-10-30"
+      },
+      {
+       "n": 7,
+       "t": "Mil palabras",
+       "f": "2018-11-13"
+      },
+      {
+       "n": 8,
+       "t": "Fuego amigo",
+       "f": "2018-11-20"
+      },
+      {
+       "n": 9,
+       "t": "Siguiendo a Angie",
+       "f": "2018-12-04"
+      },
+      {
+       "n": 10,
+       "t": "¿Qué niño es este?",
+       "f": "2018-12-11"
+      },
+      {
+       "n": 11,
+       "t": "Dificultades y problemas",
+       "f": "2019-01-08"
+      },
+      {
+       "n": 12,
+       "t": "El último eslabón",
+       "f": "2019-01-15"
+      },
+      {
+       "n": 13,
+       "t": "Ella",
+       "f": "2019-02-12"
+      },
+      {
+       "n": 14,
+       "t": "Érase una vez un Tim",
+       "f": "2019-02-19"
+      },
+      {
+       "n": 15,
+       "t": "Cruzando la línea",
+       "f": "2019-02-26"
+      },
+      {
+       "n": 16,
+       "t": "Osos y oseznos",
+       "f": "2019-03-12"
+      },
+      {
+       "n": 17,
+       "t": "Servicio silencioso",
+       "f": "2019-03-26"
+      },
+      {
+       "n": 18,
+       "t": "Mona Lisa",
+       "f": "2019-04-02"
+      },
+      {
+       "n": 19,
+       "t": "Perenne",
+       "f": "2019-04-09"
+      },
+      {
+       "n": 20,
+       "t": "Saludo y despedida",
+       "f": "2019-04-16"
+      },
+      {
+       "n": 21,
+       "t": "Juez, jurado...",
+       "f": "2019-04-30"
+      },
+      {
+       "n": 22,
+       "t": "... y Verdugo",
+       "f": "2019-05-07"
+      },
+      {
+       "n": 23,
+       "t": "Tiempo perdido",
+       "f": "2019-05-14"
+      },
+      {
+       "n": 24,
+       "t": "Hijas",
+       "f": "2019-05-21"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Al descubierto",
+       "f": "2019-09-24"
+      },
+      {
+       "n": 2,
+       "t": "Liberación",
+       "f": "2019-10-01"
+      },
+      {
+       "n": 3,
+       "t": "En marcha",
+       "f": "2019-10-08"
+      },
+      {
+       "n": 4,
+       "t": "Ponerse en sus zapatos",
+       "f": "2019-10-15"
+      },
+      {
+       "n": 5,
+       "t": "Despertar",
+       "f": "2019-10-22"
+      },
+      {
+       "n": 6,
+       "t": "Procesado",
+       "f": "2019-11-05"
+      },
+      {
+       "n": 7,
+       "t": "Completo",
+       "f": "2019-11-12"
+      },
+      {
+       "n": 8,
+       "t": "Las sillas musicales",
+       "f": "2019-11-19"
+      },
+      {
+       "n": 9,
+       "t": "La vida real",
+       "f": "2019-11-26"
+      },
+      {
+       "n": 10,
+       "t": "El Polo Norte",
+       "f": "2019-12-17"
+      },
+      {
+       "n": 11,
+       "t": "Al viento",
+       "f": "2020-01-07"
+      },
+      {
+       "n": 12,
+       "t": "Plan de vuelo",
+       "f": "2020-01-14"
+      },
+      {
+       "n": 13,
+       "t": "Sin sonido",
+       "f": "2020-01-21"
+      },
+      {
+       "n": 14,
+       "t": "Vía libre",
+       "f": "2020-01-28"
+      },
+      {
+       "n": 15,
+       "t": "Corazones solitarios",
+       "f": "2020-02-11"
+      },
+      {
+       "n": 16,
+       "t": "Recuerdos efímeros",
+       "f": "2020-02-18"
+      },
+      {
+       "n": 17,
+       "t": "Miniaturas",
+       "f": "2020-03-10"
+      },
+      {
+       "n": 18,
+       "t": "Formación",
+       "f": "2020-03-24"
+      },
+      {
+       "n": 19,
+       "t": "Labia",
+       "f": "2020-03-31"
+      },
+      {
+       "n": 20,
+       "t": "El Arizona",
+       "f": "2020-04-14"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Época de pesca",
+       "f": "2020-11-17"
+      },
+      {
+       "n": 2,
+       "t": "Todo tiene un principio",
+       "f": "2020-11-24"
+      },
+      {
+       "n": 3,
+       "t": "Sangre y tesoros",
+       "f": "2020-12-08"
+      },
+      {
+       "n": 4,
+       "t": "Quemados",
+       "f": "2021-01-19"
+      },
+      {
+       "n": 5,
+       "t": "Cabeza de serpiente",
+       "f": "2021-01-19"
+      },
+      {
+       "n": 6,
+       "t": "1 mm",
+       "f": "2021-01-26"
+      },
+      {
+       "n": 7,
+       "t": "El primer día",
+       "f": "2021-02-09"
+      },
+      {
+       "n": 8,
+       "t": "Creencias",
+       "f": "2021-03-02"
+      },
+      {
+       "n": 9,
+       "t": "Frío invernal",
+       "f": "2021-03-09"
+      },
+      {
+       "n": 10,
+       "t": "Perro guardián",
+       "f": "2021-03-16"
+      },
+      {
+       "n": 11,
+       "t": "Corazonada",
+       "f": "2021-04-06"
+      },
+      {
+       "n": 12,
+       "t": "Sangre",
+       "f": "2021-04-27"
+      },
+      {
+       "n": 13,
+       "t": "Conducta impropia",
+       "f": "2021-05-04"
+      },
+      {
+       "n": 14,
+       "t": "Mejoras que no se ven",
+       "f": "2021-05-11"
+      },
+      {
+       "n": 15,
+       "t": "Volar por los aires",
+       "f": "2021-05-18"
+      },
+      {
+       "n": 16,
+       "t": "Regla 91",
+       "f": "2021-05-25"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Sangre en el agua",
+       "f": "2021-09-20"
+      },
+      {
+       "n": 2,
+       "t": "Muerto en vida",
+       "f": "2021-09-27"
+      },
+      {
+       "n": 3,
+       "t": "Hacia ninguna parte",
+       "f": "2021-10-04"
+      },
+      {
+       "n": 4,
+       "t": "Espacio abierto",
+       "f": "2021-10-11"
+      },
+      {
+       "n": 5,
+       "t": "Tiempos extraños",
+       "f": "2021-10-18"
+      },
+      {
+       "n": 6,
+       "t": "Salida en falso",
+       "f": "2021-11-01"
+      },
+      {
+       "n": 7,
+       "t": "Atracado",
+       "f": "2021-11-08"
+      },
+      {
+       "n": 8,
+       "t": "El pacificador",
+       "f": "2021-11-29"
+      },
+      {
+       "n": 9,
+       "t": "Memoria colectiva",
+       "f": "2021-12-06"
+      },
+      {
+       "n": 10,
+       "t": "Juramento de lealtad",
+       "f": "2022-01-03"
+      },
+      {
+       "n": 11,
+       "t": "Toda la tripulación",
+       "f": "2022-01-17"
+      },
+      {
+       "n": 12,
+       "t": "Lucha o huye",
+       "f": "2022-01-24"
+      },
+      {
+       "n": 13,
+       "t": "Los ayudantes",
+       "f": "2022-02-28"
+      },
+      {
+       "n": 14,
+       "t": "Primeros pasos",
+       "f": "2022-03-07"
+      },
+      {
+       "n": 15,
+       "t": "Uña y carne",
+       "f": "2022-03-14"
+      },
+      {
+       "n": 16,
+       "t": "El velatorio",
+       "f": "2022-03-21"
+      },
+      {
+       "n": 17,
+       "t": "Volver a empezar (I)",
+       "f": "2022-03-28"
+      },
+      {
+       "n": 18,
+       "t": "El último baile",
+       "f": "2022-04-18"
+      },
+      {
+       "n": 19,
+       "t": "Los mocosos",
+       "f": "2022-05-02"
+      },
+      {
+       "n": 20,
+       "t": "Todo o nada",
+       "f": "2022-05-16"
+      },
+      {
+       "n": 21,
+       "t": "Tal para cual",
+       "f": "2022-05-23"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Esto queda en familia (I)",
+       "f": "2022-09-19"
+      },
+      {
+       "n": 2,
+       "t": "Problemas de padres",
+       "f": "2022-09-26"
+      },
+      {
+       "n": 3,
+       "t": "Desenterrando",
+       "f": "2022-10-03"
+      },
+      {
+       "n": 4,
+       "t": "Sin dejar rastro",
+       "f": "2022-10-10"
+      },
+      {
+       "n": 5,
+       "t": "Guardián",
+       "f": "2022-10-17"
+      },
+      {
+       "n": 6,
+       "t": "La luchadora buena",
+       "f": "2022-10-24"
+      },
+      {
+       "n": 7,
+       "t": "Amores perdidos",
+       "f": "2022-11-14"
+      },
+      {
+       "n": 8,
+       "t": "Trote de pavo",
+       "f": "2022-11-21"
+      },
+      {
+       "n": 9,
+       "t": "Educación superior",
+       "f": "2022-12-05"
+      },
+      {
+       "n": 10,
+       "t": "Demasiados cocineros (I)",
+       "f": "2023-01-09"
+      },
+      {
+       "n": 11,
+       "t": "Puentes",
+       "f": "2023-01-16"
+      },
+      {
+       "n": 12,
+       "t": "Grandes apuestas",
+       "f": "2023-01-23"
+      },
+      {
+       "n": 13,
+       "t": "Mal de ojo",
+       "f": "2023-02-06"
+      },
+      {
+       "n": 14,
+       "t": "Viejas heridas",
+       "f": "2023-02-13"
+      },
+      {
+       "n": 15,
+       "t": "Sospechosos inusuales",
+       "f": "2023-02-27"
+      },
+      {
+       "n": 16,
+       "t": "El efecto mariposa",
+       "f": "2023-03-13"
+      },
+      {
+       "n": 17,
+       "t": "Extraño en Tierra Extraña",
+       "f": "2023-03-20"
+      },
+      {
+       "n": 18,
+       "t": "Juegos mentales",
+       "f": "2023-04-10"
+      },
+      {
+       "n": 19,
+       "t": "El centro de todas las miradas",
+       "f": "2023-05-01"
+      },
+      {
+       "n": 20,
+       "t": "Segunda opinión",
+       "f": "2023-05-08"
+      },
+      {
+       "n": 21,
+       "t": "Kompromat",
+       "f": "2023-05-15"
+      },
+      {
+       "n": 22,
+       "t": "Cielo negro",
+       "f": "2023-05-22"
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Algún día",
+       "f": "2024-02-12"
+      },
+      {
+       "n": 2,
+       "t": "Las historias que dejamos atrás",
+       "f": "2024-02-19"
+      },
+      {
+       "n": 3,
+       "t": "Línea de vida",
+       "f": "2024-02-26"
+      },
+      {
+       "n": 4,
+       "t": "En el tintero",
+       "f": "2024-03-04"
+      },
+      {
+       "n": 5,
+       "t": "El plan",
+       "f": "2024-03-25"
+      },
+      {
+       "n": 6,
+       "t": "Invasores extraños",
+       "f": "2024-04-01"
+      },
+      {
+       "n": 7,
+       "t": "A mil metros",
+       "f": "2024-04-15"
+      },
+      {
+       "n": 8,
+       "t": "Sin corazón",
+       "f": "2024-04-22"
+      },
+      {
+       "n": 9,
+       "t": "Corte de primera",
+       "f": "2024-04-29"
+      },
+      {
+       "n": 10,
+       "t": "La locura del arrecife",
+       "f": "2024-05-06"
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Nido vacío",
+       "f": "2024-10-14"
+      },
+      {
+       "n": 2,
+       "t": "Cuerpos extraños",
+       "f": "2024-10-21"
+      },
+      {
+       "n": 3,
+       "t": "El lío de Hal",
+       "f": "2024-10-28"
+      },
+      {
+       "n": 4,
+       "t": "Palos y piedras",
+       "f": "2024-11-04"
+      },
+      {
+       "n": 5,
+       "t": "Pasado frío",
+       "f": "2024-11-11"
+      },
+      {
+       "n": 6,
+       "t": "Noche y día",
+       "f": "2024-11-25"
+      },
+      {
+       "n": 7,
+       "t": "Duro como el acero",
+       "f": "2024-12-02"
+      },
+      {
+       "n": 8,
+       "t": "Fuera de control",
+       "f": "2024-12-09"
+      },
+      {
+       "n": 9,
+       "t": "El farsante",
+       "f": "2024-12-16"
+      },
+      {
+       "n": 10,
+       "t": "El pastelero",
+       "f": "2025-01-27"
+      },
+      {
+       "n": 11,
+       "t": "En la salud y en la enfermedad",
+       "f": "2025-02-03"
+      },
+      {
+       "n": 12,
+       "t": "Jueguecitos",
+       "f": "2025-02-10"
+      },
+      {
+       "n": 13,
+       "t": "A sangre fría",
+       "f": "2025-02-24"
+      },
+      {
+       "n": 14,
+       "t": "Cerca de casa",
+       "f": "2025-03-03"
+      },
+      {
+       "n": 15,
+       "t": "Pluriempleado",
+       "f": "2025-03-24"
+      },
+      {
+       "n": 16,
+       "t": "Noche de chicas",
+       "f": "2025-03-31"
+      },
+      {
+       "n": 17,
+       "t": "Instinto asesino",
+       "f": "2025-04-14"
+      },
+      {
+       "n": 18,
+       "t": "Tras la tormenta",
+       "f": "2025-04-21"
+      },
+      {
+       "n": 19,
+       "t": "Diferencias irreconciliables",
+       "f": "2025-04-28"
+      },
+      {
+       "n": 20,
+       "t": "Nexus",
+       "f": "2025-05-05"
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Hijo pródigo (1)",
+       "f": "2025-10-14"
+      },
+      {
+       "n": 2,
+       "t": "Hijo pródigo (2)",
+       "f": "2025-10-21"
+      },
+      {
+       "n": 3,
+       "t": "El ruido y la furia",
+       "f": "2025-10-28"
+      },
+      {
+       "n": 4,
+       "t": "Perdidas",
+       "f": "2025-11-04"
+      },
+      {
+       "n": 5,
+       "t": "Ayer y hoy (2)",
+       "f": "2025-11-11"
+      },
+      {
+       "n": 6,
+       "t": "Historias que atrapan",
+       "f": "2025-11-18"
+      },
+      {
+       "n": 7,
+       "t": "Solo Dios sabe",
+       "f": "2025-12-02"
+      },
+      {
+       "n": 8,
+       "t": "Tiempo robado",
+       "f": "2025-12-09"
+      },
+      {
+       "n": 9,
+       "t": "El cielo y la naturaleza",
+       "f": "2025-12-16"
+      },
+      {
+       "n": 10,
+       "t": "Ella",
+       "f": "2026-03-03"
+      },
+      {
+       "n": 11,
+       "t": "Lobo Solitario",
+       "f": "2026-03-10"
+      },
+      {
+       "n": 12,
+       "t": "Hasta el fondo",
+       "f": "2026-03-17"
+      },
+      {
+       "n": 13,
+       "t": "Todas las cosas buenas",
+       "f": "2026-03-24"
+      },
+      {
+       "n": 14,
+       "t": "A flote",
+       "f": "2026-03-31"
+      },
+      {
+       "n": 15,
+       "t": "Trastos",
+       "f": "2026-04-07"
+      },
+      {
+       "n": 16,
+       "t": "S.O.S.",
+       "f": "2026-04-14"
+      },
+      {
+       "n": 17,
+       "t": "Reinicio",
+       "f": "2026-04-21"
+      },
+      {
+       "n": 18,
+       "t": "Malas impresiones",
+       "f": "2026-04-28"
+      },
+      {
+       "n": 19,
+       "t": "Pacto con el diablo",
+       "f": "2026-05-05"
+      },
+      {
+       "n": 20,
+       "t": "Hijos e hijas",
+       "f": "2026-05-12"
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2026-10-06"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2026-10-13"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2026-10-20"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2026-10-27"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2026-11-10"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2026-11-17"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2026-12-01"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2026-12-08"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2027-01-12"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2027-01-19"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": ""
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": ""
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": ""
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": ""
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": ""
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": ""
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": ""
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": ""
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": ""
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": ""
+      }
+     ]
+    }
+   ]
   },
   {
-   "id": "389979",
-   "titulo": "Hairsucker",
+   "id": "1692412",
+   "titulo": "Posesión infernal: El despertar",
    "tipo": "p",
-   "plataforma": "prime",
+   "plataforma": "hbo",
    "estado": "expiring",
-   "fecha": "2026-12-21",
+   "fecha": "2026-12-22",
    "genero": "Terror",
    "generos": [
-    "Terror"
+    "Terror",
+    "Suspense"
    ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "4 min",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/eImfiGMCVYMxo6s9yye3qGrufmB.jpg",
-   "reparto": [
-    {
-     "nombre": "Samantha Pearce",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "5728583",
-   "titulo": "Mikolo",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Aventura",
-   "generos": [
-    "Aventura",
-    "Familia",
-    "Fantasía"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 50 min",
-   "sinopsis": "Mikolo, filmed in Ondo State, Nigeria, is a captivating family adventure. Two children, visiting their grandmother, discover the enchanted Irumole forest and a magical creature follows them home without their knowledge, leading to a thrilling holiday filled with unexpected events.",
-   "poster": "https://image.tmdb.org/t/p/w342/G9CEyyOsKycvCK1GCzrR0Gi54U.jpg",
-   "reparto": [
-    {
-     "nombre": "Femi Adebayo",
-     "foto": "https://image.tmdb.org/t/p/w185/c1E2OtlgwSjx2cHEPHEY8wIDYjA.jpg"
-    },
-    {
-     "nombre": "Fiyinfoluwa Asenuga",
-     "foto": "https://image.tmdb.org/t/p/w185/cbpJQ5ohejHQxMzwOQQLEEctHao.jpg"
-    },
-    {
-     "nombre": "Pamilerin Ayodeji",
-     "foto": null
-    },
-    {
-     "nombre": "Riyo David",
-     "foto": "https://image.tmdb.org/t/p/w185/mPzjyI4MHsK14u32tOLJkS1YSuP.jpg"
-    },
-    {
-     "nombre": "Daniel Etim Effiong",
-     "foto": "https://image.tmdb.org/t/p/w185/ncSAyw09lOOI5FzcrfM0dAVthfJ.jpg"
-    },
-    {
-     "nombre": "Yemi Elesho",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "305",
-   "titulo": "Spider-Man: No Way Home",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Ciencia ficción"
-   ],
-   "imdb": 8.0,
-   "rt": 93,
-   "duracion": "2 h 28 min",
-   "sinopsis": "Peter Parker es desenmascarado y por tanto no es capaz de separar su vida normal de los enormes riesgos que conlleva ser un súper héroe. Cuando pide ayuda a Doctor Strange, los riesgos pasan a ser aún más peligrosos, obligándole a descubrir lo que realmente significa ser Spider-Man.",
-   "poster": "https://image.tmdb.org/t/p/w342/accAPImdjUwgNgocDNWXCGFEcvL.jpg",
-   "reparto": [
-    {
-     "nombre": "Tom Holland",
-     "foto": "https://image.tmdb.org/t/p/w185/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
-    },
-    {
-     "nombre": "Zendaya",
-     "foto": "https://image.tmdb.org/t/p/w185/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
-    },
-    {
-     "nombre": "Benedict Cumberbatch",
-     "foto": "https://image.tmdb.org/t/p/w185/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
-    },
-    {
-     "nombre": "Jacob Batalon",
-     "foto": "https://image.tmdb.org/t/p/w185/53YhaL4xw4Sb1ssoHkeSSBaO29c.jpg"
-    },
-    {
-     "nombre": "Jon Favreau",
-     "foto": "https://image.tmdb.org/t/p/w185/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg"
-    },
-    {
-     "nombre": "Jamie Foxx",
-     "foto": "https://image.tmdb.org/t/p/w185/zD8Nsy4Xrghp7WunwpCj5JKBPeU.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=1mTjfMFyPi8",
-   "temporadas_det": []
-  },
-  {
-   "id": "132416",
-   "titulo": "Nursery Rhymes",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": 5.3,
-   "rt": null,
-   "duracion": "5 min",
-   "sinopsis": "Pocoyo and his friends love music and enjoy singing and dancing; enjoy the best children's songs with Pocoyo, Elly, Pato and Nina.",
-   "poster": "https://image.tmdb.org/t/p/w342/9ngS59AmJkt67gpUiN3secbgyUm.jpg",
-   "reparto": [
-    {
-     "nombre": "Toby Wallace",
-     "foto": "https://image.tmdb.org/t/p/w185/asGIAIa5T7pH4KEgwEXYF52MsWf.jpg"
-    },
-    {
-     "nombre": "Sara West",
-     "foto": "https://image.tmdb.org/t/p/w185/vnhiPCLJTLfyk0auOm3WOww7zRJ.jpg"
-    },
-    {
-     "nombre": "Lucie Cleuet",
-     "foto": null
-    },
-    {
-     "nombre": "Braithe Selby",
-     "foto": null
-    },
-    {
-     "nombre": "Stef Smith",
-     "foto": null
-    },
-    {
-     "nombre": "Wade Keighran",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "402",
-   "titulo": "Spider-Man: Homecoming",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Ciencia ficción"
-   ],
-   "imdb": 7.3,
-   "rt": 92,
-   "duracion": "2 h 13 min",
-   "sinopsis": "Peter Parker intenta llevar una vida normal como cualquier adolescente, compaginando los estudios y sus amistades con sus responsabilidades como Spider-Man. Tras su experiencia junto a los Vengadores, regresa a casa con ganas de demostrar que está preparado para convertirse en un auténtico superhéroe. Sin embargo, Tony Stark, su mentor, le aconseja mantener un perfil bajo y alejarse de los problemas. Todo cambia cuando aparece el Buitre, un peligroso enemigo que amenaza la ciudad y pone en riesgo a las personas que Peter más quiere. Decidido a demostrar su valía, deberá aprender que ser un verdadero héroe va mucho más allá de tener superpoderes.",
-   "poster": "https://image.tmdb.org/t/p/w342/bRl6C6FwzTndk0MBGZZ68nRFlw3.jpg",
-   "reparto": [
-    {
-     "nombre": "Tom Holland",
-     "foto": "https://image.tmdb.org/t/p/w185/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
-    },
-    {
-     "nombre": "Michael Keaton",
-     "foto": "https://image.tmdb.org/t/p/w185/tYSja1KByFnZ4Hkp3stPqkKHnNL.jpg"
-    },
-    {
-     "nombre": "Robert Downey Jr.",
-     "foto": "https://image.tmdb.org/t/p/w185/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
-    },
-    {
-     "nombre": "Marisa Tomei",
-     "foto": "https://image.tmdb.org/t/p/w185/fj6t3XEXFTfA3mxicQAK3uZDdow.jpg"
-    },
-    {
-     "nombre": "Jon Favreau",
-     "foto": "https://image.tmdb.org/t/p/w185/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg"
-    },
-    {
-     "nombre": "Gwyneth Paltrow",
-     "foto": "https://image.tmdb.org/t/p/w185/r4wbWWEEjmtRFZ0GU10XbLTgp47.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=8lI3_UpQyYA",
-   "temporadas_det": []
-  },
-  {
-   "id": "305",
-   "titulo": "Spider-Man: No Way Home",
-   "tipo": "p",
-   "plataforma": "hbo",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Ciencia ficción"
-   ],
-   "imdb": 8.0,
-   "rt": 93,
-   "duracion": "2 h 28 min",
-   "sinopsis": "Peter Parker es desenmascarado y por tanto no es capaz de separar su vida normal de los enormes riesgos que conlleva ser un súper héroe. Cuando pide ayuda a Doctor Strange, los riesgos pasan a ser aún más peligrosos, obligándole a descubrir lo que realmente significa ser Spider-Man.",
-   "poster": "https://image.tmdb.org/t/p/w342/accAPImdjUwgNgocDNWXCGFEcvL.jpg",
-   "reparto": [
-    {
-     "nombre": "Tom Holland",
-     "foto": "https://image.tmdb.org/t/p/w185/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
-    },
-    {
-     "nombre": "Zendaya",
-     "foto": "https://image.tmdb.org/t/p/w185/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
-    },
-    {
-     "nombre": "Benedict Cumberbatch",
-     "foto": "https://image.tmdb.org/t/p/w185/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
-    },
-    {
-     "nombre": "Jacob Batalon",
-     "foto": "https://image.tmdb.org/t/p/w185/53YhaL4xw4Sb1ssoHkeSSBaO29c.jpg"
-    },
-    {
-     "nombre": "Jon Favreau",
-     "foto": "https://image.tmdb.org/t/p/w185/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg"
-    },
-    {
-     "nombre": "Jamie Foxx",
-     "foto": "https://image.tmdb.org/t/p/w185/zD8Nsy4Xrghp7WunwpCj5JKBPeU.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=1mTjfMFyPi8",
-   "temporadas_det": []
-  },
-  {
-   "id": "576",
-   "titulo": "Spider-Man: Un nuevo universo",
-   "tipo": "p",
-   "plataforma": "hbo",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Acción",
-    "Aventura",
-    "Ciencia ficción"
-   ],
-   "imdb": 8.4,
-   "rt": 97,
-   "duracion": "1 h 56 min",
-   "sinopsis": "Miles Morales es un adolescente de Brooklyn cuya vida cambia por completo cuando una misteriosa araña le otorga increíbles superpoderes. Mientras intenta compaginar su nueva identidad de Spider-Man con su vida en el instituto, conocerá a Peter Parker, quien se convertirá en su mentor y le enseñará a dominar sus habilidades. Sin embargo, pronto descubrirá que no es el único Hombre Araña, ya que existen diferentes versiones del superhéroe procedentes de otros universos. Juntos deberán unir fuerzas para enfrentarse a una amenaza que pone en peligro el equilibrio de todas las realidades y demostrar que cualquiera puede llevar la máscara de Spider-Man.",
-   "poster": "https://image.tmdb.org/t/p/w342/xRMZikjAHNFebD1FLRqgDZeGV4a.jpg",
-   "reparto": [
-    {
-     "nombre": "Shameik Moore",
-     "foto": "https://image.tmdb.org/t/p/w185/ovUKfVOwJ7CadEHaG3NDsfA5xRq.jpg"
-    },
-    {
-     "nombre": "Jake Johnson",
-     "foto": "https://image.tmdb.org/t/p/w185/3UNfW2qZgRkW81neNVfQvaRC92K.jpg"
-    },
-    {
-     "nombre": "Hailee Steinfeld",
-     "foto": "https://image.tmdb.org/t/p/w185/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
-    },
-    {
-     "nombre": "Mahershala Ali",
-     "foto": "https://image.tmdb.org/t/p/w185/j0c8X3ieYolm9UgOMDV4Ty5kf5M.jpg"
-    },
-    {
-     "nombre": "Brian Tyree Henry",
-     "foto": "https://image.tmdb.org/t/p/w185/2MsJh0bpyzwvOUnXOltHp3j85Pb.jpg"
-    },
-    {
-     "nombre": "Lily Tomlin",
-     "foto": "https://image.tmdb.org/t/p/w185/eoFMSqRykiaXMGCiz7Kxehfqy1W.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=qLObEn9IK20",
-   "temporadas_det": []
-  },
-  {
-   "id": "402",
-   "titulo": "Spider-Man: Homecoming",
-   "tipo": "p",
-   "plataforma": "hbo",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Ciencia ficción"
-   ],
-   "imdb": 7.3,
-   "rt": 92,
-   "duracion": "2 h 13 min",
-   "sinopsis": "Peter Parker intenta llevar una vida normal como cualquier adolescente, compaginando los estudios y sus amistades con sus responsabilidades como Spider-Man. Tras su experiencia junto a los Vengadores, regresa a casa con ganas de demostrar que está preparado para convertirse en un auténtico superhéroe. Sin embargo, Tony Stark, su mentor, le aconseja mantener un perfil bajo y alejarse de los problemas. Todo cambia cuando aparece el Buitre, un peligroso enemigo que amenaza la ciudad y pone en riesgo a las personas que Peter más quiere. Decidido a demostrar su valía, deberá aprender que ser un verdadero héroe va mucho más allá de tener superpoderes.",
-   "poster": "https://image.tmdb.org/t/p/w342/bRl6C6FwzTndk0MBGZZ68nRFlw3.jpg",
-   "reparto": [
-    {
-     "nombre": "Tom Holland",
-     "foto": "https://image.tmdb.org/t/p/w185/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
-    },
-    {
-     "nombre": "Michael Keaton",
-     "foto": "https://image.tmdb.org/t/p/w185/tYSja1KByFnZ4Hkp3stPqkKHnNL.jpg"
-    },
-    {
-     "nombre": "Robert Downey Jr.",
-     "foto": "https://image.tmdb.org/t/p/w185/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
-    },
-    {
-     "nombre": "Marisa Tomei",
-     "foto": "https://image.tmdb.org/t/p/w185/fj6t3XEXFTfA3mxicQAK3uZDdow.jpg"
-    },
-    {
-     "nombre": "Jon Favreau",
-     "foto": "https://image.tmdb.org/t/p/w185/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg"
-    },
-    {
-     "nombre": "Gwyneth Paltrow",
-     "foto": "https://image.tmdb.org/t/p/w185/r4wbWWEEjmtRFZ0GU10XbLTgp47.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=8lI3_UpQyYA",
-   "temporadas_det": []
-  },
-  {
-   "id": "644",
-   "titulo": "Spider-Man: Lejos de Casa",
-   "tipo": "p",
-   "plataforma": "hbo",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Ciencia ficción"
-   ],
-   "imdb": 7.3,
-   "rt": 91,
-   "duracion": "2 h 09 min",
-   "sinopsis": "Peter Parker decide tomarse un descanso de su vida como Spider-Man y disfrutar de unas vacaciones por Europa junto a sus amigos del instituto. Sin embargo, sus planes se ven interrumpidos cuando Nick Furia aparece para pedirle ayuda ante una misteriosa amenaza: los Elementales, unas poderosas criaturas capaces de controlar los elementos naturales que están sembrando el caos por todo el continente. Con la ayuda de Mysterio, un misterioso héroe llegado de otra dimensión, Peter deberá enfrentarse a nuevos peligros mientras intenta proteger a sus amigos. Además, tendrá que asumir la responsabilidad de ocupar el vacío dejado por Tony Stark y demostrar que está preparado para convertirse en el héroe que el mundo necesita.",
-   "poster": "https://image.tmdb.org/t/p/w342/vcNJAiJCD1VVpyVgjwlHXUM5sIy.jpg",
-   "reparto": [
-    {
-     "nombre": "Tom Holland",
-     "foto": "https://image.tmdb.org/t/p/w185/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
-    },
-    {
-     "nombre": "Jake Gyllenhaal",
-     "foto": "https://image.tmdb.org/t/p/w185/ct2Gh2sJSxd4yaMrSsqSt1HpIC3.jpg"
-    },
-    {
-     "nombre": "Samuel L. Jackson",
-     "foto": "https://image.tmdb.org/t/p/w185/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg"
-    },
-    {
-     "nombre": "Marisa Tomei",
-     "foto": "https://image.tmdb.org/t/p/w185/fj6t3XEXFTfA3mxicQAK3uZDdow.jpg"
-    },
-    {
-     "nombre": "Jon Favreau",
-     "foto": "https://image.tmdb.org/t/p/w185/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg"
-    },
-    {
-     "nombre": "Zendaya",
-     "foto": "https://image.tmdb.org/t/p/w185/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Sz-CfAthSVk",
-   "temporadas_det": []
-  },
-  {
-   "id": "6287",
-   "titulo": "Cuestión de justicia",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Crimen",
-    "Historia"
-   ],
-   "imdb": 7.6,
+   "imdb": 6.6,
    "rt": 85,
-   "duracion": "2 h 20 min",
-   "sinopsis": "Cuenta la historia real del joven abogado Bryan Stevenson y de su histórica batalla por la justicia. Después de licenciarse en Harvard, Bryan recibe ofertas de trabajo muy lucrativas. Pero él prefiere poner rumbo a Alabama para defender a personas que han sido condenadas erróneamente o que carecían de recursos para tener una representación legal adecuada, y lo hace con el apoyo de la activista local Eva Ansley. Uno de sus primeros y más turbulentos casos es el de Walter McMillian, que en 1987 fue sentenciado a la pena muerte por el asesinato de una chica de 18 años, a pesar de que las pruebas demostraban ostensiblemente su inocencia. En los años posteriores, Bryan se ve envuelto en un laberinto de maniobras legales y políticas y de un racismo abierto y descarado mientras lucha por Walter y otros como él, a pesar de tenerlo todo en su contra, incluido el sistema legal.",
-   "poster": "https://image.tmdb.org/t/p/w342/sk6EhhB6vOmVGr60dEKrk0fcg9f.jpg",
+   "duracion": "1 h 36 min",
+   "sinopsis": "Historia de dos hermanas separadas cuyo reencuentro se ve interrumpido por el surgimiento de demonios poseedores de carne, empujándolos a una batalla por la supervivencia mientras se enfrentan a la versión de familia más aterradora que se pueda imaginar. Secuela de la trilogía original de 'Evil Dead'.",
+   "poster": "https://image.tmdb.org/t/p/w342/ioMtng0qHbwNjR1fuxYZsRf1kjm.jpg",
    "reparto": [
     {
-     "nombre": "Michael B. Jordan",
-     "foto": "https://image.tmdb.org/t/p/w185/515xNvaMC6xOEOlo0sFqW69ZqUH.jpg"
+     "nombre": "Lily Sullivan",
+     "foto": "https://image.tmdb.org/t/p/w185/sLjxpxV2JX8k3k9VWoIPrzqlh5J.jpg"
     },
     {
-     "nombre": "Brie Larson",
-     "foto": "https://image.tmdb.org/t/p/w185/xSGvMwNNJcEQvVcjiIUTyxyMfkZ.jpg"
+     "nombre": "Alyssa Sutherland",
+     "foto": "https://image.tmdb.org/t/p/w185/tPxURKufpOddRYTgg5FuBwNK4iT.jpg"
     },
     {
-     "nombre": "Jamie Foxx",
-     "foto": "https://image.tmdb.org/t/p/w185/zD8Nsy4Xrghp7WunwpCj5JKBPeU.jpg"
+     "nombre": "Morgan Davies",
+     "foto": "https://image.tmdb.org/t/p/w185/tRo3puQuNnfXtV0N6VAuSpSq5FB.jpg"
     },
     {
-     "nombre": "O'Shea Jackson Jr.",
-     "foto": "https://image.tmdb.org/t/p/w185/kXJ02sXvnExbGNJ11piC6d6WMOc.jpg"
+     "nombre": "Gabrielle Echols",
+     "foto": "https://image.tmdb.org/t/p/w185/1f7Yk5VU2NsY5hZ4cqf4PxnZqdd.jpg"
     },
     {
-     "nombre": "Rafe Spall",
-     "foto": "https://image.tmdb.org/t/p/w185/zcqUqAvO7RQnitcCNNfTVPaiQtS.jpg"
+     "nombre": "Nell Fisher",
+     "foto": "https://image.tmdb.org/t/p/w185/2x3jmnaWn8usaozAXjf08jKcKlL.jpg"
     },
     {
-     "nombre": "Rob Morgan",
-     "foto": "https://image.tmdb.org/t/p/w185/ps6wR3JZnk6MY9tbtOLORgadqs6.jpg"
+     "nombre": "Mark Mitchinson",
+     "foto": "https://image.tmdb.org/t/p/w185/dBnuglswEEKSQk6kxbSd6D1uS5j.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=IuvjuVv30rI",
-   "temporadas_det": []
-  },
-  {
-   "id": "231477",
-   "titulo": "Princess 'Daya' Reese",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Romance",
-   "generos": [
-    "Romance",
-    "Comedia"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 55 min",
-   "sinopsis": "Romance blossoms after a princess offers her look-alike a large amount of money to switch places with her.",
-   "poster": "https://image.tmdb.org/t/p/w342/zJkAV3FLge3k2IASQESYJCmKCBk.jpg",
-   "reparto": [
-    {
-     "nombre": "Maymay Entrata",
-     "foto": "https://image.tmdb.org/t/p/w185/if4VozZeroomnMaEc83hYzSeLzL.jpg"
-    },
-    {
-     "nombre": "Edward Barber",
-     "foto": "https://image.tmdb.org/t/p/w185/iAOhsAYhjfbRVQLA4X3QihovEAh.jpg"
-    },
-    {
-     "nombre": "Snooky Serna",
-     "foto": "https://image.tmdb.org/t/p/w185/yYZVk67MBFt1bRtyz6fb3uWBO1j.jpg"
-    },
-    {
-     "nombre": "Epy Quizon",
-     "foto": "https://image.tmdb.org/t/p/w185/7eS7NWjtkAuOEjZexdAaJhVYEV7.jpg"
-    },
-    {
-     "nombre": "Pepe Herrera",
-     "foto": "https://image.tmdb.org/t/p/w185/h6dPnuDR1y0IIO52S6CtFaFwTDP.jpg"
-    },
-    {
-     "nombre": "Chie Filomeno",
-     "foto": "https://image.tmdb.org/t/p/w185/qGZba12UC8Ho73q49WkWyPftmjr.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=85csJ8aEQyA",
+   "trailer": "https://www.youtube.com/watch?v=sI2JcVku4Gk",
    "temporadas_det": []
   },
   {
@@ -5972,601 +7143,6 @@
    "temporadas_det": []
   },
   {
-   "id": "33501",
-   "titulo": "The Center of the World",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Romance"
-   ],
-   "imdb": 5.6,
-   "rt": 33,
-   "duracion": "1 h 28 min",
-   "sinopsis": "Informática y sexo en un filme promocionado por sus altas dotes de erotismo.",
-   "poster": "https://image.tmdb.org/t/p/w342/lmcabkCsSQ08yll4dIVclWc2RSX.jpg",
-   "reparto": [
-    {
-     "nombre": "Molly Parker",
-     "foto": "https://image.tmdb.org/t/p/w185/yxDfAinBmVkx8HHzRlJz4KvSnf8.jpg"
-    },
-    {
-     "nombre": "Peter Sarsgaard",
-     "foto": "https://image.tmdb.org/t/p/w185/5UANyM4co2nwYPgSEmGeNlZRm7V.jpg"
-    },
-    {
-     "nombre": "Carla Gugino",
-     "foto": "https://image.tmdb.org/t/p/w185/dAqGOsHSzlP6RhaUURX2NrwITaq.jpg"
-    },
-    {
-     "nombre": "Shane Edelman",
-     "foto": "https://image.tmdb.org/t/p/w185/9GZ3U8xt50qlxuNFVrnLGen3c82.jpg"
-    },
-    {
-     "nombre": "Karry Brown",
-     "foto": "https://image.tmdb.org/t/p/w185/t1aY3lxhKOrOgMH8UsMqz2OjtPm.jpg"
-    },
-    {
-     "nombre": "Alisha Klass",
-     "foto": "https://image.tmdb.org/t/p/w185/pOOk0xMqRyzvF1QLFpoELCHC5mf.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "8326",
-   "titulo": "Holy Motors",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Fantasía"
-   ],
-   "imdb": 6.9,
-   "rt": 91,
-   "duracion": "1 h 55 min",
-   "sinopsis": "\"Holy Motors\" narra 24 horas en la vida de un ser con múltiples caras: asesino, mendigo, ejecutivo, monstruo, padre de familia... El protagonista tiene una identidad completamente distinta en cada una de estas vidas. Encarna personajes como si se tratase de una película dentro de una película. ¿Pero dónde están las cámaras, el equipo de cine, el escenógrafo? ¿Y dónde está su casa, su refugio?",
-   "poster": "https://image.tmdb.org/t/p/w342/q4QYQ8YfPtO5ohDMiRMSrSY00nK.jpg",
-   "reparto": [
-    {
-     "nombre": "Denis Lavant",
-     "foto": "https://image.tmdb.org/t/p/w185/yFbBnHd70Z0pdq6GIzn8amWvmto.jpg"
-    },
-    {
-     "nombre": "Édith Scob",
-     "foto": "https://image.tmdb.org/t/p/w185/mJqz3YZivskBit9eEXE0JXGNtHz.jpg"
-    },
-    {
-     "nombre": "Eva Mendes",
-     "foto": "https://image.tmdb.org/t/p/w185/4xptMw7AjNamFgfGt75sHaT0wsI.jpg"
-    },
-    {
-     "nombre": "Kylie Minogue",
-     "foto": "https://image.tmdb.org/t/p/w185/sVe6DQ1iFlk4nad0Bd3WVVVj23P.jpg"
-    },
-    {
-     "nombre": "Élise Lhomeau",
-     "foto": "https://image.tmdb.org/t/p/w185/bVGr2uLJqkDRl3QlCG8PlDicv1s.jpg"
-    },
-    {
-     "nombre": "Jeanne Disson",
-     "foto": "https://image.tmdb.org/t/p/w185/n90PGAH6TZhnVhSxVtwVzWfTeOO.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=kVF624osq2E",
-   "temporadas_det": []
-  },
-  {
-   "id": "97523",
-   "titulo": "Exponerad",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Suspense",
-   "generos": [
-    "Suspense",
-    "Drama",
-    "Romance"
-   ],
-   "imdb": 4.9,
-   "rt": null,
-   "duracion": "1 h 30 min",
-   "sinopsis": "Lena está sola en la ciudad mientras sus padres están de vacaciones. Ella duda entre su angelical novio de siempre y un hombre más mayor, más experimentado pero que es un sádico sociópata.",
-   "poster": "https://image.tmdb.org/t/p/w342/4xRcPCJHScdoZixXdvWKKPCUg0M.jpg",
-   "reparto": [
-    {
-     "nombre": "Christina Lindberg",
-     "foto": "https://image.tmdb.org/t/p/w185/1OQTOH6zgdPEYqLUSZX8Px1Gr6D.jpg"
-    },
-    {
-     "nombre": "Heinz Hopf",
-     "foto": "https://image.tmdb.org/t/p/w185/2ICYKAo74bmPedOoPN1UFJ5RTid.jpg"
-    },
-    {
-     "nombre": "Margit Carlqvist",
-     "foto": "https://image.tmdb.org/t/p/w185/88lGpSoVZlXS7IjHsrBlmt8sPyT.jpg"
-    },
-    {
-     "nombre": "Håkan Westergren",
-     "foto": "https://image.tmdb.org/t/p/w185/zj9jgs9Vk6wGhRAz8u8cP8ztLfk.jpg"
-    },
-    {
-     "nombre": "Siv Ericks",
-     "foto": "https://image.tmdb.org/t/p/w185/c49xi0lhsdEIVFkm8AXQ5Xm27G9.jpg"
-    },
-    {
-     "nombre": "Lennart Lindberg",
-     "foto": "https://image.tmdb.org/t/p/w185/b7zIa28NGuN7zbnuy4abv3bwFqy.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=A6ucyIC6eFQ",
-   "temporadas_det": []
-  },
-  {
-   "id": "28370",
-   "titulo": "Historia de O",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": 5.3,
-   "rt": 33,
-   "duracion": "1 h 45 min",
-   "sinopsis": "La bella fotógrafa \"O\" es llevada por su amante René al castillo de Roissy para prepararla como esclava sexual. Tras estar varias semanas y abandonar luego el castillo, O conoce por mediación de René a su hermanastro Sir Stephen, con quien comenzará una relación de dominación - sumisión ante el requerimiento de René. Con Sir Stephen continuará su proceso de aprendizaje en la sumisión, se iniciará en las relaciones lésbicas para obtener el sometimiento de otra mujer con quien compensará a René.",
-   "poster": "https://image.tmdb.org/t/p/w342/vBMKZav1k1zbFVi6LZLHsXZJTJr.jpg",
-   "reparto": [
-    {
-     "nombre": "Corinne Cléry",
-     "foto": "https://image.tmdb.org/t/p/w185/vgseXe7HBOi8nhzJaGrR35j3Q4i.jpg"
-    },
-    {
-     "nombre": "Udo Kier",
-     "foto": "https://image.tmdb.org/t/p/w185/lIOGDMvrVHMgPXdhicLI41tY1zf.jpg"
-    },
-    {
-     "nombre": "Alain Noury",
-     "foto": "https://image.tmdb.org/t/p/w185/m4J7GRH0ceriGwPGUNKk3qfaExv.jpg"
-    },
-    {
-     "nombre": "Anthony Steel",
-     "foto": "https://image.tmdb.org/t/p/w185/8ZPKldve2eRp8s6Ih8fd9HCPqO0.jpg"
-    },
-    {
-     "nombre": "Jean Gaven",
-     "foto": "https://image.tmdb.org/t/p/w185/acZtgryBAH8VMPB0RRS93hbS3vZ.jpg"
-    },
-    {
-     "nombre": "Christiane Minazzoli",
-     "foto": "https://image.tmdb.org/t/p/w185/nB4CNC1IANDEv76MyUG1kgUC4Lp.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Gdrh0ZPAtqE",
-   "temporadas_det": []
-  },
-  {
-   "id": "8879520",
-   "titulo": "Bones 25: Dreaming Forwards",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 temporada, 4 episodios",
-   "sinopsis": "Embárcate en un fascinante viaje a través del impresionante legado del estudio BONES, que celebra 25 años innovando en la animación. En este documental de cuatro partes exclusivo de Crunchyroll, un total de 37 expertos de la industria nos hablan de la evolución del estudio a lo largo de los años. Narrado por Junichi Suwabe, explora el pasado, la historia y las aspiraciones para el futuro de BONES.",
-   "poster": "https://image.tmdb.org/t/p/w342/vGf5AFH2n0xtlhLnVmmhFryRP2O.jpg",
-   "reparto": [
-    {
-     "nombre": "Junichi Suwabe",
-     "foto": "https://image.tmdb.org/t/p/w185/4S7c3n3r07A83HvkLrnWZGVhiHg.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=4lSs4gm1fs4",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Primera parte",
-       "f": "2024-02-13"
-      },
-      {
-       "n": 2,
-       "t": "Segunda parte",
-       "f": "2024-02-13"
-      },
-      {
-       "n": 3,
-       "t": "Tercera parte",
-       "f": "2024-02-20"
-      },
-      {
-       "n": 4,
-       "t": "Cuarta parte",
-       "f": "2024-02-27"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "103571",
-   "titulo": "La travesía",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Familia",
-   "generos": [
-    "Familia",
-    "Bélica",
-    "Suspense"
-   ],
-   "imdb": 5.7,
-   "rt": null,
-   "duracion": "1 h 36 min",
-   "sinopsis": "Segunda Guerra Mundial, diciembre de 1942, cuatro niños huyendo. Sarah y Daniel son judíos a punto de ser deportados, pero se esconden en el sótano de Otto y Gerda, hasta que los descubren y sus padres son arrestados. Con la misión de llegar a la lejana Suecia neutral emprenden para ello un viaje muy largo lleno de peligros.",
-   "poster": "https://image.tmdb.org/t/p/w342/depdHrjxbvhO5HhofhIsOXSXyWw.jpg",
-   "reparto": [
-    {
-     "nombre": "Anna Sofie Skarholt",
-     "foto": null
-    },
-    {
-     "nombre": "Bo Lindquist-Ellingsen",
-     "foto": null
-    },
-    {
-     "nombre": "Samson Steine",
-     "foto": "https://image.tmdb.org/t/p/w185/k5DFXLIAFlA8okenWBlyNuWwitz.jpg"
-    },
-    {
-     "nombre": "Bianca Ghilardi-Hellesten",
-     "foto": null
-    },
-    {
-     "nombre": "Henrik Siger Woldene",
-     "foto": "https://image.tmdb.org/t/p/w185/hRpUSYwAxNFXzpnw4yrIb0bkk0Q.jpg"
-    },
-    {
-     "nombre": "Luke Neite",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=RXR6_XgKduQ",
-   "temporadas_det": []
-  },
-  {
-   "id": "4803990",
-   "titulo": "The Price of Truth",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 25 min",
-   "sinopsis": "Follows a year in the life of Dmitry Muratov as the Russian winner of the Nobel Peace Prize battles for press freedom and his newspaper's survival, while his own life hangs in the balance.",
-   "poster": "https://image.tmdb.org/t/p/w342/cKCF8Ny961Y0t75C10NIAV2qtyq.jpg",
-   "reparto": [
-    {
-     "nombre": "Dmitry Muratov",
-     "foto": "https://image.tmdb.org/t/p/w185/gBiY2W03g4LQllnhCmIYEFNh6Zi.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "247180",
-   "titulo": "Britney Spears: Breaking Free",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Documental",
-   "generos": [
-    "Documental",
-    "Música"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "44 min",
-   "sinopsis": "This documentary explores Britney’s legal battle with her father, focusing on her fight to end a conservatorship and reclaim her independence.",
-   "poster": "https://image.tmdb.org/t/p/w342/xh7cJyLzlozy3zisScXSZeR0QMd.jpg",
-   "reparto": [
-    {
-     "nombre": "Britney Spears",
-     "foto": "https://image.tmdb.org/t/p/w185/5ClVSzj0roqRY1ff2rNnZJcWuSA.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "160200",
-   "titulo": "The Dickumentary",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": 4.7,
-   "rt": null,
-   "duracion": "1 h 10 min",
-   "sinopsis": "The story of the penis from its biological evolution in prehistoric fish, to today. Cultures have worshipped it, circumcised it, and sought ways to make it larger. Traveling across 14 countries, this is an entertaining, comprehensive tour de phallus.",
-   "poster": "https://image.tmdb.org/t/p/w342/6PqCVtdd3DLTnbV33fhy8BPS1Ea.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "181723",
-   "titulo": "Mr. Leather",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": 4.9,
-   "rt": null,
-   "duracion": "1 h 25 min",
-   "sinopsis": "A look at the second \"Mr Leather Brazil\" beauty pageant. The film follows five participants who will fight for the title in 2018. They take pride in showing off their leather and fetish fashions.",
-   "poster": "https://image.tmdb.org/t/p/w342/ukx5W9I7iNrHem3nwFEMXBNeuR8.jpg",
-   "reparto": [
-    {
-     "nombre": "Dom Barbudo",
-     "foto": null
-    },
-    {
-     "nombre": "Dom PC",
-     "foto": null
-    },
-    {
-     "nombre": "Kake",
-     "foto": null
-    },
-    {
-     "nombre": "Deh Leather",
-     "foto": null
-    },
-    {
-     "nombre": "Maoriguy",
-     "foto": null
-    },
-    {
-     "nombre": "Leandro Rebello",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=HMU83Y97d8Q",
-   "temporadas_det": []
-  },
-  {
-   "id": "25879065",
-   "titulo": "The Cambridgeshire Crucifixion",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Documental",
-   "generos": [
-    "Documental",
-    "Historia"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "55 min",
-   "sinopsis": "A documentary telling the story of the extremely rare discovery of evidence of Roman crucifixion, unearthed in a routine archaeological dig in the Cambridgeshire Fens.",
-   "poster": "https://image.tmdb.org/t/p/w342/uT0s0FDR6htauBqXDpLPsY1r5H4.jpg",
-   "reparto": [
-    {
-     "nombre": "Helena Wilson",
-     "foto": "https://image.tmdb.org/t/p/w185/a1NxPOPuYmgQmV6cLrIwf3PmmVl.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "27070170",
-   "titulo": "Lost Queen",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 08 min",
-   "sinopsis": "Lost Queen follows Sultana Begum, descendant of the last Mughal emperor, as she lives in poverty and fights to reclaim her family's lost legacy and rights to Delhi's Red Fort, revealing the forgotten story of India's last royal bloodline.",
-   "poster": "https://image.tmdb.org/t/p/w342/4WFEdXwPPgkgE8Gw9IDpIDNlKb5.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "141565",
-   "titulo": "Pink Grapefruit",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Romance",
-   "generos": [
-    "Romance"
-   ],
-   "imdb": 5.1,
-   "rt": null,
-   "duracion": "11 min",
-   "sinopsis": "A young married couple takes two of their single friends away for a long weekend, and things do not go as planned.",
-   "poster": "https://image.tmdb.org/t/p/w342/qwR5jrk5TOeyAV1hyKG2OkgkkRE.jpg",
-   "reparto": [
-    {
-     "nombre": "Nora Kirkpatrick",
-     "foto": "https://image.tmdb.org/t/p/w185/5bvP09h26AxkKRWeCVAHtvB5xfq.jpg"
-    },
-    {
-     "nombre": "Wendy McColm",
-     "foto": "https://image.tmdb.org/t/p/w185/9rZGudRxg39XjAbhkDRFQZSikmy.jpg"
-    },
-    {
-     "nombre": "Matt Peters",
-     "foto": "https://image.tmdb.org/t/p/w185/1DUfcjOxjAYOvcOXQ2Ey8fuDYpB.jpg"
-    },
-    {
-     "nombre": "Nathan Stewart-Jarrett",
-     "foto": "https://image.tmdb.org/t/p/w185/xWd7wOIgJlxAKoIo5sgrZh6G2jl.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "7730",
-   "titulo": "La casa del reloj en la pared",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia",
-    "Familia",
-    "Fantasía",
-    "Terror",
-    "Misterio"
-   ],
-   "imdb": 6.1,
-   "rt": 65,
-   "duracion": "1 h 45 min",
-   "sinopsis": "La historia cuenta el mágico y escalofriante relato de Lewis (Owen Vaccaro), un niño de 10 años quien, tras quedar huérfano, se muda a la vieja y rechinante casa de su tío, la cual tiene un misterioso reloj. Pronto, la aburrida y tranquila vida de su nuevo pueblo se ve interrumpida cuando accidentalmente, Lewis despierta a magos y brujas de un mundo secreto.",
-   "poster": "https://image.tmdb.org/t/p/w342/7pOLjpoCvZapa1SvWgKAc46W04p.jpg",
-   "reparto": [
-    {
-     "nombre": "Jack Black",
-     "foto": "https://image.tmdb.org/t/p/w185/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
-    },
-    {
-     "nombre": "Cate Blanchett",
-     "foto": "https://image.tmdb.org/t/p/w185/vUuEHiAR0eD3XEJhg2DWIjymUAA.jpg"
-    },
-    {
-     "nombre": "Owen Vaccaro",
-     "foto": "https://image.tmdb.org/t/p/w185/34TBZv3c6cBIXGuO6xKeHWO7DI0.jpg"
-    },
-    {
-     "nombre": "Kyle MacLachlan",
-     "foto": "https://image.tmdb.org/t/p/w185/7gNyx8fYAUdOp2jpCEH3dyFbeV.jpg"
-    },
-    {
-     "nombre": "Renée Elise Goldsberry",
-     "foto": "https://image.tmdb.org/t/p/w185/xlcw1r2ieUlaDLK6CIs5MQ9HIgK.jpg"
-    },
-    {
-     "nombre": "Colleen Camp",
-     "foto": "https://image.tmdb.org/t/p/w185/dGFq8Svh1oBRW9oRLbWfq6x9WAW.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=uIlx5-aGq_A",
-   "temporadas_det": []
-  },
-  {
-   "id": "232112",
-   "titulo": "Ocean to Sky",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 46 min",
-   "sinopsis": "In 1953, Edmund Hillary and Tenzing Norgay summited Mt Everest - the first to do so. That same year, back in Hillary's home land of New Zealand, the jetboat was invented. With this new invention, Hillary, conqueror of the Himalayas' greatest mountain, strove to also become the first to climb the Himalayas' greatest river, the Ganges.",
-   "poster": "https://image.tmdb.org/t/p/w342/3nyeCRi7168g2qJPMfdRvc2Dp8e.jpg",
-   "reparto": [
-    {
-     "nombre": "Edmund Hillary",
-     "foto": "https://image.tmdb.org/t/p/w185/dZk5HKfHvcEDC06DQ1OO4ZUbduX.jpg"
-    },
-    {
-     "nombre": "Peter Hillary",
-     "foto": "https://image.tmdb.org/t/p/w185/livFUDbC7LPsqc48hPuZCNHJ6SX.jpg"
-    },
-    {
-     "nombre": "Graeme Dingle",
-     "foto": null
-    },
-    {
-     "nombre": "Murray Jones",
-     "foto": null
-    },
-    {
-     "nombre": "Mohan Kohli",
-     "foto": null
-    },
-    {
-     "nombre": "Waka Attewell",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=7LUQhBP5fZc",
-   "temporadas_det": []
-  },
-  {
-   "id": "9903271",
-   "titulo": "Greatest Cartoons of the Golden Era Vol. 3",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Animación",
-   "generos": [
-    "Animación"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 01 min",
-   "sinopsis": "This collection of \"Greatest Cartoons of the Golden Era Volume 3\" includes classic cartoons starring Bugs Bunny, Superman, Daffy Duck, Popeye The Sailor Man and more as they go on exciting adventures to new Worlds.",
-   "poster": "https://image.tmdb.org/t/p/w342/33AZe7I1yMR7cysRJgKBtmTXD43.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
    "id": "24600749",
    "titulo": "Frutos prohibidos",
    "tipo": "p",
@@ -6655,6 +7231,187 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=qdkpcsuPAhA",
+   "temporadas_det": []
+  },
+  {
+   "id": "27300199",
+   "titulo": "Frisco King",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "new",
+   "fecha": "2026-12-21",
+   "genero": "Crimen",
+   "generos": [
+    "Crimen",
+    "Drama",
+    "Comedia"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 temporada, 8 episodios",
+   "sinopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
+   "poster": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+   "reparto": [
+    {
+     "nombre": "Samuel L. Jackson",
+     "foto": "https://image.tmdb.org/t/p/w185/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg"
+    },
+    {
+     "nombre": "Asa Germann",
+     "foto": "https://image.tmdb.org/t/p/w185/ggtAKelkVGw5jAhcuZDN5QA2ntI.jpg"
+    },
+    {
+     "nombre": "Kai Caster",
+     "foto": "https://image.tmdb.org/t/p/w185/nxsuGKOCMt76OetH6J0txStYGjY.jpg"
+    },
+    {
+     "nombre": "Savanna Gann",
+     "foto": "https://image.tmdb.org/t/p/w185/blu3hhK2fV0XOjcm4Lq7d7LsG0Z.jpg"
+    },
+    {
+     "nombre": "Lilah Pate",
+     "foto": "https://image.tmdb.org/t/p/w185/3b7iVk86SRKrOL0FETBUVf6AKIl.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=s3EPaBCzwXM",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2026-12-18"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2026-12-18"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2026-12-25"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2027-01-01"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2027-01-08"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2027-01-15"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2027-01-22"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2027-01-29"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "25487092",
+   "titulo": "George Michael: The Faith Tour",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "new",
+   "fecha": "2026-12-21",
+   "genero": "Música",
+   "generos": [
+    "Música",
+    "Documental"
+   ],
+   "imdb": 5.7,
+   "rt": null,
+   "duracion": "1 h 41 min",
+   "sinopsis": "This previously unseen concert film captures George Michael at the height of his creative power during the record-breaking Faith Tour. Captured on 35mm film in 1988 and expertly restored and remastered, the film transforms a defining cultural moment into a spectacular cinema experience. An original short film by Mary McCartney opens the feature, using newly discovered audio and imagery.",
+   "poster": "https://image.tmdb.org/t/p/w342/eUGdToeZasqb8FRbTgezietxfW2.jpg",
+   "reparto": [
+    {
+     "nombre": "George Michael",
+     "foto": "https://image.tmdb.org/t/p/w185/97ZAoQtREhnQJ7VM5013SAAhOXu.jpg"
+    },
+    {
+     "nombre": "Deon Estus",
+     "foto": "https://image.tmdb.org/t/p/w185/A73vnCqWpB3SHRqcFkMAziTg0ss.jpg"
+    },
+    {
+     "nombre": "Moyes Lucas",
+     "foto": "https://image.tmdb.org/t/p/w185/aOfJqHMerXt2U9COdLBEExDoGeF.jpg"
+    },
+    {
+     "nombre": "Carlos Rios",
+     "foto": "https://image.tmdb.org/t/p/w185/w7AQC2ISBRTyIZHg8AHnv6Wz0pc.jpg"
+    },
+    {
+     "nombre": "Tony Patler",
+     "foto": "https://image.tmdb.org/t/p/w185/4uz4JNZEIi624xWtXGw6aTUmrWY.jpg"
+    },
+    {
+     "nombre": "Andy Hamilton",
+     "foto": "https://image.tmdb.org/t/p/w185/bUFpjkMXbYUfYsKO47jL748PSUH.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=H_NwyHRY9yk",
+   "temporadas_det": []
+  },
+  {
+   "id": "25032665",
+   "titulo": "Operación Teherán",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "new",
+   "fecha": "2026-12-21",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Suspense"
+   ],
+   "imdb": 5.0,
+   "rt": null,
+   "duracion": "2 h 22 min",
+   "sinopsis": "Tras el final de la guerra en Afganistán, un grupo de exoperadores de la CIA se han quedado marcados por la violencia, el abandono y la culpa. Sin patria ni propósitos a corto plazo, aceptan una última misión y viajan a Teherán para llevar a cabo un golpe arriesgado e ilegal que podría ser su opción para perdonarse a sí mismos o para acabar del todo. Mientras el pasado los persigue y la desconfianza entre ellos va en aumento, la operación se transforma en una prueba moral en la que tendrán que decidir si ser soldados obedientes o son hombres dispuestos a recuperar el control de sus vidas.",
+   "poster": "https://image.tmdb.org/t/p/w342/5uB1PWP3QHEcgMXKChsaYmtTUkQ.jpg",
+   "reparto": [
+    {
+     "nombre": "Zachary Levi",
+     "foto": "https://image.tmdb.org/t/p/w185/1W8L3kEMMPF9umT3ZGaNIiCYKfZ.jpg"
+    },
+    {
+     "nombre": "Liam Neeson",
+     "foto": "https://image.tmdb.org/t/p/w185/sRLev3wJioBgun3ZoeAUFpkLy0D.jpg"
+    },
+    {
+     "nombre": "Wes Chatham",
+     "foto": "https://image.tmdb.org/t/p/w185/lFoUyX8FZs3XvUWWItCm2ezvAEs.jpg"
+    },
+    {
+     "nombre": "Titus Welliver",
+     "foto": "https://image.tmdb.org/t/p/w185/3hTwn7Maktr6ONq1VvfqyRacjiv.jpg"
+    },
+    {
+     "nombre": "Navid Negahban",
+     "foto": "https://image.tmdb.org/t/p/w185/pWi5tINf4mDvTYbNKZDJPODYKra.jpg"
+    },
+    {
+     "nombre": "Annet Mahendru",
+     "foto": "https://image.tmdb.org/t/p/w185/kEeokLN5vJsOdKSEFaN36qlzCRa.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=l5Luvr9TRRc",
    "temporadas_det": []
   },
   {
