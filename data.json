@@ -1,1193 +1,52 @@
 {
- "generado": "2026-12-21T14:42:35+00:00",
+ "generado": "2026-12-22T00:15:38+00:00",
  "pais": "ES",
  "items": [
   {
-   "id": "576",
-   "titulo": "Spider-Man: Un nuevo universo",
+   "id": "1692412",
+   "titulo": "Posesión infernal: El despertar",
    "tipo": "p",
    "plataforma": "prime",
    "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Acción",
-    "Aventura",
-    "Ciencia ficción"
-   ],
-   "imdb": 8.4,
-   "rt": 97,
-   "duracion": "1 h 56 min",
-   "sinopsis": "Miles Morales es un adolescente de Brooklyn cuya vida cambia por completo cuando una misteriosa araña le otorga increíbles superpoderes. Mientras intenta compaginar su nueva identidad de Spider-Man con su vida en el instituto, conocerá a Peter Parker, quien se convertirá en su mentor y le enseñará a dominar sus habilidades. Sin embargo, pronto descubrirá que no es el único Hombre Araña, ya que existen diferentes versiones del superhéroe procedentes de otros universos. Juntos deberán unir fuerzas para enfrentarse a una amenaza que pone en peligro el equilibrio de todas las realidades y demostrar que cualquiera puede llevar la máscara de Spider-Man.",
-   "poster": "https://image.tmdb.org/t/p/w342/xRMZikjAHNFebD1FLRqgDZeGV4a.jpg",
-   "reparto": [
-    {
-     "nombre": "Shameik Moore",
-     "foto": "https://image.tmdb.org/t/p/w185/ovUKfVOwJ7CadEHaG3NDsfA5xRq.jpg"
-    },
-    {
-     "nombre": "Jake Johnson",
-     "foto": "https://image.tmdb.org/t/p/w185/3UNfW2qZgRkW81neNVfQvaRC92K.jpg"
-    },
-    {
-     "nombre": "Hailee Steinfeld",
-     "foto": "https://image.tmdb.org/t/p/w185/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
-    },
-    {
-     "nombre": "Mahershala Ali",
-     "foto": "https://image.tmdb.org/t/p/w185/j0c8X3ieYolm9UgOMDV4Ty5kf5M.jpg"
-    },
-    {
-     "nombre": "Brian Tyree Henry",
-     "foto": "https://image.tmdb.org/t/p/w185/2MsJh0bpyzwvOUnXOltHp3j85Pb.jpg"
-    },
-    {
-     "nombre": "Lily Tomlin",
-     "foto": "https://image.tmdb.org/t/p/w185/eoFMSqRykiaXMGCiz7Kxehfqy1W.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=qLObEn9IK20",
-   "temporadas_det": []
-  },
-  {
-   "id": "305",
-   "titulo": "Spider-Man: No Way Home",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Ciencia ficción"
-   ],
-   "imdb": 8.0,
-   "rt": 93,
-   "duracion": "2 h 28 min",
-   "sinopsis": "Peter Parker es desenmascarado y por tanto no es capaz de separar su vida normal de los enormes riesgos que conlleva ser un súper héroe. Cuando pide ayuda a Doctor Strange, los riesgos pasan a ser aún más peligrosos, obligándole a descubrir lo que realmente significa ser Spider-Man.",
-   "poster": "https://image.tmdb.org/t/p/w342/accAPImdjUwgNgocDNWXCGFEcvL.jpg",
-   "reparto": [
-    {
-     "nombre": "Tom Holland",
-     "foto": "https://image.tmdb.org/t/p/w185/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
-    },
-    {
-     "nombre": "Zendaya",
-     "foto": "https://image.tmdb.org/t/p/w185/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
-    },
-    {
-     "nombre": "Benedict Cumberbatch",
-     "foto": "https://image.tmdb.org/t/p/w185/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
-    },
-    {
-     "nombre": "Jacob Batalon",
-     "foto": "https://image.tmdb.org/t/p/w185/53YhaL4xw4Sb1ssoHkeSSBaO29c.jpg"
-    },
-    {
-     "nombre": "Jon Favreau",
-     "foto": "https://image.tmdb.org/t/p/w185/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg"
-    },
-    {
-     "nombre": "Jamie Foxx",
-     "foto": "https://image.tmdb.org/t/p/w185/zD8Nsy4Xrghp7WunwpCj5JKBPeU.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=1mTjfMFyPi8",
-   "temporadas_det": []
-  },
-  {
-   "id": "6754423",
-   "titulo": "Freaky Tales",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Crimen",
-    "Comedia"
-   ],
-   "imdb": 6.2,
-   "rt": 75,
-   "duracion": "1 h 47 min",
-   "sinopsis": "Cuatro historias interconectadas ambientadas en 1987 en Oakland, California, relatan el amor por la música, el cine, la gente, los lugares y los recuerdos más allá de nuestro universo conocido.",
-   "poster": "https://image.tmdb.org/t/p/w342/z17yqLUxfyNUGE75uJxFPTCOmvV.jpg",
-   "reparto": [
-    {
-     "nombre": "Jay Ellis",
-     "foto": "https://image.tmdb.org/t/p/w185/78JH7CfMrWrI3Vx2XLbx0GW4c2X.jpg"
-    },
-    {
-     "nombre": "Pedro Pascal",
-     "foto": "https://image.tmdb.org/t/p/w185/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
-    },
-    {
-     "nombre": "Ben Mendelsohn",
-     "foto": "https://image.tmdb.org/t/p/w185/uRB2ufOpCNun8G1LPsZJPnfhavb.jpg"
-    },
-    {
-     "nombre": "Normani",
-     "foto": "https://image.tmdb.org/t/p/w185/IrtjTOdCtD9gCeJvWrF28JpjuR.jpg"
-    },
-    {
-     "nombre": "Dominique Thorne",
-     "foto": "https://image.tmdb.org/t/p/w185/tuLlp79SfYc4mLzzjdC2ekLI7qd.jpg"
-    },
-    {
-     "nombre": "Jack Champion",
-     "foto": "https://image.tmdb.org/t/p/w185/7qgRRgap16cVI85WsBdzFLOzYiP.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=NSPLdUUAl6U",
-   "temporadas_det": []
-  },
-  {
-   "id": "402",
-   "titulo": "Spider-Man: Homecoming",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Ciencia ficción"
-   ],
-   "imdb": 7.3,
-   "rt": 92,
-   "duracion": "2 h 13 min",
-   "sinopsis": "Peter Parker intenta llevar una vida normal como cualquier adolescente, compaginando los estudios y sus amistades con sus responsabilidades como Spider-Man. Tras su experiencia junto a los Vengadores, regresa a casa con ganas de demostrar que está preparado para convertirse en un auténtico superhéroe. Sin embargo, Tony Stark, su mentor, le aconseja mantener un perfil bajo y alejarse de los problemas. Todo cambia cuando aparece el Buitre, un peligroso enemigo que amenaza la ciudad y pone en riesgo a las personas que Peter más quiere. Decidido a demostrar su valía, deberá aprender que ser un verdadero héroe va mucho más allá de tener superpoderes.",
-   "poster": "https://image.tmdb.org/t/p/w342/bRl6C6FwzTndk0MBGZZ68nRFlw3.jpg",
-   "reparto": [
-    {
-     "nombre": "Tom Holland",
-     "foto": "https://image.tmdb.org/t/p/w185/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
-    },
-    {
-     "nombre": "Michael Keaton",
-     "foto": "https://image.tmdb.org/t/p/w185/tYSja1KByFnZ4Hkp3stPqkKHnNL.jpg"
-    },
-    {
-     "nombre": "Robert Downey Jr.",
-     "foto": "https://image.tmdb.org/t/p/w185/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
-    },
-    {
-     "nombre": "Marisa Tomei",
-     "foto": "https://image.tmdb.org/t/p/w185/fj6t3XEXFTfA3mxicQAK3uZDdow.jpg"
-    },
-    {
-     "nombre": "Jon Favreau",
-     "foto": "https://image.tmdb.org/t/p/w185/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg"
-    },
-    {
-     "nombre": "Gwyneth Paltrow",
-     "foto": "https://image.tmdb.org/t/p/w185/r4wbWWEEjmtRFZ0GU10XbLTgp47.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=8lI3_UpQyYA",
-   "temporadas_det": []
-  },
-  {
-   "id": "305",
-   "titulo": "Spider-Man: No Way Home",
-   "tipo": "p",
-   "plataforma": "hbo",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Ciencia ficción"
-   ],
-   "imdb": 8.0,
-   "rt": 93,
-   "duracion": "2 h 28 min",
-   "sinopsis": "Peter Parker es desenmascarado y por tanto no es capaz de separar su vida normal de los enormes riesgos que conlleva ser un súper héroe. Cuando pide ayuda a Doctor Strange, los riesgos pasan a ser aún más peligrosos, obligándole a descubrir lo que realmente significa ser Spider-Man.",
-   "poster": "https://image.tmdb.org/t/p/w342/accAPImdjUwgNgocDNWXCGFEcvL.jpg",
-   "reparto": [
-    {
-     "nombre": "Tom Holland",
-     "foto": "https://image.tmdb.org/t/p/w185/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
-    },
-    {
-     "nombre": "Zendaya",
-     "foto": "https://image.tmdb.org/t/p/w185/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
-    },
-    {
-     "nombre": "Benedict Cumberbatch",
-     "foto": "https://image.tmdb.org/t/p/w185/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
-    },
-    {
-     "nombre": "Jacob Batalon",
-     "foto": "https://image.tmdb.org/t/p/w185/53YhaL4xw4Sb1ssoHkeSSBaO29c.jpg"
-    },
-    {
-     "nombre": "Jon Favreau",
-     "foto": "https://image.tmdb.org/t/p/w185/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg"
-    },
-    {
-     "nombre": "Jamie Foxx",
-     "foto": "https://image.tmdb.org/t/p/w185/zD8Nsy4Xrghp7WunwpCj5JKBPeU.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=1mTjfMFyPi8",
-   "temporadas_det": []
-  },
-  {
-   "id": "576",
-   "titulo": "Spider-Man: Un nuevo universo",
-   "tipo": "p",
-   "plataforma": "hbo",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Acción",
-    "Aventura",
-    "Ciencia ficción"
-   ],
-   "imdb": 8.4,
-   "rt": 97,
-   "duracion": "1 h 56 min",
-   "sinopsis": "Miles Morales es un adolescente de Brooklyn cuya vida cambia por completo cuando una misteriosa araña le otorga increíbles superpoderes. Mientras intenta compaginar su nueva identidad de Spider-Man con su vida en el instituto, conocerá a Peter Parker, quien se convertirá en su mentor y le enseñará a dominar sus habilidades. Sin embargo, pronto descubrirá que no es el único Hombre Araña, ya que existen diferentes versiones del superhéroe procedentes de otros universos. Juntos deberán unir fuerzas para enfrentarse a una amenaza que pone en peligro el equilibrio de todas las realidades y demostrar que cualquiera puede llevar la máscara de Spider-Man.",
-   "poster": "https://image.tmdb.org/t/p/w342/xRMZikjAHNFebD1FLRqgDZeGV4a.jpg",
-   "reparto": [
-    {
-     "nombre": "Shameik Moore",
-     "foto": "https://image.tmdb.org/t/p/w185/ovUKfVOwJ7CadEHaG3NDsfA5xRq.jpg"
-    },
-    {
-     "nombre": "Jake Johnson",
-     "foto": "https://image.tmdb.org/t/p/w185/3UNfW2qZgRkW81neNVfQvaRC92K.jpg"
-    },
-    {
-     "nombre": "Hailee Steinfeld",
-     "foto": "https://image.tmdb.org/t/p/w185/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
-    },
-    {
-     "nombre": "Mahershala Ali",
-     "foto": "https://image.tmdb.org/t/p/w185/j0c8X3ieYolm9UgOMDV4Ty5kf5M.jpg"
-    },
-    {
-     "nombre": "Brian Tyree Henry",
-     "foto": "https://image.tmdb.org/t/p/w185/2MsJh0bpyzwvOUnXOltHp3j85Pb.jpg"
-    },
-    {
-     "nombre": "Lily Tomlin",
-     "foto": "https://image.tmdb.org/t/p/w185/eoFMSqRykiaXMGCiz7Kxehfqy1W.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=qLObEn9IK20",
-   "temporadas_det": []
-  },
-  {
-   "id": "402",
-   "titulo": "Spider-Man: Homecoming",
-   "tipo": "p",
-   "plataforma": "hbo",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Ciencia ficción"
-   ],
-   "imdb": 7.3,
-   "rt": 92,
-   "duracion": "2 h 13 min",
-   "sinopsis": "Peter Parker intenta llevar una vida normal como cualquier adolescente, compaginando los estudios y sus amistades con sus responsabilidades como Spider-Man. Tras su experiencia junto a los Vengadores, regresa a casa con ganas de demostrar que está preparado para convertirse en un auténtico superhéroe. Sin embargo, Tony Stark, su mentor, le aconseja mantener un perfil bajo y alejarse de los problemas. Todo cambia cuando aparece el Buitre, un peligroso enemigo que amenaza la ciudad y pone en riesgo a las personas que Peter más quiere. Decidido a demostrar su valía, deberá aprender que ser un verdadero héroe va mucho más allá de tener superpoderes.",
-   "poster": "https://image.tmdb.org/t/p/w342/bRl6C6FwzTndk0MBGZZ68nRFlw3.jpg",
-   "reparto": [
-    {
-     "nombre": "Tom Holland",
-     "foto": "https://image.tmdb.org/t/p/w185/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
-    },
-    {
-     "nombre": "Michael Keaton",
-     "foto": "https://image.tmdb.org/t/p/w185/tYSja1KByFnZ4Hkp3stPqkKHnNL.jpg"
-    },
-    {
-     "nombre": "Robert Downey Jr.",
-     "foto": "https://image.tmdb.org/t/p/w185/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
-    },
-    {
-     "nombre": "Marisa Tomei",
-     "foto": "https://image.tmdb.org/t/p/w185/fj6t3XEXFTfA3mxicQAK3uZDdow.jpg"
-    },
-    {
-     "nombre": "Jon Favreau",
-     "foto": "https://image.tmdb.org/t/p/w185/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg"
-    },
-    {
-     "nombre": "Gwyneth Paltrow",
-     "foto": "https://image.tmdb.org/t/p/w185/r4wbWWEEjmtRFZ0GU10XbLTgp47.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=8lI3_UpQyYA",
-   "temporadas_det": []
-  },
-  {
-   "id": "644",
-   "titulo": "Spider-Man: Lejos de Casa",
-   "tipo": "p",
-   "plataforma": "hbo",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Ciencia ficción"
-   ],
-   "imdb": 7.3,
-   "rt": 91,
-   "duracion": "2 h 09 min",
-   "sinopsis": "Peter Parker decide tomarse un descanso de su vida como Spider-Man y disfrutar de unas vacaciones por Europa junto a sus amigos del instituto. Sin embargo, sus planes se ven interrumpidos cuando Nick Furia aparece para pedirle ayuda ante una misteriosa amenaza: los Elementales, unas poderosas criaturas capaces de controlar los elementos naturales que están sembrando el caos por todo el continente. Con la ayuda de Mysterio, un misterioso héroe llegado de otra dimensión, Peter deberá enfrentarse a nuevos peligros mientras intenta proteger a sus amigos. Además, tendrá que asumir la responsabilidad de ocupar el vacío dejado por Tony Stark y demostrar que está preparado para convertirse en el héroe que el mundo necesita.",
-   "poster": "https://image.tmdb.org/t/p/w342/vcNJAiJCD1VVpyVgjwlHXUM5sIy.jpg",
-   "reparto": [
-    {
-     "nombre": "Tom Holland",
-     "foto": "https://image.tmdb.org/t/p/w185/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
-    },
-    {
-     "nombre": "Jake Gyllenhaal",
-     "foto": "https://image.tmdb.org/t/p/w185/ct2Gh2sJSxd4yaMrSsqSt1HpIC3.jpg"
-    },
-    {
-     "nombre": "Samuel L. Jackson",
-     "foto": "https://image.tmdb.org/t/p/w185/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg"
-    },
-    {
-     "nombre": "Marisa Tomei",
-     "foto": "https://image.tmdb.org/t/p/w185/fj6t3XEXFTfA3mxicQAK3uZDdow.jpg"
-    },
-    {
-     "nombre": "Jon Favreau",
-     "foto": "https://image.tmdb.org/t/p/w185/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg"
-    },
-    {
-     "nombre": "Zendaya",
-     "foto": "https://image.tmdb.org/t/p/w185/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Sz-CfAthSVk",
-   "temporadas_det": []
-  },
-  {
-   "id": "136786",
-   "titulo": "Belle à croquer",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia"
-   ],
-   "imdb": 5.2,
-   "rt": null,
-   "duracion": "15 min",
-   "sinopsis": "A surreally hilarious comedy featuring Oscar nominee Catherine Deneuve. A discerning cannibal falls for his enchanting neighbour, but the romance could be doomed as she is a vegetarian.",
-   "poster": "https://image.tmdb.org/t/p/w342/ompFhCOMrrYWE8tOrymJI4MvWYE.jpg",
-   "reparto": [
-    {
-     "nombre": "Sylvain Dieuaide",
-     "foto": "https://image.tmdb.org/t/p/w185/rMxvbObOTxh9mLXRnHcQeZWsW83.jpg"
-    },
-    {
-     "nombre": "Lou de Laâge",
-     "foto": "https://image.tmdb.org/t/p/w185/fhQlsnS5v5T9gCyjWvOWQxvDyKJ.jpg"
-    },
-    {
-     "nombre": "Ophélia Kolb",
-     "foto": "https://image.tmdb.org/t/p/w185/90jLuYsywTxMGiRvrAmQ2aJgcHJ.jpg"
-    },
-    {
-     "nombre": "Catherine Deneuve",
-     "foto": "https://image.tmdb.org/t/p/w185/7NS1KuwxTIzyMcpNGKBGlSV0Hqo.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "389979",
-   "titulo": "Hairsucker",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Terror",
-   "generos": [
-    "Terror"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "4 min",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/eImfiGMCVYMxo6s9yye3qGrufmB.jpg",
-   "reparto": [
-    {
-     "nombre": "Samantha Pearce",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "231890",
-   "titulo": "Inherent",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Terror",
-   "generos": [
-    "Terror"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "16 min",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/iYXNdNS0BIYKhMUIRISg3iEBztn.jpg",
-   "reparto": [
-    {
-     "nombre": "Sandra Guldberg Kampp",
-     "foto": "https://image.tmdb.org/t/p/w185/z3pdqhsGrgEEMA1dTnuGXS3Wn6M.jpg"
-    },
-    {
-     "nombre": "Noah Skovgaard Skands",
-     "foto": "https://image.tmdb.org/t/p/w185/qFFnepVwUzSSEpXthIEqTutKuIU.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=TYixzh9iSMc",
-   "temporadas_det": []
-  },
-  {
-   "id": "18555120",
-   "titulo": "Lamb",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Fantasía",
-    "Terror"
-   ],
-   "imdb": 6.3,
-   "rt": 86,
-   "duracion": "1 h 45 min",
-   "sinopsis": "Una pareja islandesa vive con su rebaño de ovejas en una hermosa pero remota granja. Cuando descubren un misterioso recién nacido en su tierra, deciden quedárselo y criarlo como propio. Este acontecimiento inesperado, y la perspectiva de una nueva familia, les trae mucha alegría antes de destruirlos en última instancia.",
-   "poster": "https://image.tmdb.org/t/p/w342/dQ9TOgcTpVuhEwXEyS2OOaPZndG.jpg",
-   "reparto": [
-    {
-     "nombre": "Noomi Rapace",
-     "foto": "https://image.tmdb.org/t/p/w185/m0J6ZqEyNljqF1DXBoC9DcMStHP.jpg"
-    },
-    {
-     "nombre": "Hilmir Snær Guðnason",
-     "foto": "https://image.tmdb.org/t/p/w185/iq5hffgLNz7JEqqUIWdNCV3aegx.jpg"
-    },
-    {
-     "nombre": "Björn Hlynur Haraldsson",
-     "foto": "https://image.tmdb.org/t/p/w185/o3Th2T9TewVBg87jFqtnyHBKSd6.jpg"
-    },
-    {
-     "nombre": "Ingvar E. Sigurðsson",
-     "foto": "https://image.tmdb.org/t/p/w185/m7pllSNc0HRorwZmT6flaR3LdRE.jpg"
-    },
-    {
-     "nombre": "Ester Bibi",
-     "foto": "https://image.tmdb.org/t/p/w185/b1Mf7pkJFevxjF6HLfreb53ceaa.jpg"
-    },
-    {
-     "nombre": "Sigurður Elvar Viðarson",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=o7inbBuT6z8",
-   "temporadas_det": []
-  },
-  {
-   "id": "316057",
-   "titulo": "O",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
+   "fecha": "2026-12-22",
    "genero": "Terror",
    "generos": [
     "Terror",
     "Suspense"
    ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "14 min",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/9o02W9pdreVw2R5rcd8us0TgcSn.jpg",
-   "reparto": [
-    {
-     "nombre": "Nadine Scheidecker",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "4588192",
-   "titulo": "The Equalizer 3",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Suspense",
-    "Crimen"
-   ],
-   "imdb": 6.9,
-   "rt": 76,
-   "duracion": "1 h 49 min",
-   "sinopsis": "Desde que renunció a su vida como asesino del gobierno, Robert McCall ha luchado para reconciliarse con las cosas horribles que ha hecho en el pasado y encuentra un extraño consuelo en hacer justicia en nombre de los oprimidos. Mientras se encuentra en su casa en el sur de Italia, descubre que sus nuevos amigos están bajo el control de los jefes del crimen local. A medida que los acontecimientos comienzan a complicarse, McCall entiende lo que tiene que hacer, convertirse en el protector de sus amigos enfrentándose a la temida mafia.",
-   "poster": "https://image.tmdb.org/t/p/w342/eJKmexmCLwuxOxlAURSMnBVkfmY.jpg",
-   "reparto": [
-    {
-     "nombre": "Denzel Washington",
-     "foto": "https://image.tmdb.org/t/p/w185/jj2Gcobpopokal0YstuCQW0ldJ4.jpg"
-    },
-    {
-     "nombre": "Dakota Fanning",
-     "foto": "https://image.tmdb.org/t/p/w185/hwcO08SVWkelfvgfIa5HsTMxsK8.jpg"
-    },
-    {
-     "nombre": "Eugenio Mastrandrea",
-     "foto": "https://image.tmdb.org/t/p/w185/tFvgQP7j3F0ATXxzLS2yOaeU05Q.jpg"
-    },
-    {
-     "nombre": "David Denman",
-     "foto": "https://image.tmdb.org/t/p/w185/4I06ZD8SQ6pU1QYShiUXb711fJW.jpg"
-    },
-    {
-     "nombre": "Gaia Scodellaro",
-     "foto": "https://image.tmdb.org/t/p/w185/5hk50qopSbFHDqWlHzBeN7crEVj.jpg"
-    },
-    {
-     "nombre": "Remo Girone",
-     "foto": "https://image.tmdb.org/t/p/w185/gRS90yn20ZMlq4pvVQjtUM5DLqN.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=fQfrzHFmVe8",
-   "temporadas_det": []
-  },
-  {
-   "id": "132416",
-   "titulo": "Nursery Rhymes",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": 5.3,
-   "rt": null,
-   "duracion": "5 min",
-   "sinopsis": "Pocoyo and his friends love music and enjoy singing and dancing; enjoy the best children's songs with Pocoyo, Elly, Pato and Nina.",
-   "poster": "https://image.tmdb.org/t/p/w342/9ngS59AmJkt67gpUiN3secbgyUm.jpg",
-   "reparto": [
-    {
-     "nombre": "Toby Wallace",
-     "foto": "https://image.tmdb.org/t/p/w185/asGIAIa5T7pH4KEgwEXYF52MsWf.jpg"
-    },
-    {
-     "nombre": "Sara West",
-     "foto": "https://image.tmdb.org/t/p/w185/vnhiPCLJTLfyk0auOm3WOww7zRJ.jpg"
-    },
-    {
-     "nombre": "Lucie Cleuet",
-     "foto": null
-    },
-    {
-     "nombre": "Braithe Selby",
-     "foto": null
-    },
-    {
-     "nombre": "Stef Smith",
-     "foto": null
-    },
-    {
-     "nombre": "Wade Keighran",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "2943",
-   "titulo": "El padre",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": 8.1,
-   "rt": 98,
-   "duracion": "1 h 37 min",
-   "sinopsis": "Anthony, un hombre de 80 años mordaz, algo travieso y que tercamente ha decidido vivir solo, rechaza todos y cada uno de las cuidadoras que su hija Anne intenta contratar para que le ayuden en casa. Está desesperada porque ya no puede visitarle a diario y siente que la mente de su padre empieza a fallar y se desconecta cada vez más de la realidad. Anne sufre la paulatina pérdida de su padre a medida que la mente de éste se deteriora, pero también se aferra al derecho a vivir su propia vida.",
-   "poster": "https://image.tmdb.org/t/p/w342/oOYti9KmH3MP5R2rtXrRL06t8i0.jpg",
-   "reparto": [
-    {
-     "nombre": "Anthony Hopkins",
-     "foto": "https://image.tmdb.org/t/p/w185/cbFWUHhk6pZKTEm48OKVM5awNNn.jpg"
-    },
-    {
-     "nombre": "Olivia Colman",
-     "foto": "https://image.tmdb.org/t/p/w185/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
-    },
-    {
-     "nombre": "Mark Gatiss",
-     "foto": "https://image.tmdb.org/t/p/w185/rkZKKDRbnGqqg2fjd5iPYDS4syy.jpg"
-    },
-    {
-     "nombre": "Olivia Williams",
-     "foto": "https://image.tmdb.org/t/p/w185/gnL7XGfLiAbhqIjV4jAGIZgySJh.jpg"
-    },
-    {
-     "nombre": "Imogen Poots",
-     "foto": "https://image.tmdb.org/t/p/w185/7uMFX0ecPZT2tc8L5DFFNbUckc9.jpg"
-    },
-    {
-     "nombre": "Rufus Sewell",
-     "foto": "https://image.tmdb.org/t/p/w185/yc2EWyg45GO03YqDttaEhjvegiE.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=WdapbGVGjo0",
-   "temporadas_det": []
-  },
-  {
-   "id": "5728583",
-   "titulo": "Mikolo",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Aventura",
-   "generos": [
-    "Aventura",
-    "Familia",
-    "Fantasía"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 50 min",
-   "sinopsis": "Mikolo, filmed in Ondo State, Nigeria, is a captivating family adventure. Two children, visiting their grandmother, discover the enchanted Irumole forest and a magical creature follows them home without their knowledge, leading to a thrilling holiday filled with unexpected events.",
-   "poster": "https://image.tmdb.org/t/p/w342/G9CEyyOsKycvCK1GCzrR0Gi54U.jpg",
-   "reparto": [
-    {
-     "nombre": "Femi Adebayo",
-     "foto": "https://image.tmdb.org/t/p/w185/c1E2OtlgwSjx2cHEPHEY8wIDYjA.jpg"
-    },
-    {
-     "nombre": "Fiyinfoluwa Asenuga",
-     "foto": "https://image.tmdb.org/t/p/w185/cbpJQ5ohejHQxMzwOQQLEEctHao.jpg"
-    },
-    {
-     "nombre": "Pamilerin Ayodeji",
-     "foto": null
-    },
-    {
-     "nombre": "Riyo David",
-     "foto": "https://image.tmdb.org/t/p/w185/mPzjyI4MHsK14u32tOLJkS1YSuP.jpg"
-    },
-    {
-     "nombre": "Daniel Etim Effiong",
-     "foto": "https://image.tmdb.org/t/p/w185/ncSAyw09lOOI5FzcrfM0dAVthfJ.jpg"
-    },
-    {
-     "nombre": "Yemi Elesho",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "6287",
-   "titulo": "Cuestión de justicia",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Crimen",
-    "Historia"
-   ],
-   "imdb": 7.6,
+   "imdb": 6.6,
    "rt": 85,
-   "duracion": "2 h 20 min",
-   "sinopsis": "Cuenta la historia real del joven abogado Bryan Stevenson y de su histórica batalla por la justicia. Después de licenciarse en Harvard, Bryan recibe ofertas de trabajo muy lucrativas. Pero él prefiere poner rumbo a Alabama para defender a personas que han sido condenadas erróneamente o que carecían de recursos para tener una representación legal adecuada, y lo hace con el apoyo de la activista local Eva Ansley. Uno de sus primeros y más turbulentos casos es el de Walter McMillian, que en 1987 fue sentenciado a la pena muerte por el asesinato de una chica de 18 años, a pesar de que las pruebas demostraban ostensiblemente su inocencia. En los años posteriores, Bryan se ve envuelto en un laberinto de maniobras legales y políticas y de un racismo abierto y descarado mientras lucha por Walter y otros como él, a pesar de tenerlo todo en su contra, incluido el sistema legal.",
-   "poster": "https://image.tmdb.org/t/p/w342/sk6EhhB6vOmVGr60dEKrk0fcg9f.jpg",
+   "duracion": "1 h 36 min",
+   "sinopsis": "Historia de dos hermanas separadas cuyo reencuentro se ve interrumpido por el surgimiento de demonios poseedores de carne, empujándolos a una batalla por la supervivencia mientras se enfrentan a la versión de familia más aterradora que se pueda imaginar. Secuela de la trilogía original de 'Evil Dead'.",
+   "poster": "https://image.tmdb.org/t/p/w342/ioMtng0qHbwNjR1fuxYZsRf1kjm.jpg",
    "reparto": [
     {
-     "nombre": "Michael B. Jordan",
-     "foto": "https://image.tmdb.org/t/p/w185/515xNvaMC6xOEOlo0sFqW69ZqUH.jpg"
+     "nombre": "Lily Sullivan",
+     "foto": "https://image.tmdb.org/t/p/w185/sLjxpxV2JX8k3k9VWoIPrzqlh5J.jpg"
     },
     {
-     "nombre": "Brie Larson",
-     "foto": "https://image.tmdb.org/t/p/w185/xSGvMwNNJcEQvVcjiIUTyxyMfkZ.jpg"
+     "nombre": "Alyssa Sutherland",
+     "foto": "https://image.tmdb.org/t/p/w185/tPxURKufpOddRYTgg5FuBwNK4iT.jpg"
     },
     {
-     "nombre": "Jamie Foxx",
-     "foto": "https://image.tmdb.org/t/p/w185/zD8Nsy4Xrghp7WunwpCj5JKBPeU.jpg"
+     "nombre": "Morgan Davies",
+     "foto": "https://image.tmdb.org/t/p/w185/tRo3puQuNnfXtV0N6VAuSpSq5FB.jpg"
     },
     {
-     "nombre": "O'Shea Jackson Jr.",
-     "foto": "https://image.tmdb.org/t/p/w185/kXJ02sXvnExbGNJ11piC6d6WMOc.jpg"
+     "nombre": "Gabrielle Echols",
+     "foto": "https://image.tmdb.org/t/p/w185/1f7Yk5VU2NsY5hZ4cqf4PxnZqdd.jpg"
     },
     {
-     "nombre": "Rafe Spall",
-     "foto": "https://image.tmdb.org/t/p/w185/zcqUqAvO7RQnitcCNNfTVPaiQtS.jpg"
+     "nombre": "Nell Fisher",
+     "foto": "https://image.tmdb.org/t/p/w185/2x3jmnaWn8usaozAXjf08jKcKlL.jpg"
     },
     {
-     "nombre": "Rob Morgan",
-     "foto": "https://image.tmdb.org/t/p/w185/ps6wR3JZnk6MY9tbtOLORgadqs6.jpg"
+     "nombre": "Mark Mitchinson",
+     "foto": "https://image.tmdb.org/t/p/w185/dBnuglswEEKSQk6kxbSd6D1uS5j.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=IuvjuVv30rI",
+   "trailer": "https://www.youtube.com/watch?v=sI2JcVku4Gk",
    "temporadas_det": []
-  },
-  {
-   "id": "231477",
-   "titulo": "Princess 'Daya' Reese",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "expiring",
-   "fecha": "2026-12-21",
-   "genero": "Romance",
-   "generos": [
-    "Romance",
-    "Comedia"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 55 min",
-   "sinopsis": "Romance blossoms after a princess offers her look-alike a large amount of money to switch places with her.",
-   "poster": "https://image.tmdb.org/t/p/w342/zJkAV3FLge3k2IASQESYJCmKCBk.jpg",
-   "reparto": [
-    {
-     "nombre": "Maymay Entrata",
-     "foto": "https://image.tmdb.org/t/p/w185/if4VozZeroomnMaEc83hYzSeLzL.jpg"
-    },
-    {
-     "nombre": "Edward Barber",
-     "foto": "https://image.tmdb.org/t/p/w185/iAOhsAYhjfbRVQLA4X3QihovEAh.jpg"
-    },
-    {
-     "nombre": "Snooky Serna",
-     "foto": "https://image.tmdb.org/t/p/w185/yYZVk67MBFt1bRtyz6fb3uWBO1j.jpg"
-    },
-    {
-     "nombre": "Epy Quizon",
-     "foto": "https://image.tmdb.org/t/p/w185/7eS7NWjtkAuOEjZexdAaJhVYEV7.jpg"
-    },
-    {
-     "nombre": "Pepe Herrera",
-     "foto": "https://image.tmdb.org/t/p/w185/h6dPnuDR1y0IIO52S6CtFaFwTDP.jpg"
-    },
-    {
-     "nombre": "Chie Filomeno",
-     "foto": "https://image.tmdb.org/t/p/w185/qGZba12UC8Ho73q49WkWyPftmjr.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=85csJ8aEQyA",
-   "temporadas_det": []
-  },
-  {
-   "id": "27050",
-   "titulo": "Karakuri Circus",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-22",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Misterio",
-    "Crimen",
-    "Animación",
-    "Drama"
-   ],
-   "imdb": 5.4,
-   "rt": null,
-   "duracion": "1 temporada, 36 episodios",
-   "sinopsis": "Masaru Saiga es un niño de quinto grado que aspira a convertirse en titiritero. Después de que Sadayoshi Saiga, el CEO de Saiga, el gigante fabricante de teléfonos domésticos, y el padre de Masaru fallece, Masaru hereda 18 mil millones de yenes. Masaru es blanco de su riqueza y es salvado por dos personas. Narumi Katō es un hombre que ha estudiado Kung-Fu y tiene una extraña enfermedad llamada \"síndrome de Zonapha\", y Shirogane es una mujer de cabello plateado que controla el títere \"Arurukan\" (Arlequín). Juntos, Masaru, Narumi y Shirogane son arrojados a varias conspiraciones por aquellos que intentan robarle la fortuna a Masaru.",
-   "poster": "https://image.tmdb.org/t/p/w342/5n4QAkGDDpujWlHNDU9nDDbLMBn.jpg",
-   "reparto": [
-    {
-     "nombre": "Chihiro Ueda",
-     "foto": "https://image.tmdb.org/t/p/w185/vPVTSLPEHb9qkbNq6uDWAKYY39q.jpg"
-    },
-    {
-     "nombre": "Rikiya Koyama",
-     "foto": "https://image.tmdb.org/t/p/w185/hsZm87BORLpzhaycBaWOD5xpjVC.jpg"
-    },
-    {
-     "nombre": "Megumi Hayashibara",
-     "foto": "https://image.tmdb.org/t/p/w185/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg"
-    },
-    {
-     "nombre": "Romi Park",
-     "foto": "https://image.tmdb.org/t/p/w185/fl9vyA3HEkOyTiZBJBhAR3OSmrO.jpg"
-    },
-    {
-     "nombre": "Masahiko Tanaka",
-     "foto": "https://image.tmdb.org/t/p/w185/ozi2h5bDv82EkYLJYSazrO3dzjh.jpg"
-    },
-    {
-     "nombre": "Akio Otsuka",
-     "foto": "https://image.tmdb.org/t/p/w185/uH9oiqOOgrsz2zNnouVZ1qPzDyb.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "El Telón Se Levanta",
-       "f": "2018-10-11"
-      },
-      {
-       "n": 2,
-       "t": "Promesa",
-       "f": "2018-10-19"
-      },
-      {
-       "n": 3,
-       "t": "Abismo",
-       "f": "2018-10-26"
-      },
-      {
-       "n": 4,
-       "t": "Tigre giratorio",
-       "f": "2018-11-01"
-      },
-      {
-       "n": 5,
-       "t": "Circo - Salida",
-       "f": "2018-11-08"
-      },
-      {
-       "n": 6,
-       "t": "Infierno",
-       "f": "2018-11-15"
-      },
-      {
-       "n": 7,
-       "t": "Demoníaco",
-       "f": "2018-11-22"
-      },
-      {
-       "n": 8,
-       "t": "Momento de Inicio, Momento de Fin",
-       "f": "2018-11-29"
-      },
-      {
-       "n": 9,
-       "t": "Memorias",
-       "f": "2018-12-06"
-      },
-      {
-       "n": 10,
-       "t": "Francine",
-       "f": "2018-12-13"
-      },
-      {
-       "n": 11,
-       "t": "Trompeteo",
-       "f": "2018-12-20"
-      },
-      {
-       "n": 12,
-       "t": "El comandante sin rostro",
-       "f": "2018-12-27"
-      },
-      {
-       "n": 13,
-       "t": "Lucila",
-       "f": "2019-01-10"
-      },
-      {
-       "n": 14,
-       "t": "Junto al mar, en la oscuridad de la noche",
-       "f": "2019-01-17"
-      },
-      {
-       "n": 15,
-       "t": "De vuelta al punto de partida",
-       "f": "2019-01-24"
-      },
-      {
-       "n": 16,
-       "t": "Encuentro",
-       "f": "2019-02-07"
-      },
-      {
-       "n": 17,
-       "t": "Visitante",
-       "f": "2019-02-14"
-      },
-      {
-       "n": 18,
-       "t": "Una sonrisa",
-       "f": "2019-02-21"
-      },
-      {
-       "n": 19,
-       "t": "La verdad detrás de la sombra",
-       "f": "2019-02-28"
-      },
-      {
-       "n": 20,
-       "t": "Negro sol",
-       "f": "2019-03-07"
-      },
-      {
-       "n": 21,
-       "t": "Diosa de plata",
-       "f": "2019-03-14"
-      },
-      {
-       "n": 22,
-       "t": "¡Dirígete a Harry!",
-       "f": "2019-03-21"
-      },
-      {
-       "n": 23,
-       "t": "El regreso del demonio",
-       "f": "2019-03-28"
-      },
-      {
-       "n": 24,
-       "t": "Escapar",
-       "f": "2019-04-04"
-      },
-      {
-       "n": 25,
-       "t": "En el Monte Saint-Michel",
-       "f": "2019-04-11"
-      },
-      {
-       "n": 26,
-       "t": "Espectáculo de animales",
-       "f": "2019-04-18"
-      },
-      {
-       "n": 27,
-       "t": "Descargar",
-       "f": "2019-04-25"
-      },
-      {
-       "n": 28,
-       "t": "Pig-chan se había ido",
-       "f": "2019-05-02"
-      },
-      {
-       "n": 29,
-       "t": "Lo que hizo Shirogane",
-       "f": "2019-05-09"
-      },
-      {
-       "n": 30,
-       "t": "Piedad",
-       "f": "2019-05-16"
-      },
-      {
-       "n": 31,
-       "t": "Meteorito negro",
-       "f": "2019-05-23"
-      },
-      {
-       "n": 32,
-       "t": "Despedida",
-       "f": "2019-05-30"
-      },
-      {
-       "n": 33,
-       "t": "El trío Nakamachi contra Lady Spider",
-       "f": "2019-06-06"
-      },
-      {
-       "n": 34,
-       "t": "Retaguardia",
-       "f": "2019-06-13"
-      },
-      {
-       "n": 35,
-       "t": "Abarcar",
-       "f": "2019-06-20"
-      },
-      {
-       "n": 36,
-       "t": "Cae el telón",
-       "f": "2019-06-27"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "7878472",
-   "titulo": "Muchachos, la película de la gente",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-22",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": 5.9,
-   "rt": null,
-   "duracion": "1 h 40 min",
-   "sinopsis": "“Muchachos, la película de la gente”, narrada por Guillermo Francella y basada en un cuento de Hernán Casciari -autor de “La valija de Messi”- invita a los espectadores a sumergirse en el corazón de la hinchada argentina y volver a sufrir, reír, llorar y revivir los siete partidos del Mundial y sus festejos.",
-   "poster": "https://image.tmdb.org/t/p/w342/4lb7Lpwzu908fbph9enKN0axiYy.jpg",
-   "reparto": [
-    {
-     "nombre": "Guillermo Francella",
-     "foto": "https://image.tmdb.org/t/p/w185/tqHvc1MaEzZHp52EeOagmBzaTn8.jpg"
-    },
-    {
-     "nombre": "Facundo Alessandri",
-     "foto": "https://image.tmdb.org/t/p/w185/S3nssbgGvkOalNzVPMcymiW19R.jpg"
-    },
-    {
-     "nombre": "Kai Molinelli",
-     "foto": "https://image.tmdb.org/t/p/w185/26M9qGLz4Vi2K0Xb7SbemjWxTKw.jpg"
-    },
-    {
-     "nombre": "Matías Castillo",
-     "foto": "https://image.tmdb.org/t/p/w185/13Bo8N65wM8MY7FtWrldMLdLccr.jpg"
-    },
-    {
-     "nombre": "Martín Duella",
-     "foto": "https://image.tmdb.org/t/p/w185/bBU5kfwkrBXPN923uaMlZO27FAF.jpg"
-    },
-    {
-     "nombre": "Lionel Messi",
-     "foto": "https://image.tmdb.org/t/p/w185/nm01BgtgwhOm3zDrnlV4vG8Q4FC.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=vTtpk_EvOS8",
-   "temporadas_det": []
-  },
-  {
-   "id": "38554",
-   "titulo": "Boys",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-22",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Crimen"
-   ],
-   "imdb": 5.2,
-   "rt": null,
-   "duracion": "1 temporada, 7 episodios",
-   "sinopsis": "Todos los domingos por la mañana, diez jóvenes en Silkeborg, Dinamarca, se reúnen para cantar en el coro de una iglesia. A lo largo de los años, el grupo ha formado un vínculo estrecho y, después de que las luces se apagan, se reúnen para superar sus límites y probar los placeres prohibidos de la vida adulta. Pero todo da un giro cuando uno de los chicos se ahoga en misteriosas circunstancias. A partir de ese momento, la unidad y lealtad del grupo se pondrán más a prueba que nunca.",
-   "poster": "https://image.tmdb.org/t/p/w342/xnf0ZJ3IVRW9GXGemRrU4zi567P.jpg",
-   "reparto": [
-    {
-     "nombre": "Sylvester Byder",
-     "foto": "https://image.tmdb.org/t/p/w185/ewLL5xvFYxdKbRwDzW5yZVPtKak.jpg"
-    },
-    {
-     "nombre": "Viktor Hjelmsø",
-     "foto": "https://image.tmdb.org/t/p/w185/4q8WfvtLK7fP5tyPqu0leJneXeb.jpg"
-    },
-    {
-     "nombre": "Dar Salim",
-     "foto": "https://image.tmdb.org/t/p/w185/mqIH4exzdXXU47ykPohDTAkZ8tN.jpg"
-    },
-    {
-     "nombre": "Karoline Hamm",
-     "foto": "https://image.tmdb.org/t/p/w185/1job2eDnrfIPIniPZSdU0582wJ3.jpg"
-    },
-    {
-     "nombre": "Julie Christiansen",
-     "foto": "https://image.tmdb.org/t/p/w185/7PqzPhHDagHwQ1nEqZKvoX99qyx.jpg"
-    },
-    {
-     "nombre": "Zoe Bryan Hertz",
-     "foto": "https://image.tmdb.org/t/p/w185/2JctUvZMAqthnXJRbjLSTHtZMow.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Adiós amigo mío",
-       "f": "2022-08-14"
-      },
-      {
-       "n": 2,
-       "t": "Noches embrujadas",
-       "f": "2022-08-14"
-      },
-      {
-       "n": 3,
-       "t": "Tiempo de confesión",
-       "f": "2022-08-14"
-      },
-      {
-       "n": 4,
-       "t": "El ritual",
-       "f": "2022-08-14"
-      },
-      {
-       "n": 5,
-       "t": "La división",
-       "f": "2022-08-14"
-      },
-      {
-       "n": 6,
-       "t": "El delirio de noviembre",
-       "f": "2022-08-14"
-      },
-      {
-       "n": 7,
-       "t": "Perdón",
-       "f": "2022-08-14"
-      }
-     ]
-    }
-   ]
   },
   {
    "id": "9296494",
@@ -1234,52 +93,6 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=bKDPrhkG4LI",
-   "temporadas_det": []
-  },
-  {
-   "id": "1692412",
-   "titulo": "Posesión infernal: El despertar",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-22",
-   "genero": "Terror",
-   "generos": [
-    "Terror",
-    "Suspense"
-   ],
-   "imdb": 6.6,
-   "rt": 85,
-   "duracion": "1 h 36 min",
-   "sinopsis": "Historia de dos hermanas separadas cuyo reencuentro se ve interrumpido por el surgimiento de demonios poseedores de carne, empujándolos a una batalla por la supervivencia mientras se enfrentan a la versión de familia más aterradora que se pueda imaginar. Secuela de la trilogía original de 'Evil Dead'.",
-   "poster": "https://image.tmdb.org/t/p/w342/ioMtng0qHbwNjR1fuxYZsRf1kjm.jpg",
-   "reparto": [
-    {
-     "nombre": "Lily Sullivan",
-     "foto": "https://image.tmdb.org/t/p/w185/sLjxpxV2JX8k3k9VWoIPrzqlh5J.jpg"
-    },
-    {
-     "nombre": "Alyssa Sutherland",
-     "foto": "https://image.tmdb.org/t/p/w185/tPxURKufpOddRYTgg5FuBwNK4iT.jpg"
-    },
-    {
-     "nombre": "Morgan Davies",
-     "foto": "https://image.tmdb.org/t/p/w185/tRo3puQuNnfXtV0N6VAuSpSq5FB.jpg"
-    },
-    {
-     "nombre": "Gabrielle Echols",
-     "foto": "https://image.tmdb.org/t/p/w185/1f7Yk5VU2NsY5hZ4cqf4PxnZqdd.jpg"
-    },
-    {
-     "nombre": "Nell Fisher",
-     "foto": "https://image.tmdb.org/t/p/w185/2x3jmnaWn8usaozAXjf08jKcKlL.jpg"
-    },
-    {
-     "nombre": "Mark Mitchinson",
-     "foto": "https://image.tmdb.org/t/p/w185/dBnuglswEEKSQk6kxbSd6D1uS5j.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=sI2JcVku4Gk",
    "temporadas_det": []
   },
   {
@@ -4133,6 +2946,1072 @@
    "temporadas_det": []
   },
   {
+   "id": "226087",
+   "titulo": "Will You Marry?",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-22",
+   "genero": "Drama",
+   "generos": [
+    "Drama",
+    "Comedia",
+    "Romance"
+   ],
+   "imdb": 4.6,
+   "rt": null,
+   "duracion": "1 h 26 min",
+   "sinopsis": "A woman travels to Copenhagen to meet an online match, but her daughter doesn't trust her suitor. Can love mend a broken heart?",
+   "poster": "https://image.tmdb.org/t/p/w342/fbxjz62fx584tHmUh3ZWBgOusIL.jpg",
+   "reparto": [
+    {
+     "nombre": "K Brosas",
+     "foto": "https://image.tmdb.org/t/p/w185/91a180oE2CRoFYpeND6PeCJnWV3.jpg"
+    },
+    {
+     "nombre": "Elisse Joson",
+     "foto": "https://image.tmdb.org/t/p/w185/FVRO8R1QI61IdToA8WRYA0vzr0.jpg"
+    },
+    {
+     "nombre": "Alwyn Uytingco",
+     "foto": "https://image.tmdb.org/t/p/w185/mVz3GaKNQXscYjD3AjZFUOmoYrB.jpg"
+    },
+    {
+     "nombre": "Hannah Ledesma",
+     "foto": "https://image.tmdb.org/t/p/w185/ox6gsdvBXTOGIZaxBJNGWVI0W2D.jpg"
+    },
+    {
+     "nombre": "Pio Balbuena",
+     "foto": "https://image.tmdb.org/t/p/w185/7WDmWz59jziRNb2d3K9Wx4LTvQQ.jpg"
+    },
+    {
+     "nombre": "Anjo Yllana",
+     "foto": "https://image.tmdb.org/t/p/w185/34rOI9nNeUQzL1sUgAUfXauOaHO.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=2J-IE-04py0",
+   "temporadas_det": []
+  },
+  {
+   "id": "2798",
+   "titulo": "Elvis",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-22",
+   "genero": "Música",
+   "generos": [
+    "Música",
+    "Historia",
+    "Drama"
+   ],
+   "imdb": 7.3,
+   "rt": 77,
+   "duracion": "2 h 39 min",
+   "sinopsis": "La película explora la vida y la música de Elvis Presley a través del prisma de su relación con el coronel Tom Parker, su enigmático manager. La historia profundiza en la compleja dinámica que existía entre Presley y Parker que abarca más de veinte años, desde el ascenso de Presley a la fama hasta su estrellato sin precedentes, en el contexto de la revolución cultural y la pérdida de la inocencia en Estados Unidos. Y en el centro de ese periplo está Priscilla Presley, una de las personas más importantes e influyentes en la vida de Elvis.",
+   "poster": "https://image.tmdb.org/t/p/w342/z4miRBGEqhkIkUr0ausHLfUytgq.jpg",
+   "reparto": [
+    {
+     "nombre": "Austin Butler",
+     "foto": "https://image.tmdb.org/t/p/w185/atdAs4pFGjUQ4m2W8kJYly7N6cC.jpg"
+    },
+    {
+     "nombre": "Tom Hanks",
+     "foto": "https://image.tmdb.org/t/p/w185/oFvZoKI6lvU03n4YoNGAll9rkas.jpg"
+    },
+    {
+     "nombre": "Olivia DeJonge",
+     "foto": "https://image.tmdb.org/t/p/w185/gQ43hkgb3jJRBjCtRwx7zEHexic.jpg"
+    },
+    {
+     "nombre": "Helen Thomson",
+     "foto": "https://image.tmdb.org/t/p/w185/uTKMoAEGLbkCHWCuBKbKMM3mR80.jpg"
+    },
+    {
+     "nombre": "Richard Roxburgh",
+     "foto": "https://image.tmdb.org/t/p/w185/de1XpxnOuW4v4fFWFEjmBqmHaRf.jpg"
+    },
+    {
+     "nombre": "Kelvin Harrison Jr.",
+     "foto": "https://image.tmdb.org/t/p/w185/eZzlQfYpvDc649h17tXpKKQusnt.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=ZbrmBotVIGw",
+   "temporadas_det": []
+  },
+  {
+   "id": "91384",
+   "titulo": "Mediterráneo",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-22",
+   "genero": "Drama",
+   "generos": [
+    "Drama"
+   ],
+   "imdb": 5.9,
+   "rt": null,
+   "duracion": "1 h 49 min",
+   "sinopsis": "Otoño 2015. Dos socorristas, Oscar y Gerard, viajan hasta Lesbos (Grecia) impactados por la fotografía de un niño ahogado en las aguas del Mediterráneo. Al llegar descubren una realidad sobrecogedora: miles de personas arriesgan su vida cada día cruzando el mar en precarias embarcaciones y huyendo de conflictos armados. Sin embargo, nadie ejerce labores de rescate. Junto a Esther, Nico y otros miembros del equipo, lucharán por cumplir un cometido, dando apoyo a personas que lo necesitan. Para todos ellos, este viaje inicial supondrá una odisea que cambiará sus vidas.",
+   "poster": "https://image.tmdb.org/t/p/w342/nyEljHUdujmIsi8w87Dc4QSBiD.jpg",
+   "reparto": [
+    {
+     "nombre": "Eduard Fernández",
+     "foto": "https://image.tmdb.org/t/p/w185/1oBOegVHnzjNAU3PFsulfYApEb8.jpg"
+    },
+    {
+     "nombre": "Dani Rovira",
+     "foto": "https://image.tmdb.org/t/p/w185/8pC332VwrQi1hzsVKV5Jr8r7mLB.jpg"
+    },
+    {
+     "nombre": "Anna Castillo",
+     "foto": "https://image.tmdb.org/t/p/w185/skQ9HzWM4Ya9YB6J9QSRPVgjfNG.jpg"
+    },
+    {
+     "nombre": "Sergi López",
+     "foto": "https://image.tmdb.org/t/p/w185/n3HcmUflYYaHUiQmzaayi0yqcRf.jpg"
+    },
+    {
+     "nombre": "Melika Foroutan",
+     "foto": "https://image.tmdb.org/t/p/w185/nlXZFeqhXGbR5KePkO4UCcEUfg4.jpg"
+    },
+    {
+     "nombre": "Àlex Monner",
+     "foto": "https://image.tmdb.org/t/p/w185/t6WJavNR5jXecvEj7YaOSaxmnil.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=_lmlUD6sNl8",
+   "temporadas_det": []
+  },
+  {
+   "id": "27050",
+   "titulo": "Karakuri Circus",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-23",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Misterio",
+    "Crimen",
+    "Animación",
+    "Drama"
+   ],
+   "imdb": 5.4,
+   "rt": null,
+   "duracion": "1 temporada, 36 episodios",
+   "sinopsis": "Masaru Saiga es un niño de quinto grado que aspira a convertirse en titiritero. Después de que Sadayoshi Saiga, el CEO de Saiga, el gigante fabricante de teléfonos domésticos, y el padre de Masaru fallece, Masaru hereda 18 mil millones de yenes. Masaru es blanco de su riqueza y es salvado por dos personas. Narumi Katō es un hombre que ha estudiado Kung-Fu y tiene una extraña enfermedad llamada \"síndrome de Zonapha\", y Shirogane es una mujer de cabello plateado que controla el títere \"Arurukan\" (Arlequín). Juntos, Masaru, Narumi y Shirogane son arrojados a varias conspiraciones por aquellos que intentan robarle la fortuna a Masaru.",
+   "poster": "https://image.tmdb.org/t/p/w342/5n4QAkGDDpujWlHNDU9nDDbLMBn.jpg",
+   "reparto": [
+    {
+     "nombre": "Chihiro Ueda",
+     "foto": "https://image.tmdb.org/t/p/w185/vPVTSLPEHb9qkbNq6uDWAKYY39q.jpg"
+    },
+    {
+     "nombre": "Rikiya Koyama",
+     "foto": "https://image.tmdb.org/t/p/w185/hsZm87BORLpzhaycBaWOD5xpjVC.jpg"
+    },
+    {
+     "nombre": "Megumi Hayashibara",
+     "foto": "https://image.tmdb.org/t/p/w185/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg"
+    },
+    {
+     "nombre": "Romi Park",
+     "foto": "https://image.tmdb.org/t/p/w185/fl9vyA3HEkOyTiZBJBhAR3OSmrO.jpg"
+    },
+    {
+     "nombre": "Masahiko Tanaka",
+     "foto": "https://image.tmdb.org/t/p/w185/ozi2h5bDv82EkYLJYSazrO3dzjh.jpg"
+    },
+    {
+     "nombre": "Akio Otsuka",
+     "foto": "https://image.tmdb.org/t/p/w185/uH9oiqOOgrsz2zNnouVZ1qPzDyb.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "El Telón Se Levanta",
+       "f": "2018-10-11"
+      },
+      {
+       "n": 2,
+       "t": "Promesa",
+       "f": "2018-10-19"
+      },
+      {
+       "n": 3,
+       "t": "Abismo",
+       "f": "2018-10-26"
+      },
+      {
+       "n": 4,
+       "t": "Tigre giratorio",
+       "f": "2018-11-01"
+      },
+      {
+       "n": 5,
+       "t": "Circo - Salida",
+       "f": "2018-11-08"
+      },
+      {
+       "n": 6,
+       "t": "Infierno",
+       "f": "2018-11-15"
+      },
+      {
+       "n": 7,
+       "t": "Demoníaco",
+       "f": "2018-11-22"
+      },
+      {
+       "n": 8,
+       "t": "Momento de Inicio, Momento de Fin",
+       "f": "2018-11-29"
+      },
+      {
+       "n": 9,
+       "t": "Memorias",
+       "f": "2018-12-06"
+      },
+      {
+       "n": 10,
+       "t": "Francine",
+       "f": "2018-12-13"
+      },
+      {
+       "n": 11,
+       "t": "Trompeteo",
+       "f": "2018-12-20"
+      },
+      {
+       "n": 12,
+       "t": "El comandante sin rostro",
+       "f": "2018-12-27"
+      },
+      {
+       "n": 13,
+       "t": "Lucila",
+       "f": "2019-01-10"
+      },
+      {
+       "n": 14,
+       "t": "Junto al mar, en la oscuridad de la noche",
+       "f": "2019-01-17"
+      },
+      {
+       "n": 15,
+       "t": "De vuelta al punto de partida",
+       "f": "2019-01-24"
+      },
+      {
+       "n": 16,
+       "t": "Encuentro",
+       "f": "2019-02-07"
+      },
+      {
+       "n": 17,
+       "t": "Visitante",
+       "f": "2019-02-14"
+      },
+      {
+       "n": 18,
+       "t": "Una sonrisa",
+       "f": "2019-02-21"
+      },
+      {
+       "n": 19,
+       "t": "La verdad detrás de la sombra",
+       "f": "2019-02-28"
+      },
+      {
+       "n": 20,
+       "t": "Negro sol",
+       "f": "2019-03-07"
+      },
+      {
+       "n": 21,
+       "t": "Diosa de plata",
+       "f": "2019-03-14"
+      },
+      {
+       "n": 22,
+       "t": "¡Dirígete a Harry!",
+       "f": "2019-03-21"
+      },
+      {
+       "n": 23,
+       "t": "El regreso del demonio",
+       "f": "2019-03-28"
+      },
+      {
+       "n": 24,
+       "t": "Escapar",
+       "f": "2019-04-04"
+      },
+      {
+       "n": 25,
+       "t": "En el Monte Saint-Michel",
+       "f": "2019-04-11"
+      },
+      {
+       "n": 26,
+       "t": "Espectáculo de animales",
+       "f": "2019-04-18"
+      },
+      {
+       "n": 27,
+       "t": "Descargar",
+       "f": "2019-04-25"
+      },
+      {
+       "n": 28,
+       "t": "Pig-chan se había ido",
+       "f": "2019-05-02"
+      },
+      {
+       "n": 29,
+       "t": "Lo que hizo Shirogane",
+       "f": "2019-05-09"
+      },
+      {
+       "n": 30,
+       "t": "Piedad",
+       "f": "2019-05-16"
+      },
+      {
+       "n": 31,
+       "t": "Meteorito negro",
+       "f": "2019-05-23"
+      },
+      {
+       "n": 32,
+       "t": "Despedida",
+       "f": "2019-05-30"
+      },
+      {
+       "n": 33,
+       "t": "El trío Nakamachi contra Lady Spider",
+       "f": "2019-06-06"
+      },
+      {
+       "n": 34,
+       "t": "Retaguardia",
+       "f": "2019-06-13"
+      },
+      {
+       "n": 35,
+       "t": "Abarcar",
+       "f": "2019-06-20"
+      },
+      {
+       "n": 36,
+       "t": "Cae el telón",
+       "f": "2019-06-27"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "24162",
+   "titulo": "Las aventuras de Tadeo Jones",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-23",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Comedia",
+    "Aventura",
+    "Familia"
+   ],
+   "imdb": 6.0,
+   "rt": null,
+   "duracion": "1 h 30 min",
+   "sinopsis": "Adaptación del corto que ganó un Goya en 2004 y cuyo protagonista, Tadeo Jones, es una especie de Indiana Jones español. Tadeo es un simple trabajador de la construcción que reside en Chicago, pero posee un espíritu aventurero y soñador. Un buen día lo confunden con un popular arqueólogo y lo envían a Perú para realizar un duro cometido. Allí tendrá que frenar a una organización de maleantes que se dedica a robar tesoros y, que en esta ocasión, pretenden saquear una mítica ciudad Inca que acaba de ser descubierta.  Pero en esta trepidante aventura Tadeo no estará solo ya que tendrá la ayuda de su fiel perrito Jeff; Sara (Michelle Jenner, 'Extraterrestre'), la guapa profesora de arqueología; Freddy (José Mota, 'La Chispa de la vida') un extraño guía peruano que lleva una chaqueta \"multiusos\"; un loro que no sabe hablar, y un caza recompensas. ¿Serán capaces Tadeo y sus compañeros de salvar a esta emblemática ciudad?",
+   "poster": "https://image.tmdb.org/t/p/w342/hnJUhmknSFTmgA2pZHwId8ahBvq.jpg",
+   "reparto": [
+    {
+     "nombre": "Óscar Barberán",
+     "foto": "https://image.tmdb.org/t/p/w185/3Knf7YGrqS8sfXNPo7k15TIJe92.jpg"
+    },
+    {
+     "nombre": "Michelle Jenner",
+     "foto": "https://image.tmdb.org/t/p/w185/g3JyHqwBcV7g1ds3dHtWkDXyXqb.jpg"
+    },
+    {
+     "nombre": "José Mota",
+     "foto": "https://image.tmdb.org/t/p/w185/6a8kpruWspF6fvfbm5JqY9GOK0T.jpg"
+    },
+    {
+     "nombre": "José Corbacho",
+     "foto": "https://image.tmdb.org/t/p/w185/egQOd80IDmyYifNOMdAp2sW4Ap9.jpg"
+    },
+    {
+     "nombre": "Pep Anton Muñoz",
+     "foto": "https://image.tmdb.org/t/p/w185/40iTPQeUJW3hwLr7So4g4NmD6Fh.jpg"
+    },
+    {
+     "nombre": "Miguel Ángel Jenner",
+     "foto": "https://image.tmdb.org/t/p/w185/8wggOdgxvFHFojdz6WcrSddXSEC.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=AeegNmbFR3w",
+   "temporadas_det": []
+  },
+  {
+   "id": "237476",
+   "titulo": "O Melhor Verão das Nossas Vidas",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-23",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 h 38 min",
+   "sinopsis": "Se invita a tres niñas a participar en un festival de música en su verano. Sin embargo, descubren que están en la escuela de verano, por lo que deben encontrar la manera de ir al festival musical sin que sus padres se enteren.",
+   "poster": "https://image.tmdb.org/t/p/w342/pHUxVCnB3DPu9afBnl01MtlH7q6.jpg",
+   "reparto": [
+    {
+     "nombre": "Bia Torres",
+     "foto": "https://image.tmdb.org/t/p/w185/Af8BSmi2k5eUUWl6wmbxBVHzYmE.jpg"
+    },
+    {
+     "nombre": "Laura Castro",
+     "foto": "https://image.tmdb.org/t/p/w185/pXd7HFPoQMmKvW7RLlkJSlZcrmt.jpg"
+    },
+    {
+     "nombre": "Giulia Nassa",
+     "foto": "https://image.tmdb.org/t/p/w185/5TSi8Mr28UBD6JzAaSHhfaqqQhZ.jpg"
+    },
+    {
+     "nombre": "Enrico Lima",
+     "foto": null
+    },
+    {
+     "nombre": "Maurício Meirelles",
+     "foto": "https://image.tmdb.org/t/p/w185/9hZlf3aT2VY3s2Pdks4elxM0MOu.jpg"
+    },
+    {
+     "nombre": "Bela Fernandes",
+     "foto": "https://image.tmdb.org/t/p/w185/79bIL3mHKaSJmao38P35UvFSppn.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "14625884",
+   "titulo": "Cómo entrenar a tu dragón",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-23",
+   "genero": "Fantasía",
+   "generos": [
+    "Fantasía",
+    "Familia",
+    "Acción",
+    "Aventura"
+   ],
+   "imdb": 7.7,
+   "rt": 78,
+   "duracion": "2 h 05 min",
+   "sinopsis": "En la escarpada isla de Mema, donde vikingos y dragones han sido enemigos acérrimos durante generaciones, Hipo se desmarca desafiando siglos de tradición cuando entabla amistad con Desdentao, un temido dragón Furia Nocturna. Su insólito vínculo revela la verdadera naturaleza de los dragones y desafía los cimientos de la sociedad vikinga.",
+   "poster": "https://image.tmdb.org/t/p/w342/9Zr7ZyiMpgMhhxJQi1tQJp9LGho.jpg",
+   "reparto": [
+    {
+     "nombre": "Mason Thames",
+     "foto": "https://image.tmdb.org/t/p/w185/SfoR8rDtlacuxAHa3mRUfHChEf.jpg"
+    },
+    {
+     "nombre": "Nico Parker",
+     "foto": "https://image.tmdb.org/t/p/w185/gt0NJClVSCPCEfcPgcLj3f85uLa.jpg"
+    },
+    {
+     "nombre": "Gerard Butler",
+     "foto": "https://image.tmdb.org/t/p/w185/i54XoxYieuff2w6MwyfwVUBvmR0.jpg"
+    },
+    {
+     "nombre": "Nick Frost",
+     "foto": "https://image.tmdb.org/t/p/w185/2CHS4t6miNGLgMQAjhFqb4fFuKS.jpg"
+    },
+    {
+     "nombre": "Gabriel Howell",
+     "foto": "https://image.tmdb.org/t/p/w185/u3PTI9FlrpGFZVMoHXZZBiYWMCl.jpg"
+    },
+    {
+     "nombre": "Julian Dennison",
+     "foto": "https://image.tmdb.org/t/p/w185/zSFwaT2osi7D2G0vFetub4yCDwi.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=OWEq2Pf8qpk",
+   "temporadas_det": []
+  },
+  {
+   "id": "6077902",
+   "titulo": "핑크퐁 시네마 콘서트 3: 진저브레드맨을 잡아라",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-23",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Familia",
+    "Música"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 h 05 min",
+   "sinopsis": "Join Baby Shark, Pinkfong, and Hogi in their exciting new adventure as they set out to create the most delicious ice cream in the world! Just before the final touch, the perfect topping, Gingerbread Man dashes away. Will they be able to catch him and complete their ice cream masterpiece? Get ready for an exciting musical adventure and sing and dance to Pinkfong's most-beloved songs!",
+   "poster": "https://image.tmdb.org/t/p/w342/4atBGQoaxYHIzCzwdGiSaH9bTsa.jpg",
+   "reparto": [
+    {
+     "nombre": "조경이",
+     "foto": "https://image.tmdb.org/t/p/w185/bHUickQMtHFlSlzTj6fU3goXM5F.jpg"
+    },
+    {
+     "nombre": "이소은",
+     "foto": "https://image.tmdb.org/t/p/w185/ir0a0RVrmztEfIY6JUswumgWWIW.jpg"
+    },
+    {
+     "nombre": "박요한",
+     "foto": "https://image.tmdb.org/t/p/w185/3rh7resXosJPXWUSftJsPJnBxOH.jpg"
+    },
+    {
+     "nombre": "김새해",
+     "foto": "https://image.tmdb.org/t/p/w185/27TshQhgEK8cZk3lI5T8nIzCir.jpg"
+    },
+    {
+     "nombre": "장예나",
+     "foto": "https://image.tmdb.org/t/p/w185/5M7mDAgNFdAdMI8iJV0IyJI1wUl.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "2383",
+   "titulo": "El destino de Júpiter",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-23",
+   "genero": "Ciencia ficción",
+   "generos": [
+    "Ciencia ficción",
+    "Fantasía",
+    "Acción"
+   ],
+   "imdb": 5.3,
+   "rt": 27,
+   "duracion": "2 h 05 min",
+   "sinopsis": "La película se centra en formas superiores de vida que nos vigilan desde otros mundos. Júpiter Jones, una inmigrante rusa que se dedica a fregar retretes para ganarse la vida, posee la misma composición genética que la Reina del Universo, por lo que será considerada como una amenaza para estos seres inmortales, que enviarán a un cazador exmilitar, Caine, para dar con ella.",
+   "poster": "https://image.tmdb.org/t/p/w342/jBzPlhGrrSgQozGMzyoDPXUWdMt.jpg",
+   "reparto": [
+    {
+     "nombre": "Channing Tatum",
+     "foto": "https://image.tmdb.org/t/p/w185/4TpgnS6l8YUXSne9Av9nda6mjxY.jpg"
+    },
+    {
+     "nombre": "Mila Kunis",
+     "foto": "https://image.tmdb.org/t/p/w185/6Lp9qPkMO740Hcp8NBYZZLWWvJF.jpg"
+    },
+    {
+     "nombre": "Sean Bean",
+     "foto": "https://image.tmdb.org/t/p/w185/kTjiABk3TJ3yI0Cto5RsvyT6V3o.jpg"
+    },
+    {
+     "nombre": "Eddie Redmayne",
+     "foto": "https://image.tmdb.org/t/p/w185/fSvG7qzoBBnJUmgtIuMgrK3EQPN.jpg"
+    },
+    {
+     "nombre": "Douglas Booth",
+     "foto": "https://image.tmdb.org/t/p/w185/rUIJN40zqulx27EiDeg7n8qWzcK.jpg"
+    },
+    {
+     "nombre": "Tuppence Middleton",
+     "foto": "https://image.tmdb.org/t/p/w185/rYmvH8IqHU1JzGw2FeggoY6QJdI.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=gQHKolIqBGs",
+   "temporadas_det": []
+  },
+  {
+   "id": "19929893",
+   "titulo": "Voice",
+   "tipo": "s",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-23",
+   "genero": "Crimen",
+   "generos": [
+    "Crimen",
+    "Drama"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 temporada, 16 episodios",
+   "sinopsis": "Un accidente infantil le dio a Irin una capacidad única para captar frecuencias y sonidos que la mayoría de la gente no puede descifrar. Sus habilidades se pusieron a prueba cuando atendió una llamada de emergencia en la comisaría y tuvo que escuchar el asesinato de su padre que se estaba produciendo en ese momento. Tras una serie de muertes similares, busca a su asesino, lo que desvela una red de corrupción y engaños.",
+   "poster": "https://image.tmdb.org/t/p/w342/lmCluNeE5t2Zz9XFnR7IEuFmzF.jpg",
+   "reparto": [
+    {
+     "nombre": "เขมนิจ จามิกรณ์",
+     "foto": "https://image.tmdb.org/t/p/w185/jWnKARcHRRppqZWxelXWgFwARsq.jpg"
+    },
+    {
+     "nombre": "แอนดริว เกร้กสัน",
+     "foto": "https://image.tmdb.org/t/p/w185/lSy0ntj3tuKCRcyHQ2dg96O9n6X.jpg"
+    },
+    {
+     "nombre": "ณัฐรัตน์ นพรัตยาภรณ์",
+     "foto": "https://image.tmdb.org/t/p/w185/it9aFcm0bDMwXmjl9BoXyQ5Hcwr.jpg"
+    },
+    {
+     "nombre": "Pat Chatburirak",
+     "foto": "https://image.tmdb.org/t/p/w185/eji3iwzrxvD9ca9EpFOgxqms54a.jpg"
+    },
+    {
+     "nombre": "Supasit Chinvinijkul",
+     "foto": "https://image.tmdb.org/t/p/w185/h1gr7kfWvyBmlNWESlROMiD9JW.jpg"
+    },
+    {
+     "nombre": "Nutprapas Tanatanamaharat",
+     "foto": null
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2019-11-04"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2019-11-05"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2019-11-11"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2019-11-12"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2019-11-18"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2019-11-19"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2019-11-25"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2019-11-26"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2019-12-02"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2019-12-03"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2019-12-09"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2019-12-10"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2019-12-16"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2019-12-17"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2019-12-23"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2019-12-24"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1845",
+   "titulo": "John Rambo",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-23",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Suspense",
+    "Bélica"
+   ],
+   "imdb": 6.9,
+   "rt": 38,
+   "duracion": "1 h 33 min",
+   "sinopsis": "John Rambo, el ex-boina verde con una ajetreada vida marcada por la guerra, vive ahora una solitaria y apacible existencia en la jungla del norte de Tailandia, pescando y cazando cobras para luego venderlas. Todo cambia cuando un grupo de misioneros católicos necesita que les guíe hasta la frontera con Birmania para suministrar medicinas y alimentos a unos refugiados asediados por el ejército birmano, que ha hecho de las torturas y los asesinatos algo habitual. Rambo no tendrá más remedio que volver a involucrarse. Se verá obligado a hacer lo que mejor sabe porque, muy a su pesar, lleva la guerra en la sangre.",
+   "poster": "https://image.tmdb.org/t/p/w342/qp9Q0JeHQ6JShQPm6KA8euYhWLF.jpg",
+   "reparto": [
+    {
+     "nombre": "Sylvester Stallone",
+     "foto": "https://image.tmdb.org/t/p/w185/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg"
+    },
+    {
+     "nombre": "Julie Benz",
+     "foto": "https://image.tmdb.org/t/p/w185/4rLq98jWRAOJIMzGZW0bB5Y6fGX.jpg"
+    },
+    {
+     "nombre": "Matthew Marsden",
+     "foto": "https://image.tmdb.org/t/p/w185/qejtyAt9dQdOS9AbXxSOwbw82E.jpg"
+    },
+    {
+     "nombre": "Graham McTavish",
+     "foto": "https://image.tmdb.org/t/p/w185/qpKVz46PkKVaXzthcJO4ldFPdM9.jpg"
+    },
+    {
+     "nombre": "Reynaldo Gallegos",
+     "foto": "https://image.tmdb.org/t/p/w185/x1JFYhTI4Pu1Dtj45YRf5mIHBtK.jpg"
+    },
+    {
+     "nombre": "Tim Kang",
+     "foto": "https://image.tmdb.org/t/p/w185/Ae7qMN6fJTut145qpeSn1NOu8yx.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=2oVMgRVk4lE",
+   "temporadas_det": []
+  },
+  {
+   "id": "6706",
+   "titulo": "La joven Jane Austen",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-23",
+   "genero": "Romance",
+   "generos": [
+    "Romance",
+    "Drama"
+   ],
+   "imdb": 7.0,
+   "rt": 58,
+   "duracion": "2 h 00 min",
+   "sinopsis": "Biográfico retrato de la juventud de Jane Austen (Anne Hathaway). En torno a 1795, antes de convertirse en una famosa escritora, la protagonista vivió una serie de experiencias que influyeron de manera deteminante en su obra literaria. La más importante de ellas fue su apasionada relación amorosa con Tom Lefroy (James McAvoy), un arrogante joven irlandés.",
+   "poster": "https://image.tmdb.org/t/p/w342/miW8yhO8eA21ZE7h5cnZIIUsSRj.jpg",
+   "reparto": [
+    {
+     "nombre": "Anne Hathaway",
+     "foto": "https://image.tmdb.org/t/p/w185/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg"
+    },
+    {
+     "nombre": "James McAvoy",
+     "foto": "https://image.tmdb.org/t/p/w185/u4REKbm3zhFI2J5tVyqRovGRYUJ.jpg"
+    },
+    {
+     "nombre": "Julie Walters",
+     "foto": "https://image.tmdb.org/t/p/w185/bCTkV2OUgzbJdQEoCk3GesE4DXq.jpg"
+    },
+    {
+     "nombre": "James Cromwell",
+     "foto": "https://image.tmdb.org/t/p/w185/vpNQQbM5PtxsYmVm4oh79SGFyUK.jpg"
+    },
+    {
+     "nombre": "Maggie Smith",
+     "foto": "https://image.tmdb.org/t/p/w185/i7vcF4KzJTgH6kO0TqURuEEfoU3.jpg"
+    },
+    {
+     "nombre": "Joe Anderson",
+     "foto": "https://image.tmdb.org/t/p/w185/x0Fz2mIMU4Prk7I43pn87Fyno40.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=4w54MfAxj14",
+   "temporadas_det": []
+  },
+  {
+   "id": "86569",
+   "titulo": "Govinda Govinda",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-24",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia",
+    "Suspense",
+    "Crimen"
+   ],
+   "imdb": 4.5,
+   "rt": null,
+   "duracion": "2 h 17 min",
+   "sinopsis": "Three college slackers fake a friend's kidnapping to help her escape her strict father. The plan works... until it meets a stranger-than-fiction reality.",
+   "poster": "https://image.tmdb.org/t/p/w342/aTq2buNLJzGl5JYyIyE0Zdkm4ES.jpg",
+   "reparto": [
+    {
+     "nombre": "Roopesh Shetty",
+     "foto": null
+    },
+    {
+     "nombre": "Bhavana",
+     "foto": "https://image.tmdb.org/t/p/w185/yUyyqZTi2qbIYSget6n9Ll5Z2aS.jpg"
+    },
+    {
+     "nombre": "Sumanth Shailendra",
+     "foto": "https://image.tmdb.org/t/p/w185/rf3MV3J4ar0qQp9GxZRfOQFmyH4.jpg"
+    },
+    {
+     "nombre": "Kavitha Gowda",
+     "foto": null
+    },
+    {
+     "nombre": "Pawan Kumar",
+     "foto": "https://image.tmdb.org/t/p/w185/AlcjBeU5GfuwqS3OZFfwivbnvzX.jpg"
+    },
+    {
+     "nombre": "Vijay Chendur",
+     "foto": null
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "11573",
+   "titulo": "Dragon Ball Super: Broly",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-24",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Ciencia ficción",
+    "Animación"
+   ],
+   "imdb": 7.2,
+   "rt": 84,
+   "duracion": "1 h 39 min",
+   "sinopsis": "La paz ha regresado una vez más a la Tierra después del Torneo de Poder. Tras descubrir que en los diferentes universos hay seres increíblemente poderosos que aún no ha visto, Goku tiene intención de seguir entrenando para hacerse aún más fuerte. Entonces, un día, un Saiyan llamado Broly al que nunca antes han visto se presenta ante Goku y Vegeta.",
+   "poster": "https://image.tmdb.org/t/p/w342/6JilEC1SON8tWIRHcdJzf4uVBpX.jpg",
+   "reparto": [
+    {
+     "nombre": "Masako Nozawa",
+     "foto": "https://image.tmdb.org/t/p/w185/jxbXdejmPoiKnNoQz7Dkb80qC26.jpg"
+    },
+    {
+     "nombre": "Aya Hisakawa",
+     "foto": "https://image.tmdb.org/t/p/w185/5asVy8H7VSDQKVdURubT0QHjsld.jpg"
+    },
+    {
+     "nombre": "Ryo Horikawa",
+     "foto": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
+    },
+    {
+     "nombre": "Toshio Furukawa",
+     "foto": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
+    },
+    {
+     "nombre": "Takeshi Kusao",
+     "foto": "https://image.tmdb.org/t/p/w185/gDiYLUdl9zXXJmhE0bAuB1Jm3FJ.jpg"
+    },
+    {
+     "nombre": "Ryusei Nakao",
+     "foto": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=1GtIJsvIFAQ",
+   "temporadas_det": []
+  },
+  {
+   "id": "2413",
+   "titulo": "Barry Seal: el traficante",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-24",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia",
+    "Crimen",
+    "Drama"
+   ],
+   "imdb": 7.1,
+   "rt": 85,
+   "duracion": "1 h 55 min",
+   "sinopsis": "Basada en la vida real de Barry Seal, un expiloto que se convirtió en un importante narcotraficante en el cartel de Medellín y que acabó siendo reclutado por la CIA y el departamento de inteligencia de la DEA.",
+   "poster": "https://image.tmdb.org/t/p/w342/i9jahD3uR2B4CPmJAsfeRvmzV0U.jpg",
+   "reparto": [
+    {
+     "nombre": "Tom Cruise",
+     "foto": "https://image.tmdb.org/t/p/w185/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg"
+    },
+    {
+     "nombre": "Domhnall Gleeson",
+     "foto": "https://image.tmdb.org/t/p/w185/a63BgOBKzJ9XPaLFyu7u5Ge3REG.jpg"
+    },
+    {
+     "nombre": "Sarah Wright",
+     "foto": "https://image.tmdb.org/t/p/w185/kdD4FLJdoe0qpQPSOJCYhfUW72x.jpg"
+    },
+    {
+     "nombre": "Jesse Plemons",
+     "foto": "https://image.tmdb.org/t/p/w185/v6WBJbm02mfzLhs8zeUzFRDtoly.jpg"
+    },
+    {
+     "nombre": "Caleb Landry Jones",
+     "foto": "https://image.tmdb.org/t/p/w185/8M5lPHrERwAIfWK56RkH30FOjhV.jpg"
+    },
+    {
+     "nombre": "Lola Kirke",
+     "foto": "https://image.tmdb.org/t/p/w185/xXEBb9OoET7SgtkSmh1XtMs5YKC.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=q7XZk91GpuE",
+   "temporadas_det": []
+  },
+  {
+   "id": "1373",
+   "titulo": "Moulin Rouge",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-24",
+   "genero": "Drama",
+   "generos": [
+    "Drama",
+    "Romance",
+    "Música"
+   ],
+   "imdb": 7.5,
+   "rt": 75,
+   "duracion": "2 h 07 min",
+   "sinopsis": "París, alrededor de 1900. El mundo ha sido conquistado por la revolución de Bohemia. Satine, la estrella más rutilante del Moulin Rouge, encandila a toda la ciudad con sus bailes llenos de sensualidad y su enorme belleza. Atrapada entre el amor de Christian, un joven escritor, y la obsesión del duque, lucha por hacer realidad su sueño de convertirse en actriz. Pero, en un mundo en el que vale todo excepto enamorarse, nada es fácil.",
+   "poster": "https://image.tmdb.org/t/p/w342/hE7ovWkqKzPmgrXZhLRIA20Hx6F.jpg",
+   "reparto": [
+    {
+     "nombre": "Ewan McGregor",
+     "foto": "https://image.tmdb.org/t/p/w185/q2UDxfwWnmXTB7khOUF3J9puBVP.jpg"
+    },
+    {
+     "nombre": "Nicole Kidman",
+     "foto": "https://image.tmdb.org/t/p/w185/zR2319gcYHvCJTVQahxnSPfWEBN.jpg"
+    },
+    {
+     "nombre": "John Leguizamo",
+     "foto": "https://image.tmdb.org/t/p/w185/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg"
+    },
+    {
+     "nombre": "Jim Broadbent",
+     "foto": "https://image.tmdb.org/t/p/w185/jTyvGwwR1NFpvgDhcmuWZCM241w.jpg"
+    },
+    {
+     "nombre": "Richard Roxburgh",
+     "foto": "https://image.tmdb.org/t/p/w185/de1XpxnOuW4v4fFWFEjmBqmHaRf.jpg"
+    },
+    {
+     "nombre": "Garry McDonald",
+     "foto": "https://image.tmdb.org/t/p/w185/h5cMwoi2OK0BWhqX5tBHKlC348k.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=LVLjp3_MQIw",
+   "temporadas_det": []
+  },
+  {
+   "id": "33657",
+   "titulo": "Nancy Drew y la Escalera Escondida",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-24",
+   "genero": "Crimen",
+   "generos": [
+    "Crimen",
+    "Familia",
+    "Misterio"
+   ],
+   "imdb": 5.8,
+   "rt": 76,
+   "duracion": "1 h 29 min",
+   "sinopsis": "Nancy (Sophia Lillis), una extraña que trata de encajar en el nuevo ambiente en el que se mueve, trata de resolver un misterio con la ayuda de sus amigos al mismo tiempo que busca su lugar en la comunidad donde ahora reside.",
+   "poster": "https://image.tmdb.org/t/p/w342/gDNMhESCe0iXP2YLZD3cEmi8Edj.jpg",
+   "reparto": [
+    {
+     "nombre": "Sophia Lillis",
+     "foto": "https://image.tmdb.org/t/p/w185/4jUkLBBhGnFi6LymePzWVw4oVFa.jpg"
+    },
+    {
+     "nombre": "Sam Trammell",
+     "foto": "https://image.tmdb.org/t/p/w185/nt4uogoUsX3gR3kUcxuEZzsonep.jpg"
+    },
+    {
+     "nombre": "Andrew Matthew Welch",
+     "foto": "https://image.tmdb.org/t/p/w185/yhl001SQhneO88WSQR5vAxcct2h.jpg"
+    },
+    {
+     "nombre": "Linda Lavin",
+     "foto": "https://image.tmdb.org/t/p/w185/tHaiiQH5UKVA5fGbjzwe6hh1Rwc.jpg"
+    },
+    {
+     "nombre": "Zoë Renee",
+     "foto": "https://image.tmdb.org/t/p/w185/vCtY7RFbeTa38mAwiHU5jWVI871.jpg"
+    },
+    {
+     "nombre": "Mackenzie Graham",
+     "foto": "https://image.tmdb.org/t/p/w185/csNWF0DuiyeeQeg7UwKHinSghND.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=YSOHx0vEpmA",
+   "temporadas_det": []
+  },
+  {
    "id": "67346",
    "titulo": "Todo es relativo",
    "tipo": "p",
@@ -4384,1018 +4263,6 @@
    "temporadas_det": []
   },
   {
-   "id": "14626421",
-   "titulo": "Lucha de Antojos",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "",
-   "generos": [],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 temporada, 1 episodios",
-   "sinopsis": "Ocho chefs de Ciudad de México compiten en la calle, para enfrentarse a los titanes de la comida callejera por el mejor antojo. Pelean el título de Lucha de antojos.",
-   "poster": "https://image.tmdb.org/t/p/w342/y2736UBO6cL4updal60uVRHwwPG.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2024-09-19"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "25919740",
-   "titulo": "Learn to Draw",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "",
-   "generos": [],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 temporada, 1 episodios",
-   "sinopsis": "Simple step-by-step instructions for children on how to draw artwork and cartoons from start to finish.",
-   "poster": "https://image.tmdb.org/t/p/w342/5ldfhQ80lbWn9YDSZS6YeKgFMZs.jpg",
-   "reparto": [
-    {
-     "nombre": "Einstein Kristiansen",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2013-02-12"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "86852",
-   "titulo": "Vampira",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia",
-    "Terror"
-   ],
-   "imdb": 4.6,
-   "rt": null,
-   "duracion": "1 h 28 min",
-   "sinopsis": "El viejo Conde Drácula (Niven) busca el tipo de sangre correcto para revivir a su finada esposa (Graves)",
-   "poster": "https://image.tmdb.org/t/p/w342/s3xnVtBdDlpNpo3qAseI4B4zUGG.jpg",
-   "reparto": [
-    {
-     "nombre": "David Niven",
-     "foto": "https://image.tmdb.org/t/p/w185/ioW2DU6T2HPvTdqUSaLLQmGPb38.jpg"
-    },
-    {
-     "nombre": "Teresa Graves",
-     "foto": "https://image.tmdb.org/t/p/w185/n8sIo8FIb1Hjt5I6NK7f9ZJt48I.jpg"
-    },
-    {
-     "nombre": "Peter Bayliss",
-     "foto": null
-    },
-    {
-     "nombre": "Jennie Linden",
-     "foto": "https://image.tmdb.org/t/p/w185/5KAogzkBXypKHg35SvieepoqtsE.jpg"
-    },
-    {
-     "nombre": "Nicky Henson",
-     "foto": "https://image.tmdb.org/t/p/w185/18gu6746pKAq2N2GCnitjNmhSWB.jpg"
-    },
-    {
-     "nombre": "Linda Hayden",
-     "foto": "https://image.tmdb.org/t/p/w185/A9EaMD8bH4APcc5riupvxFUpjov.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=KrxVxbCZndo",
-   "temporadas_det": []
-  },
-  {
-   "id": "25895566",
-   "titulo": "Say Yes To The Dress: Lancashire",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Reality",
-   "generos": [
-    "Reality"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "3 temporadas, 40 episodios",
-   "sinopsis": "Ava Rose Hamilton is an award-winning bridal boutique in the heart of the countryside in Lancashire, England. Super-stylist Gok Wan is on hand with the dedicated consultants to help nervous brides find the perfect wedding gown.",
-   "poster": "https://image.tmdb.org/t/p/w342/BUWHiuL5npZQbBNRmIdgvES5FB.jpg",
-   "reparto": [
-    {
-     "nombre": "Gok Wan",
-     "foto": "https://image.tmdb.org/t/p/w185/5E28DJXRrmWrQpPnadlPScMXk5a.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2019-03-22"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2019-03-29"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2019-04-05"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2019-04-12"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2019-04-19"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2019-04-26"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2019-05-03"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2019-05-10"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2019-05-17"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2019-05-24"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2019-10-25"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2019-11-01"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2019-11-08"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2019-11-15"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2019-11-22"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2019-11-29"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2019-12-06"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2019-12-13"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2020-04-10"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2020-04-17"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2020-04-24"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2020-05-01"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2020-05-08"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2020-05-15"
-      },
-      {
-       "n": 15,
-       "t": "Episodio 15",
-       "f": "2020-09-04"
-      },
-      {
-       "n": 16,
-       "t": "Episodio 16",
-       "f": "2020-09-11"
-      },
-      {
-       "n": 17,
-       "t": "Episodio 17",
-       "f": "2020-09-18"
-      },
-      {
-       "n": 18,
-       "t": "Episodio 18",
-       "f": "2020-09-25"
-      },
-      {
-       "n": 19,
-       "t": "Episodio 19",
-       "f": "2020-10-02"
-      },
-      {
-       "n": 20,
-       "t": "Episodio 20",
-       "f": "2020-10-09"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2021-07-30"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2021-08-06"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2021-08-13"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2021-08-20"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2021-08-27"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2021-09-03"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2021-09-10"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2021-09-17"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2021-09-24"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2021-10-01"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "95961",
-   "titulo": "Lo contrario al amor",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia",
-    "Romance"
-   ],
-   "imdb": 5.3,
-   "rt": null,
-   "duracion": "1 h 45 min",
-   "sinopsis": "Merce y Raúl se conocen después de varios fracasos amorosos, se enamoran e inevitablemente se ven de nuevo abocados a repetir de nuevo la historia tantas veces vivida, tras la primera fase romántica se da paso al miedo, al control, la dependencia, el intento de cambiar al otro y adaptarlo a mí…, algo enfermizo, algo que nada tiene que ver con el amor, es justo lo contrario al amor.",
-   "poster": "https://image.tmdb.org/t/p/w342/42uEz0kPiM9fXgtHN0nQUYF9Niy.jpg",
-   "reparto": [
-    {
-     "nombre": "Hugo Silva",
-     "foto": "https://image.tmdb.org/t/p/w185/aMhffSrBefGQstniOtsJf3kEfNH.jpg"
-    },
-    {
-     "nombre": "Adriana Ugarte",
-     "foto": "https://image.tmdb.org/t/p/w185/bn7tsAI8Ot0wb85v5pLp7QJ7SRB.jpg"
-    },
-    {
-     "nombre": "Álex Barahona",
-     "foto": "https://image.tmdb.org/t/p/w185/ipPcnzE49tXPYLDWLqEKfo2ejkg.jpg"
-    },
-    {
-     "nombre": "Rubén Sanz",
-     "foto": "https://image.tmdb.org/t/p/w185/b3zskm4TAbA79j4hOMagIYkbIM2.jpg"
-    },
-    {
-     "nombre": "Guadalupe Lancho",
-     "foto": "https://image.tmdb.org/t/p/w185/AmA3TWWxbZ2ucyhpcyx58Dpxg6B.jpg"
-    },
-    {
-     "nombre": "Kiti Mánver",
-     "foto": "https://image.tmdb.org/t/p/w185/1hMLpxmw3HP6yx6LtH0UgMiFGmA.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=7cdKdgyeyXE",
-   "temporadas_det": []
-  },
-  {
-   "id": "19910659",
-   "titulo": "First Dates",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Reality",
-   "generos": [
-    "Reality"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "5 temporadas, 84 episodios",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/oAURqj0VCC9iCMbd5TQcAt0hJmH.jpg",
-   "reparto": [
-    {
-     "nombre": "Bram van Geert",
-     "foto": "https://image.tmdb.org/t/p/w185/jMyBRy9t4gsu9lhDFJpHTHjMtHg.jpg"
-    },
-    {
-     "nombre": "Ferdy Motallebi",
-     "foto": "https://image.tmdb.org/t/p/w185/xjvXnDXz8HHKMQ9EtGV0BSdT1JE.jpg"
-    },
-    {
-     "nombre": "Leena van Loon",
-     "foto": "https://image.tmdb.org/t/p/w185/vrdSeGRqxgfPzyDYHsPrIighGOX.jpg"
-    },
-    {
-     "nombre": "Katelen Perez T'Seyen",
-     "foto": "https://image.tmdb.org/t/p/w185/ypg5FNXQ5lbNfutxJLQ4ZCNM9pN.jpg"
-    },
-    {
-     "nombre": "Gingia Kaniki Masengo",
-     "foto": "https://image.tmdb.org/t/p/w185/v2iqIJ8iEMn4bO0B0IQYnsG2ZPM.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2020-03-05"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2020-03-09"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2020-03-12"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2020-03-16"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2020-03-19"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2020-03-23"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2020-03-26"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2020-03-30"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2020-04-02"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2020-04-06"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2020-04-09"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2020-04-16"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2020-04-20"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2020-04-23"
-      },
-      {
-       "n": 15,
-       "t": "Episodio 15",
-       "f": "2020-04-27"
-      },
-      {
-       "n": 16,
-       "t": "Episodio 16",
-       "f": "2020-04-30"
-      },
-      {
-       "n": 17,
-       "t": "Episodio 17",
-       "f": "2020-05-04"
-      },
-      {
-       "n": 18,
-       "t": "Episodio 18",
-       "f": "2020-05-07"
-      },
-      {
-       "n": 19,
-       "t": "Episodio 19",
-       "f": "2020-05-11"
-      },
-      {
-       "n": 20,
-       "t": "Episodio 20",
-       "f": "2020-05-14"
-      },
-      {
-       "n": 21,
-       "t": "Episodio 21",
-       "f": "2020-05-18"
-      },
-      {
-       "n": 22,
-       "t": "Episodio 22",
-       "f": "2020-05-21"
-      },
-      {
-       "n": 23,
-       "t": "Episodio 23",
-       "f": "2020-05-28"
-      },
-      {
-       "n": 24,
-       "t": "Episodio 24",
-       "f": "2020-06-04"
-      },
-      {
-       "n": 25,
-       "t": "Episodio 25",
-       "f": "2020-06-11"
-      },
-      {
-       "n": 26,
-       "t": "Episodio 26",
-       "f": "2020-06-18"
-      },
-      {
-       "n": 27,
-       "t": "Episodio 27",
-       "f": "2021-01-07"
-      },
-      {
-       "n": 28,
-       "t": "Episodio 28",
-       "f": "2021-02-01"
-      },
-      {
-       "n": 29,
-       "t": "Episodio 29",
-       "f": "2021-02-04"
-      },
-      {
-       "n": 30,
-       "t": "Episodio 30",
-       "f": "2021-02-08"
-      },
-      {
-       "n": 31,
-       "t": "Episodio 31",
-       "f": "2021-02-15"
-      },
-      {
-       "n": 32,
-       "t": "Episodio 32",
-       "f": "2021-02-18"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2020-11-23"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2020-11-24"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2020-11-26"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2020-11-30"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2020-12-01"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2020-12-03"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2020-12-07"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2020-12-08"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2020-12-10"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2020-12-14"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2020-12-15"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2020-12-17"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2020-12-21"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2020-12-22"
-      },
-      {
-       "n": 15,
-       "t": "Episodio 15",
-       "f": "2020-12-23"
-      },
-      {
-       "n": 16,
-       "t": "Episodio 16",
-       "f": "2020-12-28"
-      },
-      {
-       "n": 17,
-       "t": "Episodio 17",
-       "f": "2020-12-29"
-      },
-      {
-       "n": 18,
-       "t": "Episodio 18",
-       "f": "2021-01-01"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2021-10-21"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2021-11-23"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2021-11-30"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2021-12-07"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2021-12-27"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2021-12-28"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2021-12-29"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2022-01-02"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2021-12-30"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2022-01-03"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2022-01-04"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2022-01-05"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2022-01-06"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2022-01-10"
-      },
-      {
-       "n": 15,
-       "t": "Episodio 15",
-       "f": "2022-01-17"
-      },
-      {
-       "n": 16,
-       "t": "Episodio 16",
-       "f": "2022-01-24"
-      },
-      {
-       "n": 17,
-       "t": "Episodio 17",
-       "f": "2022-01-31"
-      },
-      {
-       "n": 18,
-       "t": "Episodio 18",
-       "f": "2022-02-07"
-      },
-      {
-       "n": 19,
-       "t": "Episodio 19",
-       "f": "2022-02-14"
-      },
-      {
-       "n": 20,
-       "t": "Episodio 20",
-       "f": "2022-02-21"
-      },
-      {
-       "n": 21,
-       "t": "Episodio 21",
-       "f": "2022-02-28"
-      },
-      {
-       "n": 22,
-       "t": "Episodio 22",
-       "f": "2022-03-07"
-      },
-      {
-       "n": 23,
-       "t": "Episodio 23",
-       "f": "2022-03-14"
-      },
-      {
-       "n": 24,
-       "t": "Episodio 24",
-       "f": "2022-03-21"
-      },
-      {
-       "n": 25,
-       "t": "Episodio 25",
-       "f": "2022-04-04"
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2023-09-02"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2023-09-09"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2023-09-16"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2023-09-23"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2023-09-30"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2023-10-07"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2025-10-04"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2025-10-11"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2025-10-18"
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "eps": []
-    }
-   ]
-  },
-  {
-   "id": "364495",
-   "titulo": "Tunisie 2045",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Familia"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/6Ks1VzNf8LOXH3SElN4BYrp5XiA.jpg",
-   "reparto": [
-    {
-     "nombre": "Nabiha Akkari",
-     "foto": "https://image.tmdb.org/t/p/w185/oXJ9SkpRZ62vMVfSal411BsyhMg.jpg"
-    },
-    {
-     "nombre": "Julien Hérichon",
-     "foto": "https://image.tmdb.org/t/p/w185/lL3FU3miv44v5OLrh0JOLmW4Jm8.jpg"
-    },
-    {
-     "nombre": "Raphaël Schach",
-     "foto": null
-    },
-    {
-     "nombre": "Lya Oussadit-Lessert",
-     "foto": "https://image.tmdb.org/t/p/w185/mqFkzFrMxqdmmzqey28toy6Dfc0.jpg"
-    },
-    {
-     "nombre": "Mourad Bouffelgha",
-     "foto": null
-    },
-    {
-     "nombre": "Rachid Djaz",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "83659",
-   "titulo": "In My Room",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": 5.8,
-   "rt": 80,
-   "duracion": "1 h 59 min",
-   "sinopsis": "Armin es un hombre que se está haciendo demasiado viejo y no es realmente feliz, pero no puede imaginar vivir una vida diferente. Una mañana se despierta: el mundo se ve igual que siempre, pero la humanidad ha desaparecido.",
-   "poster": "https://image.tmdb.org/t/p/w342/4P6aTLHUJv6lTavzMkZYWMSEakv.jpg",
-   "reparto": [
-    {
-     "nombre": "Hans Löw",
-     "foto": "https://image.tmdb.org/t/p/w185/eu2VBm55a9aQNKEtFY9qKGm5ya5.jpg"
-    },
-    {
-     "nombre": "Elena Radonicich",
-     "foto": "https://image.tmdb.org/t/p/w185/xgmsh9xgsELIuHNwVOmUTxeoriC.jpg"
-    },
-    {
-     "nombre": "Michael Wittenborn",
-     "foto": "https://image.tmdb.org/t/p/w185/9GEmghNGmJ8h3BrbUeHXLyEROqm.jpg"
-    },
-    {
-     "nombre": "Emma Bading",
-     "foto": "https://image.tmdb.org/t/p/w185/poQW3xdy6XhebW7bjIYtx9gHlM0.jpg"
-    },
-    {
-     "nombre": "Kathrin Resetarits",
-     "foto": null
-    },
-    {
-     "nombre": "Ruth Bickelhaupt",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=n2c54FIVauA",
-   "temporadas_det": []
-  },
-  {
-   "id": "387162",
-   "titulo": "Il fagotto",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "",
-   "generos": [],
-   "imdb": null,
-   "rt": null,
-   "duracion": "15 min",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/pRaNbKgX2yx8Nme3vxDq6VP7k1V.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "25908695",
-   "titulo": "BLUR: A HuMech Story",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Ciencia ficción",
-   "generos": [
-    "Ciencia ficción",
-    "Suspense"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "9 min",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/uHOi55O6lvkFWx6w4x7N8UNaivw.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
    "id": "24600749",
    "titulo": "Frutos prohibidos",
    "tipo": "p",
@@ -5484,6 +4351,55 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=qdkpcsuPAhA",
+   "temporadas_det": []
+  },
+  {
+   "id": "24600794",
+   "titulo": "El gato con sombrero",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "new",
+   "fecha": "2026-12-21",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Fantasía",
+    "Comedia",
+    "Aventura",
+    "Familia"
+   ],
+   "imdb": 6.4,
+   "rt": 50,
+   "duracion": "1 h 48 min",
+   "sinopsis": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
+   "poster": "https://image.tmdb.org/t/p/w342/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
+   "reparto": [
+    {
+     "nombre": "Bill Hader",
+     "foto": "https://image.tmdb.org/t/p/w185/qyT50vQ9PQIEctE1IxDTEsBKstU.jpg"
+    },
+    {
+     "nombre": "Xochitl Gomez",
+     "foto": "https://image.tmdb.org/t/p/w185/q39DOx44YHrGF1h88R9HxRNZS3.jpg"
+    },
+    {
+     "nombre": "Tiago Martinez",
+     "foto": "https://image.tmdb.org/t/p/w185/hqbi17NIqvNmBhI2KiazHtdpS8j.jpg"
+    },
+    {
+     "nombre": "Matt Berry",
+     "foto": "https://image.tmdb.org/t/p/w185/1UCAuXgzQfeANlLnZFVSuq0OFhR.jpg"
+    },
+    {
+     "nombre": "Quinta Brunson",
+     "foto": "https://image.tmdb.org/t/p/w185/1oEdBc88XAN3Z9n2pdNvH1XIT71.jpg"
+    },
+    {
+     "nombre": "Bowen Yang",
+     "foto": "https://image.tmdb.org/t/p/w185/qzjyaEe7jjLaKSmzQ2dmtcjyCpe.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
    "temporadas_det": []
   },
   {
@@ -5665,6 +4581,150 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=l5Luvr9TRRc",
+   "temporadas_det": []
+  },
+  {
+   "id": "14625514",
+   "titulo": "Los tipos malos 2",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "new",
+   "fecha": "2026-12-22",
+   "genero": "Familia",
+   "generos": [
+    "Familia",
+    "Comedia",
+    "Crimen",
+    "Aventura",
+    "Animación",
+    "Acción"
+   ],
+   "imdb": 7.1,
+   "rt": 88,
+   "duracion": "1 h 44 min",
+   "sinopsis": "Un genial equipo de animales que no respetan la ley, los ahora muy reformados Tipos Malos, se esfuerzan (mucho, muchísimo) en ser buenos, pero se ven envueltos involuntariamente en un golpe de envergadura mundial planeado por un inesperado grupo de criminales: las Tipas Malas.",
+   "poster": "https://image.tmdb.org/t/p/w342/mZmnKDhIS2yNmtfzde5vtdCYzBF.jpg",
+   "reparto": [
+    {
+     "nombre": "Sam Rockwell",
+     "foto": "https://image.tmdb.org/t/p/w185/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg"
+    },
+    {
+     "nombre": "Marc Maron",
+     "foto": "https://image.tmdb.org/t/p/w185/xzRBK8hR6693VQWmr3Wx2UVoA5P.jpg"
+    },
+    {
+     "nombre": "Awkwafina",
+     "foto": "https://image.tmdb.org/t/p/w185/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg"
+    },
+    {
+     "nombre": "Craig Robinson",
+     "foto": "https://image.tmdb.org/t/p/w185/mTyTrOWUSOBJMOlDpnd4OYx7FlJ.jpg"
+    },
+    {
+     "nombre": "Anthony Ramos",
+     "foto": "https://image.tmdb.org/t/p/w185/gCeRfH3aetIpZwKxe8Wl4ZYcQg5.jpg"
+    },
+    {
+     "nombre": "Zazie Beetz",
+     "foto": "https://image.tmdb.org/t/p/w185/sgxzT54GnvgeMnOZgpQQx9csAdd.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=PnUcgVUuYjs",
+   "temporadas_det": []
+  },
+  {
+   "id": "14625735",
+   "titulo": "Nadie 2",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "new",
+   "fecha": "2026-12-22",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Suspense",
+    "Crimen"
+   ],
+   "imdb": 6.4,
+   "rt": 76,
+   "duracion": "1 h 29 min",
+   "sinopsis": "Cuatro años después de enfrentarse involuntariamente a la mafia rusa, Hutch Mansell sigue intentando saldar una deuda de 30 millones de dólares con golpes a criminales internacionales. Agotado y distanciado de su familia, organiza unas vacaciones con su esposa e hijos en Plummerville, el lugar donde solía ir con su hermano de niño. Pero un pequeño altercado los convierte en el objetivo de un peligroso mafioso local y de su corrupto sheriff, poniendo en riesgo toda la familia.",
+   "poster": "https://image.tmdb.org/t/p/w342/qwdBh0102NX5fslXv3L9MSlXqKc.jpg",
+   "reparto": [
+    {
+     "nombre": "Bob Odenkirk",
+     "foto": "https://image.tmdb.org/t/p/w185/rF0Lb6SBhGSTvjRffmlKRSeI3jE.jpg"
+    },
+    {
+     "nombre": "Connie Nielsen",
+     "foto": "https://image.tmdb.org/t/p/w185/gSQ3O3PJ6ly6nT63joOtfZyscFP.jpg"
+    },
+    {
+     "nombre": "John Ortiz",
+     "foto": "https://image.tmdb.org/t/p/w185/o2SOFI53N6Gv5S3fDEBNbeimbzY.jpg"
+    },
+    {
+     "nombre": "Colin Hanks",
+     "foto": "https://image.tmdb.org/t/p/w185/iljyDSiJRcwJL8QXQZ2WTyU1wh5.jpg"
+    },
+    {
+     "nombre": "RZA",
+     "foto": "https://image.tmdb.org/t/p/w185/2PVYCKXb1X3PLawJNoYGLN1x0In.jpg"
+    },
+    {
+     "nombre": "Colin Salmon",
+     "foto": "https://image.tmdb.org/t/p/w185/mLlAU6Zl2MIL5znp5UHdX3sVTN7.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UGOvEad8qd4",
+   "temporadas_det": []
+  },
+  {
+   "id": "14625401",
+   "titulo": "Jurassic World: El renacer",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "new",
+   "fecha": "2026-12-22",
+   "genero": "Ciencia ficción",
+   "generos": [
+    "Ciencia ficción",
+    "Aventura",
+    "Acción"
+   ],
+   "imdb": 5.9,
+   "rt": 50,
+   "duracion": "2 h 13 min",
+   "sinopsis": "Cinco años después de los eventos de \"Dominion\", la ecología del planeta ha demostrado ser insoportable para los dinosaurios, donde los pocos que quedan viven aislados en las regiones ecuatoriales. Zora Bennett es contratada para dirigir a un equipo de especialistas cuyo objetivo es conseguir el material genético de las tres criaturas más grandes, las cuales tienen en su ADN la clave para fabricar un medicamento que aportará grandes beneficios a la humanidad. Pero la operación se cruzará con una familia cuyo barco volcó y todos acabarán en una isla prohibida ocupada por dinosaurios de numerosas especies, donde tendrán que hacer lo imposible para sobrevivir.",
+   "poster": "https://image.tmdb.org/t/p/w342/2sbGd7kDhMicDkT097FR9a2JyGU.jpg",
+   "reparto": [
+    {
+     "nombre": "Scarlett Johansson",
+     "foto": "https://image.tmdb.org/t/p/w185/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
+    },
+    {
+     "nombre": "Mahershala Ali",
+     "foto": "https://image.tmdb.org/t/p/w185/j0c8X3ieYolm9UgOMDV4Ty5kf5M.jpg"
+    },
+    {
+     "nombre": "Jonathan Bailey",
+     "foto": "https://image.tmdb.org/t/p/w185/i9m6JsYKQot3kbMMFsvbEuFarvq.jpg"
+    },
+    {
+     "nombre": "Rupert Friend",
+     "foto": "https://image.tmdb.org/t/p/w185/aMOUdXtTlqtscPumbuvfcH1JB42.jpg"
+    },
+    {
+     "nombre": "Manuel García-Rulfo",
+     "foto": "https://image.tmdb.org/t/p/w185/54Rk1hKfNdNKGHQMnONDGmNtUv3.jpg"
+    },
+    {
+     "nombre": "Luna Blaise",
+     "foto": "https://image.tmdb.org/t/p/w185/y4GIzipFLyC90WcA27XRrokggYR.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=2ZhB-YO5Tnk",
    "temporadas_det": []
   },
   {
@@ -8065,6 +7125,51 @@
      ]
     }
    ]
+  },
+  {
+   "id": "8954773",
+   "titulo": "El juicio del perro",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "upcoming",
+   "fecha": "2027-01-01",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia"
+   ],
+   "imdb": 5.9,
+   "rt": null,
+   "duracion": "1 h 20 min",
+   "sinopsis": "Avril, una joven abogada especializada en la defensa de los animales, está dispuesta a todo para salvar a su cliente, un perro reincidente, de la pena capital. Entre la creencia en la justicia y las crecientes dificultades para soportar el desprecio de los humanos por los animales, es este perro quien ayudará a Avril a aceptar su complejidad humana",
+   "poster": "https://image.tmdb.org/t/p/w342/527ZIC1SSQF9zbLfB7RItgCxgGb.jpg",
+   "reparto": [
+    {
+     "nombre": "Laetitia Dosch",
+     "foto": "https://image.tmdb.org/t/p/w185/s9wBXnRUiBC4HvRX0r70wEtZWvU.jpg"
+    },
+    {
+     "nombre": "François Damiens",
+     "foto": "https://image.tmdb.org/t/p/w185/agHzt46feTHdFK9YdgRjmnqFUtS.jpg"
+    },
+    {
+     "nombre": "Jean-Pascal Zadi",
+     "foto": "https://image.tmdb.org/t/p/w185/wkI3RmKxNMtxNBOfSpgMgQsR53K.jpg"
+    },
+    {
+     "nombre": "Anne Dorval",
+     "foto": "https://image.tmdb.org/t/p/w185/qepLsxlg2p5qai1y2bwI2zUM5iz.jpg"
+    },
+    {
+     "nombre": "Anabela Moreira",
+     "foto": "https://image.tmdb.org/t/p/w185/s8PnfdqEMQKhC22exGYh9MYOcUa.jpg"
+    },
+    {
+     "nombre": "Tom Fiszelson",
+     "foto": null
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=SpkZScQfRtE",
+   "temporadas_det": []
   }
  ]
 }
