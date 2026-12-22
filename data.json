@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T00:15:38+00:00",
+ "generado": "2026-12-22T13:45:08+00:00",
  "pais": "ES",
  "items": [
   {
@@ -3321,6 +3321,54 @@
    ]
   },
   {
+   "id": "14625884",
+   "titulo": "Cómo entrenar a tu dragón",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-23",
+   "genero": "Fantasía",
+   "generos": [
+    "Fantasía",
+    "Familia",
+    "Acción",
+    "Aventura"
+   ],
+   "imdb": 7.7,
+   "rt": 78,
+   "duracion": "2 h 05 min",
+   "sinopsis": "En la escarpada isla de Mema, donde vikingos y dragones han sido enemigos acérrimos durante generaciones, Hipo se desmarca desafiando siglos de tradición cuando entabla amistad con Desdentao, un temido dragón Furia Nocturna. Su insólito vínculo revela la verdadera naturaleza de los dragones y desafía los cimientos de la sociedad vikinga.",
+   "poster": "https://image.tmdb.org/t/p/w342/9Zr7ZyiMpgMhhxJQi1tQJp9LGho.jpg",
+   "reparto": [
+    {
+     "nombre": "Mason Thames",
+     "foto": "https://image.tmdb.org/t/p/w185/SfoR8rDtlacuxAHa3mRUfHChEf.jpg"
+    },
+    {
+     "nombre": "Nico Parker",
+     "foto": "https://image.tmdb.org/t/p/w185/gt0NJClVSCPCEfcPgcLj3f85uLa.jpg"
+    },
+    {
+     "nombre": "Gerard Butler",
+     "foto": "https://image.tmdb.org/t/p/w185/i54XoxYieuff2w6MwyfwVUBvmR0.jpg"
+    },
+    {
+     "nombre": "Nick Frost",
+     "foto": "https://image.tmdb.org/t/p/w185/2CHS4t6miNGLgMQAjhFqb4fFuKS.jpg"
+    },
+    {
+     "nombre": "Gabriel Howell",
+     "foto": "https://image.tmdb.org/t/p/w185/u3PTI9FlrpGFZVMoHXZZBiYWMCl.jpg"
+    },
+    {
+     "nombre": "Julian Dennison",
+     "foto": "https://image.tmdb.org/t/p/w185/zSFwaT2osi7D2G0vFetub4yCDwi.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=OWEq2Pf8qpk",
+   "temporadas_det": []
+  },
+  {
    "id": "24162",
    "titulo": "Las aventuras de Tadeo Jones",
    "tipo": "p",
@@ -3411,54 +3459,6 @@
     }
    ],
    "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "14625884",
-   "titulo": "Cómo entrenar a tu dragón",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-23",
-   "genero": "Fantasía",
-   "generos": [
-    "Fantasía",
-    "Familia",
-    "Acción",
-    "Aventura"
-   ],
-   "imdb": 7.7,
-   "rt": 78,
-   "duracion": "2 h 05 min",
-   "sinopsis": "En la escarpada isla de Mema, donde vikingos y dragones han sido enemigos acérrimos durante generaciones, Hipo se desmarca desafiando siglos de tradición cuando entabla amistad con Desdentao, un temido dragón Furia Nocturna. Su insólito vínculo revela la verdadera naturaleza de los dragones y desafía los cimientos de la sociedad vikinga.",
-   "poster": "https://image.tmdb.org/t/p/w342/9Zr7ZyiMpgMhhxJQi1tQJp9LGho.jpg",
-   "reparto": [
-    {
-     "nombre": "Mason Thames",
-     "foto": "https://image.tmdb.org/t/p/w185/SfoR8rDtlacuxAHa3mRUfHChEf.jpg"
-    },
-    {
-     "nombre": "Nico Parker",
-     "foto": "https://image.tmdb.org/t/p/w185/gt0NJClVSCPCEfcPgcLj3f85uLa.jpg"
-    },
-    {
-     "nombre": "Gerard Butler",
-     "foto": "https://image.tmdb.org/t/p/w185/i54XoxYieuff2w6MwyfwVUBvmR0.jpg"
-    },
-    {
-     "nombre": "Nick Frost",
-     "foto": "https://image.tmdb.org/t/p/w185/2CHS4t6miNGLgMQAjhFqb4fFuKS.jpg"
-    },
-    {
-     "nombre": "Gabriel Howell",
-     "foto": "https://image.tmdb.org/t/p/w185/u3PTI9FlrpGFZVMoHXZZBiYWMCl.jpg"
-    },
-    {
-     "nombre": "Julian Dennison",
-     "foto": "https://image.tmdb.org/t/p/w185/zSFwaT2osi7D2G0vFetub4yCDwi.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=OWEq2Pf8qpk",
    "temporadas_det": []
   },
   {
@@ -4012,348 +4012,6 @@
    "temporadas_det": []
   },
   {
-   "id": "67346",
-   "titulo": "Todo es relativo",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Romance",
-   "generos": [
-    "Romance",
-    "Comedia",
-    "Drama"
-   ],
-   "imdb": 5.3,
-   "rt": 10,
-   "duracion": "1 h 25 min",
-   "sinopsis": "Cuando Harry, un estudiante graduado de Nueva York, conoce a Grace, se enamora inmediatamente de ella. Con ayuda de algunas trucos de seducción, consigue enamorarla, pero cuando le presenta a sus padres, un secreto compartido convierte su mundo en una pesadilla viviente.",
-   "poster": "https://image.tmdb.org/t/p/w342/frVEZwXCdrmcxM6G7rn5VTJtTwf.jpg",
-   "reparto": [
-    {
-     "nombre": "Connie Nielsen",
-     "foto": "https://image.tmdb.org/t/p/w185/gSQ3O3PJ6ly6nT63joOtfZyscFP.jpg"
-    },
-    {
-     "nombre": "Jonathan Sadowski",
-     "foto": "https://image.tmdb.org/t/p/w185/xjH9R0xBes13OZ7H3rjrghCwQDj.jpg"
-    },
-    {
-     "nombre": "Sara Paxton",
-     "foto": "https://image.tmdb.org/t/p/w185/DWrjFhjSLY4EFanCMKNPrUmP2p.jpg"
-    },
-    {
-     "nombre": "Al Thompson",
-     "foto": "https://image.tmdb.org/t/p/w185/yAuaq0kczwOwbnSG9jB9wxKjcJ1.jpg"
-    },
-    {
-     "nombre": "David Aaron Baker",
-     "foto": "https://image.tmdb.org/t/p/w185/8wAIPBB1F0u04PmYLZVd2t8r9bf.jpg"
-    },
-    {
-     "nombre": "Liz Fye",
-     "foto": "https://image.tmdb.org/t/p/w185/ykgFvve5WqqjqdeirK1EZQrtvdY.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=vxyRGF9ZxIo",
-   "temporadas_det": []
-  },
-  {
-   "id": "347716",
-   "titulo": "Arsenal: Season Review 2007-2008",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": 4.6,
-   "rt": null,
-   "duracion": "1 h 47 min",
-   "sinopsis": "A kindly elephant discovers a civilisation living on a speck of dust and protects them from those who don't believe they exist. Based on the classic and beloved story from Dr. Seuss.",
-   "poster": "https://image.tmdb.org/t/p/w342/dFB0tJfGnn3NN376EpKDQqnIYig.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "145105",
-   "titulo": "Hot Thrills and Warm Chills",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": 3.7,
-   "rt": null,
-   "duracion": "1 h 09 min",
-   "sinopsis": "Rita Alexander stars as the towering gang leader of a trio of hoodlum gals looking to make one last big score, run away with a mess of diamonds and live the dream in paradise. An eccentric gem from Texas wildcard director Dale Berry, underscored by a relentlessly brilliant Perez Prado soundtrack.",
-   "poster": "https://image.tmdb.org/t/p/w342/coD9WOx7paOlNYuKdBIKYspl9QE.jpg",
-   "reparto": [
-    {
-     "nombre": "Rita Alexander",
-     "foto": "https://image.tmdb.org/t/p/w185/nzUBNNNo3aMqhZI8Ldo4hznCnVR.jpg"
-    },
-    {
-     "nombre": "Lorna Maitland",
-     "foto": "https://image.tmdb.org/t/p/w185/w2ZQbdKzEPs32wPY95FuxjtSsOF.jpg"
-    },
-    {
-     "nombre": "Susan Branson",
-     "foto": null
-    },
-    {
-     "nombre": "Bubbles Cash",
-     "foto": null
-    },
-    {
-     "nombre": "Jeane Manson",
-     "foto": "https://image.tmdb.org/t/p/w185/tiKuxInucOfdkzwmqot7pCkta1r.jpg"
-    },
-    {
-     "nombre": "Dale Berry",
-     "foto": "https://image.tmdb.org/t/p/w185/lX273l1r3DjYs7JFwRmcQudPWYS.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=JnNe61UZsdM",
-   "temporadas_det": []
-  },
-  {
-   "id": "137620",
-   "titulo": "The Girls on F Street",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Fantasía",
-   "generos": [
-    "Fantasía",
-    "Aventura",
-    "Drama",
-    "Suspense"
-   ],
-   "imdb": 5.0,
-   "rt": null,
-   "duracion": "1 h 09 min",
-   "sinopsis": "Saul Resnick’s sole film is a quirky quickie ripe with sexploitation sleaze. An experimental grindhouse with an avant-garde streak, The Maidens of Fetish Street perversely plays with early 60s S&M iconography and off-the-cuff quips in 20s L.A. It’s quick, it’s freaky, and it’s a lot of fun too!",
-   "poster": "https://image.tmdb.org/t/p/w342/zSwqmL3dQMJIqpVnI4Ko0MUJ2R9.jpg",
-   "reparto": [
-    {
-     "nombre": "Ken McCormick",
-     "foto": null
-    },
-    {
-     "nombre": "Toni Lee Oliver",
-     "foto": null
-    },
-    {
-     "nombre": "Nick Nickerson",
-     "foto": null
-    },
-    {
-     "nombre": "Althea Currier",
-     "foto": "https://image.tmdb.org/t/p/w185/rln3s3GdcqKhD8gEASVKLCuLmbc.jpg"
-    },
-    {
-     "nombre": "Kellie Everts",
-     "foto": null
-    },
-    {
-     "nombre": "Barbara Nordin",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "41999",
-   "titulo": "El riesgo del vértigo",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Crimen",
-   "generos": [
-    "Crimen",
-    "Drama"
-   ],
-   "imdb": 4.0,
-   "rt": null,
-   "duracion": "1 h 30 min",
-   "sinopsis": "En un descapotable van tres personas que son estafadores profesionales que se sirven del tráfico de drogas para ganar dinero. Se dirigen a un aislado almacén, en el que les espera un hombre para venderles cocaína por valor de 50.000 dólares. Se respira peligro. uno de los hombres dispara al vendedor. En ese instante, sospechosamente aparece la policía y lo acribilla.",
-   "poster": "https://image.tmdb.org/t/p/w342/hye4kGAemSqesH3uUJtTDRBVxVo.jpg",
-   "reparto": [
-    {
-     "nombre": "Michael Biehn",
-     "foto": "https://image.tmdb.org/t/p/w185/9oFLsADWQm2TvU8XzLIzBbjdMkU.jpg"
-    },
-    {
-     "nombre": "Sarah Trigger",
-     "foto": "https://image.tmdb.org/t/p/w185/f1I9f9ELzfTaLceBzd7Oqcf06PI.jpg"
-    },
-    {
-     "nombre": "Nicolas Cage",
-     "foto": "https://image.tmdb.org/t/p/w185/y1RtezurZYveYkVNRht7CwEgSYY.jpg"
-    },
-    {
-     "nombre": "James Coburn",
-     "foto": "https://image.tmdb.org/t/p/w185/9GApjInyrVvjnTAr652C1aViPqZ.jpg"
-    },
-    {
-     "nombre": "Peter Fonda",
-     "foto": "https://image.tmdb.org/t/p/w185/dgorN06SQ9ZNL2NY3I7BNxg93lc.jpg"
-    },
-    {
-     "nombre": "Charlie Sheen",
-     "foto": "https://image.tmdb.org/t/p/w185/5DnU2XmVuirDASc6HT5tTUKrK9Y.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=gqvrcT3A0co",
-   "temporadas_det": []
-  },
-  {
-   "id": "27864431",
-   "titulo": "La casa del paraíso",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-19",
-   "genero": "Suspense",
-   "generos": [
-    "Suspense"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 56 min",
-   "sinopsis": "Un grupo de personas, hombres y mujeres, viven voluntariamente encerrados en una extraña mansión, propiedad de un hombre misterioso que ejerce sobre ellos una dominante influencia relacionada con el pasado de cada uno. Con la llegada de Victoria, una bella muchacha, se desencadenan las pasiones y represiones contenidas durante muchos años.",
-   "poster": "https://image.tmdb.org/t/p/w342/50hPJ2zOR7wm8qwaRPUGnWM4Wi1.jpg",
-   "reparto": [
-    {
-     "nombre": "Victoria Abril",
-     "foto": "https://image.tmdb.org/t/p/w185/eXI42Fp7MIGHxEzmAX20I94CZi6.jpg"
-    },
-    {
-     "nombre": "Tina Sainz",
-     "foto": "https://image.tmdb.org/t/p/w185/1tfzmb2fanB4nBxVkiN0gruPKK.jpg"
-    },
-    {
-     "nombre": "Emiliano Redondo",
-     "foto": "https://image.tmdb.org/t/p/w185/olSEIxcV2KTIOaAyxQZhLrXi0VD.jpg"
-    },
-    {
-     "nombre": "Hilda Vera",
-     "foto": "https://image.tmdb.org/t/p/w185/9nnHT0lRnVM71dSRNEZgAwRjww4.jpg"
-    },
-    {
-     "nombre": "Perla Vonasek",
-     "foto": null
-    },
-    {
-     "nombre": "Gustavo Rodríguez",
-     "foto": "https://image.tmdb.org/t/p/w185/cOhClTKEz2gdCq49cYMw2nnWc9B.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "24600749",
-   "titulo": "Frutos prohibidos",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-20",
-   "genero": "Terror",
-   "generos": [
-    "Terror",
-    "Comedia"
-   ],
-   "imdb": 5.3,
-   "rt": 76,
-   "duracion": "1 h 43 min",
-   "sinopsis": "Apple, empleada de Free Eden, dirige en secreto una secta de brujas en el sótano de la tienda del centro comercial después del horario laboral, junto con sus compañeras Cherry y Fig. Cuando Pumpkin, una nueva empleada, desafía su hermandad performativa, las mujeres se ven obligadas a enfrentarse a sus propios venenos o sucumbir a un destino sangriento.",
-   "poster": "https://image.tmdb.org/t/p/w342/pZG0K87VVRVV7JegK4dH9Q8oPOY.jpg",
-   "reparto": [
-    {
-     "nombre": "Lili Reinhart",
-     "foto": "https://image.tmdb.org/t/p/w185/q7PKggT9XjQGeUd6aI3ftrkCnt1.jpg"
-    },
-    {
-     "nombre": "Alexandra Shipp",
-     "foto": "https://image.tmdb.org/t/p/w185/98AfO5NSqWnlhIxjSg08gGYdxUG.jpg"
-    },
-    {
-     "nombre": "Victoria Pedretti",
-     "foto": "https://image.tmdb.org/t/p/w185/lzGbKFIBdecraIkofCB6YAOg1VR.jpg"
-    },
-    {
-     "nombre": "Lola Tung",
-     "foto": "https://image.tmdb.org/t/p/w185/gnkrdZniagAbZQcYSoYcADKOQMg.jpg"
-    },
-    {
-     "nombre": "Siddharth Sharma",
-     "foto": "https://image.tmdb.org/t/p/w185/g1Sk0hNgeRcjcsaoTPh1j8BZiXm.jpg"
-    },
-    {
-     "nombre": "Emma Chamberlain",
-     "foto": "https://image.tmdb.org/t/p/w185/rSNxhMvEDRezrGeiOHGVG8nmNci.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=0nyUCq9k7_0",
-   "temporadas_det": []
-  },
-  {
-   "id": "18431917",
-   "titulo": "Incautado: La lucha de Amanda Ogle",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-20",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": 6.4,
-   "rt": 77,
-   "duracion": "1 h 45 min",
-   "sinopsis": "Amanda Ogle vive en las calles de Seattle, refugiada en su viejo Toyota Camry. Cuando le roban el coche y las autoridades lo envían al depósito, se ve atrapada en una larga y desgastante lucha contra una burocracia tan implacable como indiferente. Lo que empieza como un intento desesperado por recuperar su único hogar termina convirtiéndose en un conmovedor relato sobre la resistencia, la dignidad y la fuerza de una mujer decidida a hacerse oír frente a un sistema que parece haberla olvidado.",
-   "poster": "https://image.tmdb.org/t/p/w342/brdQS2cD3kfxXncwuBYJmrBrRZF.jpg",
-   "reparto": [
-    {
-     "nombre": "Rose Byrne",
-     "foto": "https://image.tmdb.org/t/p/w185/wR8YZlrewVW2FixRBrJcxaXU3R1.jpg"
-    },
-    {
-     "nombre": "Dominic Sessa",
-     "foto": "https://image.tmdb.org/t/p/w185/tSRLahrkA3iHJmKjkh3R2ZBFIQN.jpg"
-    },
-    {
-     "nombre": "Octavia Spencer",
-     "foto": "https://image.tmdb.org/t/p/w185/zDGydyM1fmvNWzQlTAns9IZjNxT.jpg"
-    },
-    {
-     "nombre": "Ariana DeBose",
-     "foto": "https://image.tmdb.org/t/p/w185/sPJo4F7NxllcPD1oSi6uh9OpAyj.jpg"
-    },
-    {
-     "nombre": "Demi Lovato",
-     "foto": "https://image.tmdb.org/t/p/w185/t2rk0O0C31ZLpKjmEOQgTQcDcR8.jpg"
-    },
-    {
-     "nombre": "Simon Rex",
-     "foto": "https://image.tmdb.org/t/p/w185/swlyh3YQoaB4OAgVi6NSdojVeyZ.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=qdkpcsuPAhA",
-   "temporadas_det": []
-  },
-  {
    "id": "24600794",
    "titulo": "El gato con sombrero",
    "tipo": "p",
@@ -4403,184 +4061,171 @@
    "temporadas_det": []
   },
   {
-   "id": "27300199",
-   "titulo": "Frisco King",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-21",
-   "genero": "Crimen",
-   "generos": [
-    "Crimen",
-    "Drama",
-    "Comedia"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 temporada, 8 episodios",
-   "sinopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-   "poster": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-   "reparto": [
-    {
-     "nombre": "Samuel L. Jackson",
-     "foto": "https://image.tmdb.org/t/p/w185/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg"
-    },
-    {
-     "nombre": "Asa Germann",
-     "foto": "https://image.tmdb.org/t/p/w185/ggtAKelkVGw5jAhcuZDN5QA2ntI.jpg"
-    },
-    {
-     "nombre": "Kai Caster",
-     "foto": "https://image.tmdb.org/t/p/w185/nxsuGKOCMt76OetH6J0txStYGjY.jpg"
-    },
-    {
-     "nombre": "Savanna Gann",
-     "foto": "https://image.tmdb.org/t/p/w185/blu3hhK2fV0XOjcm4Lq7d7LsG0Z.jpg"
-    },
-    {
-     "nombre": "Lilah Pate",
-     "foto": "https://image.tmdb.org/t/p/w185/3b7iVk86SRKrOL0FETBUVf6AKIl.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=s3EPaBCzwXM",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2026-12-18"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2026-12-18"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2026-12-25"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2027-01-01"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2027-01-08"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2027-01-15"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2027-01-22"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2027-01-29"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "25487092",
-   "titulo": "George Michael: The Faith Tour",
+   "id": "18542592",
+   "titulo": "Eddington",
    "tipo": "p",
    "plataforma": "prime",
    "estado": "new",
-   "fecha": "2026-12-21",
-   "genero": "Música",
+   "fecha": "2026-12-22",
+   "genero": "Western",
    "generos": [
-    "Música",
-    "Documental"
+    "Western",
+    "Comedia",
+    "Crimen"
    ],
-   "imdb": 5.7,
-   "rt": null,
-   "duracion": "1 h 41 min",
-   "sinopsis": "This previously unseen concert film captures George Michael at the height of his creative power during the record-breaking Faith Tour. Captured on 35mm film in 1988 and expertly restored and remastered, the film transforms a defining cultural moment into a spectacular cinema experience. An original short film by Mary McCartney opens the feature, using newly discovered audio and imagery.",
-   "poster": "https://image.tmdb.org/t/p/w342/eUGdToeZasqb8FRbTgezietxfW2.jpg",
+   "imdb": 6.5,
+   "rt": 69,
+   "duracion": "2 h 28 min",
+   "sinopsis": "En mayo de 2020, la disputa entre el sheriff de un pequeño pueblo y su alcalde prende un auténtico polvorín al enfrentar a los vecinos de Eddington, Nuevo México.",
+   "poster": "https://image.tmdb.org/t/p/w342/2uB5UFi0ZMpFglg0QhMAVKCf27X.jpg",
    "reparto": [
     {
-     "nombre": "George Michael",
-     "foto": "https://image.tmdb.org/t/p/w185/97ZAoQtREhnQJ7VM5013SAAhOXu.jpg"
+     "nombre": "Joaquin Phoenix",
+     "foto": "https://image.tmdb.org/t/p/w185/u38k3hQBDwNX0VA22aQceDp9Iyv.jpg"
     },
     {
-     "nombre": "Deon Estus",
-     "foto": "https://image.tmdb.org/t/p/w185/A73vnCqWpB3SHRqcFkMAziTg0ss.jpg"
+     "nombre": "Deirdre O'Connell",
+     "foto": "https://image.tmdb.org/t/p/w185/6RYdyHbJxheX9aCwRg2bhPIIFrv.jpg"
     },
     {
-     "nombre": "Moyes Lucas",
-     "foto": "https://image.tmdb.org/t/p/w185/aOfJqHMerXt2U9COdLBEExDoGeF.jpg"
+     "nombre": "Emma Stone",
+     "foto": "https://image.tmdb.org/t/p/w185/cZ8a3QvAnj2cgcgVL6g4XaqPzpL.jpg"
     },
     {
-     "nombre": "Carlos Rios",
-     "foto": "https://image.tmdb.org/t/p/w185/w7AQC2ISBRTyIZHg8AHnv6Wz0pc.jpg"
+     "nombre": "Micheal Ward",
+     "foto": "https://image.tmdb.org/t/p/w185/fnVDz5q9Vtocm2VY5tU3voP6RxG.jpg"
     },
     {
-     "nombre": "Tony Patler",
-     "foto": "https://image.tmdb.org/t/p/w185/4uz4JNZEIi624xWtXGw6aTUmrWY.jpg"
+     "nombre": "Pedro Pascal",
+     "foto": "https://image.tmdb.org/t/p/w185/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
     },
     {
-     "nombre": "Andy Hamilton",
-     "foto": "https://image.tmdb.org/t/p/w185/bUFpjkMXbYUfYsKO47jL748PSUH.jpg"
+     "nombre": "Cameron Mann",
+     "foto": "https://image.tmdb.org/t/p/w185/3sc89h2GBEM7DfhXtohc0nIgPCU.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=H_NwyHRY9yk",
+   "trailer": "https://www.youtube.com/watch?v=DlJWC3XG4HQ",
    "temporadas_det": []
   },
   {
-   "id": "25032665",
-   "titulo": "Operación Teherán",
+   "id": "27526803",
+   "titulo": "Marcha das Onças",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "new",
+   "fecha": "2026-12-22",
+   "genero": "Documental",
+   "generos": [
+    "Documental"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 h 15 min",
+   "sinopsis": "In the Pantanal wetlands, a prowl of jaguars must protect their lineage as natural threats and humans endanger their home in this wildlife documentary.",
+   "poster": "https://image.tmdb.org/t/p/w342/bx23rldO3MwXvouP337iuzSJIpf.jpg",
+   "reparto": [
+    {
+     "nombre": "Fernanda Torres",
+     "foto": "https://image.tmdb.org/t/p/w185/dkxdADNwbM7ZLQK5YBNeKBqVJNM.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "24600669",
+   "titulo": "Ha-Chan, ¡vuelve a bailar!",
    "tipo": "p",
    "plataforma": "prime",
    "estado": "new",
-   "fecha": "2026-12-21",
-   "genero": "Acción",
+   "fecha": "2026-12-22",
+   "genero": "Comedia",
    "generos": [
-    "Acción",
-    "Suspense"
+    "Comedia",
+    "Drama",
+    "Romance"
    ],
-   "imdb": 5.0,
-   "rt": null,
-   "duracion": "2 h 22 min",
-   "sinopsis": "Tras el final de la guerra en Afganistán, un grupo de exoperadores de la CIA se han quedado marcados por la violencia, el abandono y la culpa. Sin patria ni propósitos a corto plazo, aceptan una última misión y viajan a Teherán para llevar a cabo un golpe arriesgado e ilegal que podría ser su opción para perdonarse a sí mismos o para acabar del todo. Mientras el pasado los persigue y la desconfianza entre ellos va en aumento, la operación se transforma en una prueba moral en la que tendrán que decidir si ser soldados obedientes o son hombres dispuestos a recuperar el control de sus vidas.",
-   "poster": "https://image.tmdb.org/t/p/w342/5uB1PWP3QHEcgMXKChsaYmtTUkQ.jpg",
+   "imdb": 5.8,
+   "rt": 91,
+   "duracion": "2 h 02 min",
+   "sinopsis": "A Haru y Luis les encanta competir en el mundo del baile de salón de Tokio pero, tras una tragedia, Haru se aísla. Cuando sus amigos la convencen de volver a los ensayos, se enamora perdidamente del nuevo instructor.",
+   "poster": "https://image.tmdb.org/t/p/w342/niryOJeRn32PSDaOZZgQGh8VZXg.jpg",
    "reparto": [
     {
-     "nombre": "Zachary Levi",
-     "foto": "https://image.tmdb.org/t/p/w185/1W8L3kEMMPF9umT3ZGaNIiCYKfZ.jpg"
+     "nombre": "Rinko Kikuchi",
+     "foto": "https://image.tmdb.org/t/p/w185/lv4UuorZtC37VaFAHO205u4lS73.jpg"
     },
     {
-     "nombre": "Liam Neeson",
-     "foto": "https://image.tmdb.org/t/p/w185/sRLev3wJioBgun3ZoeAUFpkLy0D.jpg"
+     "nombre": "Alberto Guerra",
+     "foto": "https://image.tmdb.org/t/p/w185/aqckvbjXVGeFlx27FJevoby9WBM.jpg"
     },
     {
-     "nombre": "Wes Chatham",
-     "foto": "https://image.tmdb.org/t/p/w185/lFoUyX8FZs3XvUWWItCm2ezvAEs.jpg"
+     "nombre": "Alejandro Edda",
+     "foto": "https://image.tmdb.org/t/p/w185/zqCvFCY9kWd3AkVv5Brwi7pZJ9W.jpg"
     },
     {
-     "nombre": "Titus Welliver",
-     "foto": "https://image.tmdb.org/t/p/w185/3hTwn7Maktr6ONq1VvfqyRacjiv.jpg"
+     "nombre": "YOU",
+     "foto": "https://image.tmdb.org/t/p/w185/dTlCW7FOwVF1kbV1c7OLWXosL0Y.jpg"
     },
     {
-     "nombre": "Navid Negahban",
-     "foto": "https://image.tmdb.org/t/p/w185/pWi5tINf4mDvTYbNKZDJPODYKra.jpg"
+     "nombre": "吉田羊",
+     "foto": "https://image.tmdb.org/t/p/w185/3grR0n3XfGyv6nSB35LjjvKfmCI.jpg"
     },
     {
-     "nombre": "Annet Mahendru",
-     "foto": "https://image.tmdb.org/t/p/w185/kEeokLN5vJsOdKSEFaN36qlzCRa.jpg"
+     "nombre": "Damián Alcázar",
+     "foto": "https://image.tmdb.org/t/p/w185/6IAlrZ2yXubmmVaRsF7fdaP3N7C.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=l5Luvr9TRRc",
+   "trailer": "https://www.youtube.com/watch?v=Ik4lJmXgR6U",
+   "temporadas_det": []
+  },
+  {
+   "id": "9792955",
+   "titulo": "Miraculous World: Las Aventuras de Ladybug en Londres, la carrera contra el tiempo",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "new",
+   "fecha": "2026-12-22",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Familia",
+    "Acción",
+    "Aventura",
+    "Fantasía"
+   ],
+   "imdb": 5.8,
+   "rt": null,
+   "duracion": "50 min",
+   "sinopsis": "Para salvar el futuro de un terrible destino, Marinette se convierte en Chronobug y se alía con Bunnyx para derrotar a un misterioso adversario que viaja a través del tiempo. ¿Quién es este nuevo supervillano y por qué está obsesionado con descubrir la identidad secreta de superheroína de Marinette? ¡La única esperanza de Marinette es derrotar a su nuevo oponente para evitar el fin de Ladybug y del tiempo!",
+   "poster": "https://image.tmdb.org/t/p/w342/gdZ4REoGYhUk4OoN9bqY2U1xykm.jpg",
+   "reparto": [
+    {
+     "nombre": "Anouck Hautbois",
+     "foto": "https://image.tmdb.org/t/p/w185/yHBoYywjBecWuzI9ir2LKBzliRP.jpg"
+    },
+    {
+     "nombre": "Marie Nonnenmacher",
+     "foto": "https://image.tmdb.org/t/p/w185/hDnrMOYbEFmaxm2yngxy3gpd3Hy.jpg"
+    },
+    {
+     "nombre": "Benjamin Bollen",
+     "foto": "https://image.tmdb.org/t/p/w185/v39WarohjEdNCexiM5wF6CCMwG1.jpg"
+    },
+    {
+     "nombre": "Clara Soares",
+     "foto": "https://image.tmdb.org/t/p/w185/nPBty1OeKBVbM5EDWmwPHQpmY9Z.jpg"
+    },
+    {
+     "nombre": "Marie Chevalot",
+     "foto": "https://image.tmdb.org/t/p/w185/tHvk1jTWad3kb27c2v0zN0T2eFz.jpg"
+    },
+    {
+     "nombre": "Antoine Tomé",
+     "foto": "https://image.tmdb.org/t/p/w185/2rxz83TmtO2rHJuabTMkbIFCtqx.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=-0-C4mBsIkM",
    "temporadas_det": []
   },
   {
@@ -4725,77 +4370,6 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=2ZhB-YO5Tnk",
-   "temporadas_det": []
-  },
-  {
-   "id": "27526803",
-   "titulo": "Marcha das Onças",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-22",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 15 min",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/bx23rldO3MwXvouP337iuzSJIpf.jpg",
-   "reparto": [
-    {
-     "nombre": "Fernanda Torres",
-     "foto": "https://image.tmdb.org/t/p/w185/dkxdADNwbM7ZLQK5YBNeKBqVJNM.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "5092",
-   "titulo": "Richard Jewell",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-22",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Historia"
-   ],
-   "imdb": 7.4,
-   "rt": null,
-   "duracion": "2 h 11 min",
-   "sinopsis": "Richard Jewell era un guardia de seguridad en los Juegos Olímpicos de Atlanta 1996, el cual descubrió una mochila con explosivos en su interior y evitó un número mayor de víctimas al ayudar a evacuar el área poco antes de que se produjera el estallido. En un principio se le presentó como un héroe cuya intervención salvó vidas, pero posteriormente Jewell pasó a ser considerado el sospechoso número uno y fue investigado como presunto culpable.",
-   "poster": "https://image.tmdb.org/t/p/w342/5rI1qPAtkFOzl5aiIwuwSOzn48S.jpg",
-   "reparto": [
-    {
-     "nombre": "Paul Walter Hauser",
-     "foto": "https://image.tmdb.org/t/p/w185/hXjjbYg1Ah8mFf5ZcaakyXzDKMx.jpg"
-    },
-    {
-     "nombre": "Jon Hamm",
-     "foto": "https://image.tmdb.org/t/p/w185/mrXE5fZbEDPc7BEE5G21J6qrwzi.jpg"
-    },
-    {
-     "nombre": "Kathy Bates",
-     "foto": "https://image.tmdb.org/t/p/w185/3MsayDvY73uXGVbCFHyy1ABTacV.jpg"
-    },
-    {
-     "nombre": "Sam Rockwell",
-     "foto": "https://image.tmdb.org/t/p/w185/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg"
-    },
-    {
-     "nombre": "Olivia Wilde",
-     "foto": "https://image.tmdb.org/t/p/w185/uNJOdMesDWGiv5Y3O10D2Axu3Es.jpg"
-    },
-    {
-     "nombre": "Nina Arianda",
-     "foto": "https://image.tmdb.org/t/p/w185/5vGdet2Gg7XPRgs0OvCrSwAk8QX.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=GZSrgY7r5Sc",
    "temporadas_det": []
   },
   {
@@ -7169,6 +6743,98 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=SpkZScQfRtE",
+   "temporadas_det": []
+  },
+  {
+   "id": "114762",
+   "titulo": "La gran juventud",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "upcoming",
+   "fecha": "2027-01-01",
+   "genero": "Drama",
+   "generos": [
+    "Drama",
+    "Comedia"
+   ],
+   "imdb": 6.0,
+   "rt": null,
+   "duracion": "2 h 06 min",
+   "sinopsis": "A fines de la década de 1980, Stella, Victor, Adèle y Etienne tienen 20 años. Realizan el examen de ingreso a la famosa escuela de interpretación creada por Patrice Chéreau y Pierre Romans en el Théâtre des Amandiers de Nanterre. Lanzados a toda velocidad a la vida, la pasión y el amor. Juntos vivirán un momento crucial en sus vidas, pero también sus primeras grandes tragedias.",
+   "poster": "https://image.tmdb.org/t/p/w342/kH1rOzSQuRurtTMmlpP8VfTZZMf.jpg",
+   "reparto": [
+    {
+     "nombre": "Nadia Tereszkiewicz",
+     "foto": "https://image.tmdb.org/t/p/w185/cbJq5zdczVesD6huBCgG7UhXWeA.jpg"
+    },
+    {
+     "nombre": "Sofiane Bennacer",
+     "foto": null
+    },
+    {
+     "nombre": "Louis Garrel",
+     "foto": "https://image.tmdb.org/t/p/w185/iKJ1SL0im6tJVnE777HNLX2kUeG.jpg"
+    },
+    {
+     "nombre": "Micha Lescot",
+     "foto": "https://image.tmdb.org/t/p/w185/sKEi3DKXvgKVUObbAEQpYqo5L1l.jpg"
+    },
+    {
+     "nombre": "Clara Bretheau",
+     "foto": "https://image.tmdb.org/t/p/w185/6HNE2yH2THzfQaoOE4iCaYea1Pj.jpg"
+    },
+    {
+     "nombre": "Noham Edje",
+     "foto": "https://image.tmdb.org/t/p/w185/pu7LvX6MHYCBqo0wIaMrgrOQN0.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=fR5E5XkPvLk",
+   "temporadas_det": []
+  },
+  {
+   "id": "2519",
+   "titulo": "Invasión a la Tierra",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "upcoming",
+   "fecha": "2027-01-04",
+   "genero": "Ciencia ficción",
+   "generos": [
+    "Ciencia ficción",
+    "Acción"
+   ],
+   "imdb": 5.8,
+   "rt": null,
+   "duracion": "1 h 56 min",
+   "sinopsis": "Durante años ha habido casos documentados de avistamientos de OVNIS en todo el mundo. Pero en 2011, lo que hasta ese momento eran simples avistamientos resulta una terrible realidad cuando la Tierra es atacada por fuerzas desconocidas. Mientras todos son testigos de cómo caen las grandes ciudades del mundo, Los Ángeles se convierte en el último bastión de la humanidad en una batalla que nadie esperaba. Un sargento de la Marina (Aaron Eckhart) y su división son los que tendrán que definir los límites frente a un enemigo como jamás se habían encontrado.",
+   "poster": "https://image.tmdb.org/t/p/w342/ioU6K3KSbrPAVJ8J6FqyOmjuqGJ.jpg",
+   "reparto": [
+    {
+     "nombre": "Aaron Eckhart",
+     "foto": "https://image.tmdb.org/t/p/w185/5EFQvRHlpP1Iaw2e6vjOaBny6DV.jpg"
+    },
+    {
+     "nombre": "Ramón Rodríguez",
+     "foto": "https://image.tmdb.org/t/p/w185/1gobmVevxCWVhV7s6J2B0oWPDZj.jpg"
+    },
+    {
+     "nombre": "Will Rothhaar",
+     "foto": "https://image.tmdb.org/t/p/w185/8bylyPdPgxlPPbiC2Qv3ZodAcMT.jpg"
+    },
+    {
+     "nombre": "Michael Peña",
+     "foto": "https://image.tmdb.org/t/p/w185/afs4PCiwn8LR93a10drULLVeVLo.jpg"
+    },
+    {
+     "nombre": "Bridget Moynahan",
+     "foto": "https://image.tmdb.org/t/p/w185/7WuwRCcwtBmJZ64pNsLbwhQCEA4.jpg"
+    },
+    {
+     "nombre": "Noel Fisher",
+     "foto": "https://image.tmdb.org/t/p/w185/rBD5Iwt9WITaUKGk1oxSPLjjpm2.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=eFDq1K4ZTls",
    "temporadas_det": []
   }
  ]
