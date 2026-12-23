@@ -1,3324 +1,54 @@
 {
- "generado": "2026-12-22T22:52:24+00:00",
+ "generado": "2026-12-23T05:30:33+00:00",
  "pais": "ES",
  "items": [
   {
-   "id": "9296494",
-   "titulo": "El jockey",
+   "id": "14625884",
+   "titulo": "Cómo entrenar a tu dragón",
    "tipo": "p",
    "plataforma": "prime",
    "estado": "expiring",
-   "fecha": "2026-12-22",
-   "genero": "Comedia",
+   "fecha": "2026-12-23",
+   "genero": "Fantasía",
    "generos": [
-    "Comedia",
-    "Crimen",
-    "Drama"
-   ],
-   "imdb": 6.4,
-   "rt": 85,
-   "duracion": "1 h 37 min",
-   "sinopsis": "Narra la historia de Remo, el mejor jockey de su generación, cuyas adicciones, sin embargo, han ensombrecido poco a poco su gloria. Al igual que Abril, otra jockey que se debate entre tener un hijo o el atractivo de la fama, Remo se vincula con Sirena, un poderoso mafioso que le ha salvado la vida en el pasado. Remo tiene un accidente que mata a un valioso caballo y se pierde en las calles de Buenos Aires. Cuando Sirena lanza una persecución por toda la ciudad, Abril intenta encontrarlo antes de que sea demasiado tarde. Pero algo en Remo ha cambiado para siempre.",
-   "poster": "https://image.tmdb.org/t/p/w342/lDQYDhoScX4txsXacE4nG62pYdd.jpg",
-   "reparto": [
-    {
-     "nombre": "Nahuel Pérez Biscayart",
-     "foto": "https://image.tmdb.org/t/p/w185/27JLQmsKTwKO3WbIVJyBE4iI7za.jpg"
-    },
-    {
-     "nombre": "Úrsula Corberó",
-     "foto": "https://image.tmdb.org/t/p/w185/cmH8Z459tw9YkR61QfxlCSlZw9P.jpg"
-    },
-    {
-     "nombre": "Daniel Giménez Cacho",
-     "foto": "https://image.tmdb.org/t/p/w185/4sM4fbDAyjDcEcxRqVWpUF35IrL.jpg"
-    },
-    {
-     "nombre": "Mariana di Girolamo",
-     "foto": "https://image.tmdb.org/t/p/w185/li0q6nr0SvaBlTKxVUWXoGs4I0P.jpg"
-    },
-    {
-     "nombre": "Daniel Fanego",
-     "foto": "https://image.tmdb.org/t/p/w185/z71Gn5UcrY4KVnzXJClFEzMfUi9.jpg"
-    },
-    {
-     "nombre": "Osmar Núñez",
-     "foto": "https://image.tmdb.org/t/p/w185/scODqr97rvxp7m6QIAqVKvXznRZ.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=bKDPrhkG4LI",
-   "temporadas_det": []
-  },
-  {
-   "id": "1692412",
-   "titulo": "Posesión infernal: El despertar",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-22",
-   "genero": "Terror",
-   "generos": [
-    "Terror",
-    "Suspense"
-   ],
-   "imdb": 6.6,
-   "rt": 85,
-   "duracion": "1 h 36 min",
-   "sinopsis": "Historia de dos hermanas separadas cuyo reencuentro se ve interrumpido por el surgimiento de demonios poseedores de carne, empujándolos a una batalla por la supervivencia mientras se enfrentan a la versión de familia más aterradora que se pueda imaginar. Secuela de la trilogía original de 'Evil Dead'.",
-   "poster": "https://image.tmdb.org/t/p/w342/ioMtng0qHbwNjR1fuxYZsRf1kjm.jpg",
-   "reparto": [
-    {
-     "nombre": "Lily Sullivan",
-     "foto": "https://image.tmdb.org/t/p/w185/sLjxpxV2JX8k3k9VWoIPrzqlh5J.jpg"
-    },
-    {
-     "nombre": "Alyssa Sutherland",
-     "foto": "https://image.tmdb.org/t/p/w185/tPxURKufpOddRYTgg5FuBwNK4iT.jpg"
-    },
-    {
-     "nombre": "Morgan Davies",
-     "foto": "https://image.tmdb.org/t/p/w185/tRo3puQuNnfXtV0N6VAuSpSq5FB.jpg"
-    },
-    {
-     "nombre": "Gabrielle Echols",
-     "foto": "https://image.tmdb.org/t/p/w185/1f7Yk5VU2NsY5hZ4cqf4PxnZqdd.jpg"
-    },
-    {
-     "nombre": "Nell Fisher",
-     "foto": "https://image.tmdb.org/t/p/w185/2x3jmnaWn8usaozAXjf08jKcKlL.jpg"
-    },
-    {
-     "nombre": "Mark Mitchinson",
-     "foto": "https://image.tmdb.org/t/p/w185/dBnuglswEEKSQk6kxbSd6D1uS5j.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=sI2JcVku4Gk",
-   "temporadas_det": []
-  },
-  {
-   "id": "324",
-   "titulo": "Navy: Investigación criminal",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-22",
-   "genero": "Crimen",
-   "generos": [
-    "Crimen",
-    "Drama",
+    "Fantasía",
+    "Familia",
     "Acción",
     "Aventura"
    ],
    "imdb": 7.7,
-   "rt": null,
-   "duracion": "24 temporadas, 527 episodios",
-   "sinopsis": "Gibbs, agente especial del servicio de investigación criminal de la armada, dirige un equipo extravagante para resolver crímenes que van desde el terrorismo y el espionaje.",
-   "poster": "https://image.tmdb.org/t/p/w342/rkWK3hcCiFwtIhLYnTPKjcZwTTN.jpg",
+   "rt": 78,
+   "duracion": "2 h 05 min",
+   "sinopsis": "En la escarpada isla de Mema, donde vikingos y dragones han sido enemigos acérrimos durante generaciones, Hipo se desmarca desafiando siglos de tradición cuando entabla amistad con Desdentao, un temido dragón Furia Nocturna. Su insólito vínculo revela la verdadera naturaleza de los dragones y desafía los cimientos de la sociedad vikinga.",
+   "poster": "https://image.tmdb.org/t/p/w342/9Zr7ZyiMpgMhhxJQi1tQJp9LGho.jpg",
    "reparto": [
     {
-     "nombre": "Sean Murray",
-     "foto": "https://image.tmdb.org/t/p/w185/r1kuDqWZbPR35Y2Ab7wQi72fgVk.jpg"
+     "nombre": "Mason Thames",
+     "foto": "https://image.tmdb.org/t/p/w185/SfoR8rDtlacuxAHa3mRUfHChEf.jpg"
     },
     {
-     "nombre": "Michael Weatherly",
-     "foto": "https://image.tmdb.org/t/p/w185/o4UqLl3mx7SvFhr9xrpFv7VLpCS.jpg"
+     "nombre": "Nico Parker",
+     "foto": "https://image.tmdb.org/t/p/w185/gt0NJClVSCPCEfcPgcLj3f85uLa.jpg"
     },
     {
-     "nombre": "Wilmer Valderrama",
-     "foto": "https://image.tmdb.org/t/p/w185/ApA03vxxobrGauXmQ3LpGM5EKjD.jpg"
+     "nombre": "Gerard Butler",
+     "foto": "https://image.tmdb.org/t/p/w185/i54XoxYieuff2w6MwyfwVUBvmR0.jpg"
     },
     {
-     "nombre": "Katrina Law",
-     "foto": "https://image.tmdb.org/t/p/w185/y7LzCN8BaoPPSXDBo0UwPQ4UwSB.jpg"
+     "nombre": "Nick Frost",
+     "foto": "https://image.tmdb.org/t/p/w185/2CHS4t6miNGLgMQAjhFqb4fFuKS.jpg"
     },
     {
-     "nombre": "Brian Dietzen",
-     "foto": "https://image.tmdb.org/t/p/w185/6InzzajCfokI9a5nRLyuvpfdmXS.jpg"
+     "nombre": "Gabriel Howell",
+     "foto": "https://image.tmdb.org/t/p/w185/u3PTI9FlrpGFZVMoHXZZBiYWMCl.jpg"
     },
     {
-     "nombre": "Diona Reasonover",
-     "foto": "https://image.tmdb.org/t/p/w185/eor8QzQjERWozp1iv7Tgw6TYnAG.jpg"
+     "nombre": "Julian Dennison",
+     "foto": "https://image.tmdb.org/t/p/w185/zSFwaT2osi7D2G0vFetub4yCDwi.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=BhtDgn31XZo",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "El yanki",
-       "f": "2003-09-23"
-      },
-      {
-       "n": 2,
-       "t": "El paracaídas",
-       "f": "2003-09-30"
-      },
-      {
-       "n": 3,
-       "t": "Lobo de mar",
-       "f": "2003-10-07"
-      },
-      {
-       "n": 4,
-       "t": "Los inmortales",
-       "f": "2003-10-14"
-      },
-      {
-       "n": 5,
-       "t": "La maldición",
-       "f": "2003-10-28"
-      },
-      {
-       "n": 6,
-       "t": "En alta mar",
-       "f": "2003-11-04"
-      },
-      {
-       "n": 7,
-       "t": "El submarino",
-       "f": "2003-11-18"
-      },
-      {
-       "n": 8,
-       "t": "Mínima seguridad",
-       "f": "2003-11-25"
-      },
-      {
-       "n": 9,
-       "t": "Marine abatido",
-       "f": "2003-12-16"
-      },
-      {
-       "n": 10,
-       "t": "Dada por muerta",
-       "f": "2004-01-06"
-      },
-      {
-       "n": 11,
-       "t": "Veo veo",
-       "f": "2004-01-13"
-      },
-      {
-       "n": 12,
-       "t": "Mi otro pie izquierdo",
-       "f": "2004-02-03"
-      },
-      {
-       "n": 13,
-       "t": "El francotirador",
-       "f": "2004-02-10"
-      },
-      {
-       "n": 14,
-       "t": "El buen samaritano",
-       "f": "2004-02-17"
-      },
-      {
-       "n": 15,
-       "t": "Enigma",
-       "f": "2004-02-24"
-      },
-      {
-       "n": 16,
-       "t": "Bête noire",
-       "f": "2004-03-02"
-      },
-      {
-       "n": 17,
-       "t": "La verdad esta ahí fuera",
-       "f": "2004-03-16"
-      },
-      {
-       "n": 18,
-       "t": "El fugitivo",
-       "f": "2004-04-06"
-      },
-      {
-       "n": 19,
-       "t": "El muerto que habla",
-       "f": "2004-04-27"
-      },
-      {
-       "n": 20,
-       "t": "Desaparecido",
-       "f": "2004-05-04"
-      },
-      {
-       "n": 21,
-       "t": "Decisión dividida",
-       "f": "2004-05-11"
-      },
-      {
-       "n": 22,
-       "t": "El eslabón débil",
-       "f": "2004-05-18"
-      },
-      {
-       "n": 23,
-       "t": "El despertar",
-       "f": "2004-05-25"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "No ver la maldad",
-       "f": "2004-09-28"
-      },
-      {
-       "n": 2,
-       "t": "El club de las buenas esposas",
-       "f": "2004-10-05"
-      },
-      {
-       "n": 3,
-       "t": "Esfumado",
-       "f": "2004-10-12"
-      },
-      {
-       "n": 4,
-       "t": "Teniente desconocida",
-       "f": "2004-10-19"
-      },
-      {
-       "n": 5,
-       "t": "Depósito de huesos",
-       "f": "2004-10-26"
-      },
-      {
-       "n": 6,
-       "t": "Permiso terminal",
-       "f": "2004-11-16"
-      },
-      {
-       "n": 7,
-       "t": "Toque de queda",
-       "f": "2004-11-23"
-      },
-      {
-       "n": 8,
-       "t": "El corazón roto",
-       "f": "2004-11-30"
-      },
-      {
-       "n": 9,
-       "t": "Entrada forzada",
-       "f": "2004-12-07"
-      },
-      {
-       "n": 10,
-       "t": "Encadenados",
-       "f": "2004-12-14"
-      },
-      {
-       "n": 11,
-       "t": "Agua negra",
-       "f": "2005-01-11"
-      },
-      {
-       "n": 12,
-       "t": "Doppelgänger",
-       "f": "2005-01-18"
-      },
-      {
-       "n": 13,
-       "t": "Puzzle de carne",
-       "f": "2005-02-08"
-      },
-      {
-       "n": 14,
-       "t": "Testigo",
-       "f": "2005-02-15"
-      },
-      {
-       "n": 15,
-       "t": "Atrapado en una cinta",
-       "f": "2005-02-22"
-      },
-      {
-       "n": 16,
-       "t": "Estrella del Pop",
-       "f": "2005-03-01"
-      },
-      {
-       "n": 17,
-       "t": "Ojo por ojo",
-       "f": "2005-03-22"
-      },
-      {
-       "n": 18,
-       "t": "Cera para bikinis",
-       "f": "2005-03-29"
-      },
-      {
-       "n": 19,
-       "t": "Teoría de la conspiración",
-       "f": "2005-04-12"
-      },
-      {
-       "n": 20,
-       "t": "Célula roja",
-       "f": "2005-04-26"
-      },
-      {
-       "n": 21,
-       "t": "El héroe local",
-       "f": "2005-05-03"
-      },
-      {
-       "n": 22,
-       "t": "Sellado con un beso",
-       "f": "2005-05-10"
-      },
-      {
-       "n": 23,
-       "t": "Penumbra",
-       "f": "2005-05-24"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Matar a Ari 1",
-       "f": "2005-09-20"
-      },
-      {
-       "n": 2,
-       "t": "Matar a Ari 2",
-       "f": "2005-09-27"
-      },
-      {
-       "n": 3,
-       "t": "Juegos mentales",
-       "f": "2005-10-04"
-      },
-      {
-       "n": 4,
-       "t": "La guerra de plata",
-       "f": "2005-10-11"
-      },
-      {
-       "n": 5,
-       "t": "Cambio",
-       "f": "2005-10-18"
-      },
-      {
-       "n": 6,
-       "t": "La web vouyer",
-       "f": "2005-10-25"
-      },
-      {
-       "n": 7,
-       "t": "Código de honor",
-       "f": "2005-11-01"
-      },
-      {
-       "n": 8,
-       "t": "Bajo las mantas",
-       "f": "2005-11-08"
-      },
-      {
-       "n": 9,
-       "t": "Trampa",
-       "f": "2005-11-22"
-      },
-      {
-       "n": 10,
-       "t": "El novato",
-       "f": "2005-11-29"
-      },
-      {
-       "n": 11,
-       "t": "Comportamiento modelo",
-       "f": "2005-12-13"
-      },
-      {
-       "n": 12,
-       "t": "Encerrados",
-       "f": "2006-01-10"
-      },
-      {
-       "n": 13,
-       "t": "Engaño",
-       "f": "2006-01-17"
-      },
-      {
-       "n": 14,
-       "t": "Durmiente",
-       "f": "2006-01-24"
-      },
-      {
-       "n": 15,
-       "t": "El caso de la cabeza",
-       "f": "2006-02-07"
-      },
-      {
-       "n": 16,
-       "t": "Secretos de familia",
-       "f": "2006-02-28"
-      },
-      {
-       "n": 17,
-       "t": "Voraz",
-       "f": "2006-03-07"
-      },
-      {
-       "n": 18,
-       "t": "Cebo",
-       "f": "2006-03-14"
-      },
-      {
-       "n": 19,
-       "t": "Congelado",
-       "f": "2006-04-04"
-      },
-      {
-       "n": 20,
-       "t": "Intocable",
-       "f": "2006-04-18"
-      },
-      {
-       "n": 21,
-       "t": "Baño de sangre",
-       "f": "2006-04-25"
-      },
-      {
-       "n": 22,
-       "t": "Riesgo",
-       "f": "2006-05-02"
-      },
-      {
-       "n": 23,
-       "t": "Hiatus 1",
-       "f": "2006-05-09"
-      },
-      {
-       "n": 24,
-       "t": "Hiatus 2",
-       "f": "2006-05-16"
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Shalom",
-       "f": "2006-09-19"
-      },
-      {
-       "n": 2,
-       "t": "Fugado",
-       "f": "2006-09-26"
-      },
-      {
-       "n": 3,
-       "t": "Escogida",
-       "f": "2006-10-03"
-      },
-      {
-       "n": 4,
-       "t": "Fingiendo",
-       "f": "2006-10-10"
-      },
-      {
-       "n": 5,
-       "t": "Muerto y desenterrado",
-       "f": "2006-10-17"
-      },
-      {
-       "n": 6,
-       "t": "Caza de brujas",
-       "f": "2006-10-31"
-      },
-      {
-       "n": 7,
-       "t": "Explosión en la arena",
-       "f": "2006-11-07"
-      },
-      {
-       "n": 8,
-       "t": "Una vez un héroe",
-       "f": "2006-11-14"
-      },
-      {
-       "n": 9,
-       "t": "La hermana",
-       "f": "2006-11-21"
-      },
-      {
-       "n": 10,
-       "t": "Ahumado",
-       "f": "2006-11-28"
-      },
-      {
-       "n": 11,
-       "t": "Conducido",
-       "f": "2006-12-12"
-      },
-      {
-       "n": 12,
-       "t": "Sospecha",
-       "f": "2007-01-16"
-      },
-      {
-       "n": 13,
-       "t": "Sharif vuelve",
-       "f": "2007-01-23"
-      },
-      {
-       "n": 14,
-       "t": "Retroceso",
-       "f": "2007-02-06"
-      },
-      {
-       "n": 15,
-       "t": "Amigos y amantes",
-       "f": "2007-02-13"
-      },
-      {
-       "n": 16,
-       "t": "Muerto ambulante",
-       "f": "2007-02-20"
-      },
-      {
-       "n": 17,
-       "t": "Esqueletos",
-       "f": "2007-02-27"
-      },
-      {
-       "n": 18,
-       "t": "Hombre de hielo",
-       "f": "2007-03-20"
-      },
-      {
-       "n": 19,
-       "t": "Período de gracia",
-       "f": "2007-04-03"
-      },
-      {
-       "n": 20,
-       "t": "Historia de portada",
-       "f": "2007-04-10"
-      },
-      {
-       "n": 21,
-       "t": "Hermanos de sangre",
-       "f": "2007-04-24"
-      },
-      {
-       "n": 22,
-       "t": "En la oscuridad",
-       "f": "2007-05-01"
-      },
-      {
-       "n": 23,
-       "t": "Caballo de Troya",
-       "f": "2007-05-08"
-      },
-      {
-       "n": 24,
-       "t": "El ángel de la muerte",
-       "f": "2007-05-22"
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Entierra a tus muertos",
-       "f": "2007-09-25"
-      },
-      {
-       "n": 2,
-       "t": "Familia",
-       "f": "2007-10-02"
-      },
-      {
-       "n": 3,
-       "t": "Expediente Ex",
-       "f": "2007-10-09"
-      },
-      {
-       "n": 4,
-       "t": "Crisis de identidad",
-       "f": "2007-10-16"
-      },
-      {
-       "n": 5,
-       "t": "Salto de fe",
-       "f": "2007-10-23"
-      },
-      {
-       "n": 6,
-       "t": "Quimera",
-       "f": "2007-10-30"
-      },
-      {
-       "n": 7,
-       "t": "Réquiem",
-       "f": "2007-11-06"
-      },
-      {
-       "n": 8,
-       "t": "Objetivo señalado",
-       "f": "2007-11-13"
-      },
-      {
-       "n": 9,
-       "t": "Perdido y encontrado",
-       "f": "2007-11-20"
-      },
-      {
-       "n": 10,
-       "t": "Castigo corporal",
-       "f": "2007-11-27"
-      },
-      {
-       "n": 11,
-       "t": "Tribus",
-       "f": "2008-01-15"
-      },
-      {
-       "n": 12,
-       "t": "Vigilancia",
-       "f": "2008-04-08"
-      },
-      {
-       "n": 13,
-       "t": "Chapas de perro",
-       "f": "2008-04-15"
-      },
-      {
-       "n": 14,
-       "t": "Asuntos internos",
-       "f": "2008-04-22"
-      },
-      {
-       "n": 15,
-       "t": "En la zona",
-       "f": "2008-04-29"
-      },
-      {
-       "n": 16,
-       "t": "Retroceso",
-       "f": "2008-05-06"
-      },
-      {
-       "n": 17,
-       "t": "Cuestión de cara",
-       "f": "2008-05-13"
-      },
-      {
-       "n": 18,
-       "t": "Día del juicio final (1)",
-       "f": "2008-05-20"
-      },
-      {
-       "n": 19,
-       "t": "Día del juicio final (2)",
-       "f": "2008-05-20"
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "eps": [
-      {
-       "n": 1,
-       "t": "El último hombre en pie",
-       "f": "2008-09-23"
-      },
-      {
-       "n": 2,
-       "t": "Agente a bordo",
-       "f": "2008-09-30"
-      },
-      {
-       "n": 3,
-       "t": "Ofensa capital",
-       "f": "2008-10-07"
-      },
-      {
-       "n": 4,
-       "t": "Zona de influencia",
-       "f": "2008-10-14"
-      },
-      {
-       "n": 5,
-       "t": "Nueve vidas",
-       "f": "2008-10-21"
-      },
-      {
-       "n": 6,
-       "t": "Asesinato 2.0",
-       "f": "2008-10-28"
-      },
-      {
-       "n": 7,
-       "t": "Daños colaterales",
-       "f": "2008-11-11"
-      },
-      {
-       "n": 8,
-       "t": "Encubrimiento",
-       "f": "2008-11-18"
-      },
-      {
-       "n": 9,
-       "t": "Daga",
-       "f": "2008-11-25"
-      },
-      {
-       "n": 10,
-       "t": "Atropello",
-       "f": "2008-12-02"
-      },
-      {
-       "n": 11,
-       "t": "Noche de Paz",
-       "f": "2008-12-16"
-      },
-      {
-       "n": 12,
-       "t": "Enjaulados",
-       "f": "2009-01-06"
-      },
-      {
-       "n": 13,
-       "t": "Pájaro roto",
-       "f": "2009-01-13"
-      },
-      {
-       "n": 14,
-       "t": "Amor y guerra",
-       "f": "2009-01-27"
-      },
-      {
-       "n": 15,
-       "t": "Liberación",
-       "f": "2009-02-10"
-      },
-      {
-       "n": 16,
-       "t": "Rebote",
-       "f": "2009-02-17"
-      },
-      {
-       "n": 17,
-       "t": "Sur sudoeste",
-       "f": "2009-02-24"
-      },
-      {
-       "n": 18,
-       "t": "Fuera de combate",
-       "f": "2009-03-17"
-      },
-      {
-       "n": 19,
-       "t": "El escondite",
-       "f": "2009-03-24"
-      },
-      {
-       "n": 20,
-       "t": "Cálculo de posición",
-       "f": "2009-03-31"
-      },
-      {
-       "n": 21,
-       "t": "Tóxico",
-       "f": "2009-04-07"
-      },
-      {
-       "n": 22,
-       "t": "Leyenda (1)",
-       "f": "2009-04-28"
-      },
-      {
-       "n": 23,
-       "t": "Leyenda (2)",
-       "f": "2009-05-05"
-      },
-      {
-       "n": 24,
-       "t": "Semper Fidelis",
-       "f": "2009-05-12"
-      },
-      {
-       "n": 25,
-       "t": "Aliyah",
-       "f": "2009-05-19"
-      }
-     ]
-    },
-    {
-     "n": 7,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Verdad o consecuencia",
-       "f": "2009-09-22"
-      },
-      {
-       "n": 2,
-       "t": "Reunión",
-       "f": "2009-09-29"
-      },
-      {
-       "n": 3,
-       "t": "El hombre de dentro",
-       "f": "2009-10-06"
-      },
-      {
-       "n": 4,
-       "t": "Poli bueno, poli malo",
-       "f": "2009-10-13"
-      },
-      {
-       "n": 5,
-       "t": "Código de conducta",
-       "f": "2009-10-20"
-      },
-      {
-       "n": 6,
-       "t": "Fuera de la ley y dentro de la ley",
-       "f": "2009-11-03"
-      },
-      {
-       "n": 7,
-       "t": "Jugada final",
-       "f": "2009-11-10"
-      },
-      {
-       "n": 8,
-       "t": "Apagón",
-       "f": "2009-11-17"
-      },
-      {
-       "n": 9,
-       "t": "Juego de niños",
-       "f": "2009-11-24"
-      },
-      {
-       "n": 10,
-       "t": "Fe",
-       "f": "2009-12-15"
-      },
-      {
-       "n": 11,
-       "t": "Ignición",
-       "f": "2010-01-05"
-      },
-      {
-       "n": 12,
-       "t": "Carne y sangre",
-       "f": "2010-01-12"
-      },
-      {
-       "n": 13,
-       "t": "Jetlag",
-       "f": "2010-01-26"
-      },
-      {
-       "n": 14,
-       "t": "Mascarada",
-       "f": "2010-02-02"
-      },
-      {
-       "n": 15,
-       "t": "Navaja",
-       "f": "2010-02-09"
-      },
-      {
-       "n": 16,
-       "t": "Día de la madre",
-       "f": "2010-03-02"
-      },
-      {
-       "n": 17,
-       "t": "Doble identidad",
-       "f": "2010-03-09"
-      },
-      {
-       "n": 18,
-       "t": "Jurisdicción",
-       "f": "2010-03-16"
-      },
-      {
-       "n": 19,
-       "t": "Placer culpable",
-       "f": "2010-04-06"
-      },
-      {
-       "n": 20,
-       "t": "Pluriempleo",
-       "f": "2010-04-27"
-      },
-      {
-       "n": 21,
-       "t": "Obsesión",
-       "f": "2010-05-04"
-      },
-      {
-       "n": 22,
-       "t": "Línea divisoria",
-       "f": "2010-05-11"
-      },
-      {
-       "n": 23,
-       "t": "Patriota caído",
-       "f": "2010-05-18"
-      },
-      {
-       "n": 24,
-       "t": "Regla cincuenta y uno",
-       "f": "2010-05-25"
-      }
-     ]
-    },
-    {
-     "n": 8,
-     "eps": [
-      {
-       "n": 1,
-       "t": "La araña y la mosca",
-       "f": "2010-09-21"
-      },
-      {
-       "n": 2,
-       "t": "La peor pesadilla",
-       "f": "2010-09-28"
-      },
-      {
-       "n": 3,
-       "t": "Mecha corta",
-       "f": "2010-10-05"
-      },
-      {
-       "n": 4,
-       "t": "Reales y leales",
-       "f": "2010-10-12"
-      },
-      {
-       "n": 5,
-       "t": "Tiempo muerto",
-       "f": "2010-10-19"
-      },
-      {
-       "n": 6,
-       "t": "Chalada",
-       "f": "2010-10-26"
-      },
-      {
-       "n": 7,
-       "t": "Flecha rota",
-       "f": "2010-11-09"
-      },
-      {
-       "n": 8,
-       "t": "Enemigos exteriores",
-       "f": "2010-11-16"
-      },
-      {
-       "n": 9,
-       "t": "Enemigos interiores",
-       "f": "2010-11-23"
-      },
-      {
-       "n": 10,
-       "t": "Falso testigo",
-       "f": "2010-12-14"
-      },
-      {
-       "n": 11,
-       "t": "Barcos en la noche",
-       "f": "2011-01-11"
-      },
-      {
-       "n": 12,
-       "t": "Reclutado",
-       "f": "2011-01-18"
-      },
-      {
-       "n": 13,
-       "t": "Libertad",
-       "f": "2011-02-01"
-      },
-      {
-       "n": 14,
-       "t": "Un hombre entra en un bar...",
-       "f": "2011-02-08"
-      },
-      {
-       "n": 15,
-       "t": "Desafío",
-       "f": "2011-02-15"
-      },
-      {
-       "n": 16,
-       "t": "Pantalla de la muerte",
-       "f": "2011-02-22"
-      },
-      {
-       "n": 17,
-       "t": "Un último golpe",
-       "f": "2011-03-01"
-      },
-      {
-       "n": 18,
-       "t": "Salir del fuego",
-       "f": "2011-03-22"
-      },
-      {
-       "n": 19,
-       "t": "Cuéntalo todo",
-       "f": "2011-03-29"
-      },
-      {
-       "n": 20,
-       "t": "Dos caras",
-       "f": "2011-04-05"
-      },
-      {
-       "n": 21,
-       "t": "Reflexiones mortales",
-       "f": "2011-04-12"
-      },
-      {
-       "n": 22,
-       "t": "Baltimore",
-       "f": "2011-05-03"
-      },
-      {
-       "n": 23,
-       "t": "El canto del cisne",
-       "f": "2011-05-10"
-      },
-      {
-       "n": 24,
-       "t": "Pirámide",
-       "f": "2011-05-17"
-      }
-     ]
-    },
-    {
-     "n": 9,
-     "eps": [
-      {
-       "n": 1,
-       "t": "La naturaleza de la bestia",
-       "f": "2011-09-20"
-      },
-      {
-       "n": 2,
-       "t": "Inquieta",
-       "f": "2011-09-27"
-      },
-      {
-       "n": 3,
-       "t": "Los papeles de Penélope",
-       "f": "2011-10-04"
-      },
-      {
-       "n": 4,
-       "t": "Enemigo en el capitolio",
-       "f": "2011-10-11"
-      },
-      {
-       "n": 5,
-       "t": "Puerto seguro",
-       "f": "2011-10-18"
-      },
-      {
-       "n": 6,
-       "t": "Sed",
-       "f": "2011-10-25"
-      },
-      {
-       "n": 7,
-       "t": "El triángulo del diablo",
-       "f": "2011-11-01"
-      },
-      {
-       "n": 8,
-       "t": "Comprometido 1",
-       "f": "2011-11-08"
-      },
-      {
-       "n": 9,
-       "t": "Comprometido 2",
-       "f": "2011-11-15"
-      },
-      {
-       "n": 10,
-       "t": "Los pecados del padre",
-       "f": "2011-11-22"
-      },
-      {
-       "n": 11,
-       "t": "Nuevo rey nacido",
-       "f": "2011-12-13"
-      },
-      {
-       "n": 12,
-       "t": "Trabajo doméstico",
-       "f": "2012-01-03"
-      },
-      {
-       "n": 13,
-       "t": "Un hombre desesperado",
-       "f": "2012-01-10"
-      },
-      {
-       "n": 14,
-       "t": "La vida ante sus ojos",
-       "f": "2012-02-07"
-      },
-      {
-       "n": 15,
-       "t": "Secretos",
-       "f": "2012-02-14"
-      },
-      {
-       "n": 16,
-       "t": "Desestabilizar",
-       "f": "2012-02-21"
-      },
-      {
-       "n": 17,
-       "t": "Necesidad de saber",
-       "f": "2012-02-28"
-      },
-      {
-       "n": 18,
-       "t": "El indicio",
-       "f": "2012-03-20"
-      },
-      {
-       "n": 19,
-       "t": "El buen hijo",
-       "f": "2012-03-27"
-      },
-      {
-       "n": 20,
-       "t": "La posición del misionero",
-       "f": "2012-04-10"
-      },
-      {
-       "n": 21,
-       "t": "Reavivar",
-       "f": "2012-04-17"
-      },
-      {
-       "n": 22,
-       "t": "Jugando con fuego",
-       "f": "2012-05-01"
-      },
-      {
-       "n": 23,
-       "t": "Quemarse",
-       "f": "2012-05-08"
-      },
-      {
-       "n": 24,
-       "t": "Hasta que la muerte nos separe",
-       "f": "2012-05-15"
-      }
-     ]
-    },
-    {
-     "n": 10,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Ultimas consecuencias",
-       "f": "2012-09-25"
-      },
-      {
-       "n": 2,
-       "t": "Recuperación",
-       "f": "2012-10-02"
-      },
-      {
-       "n": 3,
-       "t": "Fénix",
-       "f": "2012-10-09"
-      },
-      {
-       "n": 4,
-       "t": "Perdidos en el mar",
-       "f": "2012-10-23"
-      },
-      {
-       "n": 5,
-       "t": "El tocayo",
-       "f": "2012-10-30"
-      },
-      {
-       "n": 6,
-       "t": "Estrés de combate (1)",
-       "f": "2012-11-13"
-      },
-      {
-       "n": 7,
-       "t": "Estrés de combate (2)",
-       "f": "2012-11-20"
-      },
-      {
-       "n": 8,
-       "t": "Desaparecida",
-       "f": "2012-11-27"
-      },
-      {
-       "n": 9,
-       "t": "El trío del diablo",
-       "f": "2012-12-11"
-      },
-      {
-       "n": 10,
-       "t": "Más vale estar alerta",
-       "f": "2012-12-18"
-      },
-      {
-       "n": 11,
-       "t": "Shabbat Shalom",
-       "f": "2013-01-08"
-      },
-      {
-       "n": 12,
-       "t": "Shiva",
-       "f": "2013-01-15"
-      },
-      {
-       "n": 13,
-       "t": "Impacto y fuga",
-       "f": "2013-01-29"
-      },
-      {
-       "n": 14,
-       "t": "Canario",
-       "f": "2013-02-05"
-      },
-      {
-       "n": 15,
-       "t": "A partir de ahora",
-       "f": "2013-02-19"
-      },
-      {
-       "n": 16,
-       "t": "Desvío",
-       "f": "2013-02-26"
-      },
-      {
-       "n": 17,
-       "t": "Principal sospechoso",
-       "f": "2013-03-05"
-      },
-      {
-       "n": 18,
-       "t": "Búsqueda",
-       "f": "2013-03-19"
-      },
-      {
-       "n": 19,
-       "t": "Borrasca",
-       "f": "2013-03-26"
-      },
-      {
-       "n": 20,
-       "t": "Persiguiendo fantasmas",
-       "f": "2013-04-09"
-      },
-      {
-       "n": 21,
-       "t": "Berlín",
-       "f": "2013-04-23"
-      },
-      {
-       "n": 22,
-       "t": "Venganza",
-       "f": "2013-04-30"
-      },
-      {
-       "n": 23,
-       "t": "Doble ciego",
-       "f": "2013-05-07"
-      },
-      {
-       "n": 24,
-       "t": "Malo si lo haces",
-       "f": "2013-05-14"
-      }
-     ]
-    },
-    {
-     "n": 11,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Whisky, Tango, Foxtrot",
-       "f": "2013-09-24"
-      },
-      {
-       "n": 2,
-       "t": "Pasado, presente, futuro",
-       "f": "2013-10-01"
-      },
-      {
-       "n": 3,
-       "t": "Bajo el radar",
-       "f": "2013-10-08"
-      },
-      {
-       "n": 4,
-       "t": "Anónimo era una mujer",
-       "f": "2013-10-15"
-      },
-      {
-       "n": 5,
-       "t": "Antes maleante",
-       "f": "2013-10-22"
-      },
-      {
-       "n": 6,
-       "t": "Petróleo y agua",
-       "f": "2013-10-29"
-      },
-      {
-       "n": 7,
-       "t": "Ángeles mejores",
-       "f": "2013-11-05"
-      },
-      {
-       "n": 8,
-       "t": "Coartada",
-       "f": "2013-11-12"
-      },
-      {
-       "n": 9,
-       "t": "Prueba de instinto",
-       "f": "2013-11-19"
-      },
-      {
-       "n": 10,
-       "t": "La triada del diablo",
-       "f": "2013-12-10"
-      },
-      {
-       "n": 11,
-       "t": "Nostalgia del hogar",
-       "f": "2013-12-17"
-      },
-      {
-       "n": 12,
-       "t": "Cadena de muertes",
-       "f": "2014-01-07"
-      },
-      {
-       "n": 13,
-       "t": "Vuelta atrás",
-       "f": "2014-01-14"
-      },
-      {
-       "n": 14,
-       "t": "Monstruos y hombres",
-       "f": "2014-02-04"
-      },
-      {
-       "n": 15,
-       "t": "A prueba de balas",
-       "f": "2014-02-25"
-      },
-      {
-       "n": 16,
-       "t": "Vestido para matar",
-       "f": "2014-03-04"
-      },
-      {
-       "n": 17,
-       "t": "Entre la espada y la pared",
-       "f": "2014-03-18"
-      },
-      {
-       "n": 18,
-       "t": "La ciudad de la media Luna (1)",
-       "f": "2014-03-25"
-      },
-      {
-       "n": 19,
-       "t": "La ciudad de la media Luna (2)",
-       "f": "2014-04-01"
-      },
-      {
-       "n": 20,
-       "t": "Página no encontrada",
-       "f": "2014-04-08"
-      },
-      {
-       "n": 21,
-       "t": "Presunto",
-       "f": "2014-04-15"
-      },
-      {
-       "n": 22,
-       "t": "Tirador",
-       "f": "2014-04-29"
-      },
-      {
-       "n": 23,
-       "t": "La hija del Almirante",
-       "f": "2014-05-06"
-      },
-      {
-       "n": 24,
-       "t": "Honrarás a tu padre",
-       "f": "2014-05-13"
-      }
-     ]
-    },
-    {
-     "n": 12,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Veinte kilómetros",
-       "f": "2014-09-23"
-      },
-      {
-       "n": 2,
-       "t": "Matar al mensajero",
-       "f": "2014-09-30"
-      },
-      {
-       "n": 3,
-       "t": "Así son las cosas",
-       "f": "2014-10-07"
-      },
-      {
-       "n": 4,
-       "t": "Llave de estrangulación",
-       "f": "2014-10-14"
-      },
-      {
-       "n": 5,
-       "t": "El San Dominick",
-       "f": "2014-10-21"
-      },
-      {
-       "n": 6,
-       "t": "Se sugiere orientación parental",
-       "f": "2014-10-28"
-      },
-      {
-       "n": 7,
-       "t": "Los buscadores",
-       "f": "2014-11-11"
-      },
-      {
-       "n": 8,
-       "t": "Semper Fortis",
-       "f": "2014-11-18"
-      },
-      {
-       "n": 9,
-       "t": "En tierra",
-       "f": "2014-11-25"
-      },
-      {
-       "n": 10,
-       "t": "Reglas de la casa",
-       "f": "2014-12-16"
-      },
-      {
-       "n": 11,
-       "t": "Jaque",
-       "f": "2015-01-06"
-      },
-      {
-       "n": 12,
-       "t": "El enemigo interno",
-       "f": "2015-01-13"
-      },
-      {
-       "n": 13,
-       "t": "Construimos, luchamos",
-       "f": "2015-02-03"
-      },
-      {
-       "n": 14,
-       "t": "Cadencia",
-       "f": "2015-02-10"
-      },
-      {
-       "n": 15,
-       "t": "Claustrofobia",
-       "f": "2015-02-17"
-      },
-      {
-       "n": 16,
-       "t": "Reencuentro con el pasado",
-       "f": "2015-02-24"
-      },
-      {
-       "n": 17,
-       "t": "La hábil tramposa",
-       "f": "2015-03-10"
-      },
-      {
-       "n": 18,
-       "t": "Información actualizada",
-       "f": "2015-03-24"
-      },
-      {
-       "n": 19,
-       "t": "Paciencia",
-       "f": "2015-03-31"
-      },
-      {
-       "n": 20,
-       "t": "Ninguna buena acción",
-       "f": "2015-04-07"
-      },
-      {
-       "n": 21,
-       "t": "Perdido en la traducción",
-       "f": "2015-04-14"
-      },
-      {
-       "n": 22,
-       "t": "Duende",
-       "f": "2015-04-28"
-      },
-      {
-       "n": 23,
-       "t": "Los niños perdidos",
-       "f": "2015-05-05"
-      },
-      {
-       "n": 24,
-       "t": "La tierra de nunca jamás",
-       "f": "2015-05-12"
-      }
-     ]
-    },
-    {
-     "n": 13,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Parad la hemorragia",
-       "f": "2015-09-22"
-      },
-      {
-       "n": 2,
-       "t": "Día de asuntos propios",
-       "f": "2015-09-29"
-      },
-      {
-       "n": 3,
-       "t": "Incógnito",
-       "f": "2015-10-06"
-      },
-      {
-       "n": 4,
-       "t": "Problema doble",
-       "f": "2015-10-13"
-      },
-      {
-       "n": 5,
-       "t": "Aislamiento",
-       "f": "2015-10-20"
-      },
-      {
-       "n": 6,
-       "t": "Viral",
-       "f": "2015-10-27"
-      },
-      {
-       "n": 7,
-       "t": "16 años",
-       "f": "2015-11-03"
-      },
-      {
-       "n": 8,
-       "t": "Salvadores",
-       "f": "2015-11-10"
-      },
-      {
-       "n": 9,
-       "t": "Día en el tribunal",
-       "f": "2015-11-17"
-      },
-      {
-       "n": 10,
-       "t": "Hermanos de sangre",
-       "f": "2015-11-24"
-      },
-      {
-       "n": 11,
-       "t": "Rueda giratoria",
-       "f": "2015-12-15"
-      },
-      {
-       "n": 12,
-       "t": "Ciudad hermana (I)",
-       "f": "2016-01-05"
-      },
-      {
-       "n": 13,
-       "t": "Deja vú",
-       "f": "2016-01-19"
-      },
-      {
-       "n": 14,
-       "t": "Descomprimido",
-       "f": "2016-02-09"
-      },
-      {
-       "n": 15,
-       "t": "Reaccionar",
-       "f": "2016-02-16"
-      },
-      {
-       "n": 16,
-       "t": "Tiro por la culata",
-       "f": "2016-02-23"
-      },
-      {
-       "n": 17,
-       "t": "Después de hora",
-       "f": "2016-03-01"
-      },
-      {
-       "n": 18,
-       "t": "Alcance",
-       "f": "2016-03-15"
-      },
-      {
-       "n": 19,
-       "t": "Dudas razonables",
-       "f": "2016-03-22"
-      },
-      {
-       "n": 20,
-       "t": "Farsa",
-       "f": "2016-04-05"
-      },
-      {
-       "n": 21,
-       "t": "Devolver al remitente",
-       "f": "2016-04-19"
-      },
-      {
-       "n": 22,
-       "t": "Frente interno",
-       "f": "2016-05-03"
-      },
-      {
-       "n": 23,
-       "t": "Carta para la muerte",
-       "f": "2016-05-10"
-      },
-      {
-       "n": 24,
-       "t": "La familia primero",
-       "f": "2016-05-17"
-      }
-     ]
-    },
-    {
-     "n": 14,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Por libre",
-       "f": "2016-09-20"
-      },
-      {
-       "n": 2,
-       "t": "Siendo malo",
-       "f": "2016-09-27"
-      },
-      {
-       "n": 3,
-       "t": "Información privilegiada",
-       "f": "2016-10-04"
-      },
-      {
-       "n": 4,
-       "t": "La nave del amor",
-       "f": "2016-10-11"
-      },
-      {
-       "n": 5,
-       "t": "Philly",
-       "f": "2016-10-18"
-      },
-      {
-       "n": 6,
-       "t": "Trile",
-       "f": "2016-10-25"
-      },
-      {
-       "n": 7,
-       "t": "El hogar de los valientes",
-       "f": "2016-11-15"
-      },
-      {
-       "n": 8,
-       "t": "Enemigo combatiente",
-       "f": "2016-11-22"
-      },
-      {
-       "n": 9,
-       "t": "Paga por jugar",
-       "f": "2016-12-06"
-      },
-      {
-       "n": 10,
-       "t": "El lazo que une",
-       "f": "2016-12-13"
-      },
-      {
-       "n": 11,
-       "t": "Willoughby",
-       "f": "2017-01-03"
-      },
-      {
-       "n": 12,
-       "t": "Fuera del mapa",
-       "f": "2017-01-17"
-      },
-      {
-       "n": 13,
-       "t": "Sigue adelante",
-       "f": "2017-01-24"
-      },
-      {
-       "n": 14,
-       "t": "Sin parar",
-       "f": "2017-02-07"
-      },
-      {
-       "n": 15,
-       "t": "La caja de Pandora (I)",
-       "f": "2017-02-14"
-      },
-      {
-       "n": 16,
-       "t": "Algo maravilloso",
-       "f": "2017-02-21"
-      },
-      {
-       "n": 17,
-       "t": "Lo que está encima",
-       "f": "2017-03-07"
-      },
-      {
-       "n": 18,
-       "t": "Desaparecido en combate",
-       "f": "2017-03-14"
-      },
-      {
-       "n": 19,
-       "t": "El muro",
-       "f": "2017-03-28"
-      },
-      {
-       "n": 20,
-       "t": "Un cuenco de cerezas",
-       "f": "2017-04-04"
-      },
-      {
-       "n": 21,
-       "t": "Un libro, dos tapas",
-       "f": "2017-04-18"
-      },
-      {
-       "n": 22,
-       "t": "El Señor de las Bestias",
-       "f": "2017-05-02"
-      },
-      {
-       "n": 23,
-       "t": "Algo azul",
-       "f": "2017-05-09"
-      },
-      {
-       "n": 24,
-       "t": "Encuentro",
-       "f": "2017-05-16"
-      }
-     ]
-    },
-    {
-     "n": 15,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Hogar dividido",
-       "f": "2017-09-26"
-      },
-      {
-       "n": 2,
-       "t": "Dos por uno",
-       "f": "2017-10-03"
-      },
-      {
-       "n": 3,
-       "t": "Estrategia de retirada",
-       "f": "2017-10-10"
-      },
-      {
-       "n": 4,
-       "t": "Tripulación reducida",
-       "f": "2017-10-17"
-      },
-      {
-       "n": 5,
-       "t": "¿Fingir hasta lograrlo?",
-       "f": "2017-10-24"
-      },
-      {
-       "n": 6,
-       "t": "Atrapado",
-       "f": "2017-10-31"
-      },
-      {
-       "n": 7,
-       "t": "La carga de la prueba",
-       "f": "2017-11-07"
-      },
-      {
-       "n": 8,
-       "t": "Voces",
-       "f": "2017-11-14"
-      },
-      {
-       "n": 9,
-       "t": "Preparados o no",
-       "f": "2017-11-21"
-      },
-      {
-       "n": 10,
-       "t": "Doble o nada",
-       "f": "2017-12-12"
-      },
-      {
-       "n": 11,
-       "t": "Marea alta",
-       "f": "2018-01-02"
-      },
-      {
-       "n": 12,
-       "t": "Oscuros secretos",
-       "f": "2018-01-09"
-      },
-      {
-       "n": 13,
-       "t": "Mentiras de familia",
-       "f": "2018-01-23"
-      },
-      {
-       "n": 14,
-       "t": "Mantén cerca a tus amigos",
-       "f": "2018-02-06"
-      },
-      {
-       "n": 15,
-       "t": "Sepárate aún menos de tus enemigos",
-       "f": "2018-02-27"
-      },
-      {
-       "n": 16,
-       "t": "Tratar con cuidado",
-       "f": "2018-03-06"
-      },
-      {
-       "n": 17,
-       "t": "La basura de un hombre",
-       "f": "2018-03-13"
-      },
-      {
-       "n": 18,
-       "t": "Muerte desde lo alto",
-       "f": "2018-03-27"
-      },
-      {
-       "n": 19,
-       "t": "El límite numérico",
-       "f": "2018-04-03"
-      },
-      {
-       "n": 20,
-       "t": "Visión invisible",
-       "f": "2018-04-17"
-      },
-      {
-       "n": 21,
-       "t": "Un paso adelante",
-       "f": "2018-05-01"
-      },
-      {
-       "n": 22,
-       "t": "Dos pasos atrás",
-       "f": "2018-05-08"
-      },
-      {
-       "n": 23,
-       "t": "Consecuencias",
-       "f": "2018-05-15"
-      },
-      {
-       "n": 24,
-       "t": "Cita con el destino",
-       "f": "2018-05-22"
-      }
-     ]
-    },
-    {
-     "n": 16,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Hijo del destino",
-       "f": "2018-09-25"
-      },
-      {
-       "n": 2,
-       "t": "Ama a tu vecino",
-       "f": "2018-10-02"
-      },
-      {
-       "n": 3,
-       "t": "Boom",
-       "f": "2018-10-09"
-      },
-      {
-       "n": 4,
-       "t": "Tercera rueda",
-       "f": "2018-10-16"
-      },
-      {
-       "n": 5,
-       "t": "Fragmentos",
-       "f": "2018-10-23"
-      },
-      {
-       "n": 6,
-       "t": "Bajo la superficie",
-       "f": "2018-10-30"
-      },
-      {
-       "n": 7,
-       "t": "Mil palabras",
-       "f": "2018-11-13"
-      },
-      {
-       "n": 8,
-       "t": "Fuego amigo",
-       "f": "2018-11-20"
-      },
-      {
-       "n": 9,
-       "t": "Siguiendo a Angie",
-       "f": "2018-12-04"
-      },
-      {
-       "n": 10,
-       "t": "¿Qué niño es este?",
-       "f": "2018-12-11"
-      },
-      {
-       "n": 11,
-       "t": "Dificultades y problemas",
-       "f": "2019-01-08"
-      },
-      {
-       "n": 12,
-       "t": "El último eslabón",
-       "f": "2019-01-15"
-      },
-      {
-       "n": 13,
-       "t": "Ella",
-       "f": "2019-02-12"
-      },
-      {
-       "n": 14,
-       "t": "Érase una vez un Tim",
-       "f": "2019-02-19"
-      },
-      {
-       "n": 15,
-       "t": "Cruzando la línea",
-       "f": "2019-02-26"
-      },
-      {
-       "n": 16,
-       "t": "Osos y oseznos",
-       "f": "2019-03-12"
-      },
-      {
-       "n": 17,
-       "t": "Servicio silencioso",
-       "f": "2019-03-26"
-      },
-      {
-       "n": 18,
-       "t": "Mona Lisa",
-       "f": "2019-04-02"
-      },
-      {
-       "n": 19,
-       "t": "Perenne",
-       "f": "2019-04-09"
-      },
-      {
-       "n": 20,
-       "t": "Saludo y despedida",
-       "f": "2019-04-16"
-      },
-      {
-       "n": 21,
-       "t": "Juez, jurado...",
-       "f": "2019-04-30"
-      },
-      {
-       "n": 22,
-       "t": "... y Verdugo",
-       "f": "2019-05-07"
-      },
-      {
-       "n": 23,
-       "t": "Tiempo perdido",
-       "f": "2019-05-14"
-      },
-      {
-       "n": 24,
-       "t": "Hijas",
-       "f": "2019-05-21"
-      }
-     ]
-    },
-    {
-     "n": 17,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Al descubierto",
-       "f": "2019-09-24"
-      },
-      {
-       "n": 2,
-       "t": "Liberación",
-       "f": "2019-10-01"
-      },
-      {
-       "n": 3,
-       "t": "En marcha",
-       "f": "2019-10-08"
-      },
-      {
-       "n": 4,
-       "t": "Ponerse en sus zapatos",
-       "f": "2019-10-15"
-      },
-      {
-       "n": 5,
-       "t": "Despertar",
-       "f": "2019-10-22"
-      },
-      {
-       "n": 6,
-       "t": "Procesado",
-       "f": "2019-11-05"
-      },
-      {
-       "n": 7,
-       "t": "Completo",
-       "f": "2019-11-12"
-      },
-      {
-       "n": 8,
-       "t": "Las sillas musicales",
-       "f": "2019-11-19"
-      },
-      {
-       "n": 9,
-       "t": "La vida real",
-       "f": "2019-11-26"
-      },
-      {
-       "n": 10,
-       "t": "El Polo Norte",
-       "f": "2019-12-17"
-      },
-      {
-       "n": 11,
-       "t": "Al viento",
-       "f": "2020-01-07"
-      },
-      {
-       "n": 12,
-       "t": "Plan de vuelo",
-       "f": "2020-01-14"
-      },
-      {
-       "n": 13,
-       "t": "Sin sonido",
-       "f": "2020-01-21"
-      },
-      {
-       "n": 14,
-       "t": "Vía libre",
-       "f": "2020-01-28"
-      },
-      {
-       "n": 15,
-       "t": "Corazones solitarios",
-       "f": "2020-02-11"
-      },
-      {
-       "n": 16,
-       "t": "Recuerdos efímeros",
-       "f": "2020-02-18"
-      },
-      {
-       "n": 17,
-       "t": "Miniaturas",
-       "f": "2020-03-10"
-      },
-      {
-       "n": 18,
-       "t": "Formación",
-       "f": "2020-03-24"
-      },
-      {
-       "n": 19,
-       "t": "Labia",
-       "f": "2020-03-31"
-      },
-      {
-       "n": 20,
-       "t": "El Arizona",
-       "f": "2020-04-14"
-      }
-     ]
-    },
-    {
-     "n": 18,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Época de pesca",
-       "f": "2020-11-17"
-      },
-      {
-       "n": 2,
-       "t": "Todo tiene un principio",
-       "f": "2020-11-24"
-      },
-      {
-       "n": 3,
-       "t": "Sangre y tesoros",
-       "f": "2020-12-08"
-      },
-      {
-       "n": 4,
-       "t": "Quemados",
-       "f": "2021-01-19"
-      },
-      {
-       "n": 5,
-       "t": "Cabeza de serpiente",
-       "f": "2021-01-19"
-      },
-      {
-       "n": 6,
-       "t": "1 mm",
-       "f": "2021-01-26"
-      },
-      {
-       "n": 7,
-       "t": "El primer día",
-       "f": "2021-02-09"
-      },
-      {
-       "n": 8,
-       "t": "Creencias",
-       "f": "2021-03-02"
-      },
-      {
-       "n": 9,
-       "t": "Frío invernal",
-       "f": "2021-03-09"
-      },
-      {
-       "n": 10,
-       "t": "Perro guardián",
-       "f": "2021-03-16"
-      },
-      {
-       "n": 11,
-       "t": "Corazonada",
-       "f": "2021-04-06"
-      },
-      {
-       "n": 12,
-       "t": "Sangre",
-       "f": "2021-04-27"
-      },
-      {
-       "n": 13,
-       "t": "Conducta impropia",
-       "f": "2021-05-04"
-      },
-      {
-       "n": 14,
-       "t": "Mejoras que no se ven",
-       "f": "2021-05-11"
-      },
-      {
-       "n": 15,
-       "t": "Volar por los aires",
-       "f": "2021-05-18"
-      },
-      {
-       "n": 16,
-       "t": "Regla 91",
-       "f": "2021-05-25"
-      }
-     ]
-    },
-    {
-     "n": 19,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Sangre en el agua",
-       "f": "2021-09-20"
-      },
-      {
-       "n": 2,
-       "t": "Muerto en vida",
-       "f": "2021-09-27"
-      },
-      {
-       "n": 3,
-       "t": "Hacia ninguna parte",
-       "f": "2021-10-04"
-      },
-      {
-       "n": 4,
-       "t": "Espacio abierto",
-       "f": "2021-10-11"
-      },
-      {
-       "n": 5,
-       "t": "Tiempos extraños",
-       "f": "2021-10-18"
-      },
-      {
-       "n": 6,
-       "t": "Salida en falso",
-       "f": "2021-11-01"
-      },
-      {
-       "n": 7,
-       "t": "Atracado",
-       "f": "2021-11-08"
-      },
-      {
-       "n": 8,
-       "t": "El pacificador",
-       "f": "2021-11-29"
-      },
-      {
-       "n": 9,
-       "t": "Memoria colectiva",
-       "f": "2021-12-06"
-      },
-      {
-       "n": 10,
-       "t": "Juramento de lealtad",
-       "f": "2022-01-03"
-      },
-      {
-       "n": 11,
-       "t": "Toda la tripulación",
-       "f": "2022-01-17"
-      },
-      {
-       "n": 12,
-       "t": "Lucha o huye",
-       "f": "2022-01-24"
-      },
-      {
-       "n": 13,
-       "t": "Los ayudantes",
-       "f": "2022-02-28"
-      },
-      {
-       "n": 14,
-       "t": "Primeros pasos",
-       "f": "2022-03-07"
-      },
-      {
-       "n": 15,
-       "t": "Uña y carne",
-       "f": "2022-03-14"
-      },
-      {
-       "n": 16,
-       "t": "El velatorio",
-       "f": "2022-03-21"
-      },
-      {
-       "n": 17,
-       "t": "Volver a empezar (I)",
-       "f": "2022-03-28"
-      },
-      {
-       "n": 18,
-       "t": "El último baile",
-       "f": "2022-04-18"
-      },
-      {
-       "n": 19,
-       "t": "Los mocosos",
-       "f": "2022-05-02"
-      },
-      {
-       "n": 20,
-       "t": "Todo o nada",
-       "f": "2022-05-16"
-      },
-      {
-       "n": 21,
-       "t": "Tal para cual",
-       "f": "2022-05-23"
-      }
-     ]
-    },
-    {
-     "n": 20,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Esto queda en familia (I)",
-       "f": "2022-09-19"
-      },
-      {
-       "n": 2,
-       "t": "Problemas de padres",
-       "f": "2022-09-26"
-      },
-      {
-       "n": 3,
-       "t": "Desenterrando",
-       "f": "2022-10-03"
-      },
-      {
-       "n": 4,
-       "t": "Sin dejar rastro",
-       "f": "2022-10-10"
-      },
-      {
-       "n": 5,
-       "t": "Guardián",
-       "f": "2022-10-17"
-      },
-      {
-       "n": 6,
-       "t": "La luchadora buena",
-       "f": "2022-10-24"
-      },
-      {
-       "n": 7,
-       "t": "Amores perdidos",
-       "f": "2022-11-14"
-      },
-      {
-       "n": 8,
-       "t": "Trote de pavo",
-       "f": "2022-11-21"
-      },
-      {
-       "n": 9,
-       "t": "Educación superior",
-       "f": "2022-12-05"
-      },
-      {
-       "n": 10,
-       "t": "Demasiados cocineros (I)",
-       "f": "2023-01-09"
-      },
-      {
-       "n": 11,
-       "t": "Puentes",
-       "f": "2023-01-16"
-      },
-      {
-       "n": 12,
-       "t": "Grandes apuestas",
-       "f": "2023-01-23"
-      },
-      {
-       "n": 13,
-       "t": "Mal de ojo",
-       "f": "2023-02-06"
-      },
-      {
-       "n": 14,
-       "t": "Viejas heridas",
-       "f": "2023-02-13"
-      },
-      {
-       "n": 15,
-       "t": "Sospechosos inusuales",
-       "f": "2023-02-27"
-      },
-      {
-       "n": 16,
-       "t": "El efecto mariposa",
-       "f": "2023-03-13"
-      },
-      {
-       "n": 17,
-       "t": "Extraño en Tierra Extraña",
-       "f": "2023-03-20"
-      },
-      {
-       "n": 18,
-       "t": "Juegos mentales",
-       "f": "2023-04-10"
-      },
-      {
-       "n": 19,
-       "t": "El centro de todas las miradas",
-       "f": "2023-05-01"
-      },
-      {
-       "n": 20,
-       "t": "Segunda opinión",
-       "f": "2023-05-08"
-      },
-      {
-       "n": 21,
-       "t": "Kompromat",
-       "f": "2023-05-15"
-      },
-      {
-       "n": 22,
-       "t": "Cielo negro",
-       "f": "2023-05-22"
-      }
-     ]
-    },
-    {
-     "n": 21,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Algún día",
-       "f": "2024-02-12"
-      },
-      {
-       "n": 2,
-       "t": "Las historias que dejamos atrás",
-       "f": "2024-02-19"
-      },
-      {
-       "n": 3,
-       "t": "Línea de vida",
-       "f": "2024-02-26"
-      },
-      {
-       "n": 4,
-       "t": "En el tintero",
-       "f": "2024-03-04"
-      },
-      {
-       "n": 5,
-       "t": "El plan",
-       "f": "2024-03-25"
-      },
-      {
-       "n": 6,
-       "t": "Invasores extraños",
-       "f": "2024-04-01"
-      },
-      {
-       "n": 7,
-       "t": "A mil metros",
-       "f": "2024-04-15"
-      },
-      {
-       "n": 8,
-       "t": "Sin corazón",
-       "f": "2024-04-22"
-      },
-      {
-       "n": 9,
-       "t": "Corte de primera",
-       "f": "2024-04-29"
-      },
-      {
-       "n": 10,
-       "t": "La locura del arrecife",
-       "f": "2024-05-06"
-      }
-     ]
-    },
-    {
-     "n": 22,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Nido vacío",
-       "f": "2024-10-14"
-      },
-      {
-       "n": 2,
-       "t": "Cuerpos extraños",
-       "f": "2024-10-21"
-      },
-      {
-       "n": 3,
-       "t": "El lío de Hal",
-       "f": "2024-10-28"
-      },
-      {
-       "n": 4,
-       "t": "Palos y piedras",
-       "f": "2024-11-04"
-      },
-      {
-       "n": 5,
-       "t": "Pasado frío",
-       "f": "2024-11-11"
-      },
-      {
-       "n": 6,
-       "t": "Noche y día",
-       "f": "2024-11-25"
-      },
-      {
-       "n": 7,
-       "t": "Duro como el acero",
-       "f": "2024-12-02"
-      },
-      {
-       "n": 8,
-       "t": "Fuera de control",
-       "f": "2024-12-09"
-      },
-      {
-       "n": 9,
-       "t": "El farsante",
-       "f": "2024-12-16"
-      },
-      {
-       "n": 10,
-       "t": "El pastelero",
-       "f": "2025-01-27"
-      },
-      {
-       "n": 11,
-       "t": "En la salud y en la enfermedad",
-       "f": "2025-02-03"
-      },
-      {
-       "n": 12,
-       "t": "Jueguecitos",
-       "f": "2025-02-10"
-      },
-      {
-       "n": 13,
-       "t": "A sangre fría",
-       "f": "2025-02-24"
-      },
-      {
-       "n": 14,
-       "t": "Cerca de casa",
-       "f": "2025-03-03"
-      },
-      {
-       "n": 15,
-       "t": "Pluriempleado",
-       "f": "2025-03-24"
-      },
-      {
-       "n": 16,
-       "t": "Noche de chicas",
-       "f": "2025-03-31"
-      },
-      {
-       "n": 17,
-       "t": "Instinto asesino",
-       "f": "2025-04-14"
-      },
-      {
-       "n": 18,
-       "t": "Tras la tormenta",
-       "f": "2025-04-21"
-      },
-      {
-       "n": 19,
-       "t": "Diferencias irreconciliables",
-       "f": "2025-04-28"
-      },
-      {
-       "n": 20,
-       "t": "Nexus",
-       "f": "2025-05-05"
-      }
-     ]
-    },
-    {
-     "n": 23,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Hijo pródigo (1)",
-       "f": "2025-10-14"
-      },
-      {
-       "n": 2,
-       "t": "Hijo pródigo (2)",
-       "f": "2025-10-21"
-      },
-      {
-       "n": 3,
-       "t": "El ruido y la furia",
-       "f": "2025-10-28"
-      },
-      {
-       "n": 4,
-       "t": "Perdidas",
-       "f": "2025-11-04"
-      },
-      {
-       "n": 5,
-       "t": "Ayer y hoy (2)",
-       "f": "2025-11-11"
-      },
-      {
-       "n": 6,
-       "t": "Historias que atrapan",
-       "f": "2025-11-18"
-      },
-      {
-       "n": 7,
-       "t": "Solo Dios sabe",
-       "f": "2025-12-02"
-      },
-      {
-       "n": 8,
-       "t": "Tiempo robado",
-       "f": "2025-12-09"
-      },
-      {
-       "n": 9,
-       "t": "El cielo y la naturaleza",
-       "f": "2025-12-16"
-      },
-      {
-       "n": 10,
-       "t": "Ella",
-       "f": "2026-03-03"
-      },
-      {
-       "n": 11,
-       "t": "Lobo Solitario",
-       "f": "2026-03-10"
-      },
-      {
-       "n": 12,
-       "t": "Hasta el fondo",
-       "f": "2026-03-17"
-      },
-      {
-       "n": 13,
-       "t": "Todas las cosas buenas",
-       "f": "2026-03-24"
-      },
-      {
-       "n": 14,
-       "t": "A flote",
-       "f": "2026-03-31"
-      },
-      {
-       "n": 15,
-       "t": "Trastos",
-       "f": "2026-04-07"
-      },
-      {
-       "n": 16,
-       "t": "S.O.S.",
-       "f": "2026-04-14"
-      },
-      {
-       "n": 17,
-       "t": "Reinicio",
-       "f": "2026-04-21"
-      },
-      {
-       "n": 18,
-       "t": "Malas impresiones",
-       "f": "2026-04-28"
-      },
-      {
-       "n": 19,
-       "t": "Pacto con el diablo",
-       "f": "2026-05-05"
-      },
-      {
-       "n": 20,
-       "t": "Hijos e hijas",
-       "f": "2026-05-12"
-      }
-     ]
-    },
-    {
-     "n": 24,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2026-10-06"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2026-10-13"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2026-10-20"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2026-10-27"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2026-11-10"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2026-11-17"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2026-12-01"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2026-12-08"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2027-01-12"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2027-01-19"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": ""
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": ""
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": ""
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": ""
-      },
-      {
-       "n": 15,
-       "t": "Episodio 15",
-       "f": ""
-      },
-      {
-       "n": 16,
-       "t": "Episodio 16",
-       "f": ""
-      },
-      {
-       "n": 17,
-       "t": "Episodio 17",
-       "f": ""
-      },
-      {
-       "n": 18,
-       "t": "Episodio 18",
-       "f": ""
-      },
-      {
-       "n": 19,
-       "t": "Episodio 19",
-       "f": ""
-      },
-      {
-       "n": 20,
-       "t": "Episodio 20",
-       "f": ""
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "1692412",
-   "titulo": "Posesión infernal: El despertar",
-   "tipo": "p",
-   "plataforma": "hbo",
-   "estado": "expiring",
-   "fecha": "2026-12-22",
-   "genero": "Terror",
-   "generos": [
-    "Terror",
-    "Suspense"
-   ],
-   "imdb": 6.6,
-   "rt": 85,
-   "duracion": "1 h 36 min",
-   "sinopsis": "Historia de dos hermanas separadas cuyo reencuentro se ve interrumpido por el surgimiento de demonios poseedores de carne, empujándolos a una batalla por la supervivencia mientras se enfrentan a la versión de familia más aterradora que se pueda imaginar. Secuela de la trilogía original de 'Evil Dead'.",
-   "poster": "https://image.tmdb.org/t/p/w342/ioMtng0qHbwNjR1fuxYZsRf1kjm.jpg",
-   "reparto": [
-    {
-     "nombre": "Lily Sullivan",
-     "foto": "https://image.tmdb.org/t/p/w185/sLjxpxV2JX8k3k9VWoIPrzqlh5J.jpg"
-    },
-    {
-     "nombre": "Alyssa Sutherland",
-     "foto": "https://image.tmdb.org/t/p/w185/tPxURKufpOddRYTgg5FuBwNK4iT.jpg"
-    },
-    {
-     "nombre": "Morgan Davies",
-     "foto": "https://image.tmdb.org/t/p/w185/tRo3puQuNnfXtV0N6VAuSpSq5FB.jpg"
-    },
-    {
-     "nombre": "Gabrielle Echols",
-     "foto": "https://image.tmdb.org/t/p/w185/1f7Yk5VU2NsY5hZ4cqf4PxnZqdd.jpg"
-    },
-    {
-     "nombre": "Nell Fisher",
-     "foto": "https://image.tmdb.org/t/p/w185/2x3jmnaWn8usaozAXjf08jKcKlL.jpg"
-    },
-    {
-     "nombre": "Mark Mitchinson",
-     "foto": "https://image.tmdb.org/t/p/w185/dBnuglswEEKSQk6kxbSd6D1uS5j.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=sI2JcVku4Gk",
+   "trailer": "https://www.youtube.com/watch?v=OWEq2Pf8qpk",
    "temporadas_det": []
-  },
-  {
-   "id": "226087",
-   "titulo": "Will You Marry?",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "expiring",
-   "fecha": "2026-12-22",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Comedia",
-    "Romance"
-   ],
-   "imdb": 4.6,
-   "rt": null,
-   "duracion": "1 h 26 min",
-   "sinopsis": "A woman travels to Copenhagen to meet an online match, but her daughter doesn't trust her suitor. Can love mend a broken heart?",
-   "poster": "https://image.tmdb.org/t/p/w342/fbxjz62fx584tHmUh3ZWBgOusIL.jpg",
-   "reparto": [
-    {
-     "nombre": "K Brosas",
-     "foto": "https://image.tmdb.org/t/p/w185/91a180oE2CRoFYpeND6PeCJnWV3.jpg"
-    },
-    {
-     "nombre": "Elisse Joson",
-     "foto": "https://image.tmdb.org/t/p/w185/FVRO8R1QI61IdToA8WRYA0vzr0.jpg"
-    },
-    {
-     "nombre": "Alwyn Uytingco",
-     "foto": "https://image.tmdb.org/t/p/w185/mVz3GaKNQXscYjD3AjZFUOmoYrB.jpg"
-    },
-    {
-     "nombre": "Hannah Ledesma",
-     "foto": "https://image.tmdb.org/t/p/w185/ox6gsdvBXTOGIZaxBJNGWVI0W2D.jpg"
-    },
-    {
-     "nombre": "Pio Balbuena",
-     "foto": "https://image.tmdb.org/t/p/w185/7WDmWz59jziRNb2d3K9Wx4LTvQQ.jpg"
-    },
-    {
-     "nombre": "Anjo Yllana",
-     "foto": "https://image.tmdb.org/t/p/w185/34rOI9nNeUQzL1sUgAUfXauOaHO.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=2J-IE-04py0",
-   "temporadas_det": []
-  },
-  {
-   "id": "2798",
-   "titulo": "Elvis",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "expiring",
-   "fecha": "2026-12-22",
-   "genero": "Música",
-   "generos": [
-    "Música",
-    "Historia",
-    "Drama"
-   ],
-   "imdb": 7.3,
-   "rt": 77,
-   "duracion": "2 h 39 min",
-   "sinopsis": "La película explora la vida y la música de Elvis Presley a través del prisma de su relación con el coronel Tom Parker, su enigmático manager. La historia profundiza en la compleja dinámica que existía entre Presley y Parker que abarca más de veinte años, desde el ascenso de Presley a la fama hasta su estrellato sin precedentes, en el contexto de la revolución cultural y la pérdida de la inocencia en Estados Unidos. Y en el centro de ese periplo está Priscilla Presley, una de las personas más importantes e influyentes en la vida de Elvis.",
-   "poster": "https://image.tmdb.org/t/p/w342/z4miRBGEqhkIkUr0ausHLfUytgq.jpg",
-   "reparto": [
-    {
-     "nombre": "Austin Butler",
-     "foto": "https://image.tmdb.org/t/p/w185/atdAs4pFGjUQ4m2W8kJYly7N6cC.jpg"
-    },
-    {
-     "nombre": "Tom Hanks",
-     "foto": "https://image.tmdb.org/t/p/w185/oFvZoKI6lvU03n4YoNGAll9rkas.jpg"
-    },
-    {
-     "nombre": "Olivia DeJonge",
-     "foto": "https://image.tmdb.org/t/p/w185/gQ43hkgb3jJRBjCtRwx7zEHexic.jpg"
-    },
-    {
-     "nombre": "Helen Thomson",
-     "foto": "https://image.tmdb.org/t/p/w185/uTKMoAEGLbkCHWCuBKbKMM3mR80.jpg"
-    },
-    {
-     "nombre": "Richard Roxburgh",
-     "foto": "https://image.tmdb.org/t/p/w185/de1XpxnOuW4v4fFWFEjmBqmHaRf.jpg"
-    },
-    {
-     "nombre": "Kelvin Harrison Jr.",
-     "foto": "https://image.tmdb.org/t/p/w185/eZzlQfYpvDc649h17tXpKKQusnt.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=ZbrmBotVIGw",
-   "temporadas_det": []
-  },
-  {
-   "id": "91384",
-   "titulo": "Mediterráneo",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "expiring",
-   "fecha": "2026-12-22",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": 5.9,
-   "rt": null,
-   "duracion": "1 h 49 min",
-   "sinopsis": "Otoño 2015. Dos socorristas, Oscar y Gerard, viajan hasta Lesbos (Grecia) impactados por la fotografía de un niño ahogado en las aguas del Mediterráneo. Al llegar descubren una realidad sobrecogedora: miles de personas arriesgan su vida cada día cruzando el mar en precarias embarcaciones y huyendo de conflictos armados. Sin embargo, nadie ejerce labores de rescate. Junto a Esther, Nico y otros miembros del equipo, lucharán por cumplir un cometido, dando apoyo a personas que lo necesitan. Para todos ellos, este viaje inicial supondrá una odisea que cambiará sus vidas.",
-   "poster": "https://image.tmdb.org/t/p/w342/nyEljHUdujmIsi8w87Dc4QSBiD.jpg",
-   "reparto": [
-    {
-     "nombre": "Eduard Fernández",
-     "foto": "https://image.tmdb.org/t/p/w185/1oBOegVHnzjNAU3PFsulfYApEb8.jpg"
-    },
-    {
-     "nombre": "Dani Rovira",
-     "foto": "https://image.tmdb.org/t/p/w185/8pC332VwrQi1hzsVKV5Jr8r7mLB.jpg"
-    },
-    {
-     "nombre": "Anna Castillo",
-     "foto": "https://image.tmdb.org/t/p/w185/skQ9HzWM4Ya9YB6J9QSRPVgjfNG.jpg"
-    },
-    {
-     "nombre": "Sergi López",
-     "foto": "https://image.tmdb.org/t/p/w185/n3HcmUflYYaHUiQmzaayi0yqcRf.jpg"
-    },
-    {
-     "nombre": "Melika Foroutan",
-     "foto": "https://image.tmdb.org/t/p/w185/nlXZFeqhXGbR5KePkO4UCcEUfg4.jpg"
-    },
-    {
-     "nombre": "Àlex Monner",
-     "foto": "https://image.tmdb.org/t/p/w185/t6WJavNR5jXecvEj7YaOSaxmnil.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=_lmlUD6sNl8",
-   "temporadas_det": []
-  },
-  {
-   "id": "27050",
-   "titulo": "Karakuri Circus",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-23",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Misterio",
-    "Crimen",
-    "Animación",
-    "Drama"
-   ],
-   "imdb": 5.4,
-   "rt": null,
-   "duracion": "1 temporada, 36 episodios",
-   "sinopsis": "Masaru Saiga es un niño de quinto grado que aspira a convertirse en titiritero. Después de que Sadayoshi Saiga, el CEO de Saiga, el gigante fabricante de teléfonos domésticos, y el padre de Masaru fallece, Masaru hereda 18 mil millones de yenes. Masaru es blanco de su riqueza y es salvado por dos personas. Narumi Katō es un hombre que ha estudiado Kung-Fu y tiene una extraña enfermedad llamada \"síndrome de Zonapha\", y Shirogane es una mujer de cabello plateado que controla el títere \"Arurukan\" (Arlequín). Juntos, Masaru, Narumi y Shirogane son arrojados a varias conspiraciones por aquellos que intentan robarle la fortuna a Masaru.",
-   "poster": "https://image.tmdb.org/t/p/w342/5n4QAkGDDpujWlHNDU9nDDbLMBn.jpg",
-   "reparto": [
-    {
-     "nombre": "Chihiro Ueda",
-     "foto": "https://image.tmdb.org/t/p/w185/vPVTSLPEHb9qkbNq6uDWAKYY39q.jpg"
-    },
-    {
-     "nombre": "Rikiya Koyama",
-     "foto": "https://image.tmdb.org/t/p/w185/hsZm87BORLpzhaycBaWOD5xpjVC.jpg"
-    },
-    {
-     "nombre": "Megumi Hayashibara",
-     "foto": "https://image.tmdb.org/t/p/w185/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg"
-    },
-    {
-     "nombre": "Romi Park",
-     "foto": "https://image.tmdb.org/t/p/w185/fl9vyA3HEkOyTiZBJBhAR3OSmrO.jpg"
-    },
-    {
-     "nombre": "Masahiko Tanaka",
-     "foto": "https://image.tmdb.org/t/p/w185/ozi2h5bDv82EkYLJYSazrO3dzjh.jpg"
-    },
-    {
-     "nombre": "Akio Otsuka",
-     "foto": "https://image.tmdb.org/t/p/w185/uH9oiqOOgrsz2zNnouVZ1qPzDyb.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "El Telón Se Levanta",
-       "f": "2018-10-11"
-      },
-      {
-       "n": 2,
-       "t": "Promesa",
-       "f": "2018-10-19"
-      },
-      {
-       "n": 3,
-       "t": "Abismo",
-       "f": "2018-10-26"
-      },
-      {
-       "n": 4,
-       "t": "Tigre giratorio",
-       "f": "2018-11-01"
-      },
-      {
-       "n": 5,
-       "t": "Circo - Salida",
-       "f": "2018-11-08"
-      },
-      {
-       "n": 6,
-       "t": "Infierno",
-       "f": "2018-11-15"
-      },
-      {
-       "n": 7,
-       "t": "Demoníaco",
-       "f": "2018-11-22"
-      },
-      {
-       "n": 8,
-       "t": "Momento de Inicio, Momento de Fin",
-       "f": "2018-11-29"
-      },
-      {
-       "n": 9,
-       "t": "Memorias",
-       "f": "2018-12-06"
-      },
-      {
-       "n": 10,
-       "t": "Francine",
-       "f": "2018-12-13"
-      },
-      {
-       "n": 11,
-       "t": "Trompeteo",
-       "f": "2018-12-20"
-      },
-      {
-       "n": 12,
-       "t": "El comandante sin rostro",
-       "f": "2018-12-27"
-      },
-      {
-       "n": 13,
-       "t": "Lucila",
-       "f": "2019-01-10"
-      },
-      {
-       "n": 14,
-       "t": "Junto al mar, en la oscuridad de la noche",
-       "f": "2019-01-17"
-      },
-      {
-       "n": 15,
-       "t": "De vuelta al punto de partida",
-       "f": "2019-01-24"
-      },
-      {
-       "n": 16,
-       "t": "Encuentro",
-       "f": "2019-02-07"
-      },
-      {
-       "n": 17,
-       "t": "Visitante",
-       "f": "2019-02-14"
-      },
-      {
-       "n": 18,
-       "t": "Una sonrisa",
-       "f": "2019-02-21"
-      },
-      {
-       "n": 19,
-       "t": "La verdad detrás de la sombra",
-       "f": "2019-02-28"
-      },
-      {
-       "n": 20,
-       "t": "Negro sol",
-       "f": "2019-03-07"
-      },
-      {
-       "n": 21,
-       "t": "Diosa de plata",
-       "f": "2019-03-14"
-      },
-      {
-       "n": 22,
-       "t": "¡Dirígete a Harry!",
-       "f": "2019-03-21"
-      },
-      {
-       "n": 23,
-       "t": "El regreso del demonio",
-       "f": "2019-03-28"
-      },
-      {
-       "n": 24,
-       "t": "Escapar",
-       "f": "2019-04-04"
-      },
-      {
-       "n": 25,
-       "t": "En el Monte Saint-Michel",
-       "f": "2019-04-11"
-      },
-      {
-       "n": 26,
-       "t": "Espectáculo de animales",
-       "f": "2019-04-18"
-      },
-      {
-       "n": 27,
-       "t": "Descargar",
-       "f": "2019-04-25"
-      },
-      {
-       "n": 28,
-       "t": "Pig-chan se había ido",
-       "f": "2019-05-02"
-      },
-      {
-       "n": 29,
-       "t": "Lo que hizo Shirogane",
-       "f": "2019-05-09"
-      },
-      {
-       "n": 30,
-       "t": "Piedad",
-       "f": "2019-05-16"
-      },
-      {
-       "n": 31,
-       "t": "Meteorito negro",
-       "f": "2019-05-23"
-      },
-      {
-       "n": 32,
-       "t": "Despedida",
-       "f": "2019-05-30"
-      },
-      {
-       "n": 33,
-       "t": "El trío Nakamachi contra Lady Spider",
-       "f": "2019-06-06"
-      },
-      {
-       "n": 34,
-       "t": "Retaguardia",
-       "f": "2019-06-13"
-      },
-      {
-       "n": 35,
-       "t": "Abarcar",
-       "f": "2019-06-20"
-      },
-      {
-       "n": 36,
-       "t": "Cae el telón",
-       "f": "2019-06-27"
-      }
-     ]
-    }
-   ]
   },
   {
    "id": "24162",
@@ -3366,54 +96,6 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=AeegNmbFR3w",
-   "temporadas_det": []
-  },
-  {
-   "id": "14625884",
-   "titulo": "Cómo entrenar a tu dragón",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-23",
-   "genero": "Fantasía",
-   "generos": [
-    "Fantasía",
-    "Familia",
-    "Acción",
-    "Aventura"
-   ],
-   "imdb": 7.7,
-   "rt": 78,
-   "duracion": "2 h 05 min",
-   "sinopsis": "En la escarpada isla de Mema, donde vikingos y dragones han sido enemigos acérrimos durante generaciones, Hipo se desmarca desafiando siglos de tradición cuando entabla amistad con Desdentao, un temido dragón Furia Nocturna. Su insólito vínculo revela la verdadera naturaleza de los dragones y desafía los cimientos de la sociedad vikinga.",
-   "poster": "https://image.tmdb.org/t/p/w342/9Zr7ZyiMpgMhhxJQi1tQJp9LGho.jpg",
-   "reparto": [
-    {
-     "nombre": "Mason Thames",
-     "foto": "https://image.tmdb.org/t/p/w185/SfoR8rDtlacuxAHa3mRUfHChEf.jpg"
-    },
-    {
-     "nombre": "Nico Parker",
-     "foto": "https://image.tmdb.org/t/p/w185/gt0NJClVSCPCEfcPgcLj3f85uLa.jpg"
-    },
-    {
-     "nombre": "Gerard Butler",
-     "foto": "https://image.tmdb.org/t/p/w185/i54XoxYieuff2w6MwyfwVUBvmR0.jpg"
-    },
-    {
-     "nombre": "Nick Frost",
-     "foto": "https://image.tmdb.org/t/p/w185/2CHS4t6miNGLgMQAjhFqb4fFuKS.jpg"
-    },
-    {
-     "nombre": "Gabriel Howell",
-     "foto": "https://image.tmdb.org/t/p/w185/u3PTI9FlrpGFZVMoHXZZBiYWMCl.jpg"
-    },
-    {
-     "nombre": "Julian Dennison",
-     "foto": "https://image.tmdb.org/t/p/w185/zSFwaT2osi7D2G0vFetub4yCDwi.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=OWEq2Pf8qpk",
    "temporadas_det": []
   },
   {
@@ -3777,6 +459,242 @@
    "temporadas_det": []
   },
   {
+   "id": "27050",
+   "titulo": "Karakuri Circus",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-24",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Misterio",
+    "Crimen",
+    "Animación",
+    "Drama"
+   ],
+   "imdb": 5.4,
+   "rt": null,
+   "duracion": "1 temporada, 36 episodios",
+   "sinopsis": "Masaru Saiga es un niño de quinto grado que aspira a convertirse en titiritero. Después de que Sadayoshi Saiga, el CEO de Saiga, el gigante fabricante de teléfonos domésticos, y el padre de Masaru fallece, Masaru hereda 18 mil millones de yenes. Masaru es blanco de su riqueza y es salvado por dos personas. Narumi Katō es un hombre que ha estudiado Kung-Fu y tiene una extraña enfermedad llamada \"síndrome de Zonapha\", y Shirogane es una mujer de cabello plateado que controla el títere \"Arurukan\" (Arlequín). Juntos, Masaru, Narumi y Shirogane son arrojados a varias conspiraciones por aquellos que intentan robarle la fortuna a Masaru.",
+   "poster": "https://image.tmdb.org/t/p/w342/5n4QAkGDDpujWlHNDU9nDDbLMBn.jpg",
+   "reparto": [
+    {
+     "nombre": "Chihiro Ueda",
+     "foto": "https://image.tmdb.org/t/p/w185/vPVTSLPEHb9qkbNq6uDWAKYY39q.jpg"
+    },
+    {
+     "nombre": "Rikiya Koyama",
+     "foto": "https://image.tmdb.org/t/p/w185/hsZm87BORLpzhaycBaWOD5xpjVC.jpg"
+    },
+    {
+     "nombre": "Megumi Hayashibara",
+     "foto": "https://image.tmdb.org/t/p/w185/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg"
+    },
+    {
+     "nombre": "Romi Park",
+     "foto": "https://image.tmdb.org/t/p/w185/fl9vyA3HEkOyTiZBJBhAR3OSmrO.jpg"
+    },
+    {
+     "nombre": "Masahiko Tanaka",
+     "foto": "https://image.tmdb.org/t/p/w185/ozi2h5bDv82EkYLJYSazrO3dzjh.jpg"
+    },
+    {
+     "nombre": "Akio Otsuka",
+     "foto": "https://image.tmdb.org/t/p/w185/uH9oiqOOgrsz2zNnouVZ1qPzDyb.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "El Telón Se Levanta",
+       "f": "2018-10-11"
+      },
+      {
+       "n": 2,
+       "t": "Promesa",
+       "f": "2018-10-19"
+      },
+      {
+       "n": 3,
+       "t": "Abismo",
+       "f": "2018-10-26"
+      },
+      {
+       "n": 4,
+       "t": "Tigre giratorio",
+       "f": "2018-11-01"
+      },
+      {
+       "n": 5,
+       "t": "Circo - Salida",
+       "f": "2018-11-08"
+      },
+      {
+       "n": 6,
+       "t": "Infierno",
+       "f": "2018-11-15"
+      },
+      {
+       "n": 7,
+       "t": "Demoníaco",
+       "f": "2018-11-22"
+      },
+      {
+       "n": 8,
+       "t": "Momento de Inicio, Momento de Fin",
+       "f": "2018-11-29"
+      },
+      {
+       "n": 9,
+       "t": "Memorias",
+       "f": "2018-12-06"
+      },
+      {
+       "n": 10,
+       "t": "Francine",
+       "f": "2018-12-13"
+      },
+      {
+       "n": 11,
+       "t": "Trompeteo",
+       "f": "2018-12-20"
+      },
+      {
+       "n": 12,
+       "t": "El comandante sin rostro",
+       "f": "2018-12-27"
+      },
+      {
+       "n": 13,
+       "t": "Lucila",
+       "f": "2019-01-10"
+      },
+      {
+       "n": 14,
+       "t": "Junto al mar, en la oscuridad de la noche",
+       "f": "2019-01-17"
+      },
+      {
+       "n": 15,
+       "t": "De vuelta al punto de partida",
+       "f": "2019-01-24"
+      },
+      {
+       "n": 16,
+       "t": "Encuentro",
+       "f": "2019-02-07"
+      },
+      {
+       "n": 17,
+       "t": "Visitante",
+       "f": "2019-02-14"
+      },
+      {
+       "n": 18,
+       "t": "Una sonrisa",
+       "f": "2019-02-21"
+      },
+      {
+       "n": 19,
+       "t": "La verdad detrás de la sombra",
+       "f": "2019-02-28"
+      },
+      {
+       "n": 20,
+       "t": "Negro sol",
+       "f": "2019-03-07"
+      },
+      {
+       "n": 21,
+       "t": "Diosa de plata",
+       "f": "2019-03-14"
+      },
+      {
+       "n": 22,
+       "t": "¡Dirígete a Harry!",
+       "f": "2019-03-21"
+      },
+      {
+       "n": 23,
+       "t": "El regreso del demonio",
+       "f": "2019-03-28"
+      },
+      {
+       "n": 24,
+       "t": "Escapar",
+       "f": "2019-04-04"
+      },
+      {
+       "n": 25,
+       "t": "En el Monte Saint-Michel",
+       "f": "2019-04-11"
+      },
+      {
+       "n": 26,
+       "t": "Espectáculo de animales",
+       "f": "2019-04-18"
+      },
+      {
+       "n": 27,
+       "t": "Descargar",
+       "f": "2019-04-25"
+      },
+      {
+       "n": 28,
+       "t": "Pig-chan se había ido",
+       "f": "2019-05-02"
+      },
+      {
+       "n": 29,
+       "t": "Lo que hizo Shirogane",
+       "f": "2019-05-09"
+      },
+      {
+       "n": 30,
+       "t": "Piedad",
+       "f": "2019-05-16"
+      },
+      {
+       "n": 31,
+       "t": "Meteorito negro",
+       "f": "2019-05-23"
+      },
+      {
+       "n": 32,
+       "t": "Despedida",
+       "f": "2019-05-30"
+      },
+      {
+       "n": 33,
+       "t": "El trío Nakamachi contra Lady Spider",
+       "f": "2019-06-06"
+      },
+      {
+       "n": 34,
+       "t": "Retaguardia",
+       "f": "2019-06-13"
+      },
+      {
+       "n": 35,
+       "t": "Abarcar",
+       "f": "2019-06-20"
+      },
+      {
+       "n": 36,
+       "t": "Cae el telón",
+       "f": "2019-06-27"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "86569",
    "titulo": "Govinda Govinda",
    "tipo": "p",
@@ -4009,6 +927,570 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=YSOHx0vEpmA",
+   "temporadas_det": []
+  },
+  {
+   "id": "74960",
+   "titulo": "The App",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-25",
+   "genero": "Drama",
+   "generos": [
+    "Drama",
+    "Ciencia ficción"
+   ],
+   "imdb": 2.8,
+   "rt": null,
+   "duracion": "1 h 19 min",
+   "sinopsis": "Novia amorosa, fortuna familiar, papel de película: él lo tiene todo. Hasta que una aplicación despierta un nuevo y poderoso anhelo. Mientras está en Roma para rodar su primera película, el actor y heredero industrial Niccolò se obsesiona con la aplicación de citas \"US\" que lo lleva a una espiral autodestructiva.",
+   "poster": "https://image.tmdb.org/t/p/w342/tjtwEm9foB0NnWomsP3hUiSc0nG.jpg",
+   "reparto": [
+    {
+     "nombre": "Vincenzo Crea",
+     "foto": "https://image.tmdb.org/t/p/w185/nxJ4ByS1c1QBgrvZxeHk3Tqk6HP.jpg"
+    },
+    {
+     "nombre": "Jessica Cressy",
+     "foto": "https://image.tmdb.org/t/p/w185/gXSCE9Z30qnp1sXvNEeO1JLTS1k.jpg"
+    },
+    {
+     "nombre": "Greta Scarano",
+     "foto": "https://image.tmdb.org/t/p/w185/sqx4AEA5Dn2J8Q2f8iyTtGA7mKt.jpg"
+    },
+    {
+     "nombre": "Maya Sansa",
+     "foto": "https://image.tmdb.org/t/p/w185/aSCX5kskBVe5yCqKzeA9yFv1CWO.jpg"
+    },
+    {
+     "nombre": "Abel Ferrara",
+     "foto": "https://image.tmdb.org/t/p/w185/wdOxXWyxE3HjrtdeOJvc9xB5eUv.jpg"
+    },
+    {
+     "nombre": "Anita Kravos",
+     "foto": "https://image.tmdb.org/t/p/w185/ihUpJWtRyEgAwKo3ct6AsMhz4wU.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=lLvzvgwaVWM",
+   "temporadas_det": []
+  },
+  {
+   "id": "1514",
+   "titulo": "Sombras tenebrosas",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-25",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia",
+    "Fantasía"
+   ],
+   "imdb": 6.1,
+   "rt": 35,
+   "duracion": "1 h 53 min",
+   "sinopsis": "En 1752, los Collins y su hijo Bárnabas zarpan de Liverpool con destino a América para librarse de la misteriosa maldición que pesa sobre su familia. Con el paso de los años, Bárnabas (Johnny Depp), un playboy impenitente, se convierte en un hombre rico y poderoso que comete el error de romperle el corazón a Angelique Bouchard (Eva Green). Ella, que es una bruja, lo condena a un destino peor que la muerte: lo convierte en vampiro y lo entierra vivo. Dos siglos después, en 1972, Bárnabas consigue salir de su tumba y se encuentra con un mundo irreconocible. Adaptación de la serie de televisión creada por Dan Curtis en 1966, que tuvo un remake en 1991.",
+   "poster": "https://image.tmdb.org/t/p/w342/4MVwKquR2GgLXWAR4cyvKUBBYP2.jpg",
+   "reparto": [
+    {
+     "nombre": "Johnny Depp",
+     "foto": "https://image.tmdb.org/t/p/w185/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg"
+    },
+    {
+     "nombre": "Michelle Pfeiffer",
+     "foto": "https://image.tmdb.org/t/p/w185/8qwNMFzmM3BxGKIj1iIqiHHBpx3.jpg"
+    },
+    {
+     "nombre": "Eva Green",
+     "foto": "https://image.tmdb.org/t/p/w185/vwjOWfUeDk5fQr8jraKlR1Yfxxq.jpg"
+    },
+    {
+     "nombre": "Helena Bonham Carter",
+     "foto": "https://image.tmdb.org/t/p/w185/hJMbNSPJ2PCahsP3rNEU39C8GWU.jpg"
+    },
+    {
+     "nombre": "Chloë Grace Moretz",
+     "foto": "https://image.tmdb.org/t/p/w185/yq4rYmaTRC5degaOYmJQFpaiho1.jpg"
+    },
+    {
+     "nombre": "Bella Heathcote",
+     "foto": "https://image.tmdb.org/t/p/w185/ohysJ8CJTAi2Vp5qBkByn98LANi.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UHvaBSsXsCU",
+   "temporadas_det": []
+  },
+  {
+   "id": "678",
+   "titulo": "Aquaman",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-25",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Fantasía"
+   ],
+   "imdb": 6.8,
+   "rt": 65,
+   "duracion": "2 h 22 min",
+   "sinopsis": "Arthur Curry, también conocido como Aquaman, es un habitante de un poderoso reino subacuático que recibe el nombre de la Atlántida. En esta película repleta de acción, aventura, e incluso partes de terror, conoceremos sus orígenes, desde que era un niño criado por un hombre humano y considerado un paria por los suyos, hasta que crece y debe hacer frente a los problemas que han aparecido en su mundo. Entonces, este hombre mitad humano y mitad atlante, emprenderá el viaje de su vida, en el que tendrá que descubrir quién es realmente y si es digno de ser un rey. Acompañado de Mera, hará frente a este y otros retos, mientras le planta cara a Black Manta y a su propio hermanastro Orm. ¿Será capaz de dirigir a su pueblo y convertirse en un héroe para el mundo?",
+   "poster": "https://image.tmdb.org/t/p/w342/yTzr6Nc4RcTXVw9SsWQNJdcjTz5.jpg",
+   "reparto": [
+    {
+     "nombre": "Jason Momoa",
+     "foto": "https://image.tmdb.org/t/p/w185/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg"
+    },
+    {
+     "nombre": "Amber Heard",
+     "foto": "https://image.tmdb.org/t/p/w185/vnDolRlZWiOLBg1N0hsUTz4OH4C.jpg"
+    },
+    {
+     "nombre": "Willem Dafoe",
+     "foto": "https://image.tmdb.org/t/p/w185/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
+    },
+    {
+     "nombre": "Patrick Wilson",
+     "foto": "https://image.tmdb.org/t/p/w185/tc1ezEfIY8BhCy85svOUDtpBFPt.jpg"
+    },
+    {
+     "nombre": "Nicole Kidman",
+     "foto": "https://image.tmdb.org/t/p/w185/zR2319gcYHvCJTVQahxnSPfWEBN.jpg"
+    },
+    {
+     "nombre": "Dolph Lundgren",
+     "foto": "https://image.tmdb.org/t/p/w185/fB1tOws6Gav0xE8LYlELEb82hJt.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=dXQBL7u7Zlk",
+   "temporadas_det": []
+  },
+  {
+   "id": "1639",
+   "titulo": "El becario",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-25",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia"
+   ],
+   "imdb": 7.1,
+   "rt": 59,
+   "duracion": "2 h 01 min",
+   "sinopsis": "La joven dueña de un exitoso negocio online dedicado a la moda no se toma demasiado bien el hecho de que la compañía contrate como becario a un hombre de 70 años, pero eso irá cambiando progresivamente, ya que poco a poco el hombre comienza a convertirse en alguien indispensable.",
+   "poster": "https://image.tmdb.org/t/p/w342/bpaq572AFnI4JtufuVqcRZrlDdz.jpg",
+   "reparto": [
+    {
+     "nombre": "Robert De Niro",
+     "foto": "https://image.tmdb.org/t/p/w185/cT8htcckIuyI1Lqwt1CvD02ynTh.jpg"
+    },
+    {
+     "nombre": "Anne Hathaway",
+     "foto": "https://image.tmdb.org/t/p/w185/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg"
+    },
+    {
+     "nombre": "Rene Russo",
+     "foto": "https://image.tmdb.org/t/p/w185/yWPSqrv3nfPPKC6I2S0sRTWZ5Yi.jpg"
+    },
+    {
+     "nombre": "Anders Holm",
+     "foto": "https://image.tmdb.org/t/p/w185/fgH6wEjj5tzEUcncUifBRVuidug.jpg"
+    },
+    {
+     "nombre": "JoJo Kushner",
+     "foto": "https://image.tmdb.org/t/p/w185/b7kKVRxcaINYUj2NwwMKuHMVCtY.jpg"
+    },
+    {
+     "nombre": "Andrew Rannells",
+     "foto": "https://image.tmdb.org/t/p/w185/wOXFZssfq3wymBwuiMNVNBpPENB.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=LbxjI4XS_Og",
+   "temporadas_det": []
+  },
+  {
+   "id": "311982",
+   "titulo": "El castillo a través del espejo",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-25",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Drama",
+    "Misterio",
+    "Fantasía"
+   ],
+   "imdb": 6.0,
+   "rt": 50,
+   "duracion": "1 h 56 min",
+   "sinopsis": "Siete adolescentes descubren espejos brillantes en sus habitaciones y son transportados a un castillo lleno de misterios. Deben resolver pistas para encontrar una habitación secreta donde se concederá un deseo, pero deben escapar antes de las cinco o enfrentar consecuencias. La clave para sobrevivir es compartir sus historias.",
+   "poster": "https://image.tmdb.org/t/p/w342/rinnHex54R0MdkFnSTVQvP7noLH.jpg",
+   "reparto": [
+    {
+     "nombre": "Ami Touma",
+     "foto": "https://image.tmdb.org/t/p/w185/kOAysqB1LlWAHwpSxUbcWs3WqBx.jpg"
+    },
+    {
+     "nombre": "Takumi Kitamura",
+     "foto": "https://image.tmdb.org/t/p/w185/hBt2HLj6khCESyaRl7ga8ifilsV.jpg"
+    },
+    {
+     "nombre": "吉柳咲良",
+     "foto": "https://image.tmdb.org/t/p/w185/jS96RwYZLaPPhlvxKzJmb8ItURN.jpg"
+    },
+    {
+     "nombre": "板垣李光人",
+     "foto": "https://image.tmdb.org/t/p/w185/3cg9RXHS7LZFCO9gf4D40nO57pP.jpg"
+    },
+    {
+     "nombre": "横溝菜帆",
+     "foto": "https://image.tmdb.org/t/p/w185/1s9ZUsLiCZAFnhuuLgnJQBw1hVy.jpg"
+    },
+    {
+     "nombre": "Minami Takayama",
+     "foto": "https://image.tmdb.org/t/p/w185/4Gunxt2UWnAX74ZoXKtqK2rI0e.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=J7TBaUBCCOg",
+   "temporadas_det": []
+  },
+  {
+   "id": "4591",
+   "titulo": "Rambo: Last Blood",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-25",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Suspense",
+    "Drama"
+   ],
+   "imdb": 6.2,
+   "rt": null,
+   "duracion": "1 h 41 min",
+   "sinopsis": "Después de luchar contra sus demonios durante décadas, John Rambo vive ahora en paz en su rancho familiar en Arizona, pero su descanso se ve interrumpido cuando Gabriela, la nieta de su ama de llaves María, desaparece después de cruzar la frontera con México con el propósito de conocer a su padre biológico. Rambo, que con los años se ha convertido para Gabriela en una verdadera figura paterna, emprende un desesperado y peligroso viaje para encontrarla.",
+   "poster": "https://image.tmdb.org/t/p/w342/kG3pY61LWGAzcaSne12CGEeRvtg.jpg",
+   "reparto": [
+    {
+     "nombre": "Sylvester Stallone",
+     "foto": "https://image.tmdb.org/t/p/w185/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg"
+    },
+    {
+     "nombre": "Paz Vega",
+     "foto": "https://image.tmdb.org/t/p/w185/fNLlJysFd5f0Q8Lj20EZpU8BiRN.jpg"
+    },
+    {
+     "nombre": "Sergio Peris Mencheta",
+     "foto": "https://image.tmdb.org/t/p/w185/uPE1n0JpbicJ5gm2fNarbsx6Nc4.jpg"
+    },
+    {
+     "nombre": "Adriana Barraza",
+     "foto": "https://image.tmdb.org/t/p/w185/kfww4YbO9J2HpCldEqyyhQugwy5.jpg"
+    },
+    {
+     "nombre": "Yvette Monreal",
+     "foto": "https://image.tmdb.org/t/p/w185/ub3IyLYc71IZIRzyUhrqOebRcDp.jpg"
+    },
+    {
+     "nombre": "Joaquín Cosío",
+     "foto": "https://image.tmdb.org/t/p/w185/ijMo3fMyY4VL1xyIj6ytiJrzaw9.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=3WcrgWJXCHg",
+   "temporadas_det": []
+  },
+  {
+   "id": "5890",
+   "titulo": "La Dalia Negra (The Black Dahlia)",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-25",
+   "genero": "Crimen",
+   "generos": [
+    "Crimen",
+    "Suspense",
+    "Drama",
+    "Misterio"
+   ],
+   "imdb": 5.6,
+   "rt": 32,
+   "duracion": "2 h 01 min",
+   "sinopsis": "Una joven es encontrada brutalmente torturada y asesinada. Se abrirá una tortuosa investigación para dirimir la responsabilidad de tan horrible crímen.",
+   "poster": "https://image.tmdb.org/t/p/w342/3yOl2dr1iqDl0Fr2vFCnGuWwNuJ.jpg",
+   "reparto": [
+    {
+     "nombre": "Josh Hartnett",
+     "foto": "https://image.tmdb.org/t/p/w185/5eMo8D7h1XrSu6ZN4UXhPcS6YNG.jpg"
+    },
+    {
+     "nombre": "Scarlett Johansson",
+     "foto": "https://image.tmdb.org/t/p/w185/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
+    },
+    {
+     "nombre": "Aaron Eckhart",
+     "foto": "https://image.tmdb.org/t/p/w185/5EFQvRHlpP1Iaw2e6vjOaBny6DV.jpg"
+    },
+    {
+     "nombre": "Hilary Swank",
+     "foto": "https://image.tmdb.org/t/p/w185/uin6aAehUGpPCiJCaSjZG8B7M7d.jpg"
+    },
+    {
+     "nombre": "Mia Kirshner",
+     "foto": "https://image.tmdb.org/t/p/w185/7fSYUVxf84JdZ2aRJ9Lm28Ls6IK.jpg"
+    },
+    {
+     "nombre": "Mike Starr",
+     "foto": "https://image.tmdb.org/t/p/w185/hJGhV91dSUiFJ8GwGDTEEri79LX.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=49DrnE1s6ho",
+   "temporadas_det": []
+  },
+  {
+   "id": "15237",
+   "titulo": "Qué fue de Brad",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-25",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia",
+    "Drama"
+   ],
+   "imdb": 6.4,
+   "rt": 78,
+   "duracion": "1 h 41 min",
+   "sinopsis": "Brad, a pesar de tener una buena carrera profesional y una familia feliz, está obsesionado con el éxito y las fortunas que poseen sus antiguos compañeros de la escuela. Durante un viaje a la Costa Este en el que acompaña a su hijo, Brad se verá obligado a enfrentarse a su sentimiento de fracaso vital.",
+   "poster": "https://image.tmdb.org/t/p/w342/iPC1Hdj8kaNYd7b8mbYKeKRpIuj.jpg",
+   "reparto": [
+    {
+     "nombre": "Ben Stiller",
+     "foto": "https://image.tmdb.org/t/p/w185/scgpxhI05JpdNXXfmpK6z0rPOWN.jpg"
+    },
+    {
+     "nombre": "Austin Abrams",
+     "foto": "https://image.tmdb.org/t/p/w185/nvbJNwyhIICUFcS4lhxj9mGvL5z.jpg"
+    },
+    {
+     "nombre": "Jenna Fischer",
+     "foto": "https://image.tmdb.org/t/p/w185/qaWWHqpRg8PmM7vChUCv6k6C2Bg.jpg"
+    },
+    {
+     "nombre": "Michael Sheen",
+     "foto": "https://image.tmdb.org/t/p/w185/nGxIcIcfJjdPN3k8zFabtA1gRqL.jpg"
+    },
+    {
+     "nombre": "Jemaine Clement",
+     "foto": "https://image.tmdb.org/t/p/w185/6eiNbeurpHb2fxIeT0RrJ0wRI25.jpg"
+    },
+    {
+     "nombre": "Luke Wilson",
+     "foto": "https://image.tmdb.org/t/p/w185/nH1h9dZGSBuWIOyX27HpYyYykvr.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=eJQWL74p02Q",
+   "temporadas_det": []
+  },
+  {
+   "id": "1051",
+   "titulo": "Noche en el museo",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-25",
+   "genero": "Fantasía",
+   "generos": [
+    "Fantasía",
+    "Familia",
+    "Comedia"
+   ],
+   "imdb": 6.5,
+   "rt": 42,
+   "duracion": "1 h 48 min",
+   "sinopsis": "Un padre divorciado trata de establecerse, impresionar a su hijo y encontrar su destino. Él se presenta para un trabajo como vigilante nocturno en el Museo Americano de Historia Natural de la ciudad de Nueva York y, posteriormente, descubre que los objetos expuestos, animados por un artefacto mágico de Egipto, vuelven a la vida durante la noche. Al principio le va muy mal tratando de mantener el orden y la calma en el museo, pero al final se vuelve muy buen amigo de todos y juntos ayudan a recuperar aquel artefacto mágico egipcio, ya que ha sido robado por los antiguos vigilantes del museo.",
+   "poster": "https://image.tmdb.org/t/p/w342/1Esw7HZUmHzDeJIZq4ZmTZrhunT.jpg",
+   "reparto": [
+    {
+     "nombre": "Ben Stiller",
+     "foto": "https://image.tmdb.org/t/p/w185/scgpxhI05JpdNXXfmpK6z0rPOWN.jpg"
+    },
+    {
+     "nombre": "Carla Gugino",
+     "foto": "https://image.tmdb.org/t/p/w185/dAqGOsHSzlP6RhaUURX2NrwITaq.jpg"
+    },
+    {
+     "nombre": "Dick Van Dyke",
+     "foto": "https://image.tmdb.org/t/p/w185/jXAeNx7mYdirzMHcqPyj5VXxcXi.jpg"
+    },
+    {
+     "nombre": "Mickey Rooney",
+     "foto": "https://image.tmdb.org/t/p/w185/eYuayEC3xhXQf3Z1Cy6AVMEcgZb.jpg"
+    },
+    {
+     "nombre": "Bill Cobbs",
+     "foto": "https://image.tmdb.org/t/p/w185/xRBrI4rPkZuMBMDh8GPke20ZgUv.jpg"
+    },
+    {
+     "nombre": "Jake Cherry",
+     "foto": "https://image.tmdb.org/t/p/w185/gzThT5IjkJItNV27kRCQItzXJgX.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=Ltba1_-tRT4",
+   "temporadas_det": []
+  },
+  {
+   "id": "20103",
+   "titulo": "Starship Troopers: Invasión",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-25",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Acción",
+    "Ciencia ficción"
+   ],
+   "imdb": 5.8,
+   "rt": null,
+   "duracion": "1 h 29 min",
+   "sinopsis": "Fort Casey, un puesto avanzado de La Federación, es atacado por los bichos. El equipo de la nave incursora Alesia es asignado para ayudar al Starship John A. Warden con la evacuación de los supervivientes, así como para devolver a la inteligencia Militar sana y salva a la Tierra. Carl Jenkins, ahora ministro de Guerra Paranormal, se pierde en el espacio cuando lleva a la tripulación a una misión clandestina antes de reunirse con el Alesia. Ahora, los duros veteranos de guerra tendrán que llevar a cabo una misión que podría llevar a un siniestro de proporciones catastróficas mucho mayor de lo que jamás habían imaginado.",
+   "poster": "https://image.tmdb.org/t/p/w342/xJJY16XSazUgDvbWEXQ1ulLiz8q.jpg",
+   "reparto": [
+    {
+     "nombre": "Luci Christian",
+     "foto": "https://image.tmdb.org/t/p/w185/6rc0Z4ea1bHimySSXpeqFykq0yH.jpg"
+    },
+    {
+     "nombre": "David Anthony Matranga",
+     "foto": "https://image.tmdb.org/t/p/w185/frVe8fi6mEA4klBIWAbnq2TCiYU.jpg"
+    },
+    {
+     "nombre": "Justin Doran",
+     "foto": "https://image.tmdb.org/t/p/w185/8B4nPmWCm0XqiwWCIth2QBnpRqx.jpg"
+    },
+    {
+     "nombre": "David Wald",
+     "foto": "https://image.tmdb.org/t/p/w185/9WXicdqSfv9gnxcKEEuZj6G9n6E.jpg"
+    },
+    {
+     "nombre": "Andrew Love",
+     "foto": "https://image.tmdb.org/t/p/w185/stKVgi8cpDSCVWaApgh5Za5vTi7.jpg"
+    },
+    {
+     "nombre": "Leraldo Anzaldua",
+     "foto": "https://image.tmdb.org/t/p/w185/9NMyU3EsCcWTYHlltBqbjbaWJ9K.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=tCfmKj5w7RI",
+   "temporadas_det": []
+  },
+  {
+   "id": "2249",
+   "titulo": "Noche en el museo 2",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-25",
+   "genero": "Aventura",
+   "generos": [
+    "Aventura",
+    "Fantasía",
+    "Acción",
+    "Comedia",
+    "Familia"
+   ],
+   "imdb": 6.0,
+   "rt": 42,
+   "duracion": "1 h 45 min",
+   "sinopsis": "El vigilante jurado Larry Daley (Ben Stiller) se ve obligado a decir adiós a todos sus amigos cuando deciden hacer el Museo de Ciencias Naturales más \"interactivo\" y sustituyen todas las figuras por hologramas. Sus amigos históricos son empaquetados y enviados a los archivos del famoso Smithsonian, en Washington, DC., el museo más grande del mundo. No han pasado ni 24 horas cuando Larry recibe una llamada de Jedediah, el cowboy en miniatura, y descubre que la tabla de Ahkmenrah ha sido extraviada y esto ha hecho que el Smithsonian cobre vida. Para salvar a sus amigos, Larry tendrá que viajar a Washington, DC y luchar contra Kahmunrah, Al Capone, Iván el Terrible y Napoleón que han planeado un complot para apoderarse de la tabla. En medio del caos, Larry hará nuevos amigos, como Amelia Earhart o Albert Einstein que le ayudarán a detener el complot y salvar el museo.",
+   "poster": "https://image.tmdb.org/t/p/w342/x34vN3zHtKevAzr4APPkqxbLJTu.jpg",
+   "reparto": [
+    {
+     "nombre": "Ben Stiller",
+     "foto": "https://image.tmdb.org/t/p/w185/scgpxhI05JpdNXXfmpK6z0rPOWN.jpg"
+    },
+    {
+     "nombre": "Amy Adams",
+     "foto": "https://image.tmdb.org/t/p/w185/gn0K6c6d1L6qQrRc86iL8uyIqiF.jpg"
+    },
+    {
+     "nombre": "Owen Wilson",
+     "foto": "https://image.tmdb.org/t/p/w185/5A46lNOwmpX77jAdhyKxU7e2Hub.jpg"
+    },
+    {
+     "nombre": "Hank Azaria",
+     "foto": "https://image.tmdb.org/t/p/w185/yFDw4b0jucuFWNnGcBPfpYUtn16.jpg"
+    },
+    {
+     "nombre": "Robin Williams",
+     "foto": "https://image.tmdb.org/t/p/w185/lu0gIoH4Bi2CiuMc6WHF9ZIK4PS.jpg"
+    },
+    {
+     "nombre": "Christopher Guest",
+     "foto": "https://image.tmdb.org/t/p/w185/mYLWc2YebHI9uzru4Fkc3OgBPfG.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=lPLY8O1y0qA",
+   "temporadas_det": []
+  },
+  {
+   "id": "3688",
+   "titulo": "Noche en el museo: El secreto del faraón",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "expiring",
+   "fecha": "2026-12-25",
+   "genero": "Aventura",
+   "generos": [
+    "Aventura",
+    "Comedia",
+    "Fantasía",
+    "Familia"
+   ],
+   "imdb": 6.2,
+   "rt": 49,
+   "duracion": "1 h 37 min",
+   "sinopsis": "La tabla de Ahkmenrah, la que hace que las estatuas de los museos cobren vida, está perdiendo su magia. En un intento desesperado para proteger el valioso tesoro, Larry Daley viajará junto a sus amigos Theodore Roosevelt -Robin Williams en su última película-, el faraón Ahkmenrah, Atila, Jebediah Smith, Augustus Octavius y Sacagawea desde Nueva York hasta Londres. Allí intentarán contactar con alguien del Museo de Londres que les ayude a restaurar la magia y conocerán a Sir Lancelot y otros personajes del antiguo Egipto.",
+   "poster": "https://image.tmdb.org/t/p/w342/5ljVIkHGMhQGx7YQKZLKBFn7DfD.jpg",
+   "reparto": [
+    {
+     "nombre": "Ben Stiller",
+     "foto": "https://image.tmdb.org/t/p/w185/scgpxhI05JpdNXXfmpK6z0rPOWN.jpg"
+    },
+    {
+     "nombre": "Robin Williams",
+     "foto": "https://image.tmdb.org/t/p/w185/lu0gIoH4Bi2CiuMc6WHF9ZIK4PS.jpg"
+    },
+    {
+     "nombre": "Owen Wilson",
+     "foto": "https://image.tmdb.org/t/p/w185/5A46lNOwmpX77jAdhyKxU7e2Hub.jpg"
+    },
+    {
+     "nombre": "Steve Coogan",
+     "foto": "https://image.tmdb.org/t/p/w185/tT7OXc2qA6hlREHXdwGLp0XihzA.jpg"
+    },
+    {
+     "nombre": "Ricky Gervais",
+     "foto": "https://image.tmdb.org/t/p/w185/z293wonhuF0aYQtg1ROOSl1LObf.jpg"
+    },
+    {
+     "nombre": "Dan Stevens",
+     "foto": "https://image.tmdb.org/t/p/w185/fFsgginZKH527o38ZfdDxuzx7Ew.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=aXEtR6Hn_nA",
    "temporadas_det": []
   },
   {
@@ -4462,191 +1944,2580 @@
    "temporadas_det": []
   },
   {
-   "id": "24600669",
-   "titulo": "Ha-Chan, ¡vuelve a bailar!",
-   "tipo": "p",
-   "plataforma": "prime",
+   "id": "115",
+   "titulo": "South Park",
+   "tipo": "s",
+   "plataforma": "hbo",
    "estado": "new",
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-23",
    "genero": "Comedia",
    "generos": [
     "Comedia",
-    "Drama",
-    "Romance"
+    "Animación"
    ],
-   "imdb": 5.8,
-   "rt": 91,
-   "duracion": "2 h 02 min",
-   "sinopsis": "A Haru y Luis les encanta competir en el mundo del baile de salón de Tokio pero, tras una tragedia, Haru se aísla. Cuando sus amigos la convencen de volver a los ensayos, se enamora perdidamente del nuevo instructor.",
-   "poster": "https://image.tmdb.org/t/p/w342/niryOJeRn32PSDaOZZgQGh8VZXg.jpg",
-   "reparto": [
-    {
-     "nombre": "Rinko Kikuchi",
-     "foto": "https://image.tmdb.org/t/p/w185/lv4UuorZtC37VaFAHO205u4lS73.jpg"
-    },
-    {
-     "nombre": "Alberto Guerra",
-     "foto": "https://image.tmdb.org/t/p/w185/aqckvbjXVGeFlx27FJevoby9WBM.jpg"
-    },
-    {
-     "nombre": "Alejandro Edda",
-     "foto": "https://image.tmdb.org/t/p/w185/zqCvFCY9kWd3AkVv5Brwi7pZJ9W.jpg"
-    },
-    {
-     "nombre": "YOU",
-     "foto": "https://image.tmdb.org/t/p/w185/dTlCW7FOwVF1kbV1c7OLWXosL0Y.jpg"
-    },
-    {
-     "nombre": "吉田羊",
-     "foto": "https://image.tmdb.org/t/p/w185/3grR0n3XfGyv6nSB35LjjvKfmCI.jpg"
-    },
-    {
-     "nombre": "Damián Alcázar",
-     "foto": "https://image.tmdb.org/t/p/w185/6IAlrZ2yXubmmVaRsF7fdaP3N7C.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Ik4lJmXgR6U",
-   "temporadas_det": []
-  },
-  {
-   "id": "9792955",
-   "titulo": "Miraculous World: Las Aventuras de Ladybug en Londres, la carrera contra el tiempo",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-22",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Familia",
-    "Acción",
-    "Aventura",
-    "Fantasía"
-   ],
-   "imdb": 5.8,
+   "imdb": 8.1,
    "rt": null,
-   "duracion": "50 min",
-   "sinopsis": "Para salvar el futuro de un terrible destino, Marinette se convierte en Chronobug y se alía con Bunnyx para derrotar a un misterioso adversario que viaja a través del tiempo. ¿Quién es este nuevo supervillano y por qué está obsesionado con descubrir la identidad secreta de superheroína de Marinette? ¡La única esperanza de Marinette es derrotar a su nuevo oponente para evitar el fin de Ladybug y del tiempo!",
-   "poster": "https://image.tmdb.org/t/p/w342/gdZ4REoGYhUk4OoN9bqY2U1xykm.jpg",
+   "duracion": "30 temporadas, 337 episodios",
+   "sinopsis": "South Park es una serie de televisión estadounidense de animación, creada por Trey Parker y Matt Stone para el canal Comedy Central. Está dirigida al público adulto y se caracteriza por satirizar con humor negro la sociedad, actualidad y cultura estadounidense a través de las historias y situaciones surrealistas que les suceden a sus protagonistas, cuatro niños (Stan, Kyle, Cartman y Kenny) residentes en un pueblo ficticio de Colorado que se llama South Park.",
+   "poster": "https://image.tmdb.org/t/p/w342/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
    "reparto": [
     {
-     "nombre": "Anouck Hautbois",
-     "foto": "https://image.tmdb.org/t/p/w185/yHBoYywjBecWuzI9ir2LKBzliRP.jpg"
+     "nombre": "Trey Parker",
+     "foto": "https://image.tmdb.org/t/p/w185/3tJe8t90lrcQzXj9cRcpW9wmj2c.jpg"
     },
     {
-     "nombre": "Marie Nonnenmacher",
-     "foto": "https://image.tmdb.org/t/p/w185/hDnrMOYbEFmaxm2yngxy3gpd3Hy.jpg"
+     "nombre": "Matt Stone",
+     "foto": "https://image.tmdb.org/t/p/w185/nS3BOaF0EHd7vyATV7WBnFEvTLr.jpg"
     },
     {
-     "nombre": "Benjamin Bollen",
-     "foto": "https://image.tmdb.org/t/p/w185/v39WarohjEdNCexiM5wF6CCMwG1.jpg"
+     "nombre": "Mona Marshall",
+     "foto": "https://image.tmdb.org/t/p/w185/A2RCAt0Xmm3jLBKZogQAJX6eD9n.jpg"
     },
     {
-     "nombre": "Clara Soares",
-     "foto": "https://image.tmdb.org/t/p/w185/nPBty1OeKBVbM5EDWmwPHQpmY9Z.jpg"
-    },
-    {
-     "nombre": "Marie Chevalot",
-     "foto": "https://image.tmdb.org/t/p/w185/tHvk1jTWad3kb27c2v0zN0T2eFz.jpg"
-    },
-    {
-     "nombre": "Antoine Tomé",
-     "foto": "https://image.tmdb.org/t/p/w185/2rxz83TmtO2rHJuabTMkbIFCtqx.jpg"
+     "nombre": "Jennifer Howell",
+     "foto": "https://image.tmdb.org/t/p/w185/tYgRyRGtDRyo5LBVv7McaRNY7LX.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=-0-C4mBsIkM",
-   "temporadas_det": []
-  },
-  {
-   "id": "22824040",
-   "titulo": "Disney Twisted-Wonderland: La serie - El episodio de Heartslabyul",
-   "tipo": "s",
-   "plataforma": "disney",
-   "estado": "upcoming",
-   "fecha": "2026-12-23",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Acción",
-    "Aventura",
-    "Ciencia ficción",
-    "Fantasía"
-   ],
-   "imdb": 5.8,
-   "rt": null,
-   "duracion": "1 temporada, 8 episodios",
-   "sinopsis": "Yuken, un alumno de instituto, se ve transportado a Twisted Wonderland, un mundo de magia y maravillas. Habrá de enfrentarse a monstruos, caprichosos aprendices de magos y misteriosos acontecimientos, todo ello sin ninguna habilidad mágica. Yu deberá encontrar el camino de vuelta a su mundo.",
-   "poster": "https://image.tmdb.org/t/p/w342/h1eHsHPlPlyMmZywAigTgYFzFrM.jpg",
-   "reparto": [
-    {
-     "nombre": "Yohei Azakami",
-     "foto": "https://image.tmdb.org/t/p/w185/rLIqw8pIjVIxPb5engrTbu9iOex.jpg"
-    },
-    {
-     "nombre": "Natsuki Hanae",
-     "foto": "https://image.tmdb.org/t/p/w185/alTb0DlcPIbcwM08WSmxFai58sd.jpg"
-    },
-    {
-     "nombre": "Seiichiro Yamashita",
-     "foto": "https://image.tmdb.org/t/p/w185/zym6WY3rxL4FdbHoLzG2CnqnR7.jpg"
-    },
-    {
-     "nombre": "Chiaki Kobayashi",
-     "foto": "https://image.tmdb.org/t/p/w185/o0XZFXc50z28ICUpvfZ1QcTL2Yt.jpg"
-    },
-    {
-     "nombre": "Ryota Suzuki",
-     "foto": "https://image.tmdb.org/t/p/w185/4Xq18mQttuW2yfRCflnWoU7UqQ5.jpg"
-    },
-    {
-     "nombre": "Tatsuyuki Kobayashi",
-     "foto": "https://image.tmdb.org/t/p/w185/8Ybf61dY8EIZC3E7oMkVzZ6Gbup.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=ln2sbYZzG6E",
+   "trailer": null,
    "temporadas_det": [
     {
      "n": 1,
      "eps": [
       {
        "n": 1,
-       "t": "El despertar del extraño",
-       "f": "2025-10-29"
+       "t": "Cartman tiene una sonda anal",
+       "f": "1997-08-13"
       },
       {
        "n": 2,
-       "t": "Una clasificación despectiva",
-       "f": "2025-11-05"
+       "t": "Culo sucio",
+       "f": "1997-08-20"
       },
       {
        "n": 3,
-       "t": "A la mina encantada",
+       "t": "Aumento 4000",
+       "f": "1997-08-27"
+      },
+      {
+       "n": 4,
+       "t": "Mi perro es gay",
+       "f": "1997-09-03"
+      },
+      {
+       "n": 5,
+       "t": "Ingeniería genética",
+       "f": "1997-09-10"
+      },
+      {
+       "n": 6,
+       "t": "Muerte",
+       "f": "1997-09-17"
+      },
+      {
+       "n": 7,
+       "t": "Zombies",
+       "f": "1997-10-29"
+      },
+      {
+       "n": 8,
+       "t": "Paco el Flaco",
+       "f": "1997-11-19"
+      },
+      {
+       "n": 9,
+       "t": "El Señor Mojón",
+       "f": "1997-12-17"
+      },
+      {
+       "n": 10,
+       "t": "Damián",
+       "f": "1998-02-04"
+      },
+      {
+       "n": 11,
+       "t": "La rinoplastia del Sr. Garrison",
+       "f": "1998-02-11"
+      },
+      {
+       "n": 12,
+       "t": "Mecha-Streisand",
+       "f": "1998-02-18"
+      },
+      {
+       "n": 13,
+       "t": "La madre de Cartman es una puta",
+       "f": "1998-02-25"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "eps": [
+      {
+       "n": 1,
+       "t": "No sin mi ano",
+       "f": "1998-04-01"
+      },
+      {
+       "n": 2,
+       "t": "La madre de Cartman sigue siendo una puta",
+       "f": "1998-04-22"
+      },
+      {
+       "n": 3,
+       "t": "La circuncisión de Ike",
+       "f": "1998-05-20"
+      },
+      {
+       "n": 4,
+       "t": "El follagallinas",
+       "f": "1998-05-27"
+      },
+      {
+       "n": 5,
+       "t": "La mujer unida a un feto",
+       "f": "1998-06-03"
+      },
+      {
+       "n": 6,
+       "t": "La rana mexicana del sur de Sri Lanka",
+       "f": "1998-06-10"
+      },
+      {
+       "n": 7,
+       "t": "La ciudad al borde de la eternidad",
+       "f": "1998-06-17"
+      },
+      {
+       "n": 8,
+       "t": "Jodido verano",
+       "f": "1998-06-24"
+      },
+      {
+       "n": 9,
+       "t": "Las bolas saladas de chocolate del Chef",
+       "f": "1998-08-19"
+      },
+      {
+       "n": 10,
+       "t": "Varicela",
+       "f": "1998-08-26"
+      },
+      {
+       "n": 11,
+       "t": "Roger Ebert debería dejar de comer comida de gordos",
+       "f": "1998-09-02"
+      },
+      {
+       "n": 12,
+       "t": "Casaclub",
+       "f": "1998-09-23"
+      },
+      {
+       "n": 13,
+       "t": "Días de vacas",
+       "f": "1998-09-30"
+      },
+      {
+       "n": 14,
+       "t": "En ayuda del Chef",
+       "f": "1998-10-07"
+      },
+      {
+       "n": 15,
+       "t": "El pez endemoniado",
+       "f": "1998-10-28"
+      },
+      {
+       "n": 16,
+       "t": "¡Feliz Navidad, Charlie Manson!",
+       "f": "1998-12-09"
+      },
+      {
+       "n": 17,
+       "t": "Gnomos",
+       "f": "1998-12-16"
+      },
+      {
+       "n": 18,
+       "t": "El hombre prehistórico de hielo",
+       "f": "1999-01-20"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Selva, puta selva",
+       "f": "1999-04-07"
+      },
+      {
+       "n": 2,
+       "t": "Combustión espontánea",
+       "f": "1999-04-14"
+      },
+      {
+       "n": 3,
+       "t": "El súcubo",
+       "f": "1999-04-21"
+      },
+      {
+       "n": 4,
+       "t": "Jacovasaurio",
+       "f": "1999-06-16"
+      },
+      {
+       "n": 5,
+       "t": "Tweek contra Craig",
+       "f": "1999-06-23"
+      },
+      {
+       "n": 6,
+       "t": "El panda del acoso sexual",
+       "f": "1999-07-07"
+      },
+      {
+       "n": 7,
+       "t": "Orgía gatuna",
+       "f": "1999-07-14"
+      },
+      {
+       "n": 8,
+       "t": "Dos hombres desnudos en un jacuzzi",
+       "f": "1999-07-21"
+      },
+      {
+       "n": 9,
+       "t": "Jubileo",
+       "f": "1999-07-28"
+      },
+      {
+       "n": 10,
+       "t": "Chinpokomon",
+       "f": "1999-10-27"
+      },
+      {
+       "n": 11,
+       "t": "Paco el Flaco en el espacio",
+       "f": "1999-11-03"
+      },
+      {
+       "n": 12,
+       "t": "El misterio de los piratas fantasmas de Korn",
+       "f": "1999-11-10"
+      },
+      {
+       "n": 13,
+       "t": "Conectado al mono de fonética",
+       "f": "1999-11-17"
+      },
+      {
+       "n": 14,
+       "t": "La medalla roja de los gays",
+       "f": "1999-11-24"
+      },
+      {
+       "n": 15,
+       "t": "Los clásicos del Señor Mojón",
+       "f": "1999-12-01"
+      },
+      {
+       "n": 16,
+       "t": "¿Estás ahí Dios? Soy yo, Jesús",
+       "f": "1999-12-29"
+      },
+      {
+       "n": 17,
+       "t": "Concierto mundial",
+       "f": "2000-01-12"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "eps": [
+      {
+       "n": 1,
+       "t": "El hada de los dientes",
+       "f": "2000-04-05"
+      },
+      {
+       "n": 2,
+       "t": "El tonto crimen de odio de Cartman",
+       "f": "2000-04-12"
+      },
+      {
+       "n": 3,
+       "t": "Timmy",
+       "f": "2000-04-19"
+      },
+      {
+       "n": 4,
+       "t": "Quintillizas",
+       "f": "2000-04-26"
+      },
+      {
+       "n": 5,
+       "t": "Cartman se une a NAMBLA",
+       "f": "2000-06-21"
+      },
+      {
+       "n": 6,
+       "t": "Tampones de pelo Cherokee",
+       "f": "2000-06-28"
+      },
+      {
+       "n": 7,
+       "t": "El Chef se vuelve loco",
+       "f": "2000-07-05"
+      },
+      {
+       "n": 8,
+       "t": "Algo que puedes hacer con tu dedo",
+       "f": "2000-07-12"
+      },
+      {
+       "n": 9,
+       "t": "Los minusválidos van al infierno",
+       "f": "2000-07-19"
+      },
+      {
+       "n": 10,
+       "t": "Probablemente",
+       "f": "2000-07-26"
+      },
+      {
+       "n": 11,
+       "t": "Cuarto grado",
+       "f": "2000-11-08"
+      },
+      {
+       "n": 12,
+       "t": "El cuaderno",
+       "f": "2000-11-15"
+      },
+      {
+       "n": 13,
+       "t": "¡Hellen Keller! El musical",
+       "f": "2000-11-22"
+      },
+      {
+       "n": 14,
+       "t": "Pip",
+       "f": "2000-11-29"
+      },
+      {
+       "n": 15,
+       "t": "Campamento para gordos",
+       "f": "2000-12-06"
+      },
+      {
+       "n": 16,
+       "t": "La loca aventura de abuso sexual",
+       "f": "2000-12-13"
+      },
+      {
+       "n": 17,
+       "t": "Una Navidad de mierda",
+       "f": "2000-12-20"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Golpea al fan",
+       "f": "2001-06-20"
+      },
+      {
+       "n": 2,
+       "t": "Pelea de inválidos",
+       "f": "2001-06-27"
+      },
+      {
+       "n": 3,
+       "t": "Super mejores amigos",
+       "f": "2001-07-04"
+      },
+      {
+       "n": 4,
+       "t": "Scott Tenorman debe morir",
+       "f": "2001-07-11"
+      },
+      {
+       "n": 5,
+       "t": "Detrás del pedo",
+       "f": "2001-07-18"
+      },
+      {
+       "n": 6,
+       "t": "Cartmanlandia",
+       "f": "2001-07-25"
+      },
+      {
+       "n": 7,
+       "t": "El uso apropiado del condón",
+       "f": "2001-08-01"
+      },
+      {
+       "n": 8,
+       "t": "Toallín",
+       "f": "2001-08-08"
+      },
+      {
+       "n": 9,
+       "t": "Afganistán",
+       "f": "2001-11-07"
+      },
+      {
+       "n": 10,
+       "t": "Los cara culo",
+       "f": "2001-11-14"
+      },
+      {
+       "n": 11,
+       "t": "La entidad",
+       "f": "2001-11-21"
+      },
+      {
+       "n": 12,
+       "t": "Aquí viene el vecindario",
+       "f": "2001-11-28"
+      },
+      {
+       "n": 13,
+       "t": "Kenny muere",
+       "f": "2001-12-05"
+      },
+      {
+       "n": 14,
+       "t": "El show de Butters",
+       "f": "2001-12-12"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Jared tiene sida",
+       "f": "2002-03-06"
+      },
+      {
+       "n": 2,
+       "t": "Asspen",
+       "f": "2002-03-13"
+      },
+      {
+       "n": 3,
+       "t": "Show de anormales",
+       "f": "2002-03-20"
+      },
+      {
+       "n": 4,
+       "t": "Diversión con ternera",
+       "f": "2002-03-27"
+      },
+      {
+       "n": 5,
+       "t": "El nuevo tráiler de Terrance y Philip",
+       "f": "2002-04-03"
+      },
+      {
+       "n": 6,
+       "t": "Profesor Caos",
+       "f": "2002-04-10"
+      },
+      {
+       "n": 7,
+       "t": "Los Simpson ya lo han hecho",
+       "f": "2002-06-26"
+      },
+      {
+       "n": 8,
+       "t": "Amor Católico Candente",
+       "f": "2002-07-03"
+      },
+      {
+       "n": 9,
+       "t": "Liberen a Sombrero",
+       "f": "2002-07-10"
+      },
+      {
+       "n": 10,
+       "t": "Las Tetas de Bebe Destruyen el Pueblo",
+       "f": "2002-07-17"
+      },
+      {
+       "n": 11,
+       "t": "El secuestro infantil no es divertido",
+       "f": "2002-07-24"
+      },
+      {
+       "n": 12,
+       "t": "Una escalera al cielo",
+       "f": "2002-11-06"
+      },
+      {
+       "n": 13,
+       "t": "El retorno de la comunidad a las dos torres",
+       "f": "2002-11-13"
+      },
+      {
+       "n": 14,
+       "t": "El campamento de la muerte de la tolerancia",
+       "f": "2002-11-20"
+      },
+      {
+       "n": 15,
+       "t": "El zurullo más grande del mundo",
+       "f": "2002-11-27"
+      },
+      {
+       "n": 16,
+       "t": "Mi futuro y yo",
+       "f": "2002-12-04"
+      },
+      {
+       "n": 17,
+       "t": "Abajo el trineo rojo",
+       "f": "2002-12-11"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Cancelado",
+       "f": "2003-03-19"
+      },
+      {
+       "n": 2,
+       "t": "Tullidos locos",
+       "f": "2003-03-26"
+      },
+      {
+       "n": 3,
+       "t": "Papel higiénico",
+       "f": "2003-04-02"
+      },
+      {
+       "n": 4,
+       "t": "Soy un poco paisano",
+       "f": "2003-04-09"
+      },
+      {
+       "n": 5,
+       "t": "Culo gordo y cabeza de cubo",
+       "f": "2003-04-16"
+      },
+      {
+       "n": 6,
+       "t": "Pequeños justicieros",
+       "f": "2003-04-23"
+      },
+      {
+       "n": 7,
+       "t": "La avaricia de piel roja",
+       "f": "2003-04-30"
+      },
+      {
+       "n": 8,
+       "t": "¡South Park es Gay!",
+       "f": "2003-10-22"
+      },
+      {
+       "n": 9,
+       "t": "Rock cristiano",
+       "f": "2003-10-29"
+      },
+      {
+       "n": 10,
+       "t": "Amanecer gris",
+       "f": "2003-11-05"
+      },
+      {
+       "n": 11,
+       "t": "Casa Bonita",
+       "f": "2003-11-12"
+      },
+      {
+       "n": 12,
+       "t": "Todo sobre los mormones",
+       "f": "2003-11-19"
+      },
+      {
+       "n": 13,
+       "t": "No fumes",
+       "f": "2003-12-03"
+      },
+      {
+       "n": 14,
+       "t": "Raisins",
+       "f": "2003-12-10"
+      },
+      {
+       "n": 15,
+       "t": "Navidad en Canadá",
+       "f": "2003-12-17"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Buenos momentos con armas",
+       "f": "2004-03-17"
+      },
+      {
+       "n": 2,
+       "t": "Contra los esteroides",
+       "f": "2004-03-24"
+      },
+      {
+       "n": 3,
+       "t": "La pasión de los judíos",
+       "f": "2004-03-31"
+      },
+      {
+       "n": 4,
+       "t": "Te la han metido doblado",
+       "f": "2004-04-07"
+      },
+      {
+       "n": 5,
+       "t": "Awesom-o",
+       "f": "2004-04-14"
+      },
+      {
+       "n": 6,
+       "t": "Los Jeffersons",
+       "f": "2004-04-21"
+      },
+      {
+       "n": 7,
+       "t": "Espaldas pringosas",
+       "f": "2004-04-28"
+      },
+      {
+       "n": 8,
+       "t": "Ducha vaginal o zurullo",
+       "f": "2004-10-27"
+      },
+      {
+       "n": 9,
+       "t": "Wall-Mart",
+       "f": "2004-11-03"
+      },
+      {
+       "n": 10,
+       "t": "Preescolar",
+       "f": "2004-11-10"
+      },
+      {
+       "n": 11,
+       "t": "A la caza de audiencias",
+       "f": "2004-11-17"
+      },
+      {
+       "n": 12,
+       "t": "Crea tus vídeos con puta, estúpida y malcriada",
+       "f": "2004-12-01"
+      },
+      {
+       "n": 13,
+       "t": "El increíble don de Eric Cartman",
+       "f": "2004-12-08"
+      },
+      {
+       "n": 14,
+       "t": "La Navidad de los animalitos del bosque",
+       "f": "2004-12-15"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "eps": [
+      {
+       "n": 1,
+       "t": "La nueva y molona vagina del Señor Garrison",
+       "f": "2005-03-09"
+      },
+      {
+       "n": 2,
+       "t": "Morir hippies  morir",
+       "f": "2005-03-16"
+      },
+      {
+       "n": 3,
+       "t": "Wing",
+       "f": "2005-03-23"
+      },
+      {
+       "n": 4,
+       "t": "El mejor amigo para siempre",
+       "f": "2005-03-30"
+      },
+      {
+       "n": 5,
+       "t": "La aburrida liga de béisbol",
+       "f": "2005-04-06"
+      },
+      {
+       "n": 6,
+       "t": "La muerte de Eric Cartman",
+       "f": "2005-04-13"
+      },
+      {
+       "n": 7,
+       "t": "El día de la erección",
+       "f": "2005-04-20"
+      },
+      {
+       "n": 8,
+       "t": "Dos días antes de pasado mañana",
+       "f": "2005-10-19"
+      },
+      {
+       "n": 9,
+       "t": "Majorine",
+       "f": "2005-10-26"
+      },
+      {
+       "n": 10,
+       "t": "Protege al huevo",
+       "f": "2005-11-02"
+      },
+      {
+       "n": 11,
+       "t": "Niños pelirrojos",
+       "f": "2005-11-09"
+      },
+      {
+       "n": 12,
+       "t": "Atrapados en el armario",
+       "f": "2005-11-16"
+      },
+      {
+       "n": 13,
+       "t": "Liberad a Wilzyx",
+       "f": "2005-11-30"
+      },
+      {
+       "n": 14,
+       "t": "La sangre de María",
+       "f": "2005-12-07"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "eps": [
+      {
+       "n": 1,
+       "t": "El regreso del Chef",
+       "f": "2006-03-22"
+      },
+      {
+       "n": 2,
+       "t": "Alerta por pedantería",
+       "f": "2006-03-29"
+      },
+      {
+       "n": 3,
+       "t": "La guerra de los dibujos animados I",
+       "f": "2006-04-05"
+      },
+      {
+       "n": 4,
+       "t": "La guerra de los dibujos animados II",
+       "f": "2006-04-12"
+      },
+      {
+       "n": 5,
+       "t": "Un millón de pequeñas fibras",
+       "f": "2006-04-19"
+      },
+      {
+       "n": 6,
+       "t": "Hombreosocerdo",
+       "f": "2006-04-26"
+      },
+      {
+       "n": 7,
+       "t": "Tsst",
+       "f": "2006-05-03"
+      },
+      {
+       "n": 8,
+       "t": "Haz el amor, no el Warcraft",
+       "f": "2006-10-04"
+      },
+      {
+       "n": 9,
+       "t": "El misterio de la mierda en el urinario",
+       "f": "2006-10-11"
+      },
+      {
+       "n": 10,
+       "t": "La seño se zumba a un niño",
+       "f": "2006-10-18"
+      },
+      {
+       "n": 11,
+       "t": "El infierno en la tierra 2006",
+       "f": "2006-10-25"
+      },
+      {
+       "n": 12,
+       "t": "Vamos Dios ¡Vamos!",
+       "f": "2006-11-01"
+      },
+      {
+       "n": 13,
+       "t": "Vamos Dios ¡Vamos! XII",
+       "f": "2006-11-08"
+      },
+      {
+       "n": 14,
+       "t": "La copa Stanley",
+       "f": "2006-11-15"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Con disculpas a Jesse Jackson",
+       "f": "2007-03-07"
+      },
+      {
+       "n": 2,
+       "t": "Chúpate esa, Cartman",
+       "f": "2007-03-14"
+      },
+      {
+       "n": 3,
+       "t": "Piojoaventuras",
+       "f": "2007-03-21"
+      },
+      {
+       "n": 4,
+       "t": "La coñobomba",
+       "f": "2007-03-28"
+      },
+      {
+       "n": 5,
+       "t": "El fantástico especial de Pascua",
+       "f": "2007-04-04"
+      },
+      {
+       "n": 6,
+       "t": "¡Les-bos!",
+       "f": "2007-04-11"
+      },
+      {
+       "n": 7,
+       "t": "La noche de los vagabundos vivientes",
+       "f": "2007-04-18"
+      },
+      {
+       "n": 8,
+       "t": "Le Petit Tourette",
+       "f": "2007-10-03"
+      },
+      {
+       "n": 9,
+       "t": "Más mierda",
+       "f": "2007-10-10"
+      },
+      {
+       "n": 10,
+       "t": "Imaginacionlandia I",
+       "f": "2007-10-17"
+      },
+      {
+       "n": 11,
+       "t": "Imaginacionlandia II",
+       "f": "2007-10-24"
+      },
+      {
+       "n": 12,
+       "t": "Imaginacionlandia III",
+       "f": "2007-10-31"
+      },
+      {
+       "n": 13,
+       "t": "Guitar marica",
+       "f": "2007-11-07"
+      },
+      {
+       "n": 14,
+       "t": "La lista",
+       "f": "2007-11-14"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Problema de amígdalas",
+       "f": "2008-03-12"
+      },
+      {
+       "n": 2,
+       "t": "La nueva imagen de Britney",
+       "f": "2008-03-19"
+      },
+      {
+       "n": 3,
+       "t": "La mayor pechonalidad",
+       "f": "2008-03-26"
+      },
+      {
+       "n": 4,
+       "t": "Canadá en Huelga",
+       "f": "2008-04-02"
+      },
+      {
+       "n": 5,
+       "t": "¡Agh, un pene!",
+       "f": "2008-04-09"
+      },
+      {
+       "n": 6,
+       "t": "Sobrecargado",
+       "f": "2008-04-16"
+      },
+      {
+       "n": 7,
+       "t": "Superdiversión",
+       "f": "2008-04-23"
+      },
+      {
+       "n": 8,
+       "t": "El problema de chino",
+       "f": "2008-10-08"
+      },
+      {
+       "n": 9,
+       "t": "El mejor show sobre de cáncer de mama",
+       "f": "2008-10-15"
+      },
+      {
+       "n": 10,
+       "t": "Pandemia",
+       "f": "2008-10-22"
+      },
+      {
+       "n": 11,
+       "t": "Pandemia el sobresalto",
+       "f": "2008-10-29"
+      },
+      {
+       "n": 12,
+       "t": "Sobre lo de anoche",
+       "f": "2008-11-05"
+      },
+      {
+       "n": 13,
+       "t": "Primaria school musical",
+       "f": "2008-11-12"
+      },
+      {
+       "n": 14,
+       "t": "El incastigable",
+       "f": "2008-11-19"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "eps": [
+      {
+       "n": 1,
+       "t": "El anillo",
+       "f": "2009-03-11"
+      },
+      {
+       "n": 2,
+       "t": "El mapache",
+       "f": "2009-03-18"
+      },
+      {
+       "n": 3,
+       "t": "Villa margarita",
+       "f": "2009-03-25"
+      },
+      {
+       "n": 4,
+       "t": "Vagipedo",
+       "f": "2009-04-01"
+      },
+      {
+       "n": 5,
+       "t": "Varitas de pescado",
+       "f": "2009-04-08"
+      },
+      {
+       "n": 6,
+       "t": "Carrera de autos de mierda",
+       "f": "2009-04-15"
+      },
+      {
+       "n": 7,
+       "t": "Barbagorda",
+       "f": "2009-04-22"
+      },
+      {
+       "n": 8,
+       "t": "Celebridades muertas",
+       "f": "2009-10-07"
+      },
+      {
+       "n": 9,
+       "t": "La puta mayor de Butters",
+       "f": "2009-10-14"
+      },
+      {
+       "n": 10,
+       "t": "Club de luchas",
+       "f": "2009-10-21"
+      },
+      {
+       "n": 11,
+       "t": "Jódete ballena",
+       "f": "2009-10-28"
+      },
+      {
+       "n": 12,
+       "t": "La palabra con M",
+       "f": "2009-11-04"
+      },
+      {
+       "n": 13,
+       "t": "Bailando con pitufos",
+       "f": "2009-11-11"
+      },
+      {
+       "n": 14,
+       "t": "Pis",
+       "f": "2009-11-18"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Terapia sexual",
+       "f": "2010-03-17"
+      },
+      {
+       "n": 2,
+       "t": "La historia de Scrotin McHuevosdemoco",
+       "f": "2010-03-24"
+      },
+      {
+       "n": 3,
+       "t": "Medicinal Fried Chicken",
+       "f": "2010-03-31"
+      },
+      {
+       "n": 4,
+       "t": "Tienes 0 amigos en Facebook",
+       "f": "2010-04-07"
+      },
+      {
+       "n": 5,
+       "t": "200",
+       "f": "2010-04-14"
+      },
+      {
+       "n": 6,
+       "t": "201",
+       "f": "2010-04-21"
+      },
+      {
+       "n": 7,
+       "t": "Verano tullido",
+       "f": "2010-04-28"
+      },
+      {
+       "n": 8,
+       "t": "Pobre y tonto",
+       "f": "2010-10-06"
+      },
+      {
+       "n": 9,
+       "t": "Son cosas de Jersey",
+       "f": "2010-10-13"
+      },
+      {
+       "n": 10,
+       "t": "El origen",
+       "f": "2010-10-20"
+      },
+      {
+       "n": 11,
+       "t": "Mapache 2: Retrospección",
+       "f": "2010-10-27"
+      },
+      {
+       "n": 12,
+       "t": "El origen de Misterion",
+       "f": "2010-11-03"
+      },
+      {
+       "n": 13,
+       "t": "Mapache Vs. Mapache y amigos",
+       "f": "2010-11-10"
+      },
+      {
+       "n": 14,
+       "t": "Creme Fraiche",
+       "f": "2010-11-17"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Cienpadhumano",
+       "f": "2011-04-27"
+      },
+      {
+       "n": 2,
+       "t": "Chistebot",
+       "f": "2011-05-04"
+      },
+      {
+       "n": 3,
+       "t": "Puding real",
+       "f": "2011-05-11"
+      },
+      {
+       "n": 4,
+       "t": "T.A.P.",
+       "f": "2011-05-18"
+      },
+      {
+       "n": 5,
+       "t": "Agrupación deportiva de los bebes del crack",
+       "f": "2011-05-25"
+      },
+      {
+       "n": 6,
+       "t": "City sushi",
+       "f": "2011-06-01"
+      },
+      {
+       "n": 7,
+       "t": "Te estás haciendo mayor",
+       "f": "2011-06-08"
+      },
+      {
+       "n": 8,
+       "t": "Ano burguers",
+       "f": "2011-10-05"
+      },
+      {
+       "n": 9,
+       "t": "El último mehicano",
+       "f": "2011-10-12"
+      },
+      {
+       "n": 10,
+       "t": "Lenguado",
+       "f": "2011-10-19"
+      },
+      {
+       "n": 11,
+       "t": "Colegueo en Broadway",
+       "f": "2011-10-26"
+      },
+      {
+       "n": 12,
+       "t": "1%",
+       "f": "2011-11-02"
+      },
+      {
+       "n": 13,
+       "t": "Acción gracias al canal de historia",
+       "f": "2011-11-09"
+      },
+      {
+       "n": 14,
+       "t": "El niño pobre",
+       "f": "2011-11-16"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Mujeres arriba",
+       "f": "2012-03-14"
+      },
+      {
+       "n": 2,
+       "t": "Compramos oro",
+       "f": "2012-03-21"
+      },
+      {
+       "n": 3,
+       "t": "Faithileo",
+       "f": "2012-03-28"
+      },
+      {
+       "n": 4,
+       "t": "Judacabra",
+       "f": "2012-04-04"
+      },
+      {
+       "n": 5,
+       "t": "Bolas de mantequilla",
+       "f": "2012-04-11"
+      },
+      {
+       "n": 6,
+       "t": "Nunca debí haber ido a hacer tirolesa",
+       "f": "2012-04-18"
+      },
+      {
+       "n": 7,
+       "t": "Cartman encuentra el amor",
+       "f": "2012-04-25"
+      },
+      {
+       "n": 8,
+       "t": "Sarcasmobol",
+       "f": "2012-09-26"
+      },
+      {
+       "n": 9,
+       "t": "Subiendo los niveles",
+       "f": "2012-10-03"
+      },
+      {
+       "n": 10,
+       "t": "Inseguridad",
+       "f": "2012-10-10"
+      },
+      {
+       "n": 11,
+       "t": "Volviéndose nativo",
+       "f": "2012-10-17"
+      },
+      {
+       "n": 12,
+       "t": "Una pesadilla en iPad",
+       "f": "2012-10-24"
+      },
+      {
+       "n": 13,
+       "t": "Una Scausa que aplaudir",
+       "f": "2012-10-31"
+      },
+      {
+       "n": 14,
+       "t": "¡Obama gana!",
+       "f": "2012-11-07"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Vamos, vamos gobierno",
+       "f": "2013-09-25"
+      },
+      {
+       "n": 2,
+       "t": "Documental de homicidios porno",
+       "f": "2013-10-02"
+      },
+      {
+       "n": 3,
+       "t": "Guerra mundial Zimmerman",
+       "f": "2013-10-09"
+      },
+      {
+       "n": 4,
+       "t": "Niños góticos 3: El amanecer de los falsos",
+       "f": "2013-10-23"
+      },
+      {
+       "n": 5,
+       "t": "Ike indomable",
+       "f": "2013-10-30"
+      },
+      {
+       "n": 6,
+       "t": "Vaca pelirroja",
+       "f": "2013-11-06"
+      },
+      {
+       "n": 7,
+       "t": "Viernes negro",
+       "f": "2013-11-13"
+      },
+      {
+       "n": 8,
+       "t": "Canción de culo y fuego",
+       "f": "2013-11-20"
+      },
+      {
+       "n": 9,
+       "t": "Tetas y dragones",
+       "f": "2013-12-04"
+      },
+      {
+       "n": 10,
+       "t": "El Hobbit",
+       "f": "2013-12-11"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Finánciate tu mismo",
+       "f": "2014-09-24"
+      },
+      {
+       "n": 2,
+       "t": "Ébola libre de gluten",
+       "f": "2014-10-01"
+      },
+      {
+       "n": 3,
+       "t": "El mariquita",
+       "f": "2014-10-08"
+      },
+      {
+       "n": 4,
+       "t": "Sillacar",
+       "f": "2014-10-15"
+      },
+      {
+       "n": 5,
+       "t": "El felpudo mágico",
+       "f": "2014-10-29"
+      },
+      {
+       "n": 6,
+       "t": "Freemium no es gratis",
+       "f": "2014-11-05"
+      },
+      {
+       "n": 7,
+       "t": "Vacasagrabucle castigado",
+       "f": "2014-11-12"
+      },
+      {
+       "n": 8,
+       "t": "Pollimagic",
+       "f": "2014-11-19"
+      },
+      {
+       "n": 9,
+       "t": "#Refrito",
+       "f": "2014-12-03"
+      },
+      {
+       "n": 10,
+       "t": "Felices hologramas",
+       "f": "2014-12-10"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Valiente e impresionante",
+       "f": "2015-09-16"
+      },
+      {
+       "n": 2,
+       "t": "¿Qué ha sido de mi país?",
+       "f": "2015-09-23"
+      },
+      {
+       "n": 3,
+       "t": "El barrio cutre del pueblo",
+       "f": "2015-09-30"
+      },
+      {
+       "n": 4,
+       "t": "Yelp",
+       "f": "2015-10-14"
+      },
+      {
+       "n": 5,
+       "t": "Espacio seguro",
+       "f": "2015-10-21"
+      },
+      {
+       "n": 6,
+       "t": "Tweek y Craig",
+       "f": "2015-10-28"
+      },
+      {
+       "n": 7,
+       "t": "Ninjas traviesos",
+       "f": "2015-11-11"
+      },
+      {
+       "n": 8,
+       "t": "Contenido patrocinado",
+       "f": "2015-11-18"
+      },
+      {
+       "n": 9,
+       "t": "Verdad y propaganda",
+       "f": "2015-12-02"
+      },
+      {
+       "n": 10,
+       "t": "La justicia final del director PC",
+       "f": "2015-12-09"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Glorias pasas",
+       "f": "2016-09-14"
+      },
+      {
+       "n": 2,
+       "t": "Cazafurcias",
+       "f": "2016-09-21"
+      },
+      {
+       "n": 3,
+       "t": "Los maldecidos",
+       "f": "2016-09-28"
+      },
+      {
+       "n": 4,
+       "t": "Pitos fuera",
+       "f": "2016-10-12"
+      },
+      {
+       "n": 5,
+       "t": "Gili y un danés",
+       "f": "2016-10-19"
+      },
+      {
+       "n": 6,
+       "t": "Fort Collins",
+       "f": "2016-10-26"
+      },
+      {
+       "n": 7,
+       "t": "Oh, Dios",
+       "f": "2016-11-09"
+      },
+      {
+       "n": 8,
+       "t": "Solo miembros",
+       "f": "2016-11-16"
+      },
+      {
+       "n": 9,
+       "t": "No es gracioso",
+       "f": "2016-11-30"
+      },
+      {
+       "n": 10,
+       "t": "El fin de la serialización tal y como la conocemos",
+       "f": "2016-12-07"
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Gente blanca renovando casas",
+       "f": "2017-09-13"
+      },
+      {
+       "n": 2,
+       "t": "Bájalo",
+       "f": "2017-09-20"
+      },
+      {
+       "n": 3,
+       "t": "Fiesta especial",
+       "f": "2017-09-27"
+      },
+      {
+       "n": 4,
+       "t": "Precuela de la franquicia",
+       "f": "2017-10-11"
+      },
+      {
+       "n": 5,
+       "t": "Hummels y heroína",
+       "f": "2017-10-18"
+      },
+      {
+       "n": 6,
+       "t": "Hijos de bruja",
+       "f": "2017-10-25"
+      },
+      {
+       "n": 7,
+       "t": "Caída doble",
+       "f": "2017-11-08"
+      },
+      {
+       "n": 8,
+       "t": "Osos de agua",
+       "f": "2017-11-15"
+      },
+      {
+       "n": 9,
+       "t": "Dirección superdura",
+       "f": "2017-11-29"
+      },
+      {
+       "n": 10,
+       "t": "Tomatazo",
+       "f": "2017-12-06"
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Niños muertos",
+       "f": "2018-09-26"
+      },
+      {
+       "n": 2,
+       "t": "El niño y el cura",
+       "f": "2018-10-03"
+      },
+      {
+       "n": 3,
+       "t": "Un mojón en apuros",
+       "f": "2018-10-10"
+      },
+      {
+       "n": 4,
+       "t": "Finca Tegridad",
+       "f": "2018-10-17"
+      },
+      {
+       "n": 5,
+       "t": "Los patinetes",
+       "f": "2018-10-31"
+      },
+      {
+       "n": 6,
+       "t": "Es hora de ponerse series",
+       "f": "2018-11-07"
+      },
+      {
+       "n": 7,
+       "t": "Por no ponernos series",
+       "f": "2018-11-14"
+      },
+      {
+       "n": 8,
+       "t": "La caja de Buda",
+       "f": "2018-11-28"
+      },
+      {
+       "n": 9,
+       "t": "Insatisfecho",
+       "f": "2018-12-05"
+      },
+      {
+       "n": 10,
+       "t": "Desfile de bicis",
+       "f": "2018-12-12"
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "eps": [
+      {
+       "n": 1,
+       "t": "El joker mexicano",
+       "f": "2019-09-25"
+      },
+      {
+       "n": 2,
+       "t": "Hecho en China",
+       "f": "2019-10-02"
+      },
+      {
+       "n": 3,
+       "t": "¡Chutes!",
+       "f": "2019-10-09"
+      },
+      {
+       "n": 4,
+       "t": "Dejad que coman masa",
+       "f": "2019-10-16"
+      },
+      {
+       "n": 5,
+       "t": "Finca Tegridad: Especial Halloween",
+       "f": "2019-10-30"
+      },
+      {
+       "n": 6,
+       "t": "Final de temporada",
+       "f": "2019-11-06"
+      },
+      {
+       "n": 7,
+       "t": "Chicas de mesa",
+       "f": "2019-11-13"
+      },
+      {
+       "n": 8,
+       "t": "Cacos de cacas",
+       "f": "2019-11-27"
+      },
+      {
+       "n": 9,
+       "t": "Paquete de cable básico",
+       "f": "2019-12-04"
+      },
+      {
+       "n": 10,
+       "t": "Nieve de Navidad",
+       "f": "2019-12-11"
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "eps": [
+      {
+       "n": 1,
+       "t": "El especial pandémico",
+       "f": "2020-09-30"
+      },
+      {
+       "n": 2,
+       "t": "Especial de vacunación",
+       "f": "2021-03-10"
+      }
+     ]
+    },
+    {
+     "n": 25,
+     "eps": [
+      {
+       "n": 1,
+       "t": "El día del pijama",
+       "f": "2022-02-02"
+      },
+      {
+       "n": 2,
+       "t": "Un error de libro",
+       "f": "2022-02-09"
+      },
+      {
+       "n": 3,
+       "t": "Urbanitas",
+       "f": "2022-02-16"
+      },
+      {
+       "n": 4,
+       "t": "Regreso a la Guerra Fría",
+       "f": "2022-03-02"
+      },
+      {
+       "n": 5,
+       "t": "¡Socorro, mi adolescente me odia!",
+       "f": "2022-03-09"
+      },
+      {
+       "n": 6,
+       "t": "Hierba Tegridad especial San Patricio",
+       "f": "2022-03-16"
+      }
+     ]
+    },
+    {
+     "n": 26,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Ye Cupido",
+       "f": "2023-02-08"
+      },
+      {
+       "n": 2,
+       "t": "La gira mundial de la privacidad",
+       "f": "2023-02-15"
+      },
+      {
+       "n": 3,
+       "t": "El váter japones",
+       "f": "2023-03-01"
+      },
+      {
+       "n": 4,
+       "t": "Aprendizaje profundo",
+       "f": "2023-03-08"
+      },
+      {
+       "n": 5,
+       "t": "DikinBaus Hot Dogs",
+       "f": "2023-03-22"
+      },
+      {
+       "n": 6,
+       "t": "Vacaciones de primavera",
+       "f": "2023-03-29"
+      }
+     ]
+    },
+    {
+     "n": 27,
+     "eps": [
+      {
+       "n": 1,
+       "t": "El sermón de la Mount-aña",
+       "f": "2025-07-23"
+      },
+      {
+       "n": 2,
+       "t": "Por las perras",
+       "f": "2025-08-06"
+      },
+      {
+       "n": 3,
+       "t": "LisonjerIA",
+       "f": "2025-08-20"
+      },
+      {
+       "n": 4,
+       "t": "Lo wok ha muerto",
+       "f": "2025-09-03"
+      },
+      {
+       "n": 5,
+       "t": "Conflicto de interés",
+       "f": "2025-09-24"
+      }
+     ]
+    },
+    {
+     "n": 28,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Perversión del Cristianismo",
+       "f": "2025-10-15"
+      },
+      {
+       "n": 2,
+       "t": "La mujer del sombrero",
+       "f": "2025-10-31"
+      },
+      {
+       "n": 3,
+       "t": "La inva-Sora",
        "f": "2025-11-12"
       },
       {
        "n": 4,
-       "t": "Un corazón desesperado",
-       "f": "2025-11-19"
-      },
-      {
-       "n": 5,
-       "t": "Charla a la hora de comer",
+       "t": "La carrera de los cinco mil pavos",
        "f": "2025-11-26"
       },
       {
+       "n": 5,
+       "t": "El ñordo está al caer",
+       "f": "2025-12-10"
+      }
+     ]
+    },
+    {
+     "n": 29,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Pandillas de ciclistas en South America",
+       "f": "2026-09-16"
+      },
+      {
+       "n": 2,
+       "t": "La pitópolis de los millonarios",
+       "f": "2026-09-30"
+      },
+      {
+       "n": 3,
+       "t": "¿Te da gusto en la cara?",
+       "f": "2026-10-14"
+      },
+      {
+       "n": 4,
+       "t": "Brochetas de cobaya",
+       "f": "2026-10-28"
+      },
+      {
+       "n": 5,
+       "t": "De club en club",
+       "f": "2026-11-11"
+      },
+      {
        "n": 6,
-       "t": "Un ejército de uno",
-       "f": "2025-12-03"
+       "t": "Un final de mierda",
+       "f": "2026-11-25"
+      }
+     ]
+    },
+    {
+     "n": 30,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": ""
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": ""
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": ""
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": ""
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": ""
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": ""
       },
       {
        "n": 7,
-       "t": "Un duelo poco recomendable",
-       "f": "2025-12-10"
+       "t": "Episodio 7",
+       "f": ""
       },
       {
        "n": 8,
-       "t": "Un final para Heartslabyul",
-       "f": "2025-12-17"
+       "t": "Episodio 8",
+       "f": ""
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": ""
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "68685",
+   "titulo": "Masterchef Junior España",
+   "tipo": "s",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-23",
+   "genero": "Reality",
+   "generos": [
+    "Reality"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "12 temporadas, 64 episodios",
+   "sinopsis": "Llega a Televisión Española 'MasterChef Junior', un programa emocionante, positivo e inspirador para los amantes de la cocina más pequeños. Tras el éxito de MasterChef, TVE prepara la versión de niños para encontrar a los mejores mini-cocineros de España. En 'MasterChef Junior', los niños de entre 8 y 12 años demostrarán que en la cocina no importa la edad. Talento, trabajo en equipo, pasión por la cocina y ganas de aprender serán lo más importante. Jordi Cruz, Pepe Rodríguez y Samantha repiten como jurado.",
+   "poster": "https://image.tmdb.org/t/p/w342/qW0l2WCnd9AgyxgqMSHa7T3VPf0.jpg",
+   "reparto": [
+    {
+     "nombre": "Samantha Vallejo-Nágera",
+     "foto": "https://image.tmdb.org/t/p/w185/3lHpLvIOmELG5VKBJrunYvvvz0J.jpg"
+    },
+    {
+     "nombre": "Pepe Rodríguez",
+     "foto": "https://image.tmdb.org/t/p/w185/aYgZX1YvMrhPwmS5Q9228QQaxee.jpg"
+    },
+    {
+     "nombre": "Jordi Cruz",
+     "foto": "https://image.tmdb.org/t/p/w185/x99xs9Cd3BHFI5FmjsILZKihNEY.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2013-12-23"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2013-12-25"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2013-12-30"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2014-01-06"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2014-12-30"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2015-01-06"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2015-01-13"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2015-01-20"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2015-01-27"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2015-02-03"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Gala 1 Parte I",
+       "f": "2015-12-01"
+      },
+      {
+       "n": 2,
+       "t": "Gala 1 Parte II",
+       "f": "2015-12-08"
+      },
+      {
+       "n": 3,
+       "t": "Gala 2",
+       "f": "2015-12-15"
+      },
+      {
+       "n": 4,
+       "t": "Gala 3 Parte I",
+       "f": "2015-12-22"
+      },
+      {
+       "n": 5,
+       "t": "Gala 3 Parte II",
+       "f": "2015-12-29"
+      },
+      {
+       "n": 6,
+       "t": "Gala 4",
+       "f": "2016-01-05"
+      },
+      {
+       "n": 7,
+       "t": "Gala 5",
+       "f": "2016-01-12"
+      },
+      {
+       "n": 8,
+       "t": "Gala 6",
+       "f": "2016-01-19"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2016-12-20"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2012-12-25"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2012-12-27"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2016-12-03"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2016-01-10"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2016-01-17"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2017-12-20"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2017-12-27"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2017-12-30"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2018-01-03"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2018-01-06"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2018-01-10"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Programa 1",
+       "f": "2018-12-30"
+      },
+      {
+       "n": 2,
+       "t": "Programa 2",
+       "f": "2018-12-25"
+      },
+      {
+       "n": 3,
+       "t": "Programa 3",
+       "f": "2019-01-06"
+      },
+      {
+       "n": 4,
+       "t": "Programa 4",
+       "f": "2019-01-01"
+      },
+      {
+       "n": 5,
+       "t": "Programa  5 Semifinal",
+       "f": "2019-01-06"
+      },
+      {
+       "n": 6,
+       "t": "Programa 6 Final",
+       "f": "2019-01-13"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2019-12-23"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2019-12-25"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2020-01-03"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2020-01-10"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2020-01-17"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2020-01-24"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2020-12-15"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2020-12-22"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2020-12-29"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2021-01-05"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2021-01-12"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Programa 1",
+       "f": "2021-12-20"
+      },
+      {
+       "n": 2,
+       "t": "Programa 2",
+       "f": "2021-12-27"
+      },
+      {
+       "n": 3,
+       "t": "Programa 3",
+       "f": "2022-01-03"
+      },
+      {
+       "n": 4,
+       "t": "Programa 4",
+       "f": "2022-01-06"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Programa 1",
+       "f": "2023-12-11"
+      },
+      {
+       "n": 2,
+       "t": "Programa 2",
+       "f": "2023-12-12"
+      },
+      {
+       "n": 3,
+       "t": "Programa 3",
+       "f": "2023-12-18"
+      },
+      {
+       "n": 4,
+       "t": "Programa 4",
+       "f": "2023-12-26"
+      },
+      {
+       "n": 5,
+       "t": "Programa 5",
+       "f": "2024-01-02"
+      },
+      {
+       "n": 6,
+       "t": "Programa 6 - Final",
+       "f": "2024-01-03"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Programa 1",
+       "f": "2024-12-26"
+      },
+      {
+       "n": 2,
+       "t": "Programa 2",
+       "f": "2024-12-27"
+      },
+      {
+       "n": 3,
+       "t": "Programa 3",
+       "f": "2024-12-29"
+      },
+      {
+       "n": 4,
+       "t": "Programa 4",
+       "f": "2025-01-01"
+      },
+      {
+       "n": 5,
+       "t": "Programa 5",
+       "f": "2025-01-06"
+      },
+      {
+       "n": 6,
+       "t": "Programa 6",
+       "f": "2025-01-09"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Programa 1",
+       "f": "2026-12-18"
+      },
+      {
+       "n": 2,
+       "t": "Programa 2",
+       "f": "2026-12-22"
+      },
+      {
+       "n": 3,
+       "t": "Programa 3",
+       "f": "2026-12-25"
+      },
+      {
+       "n": 4,
+       "t": "Programa 4",
+       "f": "2027-01-01"
+      },
+      {
+       "n": 5,
+       "t": "Programa 5 - Final",
+       "f": "2027-01-06"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9884299",
+   "titulo": "Matlock",
+   "tipo": "s",
+   "plataforma": "netflix",
+   "estado": "new",
+   "fecha": "2026-12-23",
+   "genero": "Drama",
+   "generos": [
+    "Drama",
+    "Crimen"
+   ],
+   "imdb": 7.1,
+   "rt": null,
+   "duracion": "3 temporadas, 36 episodios",
+   "sinopsis": "Madeline Matlock se reincorpora a un prestigioso bufete de abogados, donde utiliza sus astutas tácticas para ganar casos y sacar a la luz irregularidades.",
+   "poster": "https://image.tmdb.org/t/p/w342/nW0CEfL1u6JwTQ2wyEZbgMiClZl.jpg",
+   "reparto": [
+    {
+     "nombre": "Kathy Bates",
+     "foto": "https://image.tmdb.org/t/p/w185/3MsayDvY73uXGVbCFHyy1ABTacV.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=-StZwoYw2fg",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Piloto",
+       "f": "2024-09-22"
+      },
+      {
+       "n": 2,
+       "t": "Roma en un día",
+       "f": "2024-10-17"
+      },
+      {
+       "n": 3,
+       "t": "Un tipo llamado Greg",
+       "f": "2024-10-24"
+      },
+      {
+       "n": 4,
+       "t": "El conejo y el halcón",
+       "f": "2024-10-31"
+      },
+      {
+       "n": 5,
+       "t": "Garras",
+       "f": "2024-11-07"
+      },
+      {
+       "n": 6,
+       "t": "Dieciséis pasos",
+       "f": "2024-11-14"
+      },
+      {
+       "n": 7,
+       "t": "El vientre de la bestia",
+       "f": "2024-12-05"
+      },
+      {
+       "n": 8,
+       "t": "No, monstruos no",
+       "f": "2024-12-12"
+      },
+      {
+       "n": 9,
+       "t": "Amigos",
+       "f": "2025-01-30"
+      },
+      {
+       "n": 10,
+       "t": "Cascos puestos",
+       "f": "2025-02-06"
+      },
+      {
+       "n": 11,
+       "t": "Un traidor en su propia casa",
+       "f": "2025-02-13"
+      },
+      {
+       "n": 12,
+       "t": "Este es ese momento",
+       "f": "2025-02-20"
+      },
+      {
+       "n": 13,
+       "t": "Pre-juego",
+       "f": "2025-02-27"
+      },
+      {
+       "n": 14,
+       "t": "Día del juego",
+       "f": "2025-03-06"
+      },
+      {
+       "n": 15,
+       "t": "Cara de juego",
+       "f": "2025-03-13"
+      },
+      {
+       "n": 16,
+       "t": "El caso Johnson",
+       "f": "2025-04-03"
+      },
+      {
+       "n": 17,
+       "t": "Yo también fui eso",
+       "f": "2025-04-10"
+      },
+      {
+       "n": 18,
+       "t": "Trucos del oficio (1)",
+       "f": "2025-04-17"
+      },
+      {
+       "n": 19,
+       "t": "Trucos del oficio (2)",
+       "f": "2025-04-17"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Tiempos pasados",
+       "f": "2025-10-12"
+      },
+      {
+       "n": 2,
+       "t": "Otra Matlock",
+       "f": "2025-10-16"
+      },
+      {
+       "n": 3,
+       "t": "Mañana es todavía mañana",
+       "f": "2025-10-23"
+      },
+      {
+       "n": 4,
+       "t": "Un pedazo de mi corazón",
+       "f": "2025-10-30"
+      },
+      {
+       "n": 5,
+       "t": "Ratonera",
+       "f": "2025-11-06"
+      },
+      {
+       "n": 6,
+       "t": "Reducción de daños",
+       "f": "2025-11-13"
+      },
+      {
+       "n": 7,
+       "t": "Actos pasados",
+       "f": "2025-12-04"
+      },
+      {
+       "n": 8,
+       "t": "Llámalo un regalo de Navidad",
+       "f": "2025-12-11"
+      },
+      {
+       "n": 9,
+       "t": "Colateral",
+       "f": "2026-02-26"
+      },
+      {
+       "n": 10,
+       "t": "El bien mayor",
+       "f": "2026-03-05"
+      },
+      {
+       "n": 11,
+       "t": "Luces de cola",
+       "f": "2026-03-12"
+      },
+      {
+       "n": 12,
+       "t": "La caballería no va a venir",
+       "f": "2026-04-02"
+      },
+      {
+       "n": 13,
+       "t": "El futuro está cerca",
+       "f": "2026-04-09"
+      },
+      {
+       "n": 14,
+       "t": "Día uno",
+       "f": "2026-04-16"
+      },
+      {
+       "n": 15,
+       "t": "¿Quién eres tú?",
+       "f": "2026-04-23"
+      },
+      {
+       "n": 16,
+       "t": "Matty Matlock",
+       "f": "2026-04-23"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2027-01-21"
       }
      ]
     }
