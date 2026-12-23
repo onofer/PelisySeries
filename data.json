@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T05:30:33+00:00",
+ "generado": "2026-12-23T13:26:34+00:00",
  "pais": "ES",
  "items": [
   {
@@ -1872,75 +1872,830 @@
    "temporadas_det": []
   },
   {
-   "id": "18542592",
-   "titulo": "Eddington",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-22",
-   "genero": "Western",
-   "generos": [
-    "Western",
-    "Comedia",
-    "Crimen"
-   ],
-   "imdb": 6.5,
-   "rt": 69,
-   "duracion": "2 h 28 min",
-   "sinopsis": "En mayo de 2020, la disputa entre el sheriff de un pequeño pueblo y su alcalde prende un auténtico polvorín al enfrentar a los vecinos de Eddington, Nuevo México.",
-   "poster": "https://image.tmdb.org/t/p/w342/2uB5UFi0ZMpFglg0QhMAVKCf27X.jpg",
-   "reparto": [
-    {
-     "nombre": "Joaquin Phoenix",
-     "foto": "https://image.tmdb.org/t/p/w185/u38k3hQBDwNX0VA22aQceDp9Iyv.jpg"
-    },
-    {
-     "nombre": "Deirdre O'Connell",
-     "foto": "https://image.tmdb.org/t/p/w185/6RYdyHbJxheX9aCwRg2bhPIIFrv.jpg"
-    },
-    {
-     "nombre": "Emma Stone",
-     "foto": "https://image.tmdb.org/t/p/w185/cZ8a3QvAnj2cgcgVL6g4XaqPzpL.jpg"
-    },
-    {
-     "nombre": "Micheal Ward",
-     "foto": "https://image.tmdb.org/t/p/w185/fnVDz5q9Vtocm2VY5tU3voP6RxG.jpg"
-    },
-    {
-     "nombre": "Pedro Pascal",
-     "foto": "https://image.tmdb.org/t/p/w185/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
-    },
-    {
-     "nombre": "Cameron Mann",
-     "foto": "https://image.tmdb.org/t/p/w185/3sc89h2GBEM7DfhXtohc0nIgPCU.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=DlJWC3XG4HQ",
-   "temporadas_det": []
-  },
-  {
-   "id": "27526803",
-   "titulo": "Marcha das Onças",
+   "id": "5092",
+   "titulo": "Richard Jewell",
    "tipo": "p",
    "plataforma": "netflix",
    "estado": "new",
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-23",
+   "genero": "Drama",
+   "generos": [
+    "Drama",
+    "Historia"
+   ],
+   "imdb": 7.4,
+   "rt": 77,
+   "duracion": "2 h 11 min",
+   "sinopsis": "Richard Jewell era un guardia de seguridad en los Juegos Olímpicos de Atlanta 1996, el cual descubrió una mochila con explosivos en su interior y evitó un número mayor de víctimas al ayudar a evacuar el área poco antes de que se produjera el estallido. En un principio se le presentó como un héroe cuya intervención salvó vidas, pero posteriormente Jewell pasó a ser considerado el sospechoso número uno y fue investigado como presunto culpable.",
+   "poster": "https://image.tmdb.org/t/p/w342/5rI1qPAtkFOzl5aiIwuwSOzn48S.jpg",
+   "reparto": [
+    {
+     "nombre": "Paul Walter Hauser",
+     "foto": "https://image.tmdb.org/t/p/w185/hXjjbYg1Ah8mFf5ZcaakyXzDKMx.jpg"
+    },
+    {
+     "nombre": "Jon Hamm",
+     "foto": "https://image.tmdb.org/t/p/w185/mrXE5fZbEDPc7BEE5G21J6qrwzi.jpg"
+    },
+    {
+     "nombre": "Kathy Bates",
+     "foto": "https://image.tmdb.org/t/p/w185/3MsayDvY73uXGVbCFHyy1ABTacV.jpg"
+    },
+    {
+     "nombre": "Sam Rockwell",
+     "foto": "https://image.tmdb.org/t/p/w185/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg"
+    },
+    {
+     "nombre": "Olivia Wilde",
+     "foto": "https://image.tmdb.org/t/p/w185/uNJOdMesDWGiv5Y3O10D2Axu3Es.jpg"
+    },
+    {
+     "nombre": "Nina Arianda",
+     "foto": "https://image.tmdb.org/t/p/w185/5vGdet2Gg7XPRgs0OvCrSwAk8QX.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=GZSrgY7r5Sc",
+   "temporadas_det": []
+  },
+  {
+   "id": "27919740",
+   "titulo": "Untold: One Giant Upset",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "new",
+   "fecha": "2026-12-23",
    "genero": "Documental",
    "generos": [
     "Documental"
    ],
    "imdb": null,
    "rt": null,
-   "duracion": "1 h 15 min",
-   "sinopsis": "In the Pantanal wetlands, a prowl of jaguars must protect their lineage as natural threats and humans endanger their home in this wildlife documentary.",
-   "poster": "https://image.tmdb.org/t/p/w342/bx23rldO3MwXvouP337iuzSJIpf.jpg",
+   "duracion": "1 h 32 min",
+   "sinopsis": "New York Giants players and coaches recall their rocky 2007 season and the unlikely run that led them to one of the most iconic Super Bowls ever.",
+   "poster": "https://cdn.movieofthenight.com/show/27919740/poster/vertical/en/240.jpg?Expires=1844942345&Signature=F02-UuC-57vqE0QyWxV8URAOu0PxKo8ZIyz0oIjUaQZzikBWIbDuLQBHGPXR26ZjHoqlbJgmy8pgqclDskvWbqrdKI9vlJQx9yaKAqftUxgu5FzyyPJ4jLCDtt0A~UuM3ly4rsw3lvkuOlVfBdt9q7~sXY4BDMA4JGxuz845eie6ExSenPBaXTdPctHo1yFoU0ycZyqTJHgwlYBR8XwvDahZyh4GMyL1VUH2MSC6L8gaw0qylALTxaaR3~YJyxF53ylKLFGuR3Ly~0Pu0p~PEVxWHsFzjn2tgt0DhN6h9H54djCa2wygYZeVXmxZj3zdXrsjh03FbxK2naLhFD6J0Q__&Key-Pair-Id=KK4HN3OO4AT5R",
    "reparto": [
     {
-     "nombre": "Fernanda Torres",
-     "foto": "https://image.tmdb.org/t/p/w185/dkxdADNwbM7ZLQK5YBNeKBqVJNM.jpg"
+     "nombre": "Eli Manning",
+     "foto": "https://image.tmdb.org/t/p/w185/wEWAunt5prhDo4NpGEFXNibiF5K.jpg"
+    },
+    {
+     "nombre": "Michael Strahan",
+     "foto": "https://image.tmdb.org/t/p/w185/bdXOA1Omme0v7TXt3TrpVKewaVB.jpg"
+    },
+    {
+     "nombre": "Tom Brady",
+     "foto": "https://image.tmdb.org/t/p/w185/2kL8pFhFBCP5EXbHXnS0Eg5wXLy.jpg"
+    },
+    {
+     "nombre": "Shaun O'Hara",
+     "foto": null
+    },
+    {
+     "nombre": "Justin Tuck",
+     "foto": null
+    },
+    {
+     "nombre": "David Tyree",
+     "foto": null
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=z2GG7kWp5P8",
+   "temporadas_det": []
+  },
+  {
+   "id": "3086",
+   "titulo": "Brüno",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "new",
+   "fecha": "2026-12-23",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia"
+   ],
+   "imdb": 5.8,
+   "rt": 67,
+   "duracion": "1 h 21 min",
+   "sinopsis": "Sacha Baron Cohen interpreta a Brüno, un reportero gay con cierta obsesión por la moda y por el culto al cuerpo. Brüno no sólo sembrará el caos y la controversia en el mundo de la moda para sacar a la luz sus miserias, sino que también ha dirigido sus cáusticos dardos hacia otros aspectos, caso de las estrellas que adoptan niños de otros continentes, los militares o las prácticas sadomaso.",
+   "poster": "https://image.tmdb.org/t/p/w342/wcUc7TYtsb72dHVb51sYaGIvQsr.jpg",
+   "reparto": [
+    {
+     "nombre": "Sacha Baron Cohen",
+     "foto": "https://image.tmdb.org/t/p/w185/bGzXHu8zwWqUY5gEExSh3deQd2j.jpg"
+    },
+    {
+     "nombre": "Gustaf Hammarsten",
+     "foto": "https://image.tmdb.org/t/p/w185/aDiOyuZzeyWc1WZLog5qO1nssBS.jpg"
+    },
+    {
+     "nombre": "Clifford Bañagale",
+     "foto": "https://image.tmdb.org/t/p/w185/r7ZO6aDxIXcoPxsWaoP9yNl1EMx.jpg"
+    },
+    {
+     "nombre": "Josh Meyers",
+     "foto": "https://image.tmdb.org/t/p/w185/WhY4Lr9d6QikXlrYeaFdyMmo1i.jpg"
+    },
+    {
+     "nombre": "Toby Holguin",
+     "foto": "https://image.tmdb.org/t/p/w185/4jjsgFJYudtaIaX7ITxiFoBEQlo.jpg"
+    },
+    {
+     "nombre": "Robert Huerta",
+     "foto": null
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=79dJSf38D10",
+   "temporadas_det": []
+  },
+  {
+   "id": "4634",
+   "titulo": "El rito",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "new",
+   "fecha": "2026-12-23",
+   "genero": "Drama",
+   "generos": [
+    "Drama",
+    "Suspense",
+    "Terror"
+   ],
+   "imdb": 6.0,
+   "rt": 22,
+   "duracion": "1 h 52 min",
+   "sinopsis": "Michael Kovak (Colin O'Donoghue) es un decepcionado seminarista norteamericano que decide asistir a un curso de exorcismos en el Vaticano, lo que hará que su fe se tambalee y tenga que enfrentarse a terribles fuerzas demoniacas. En Roma conocerá al Padre Lucas (Hopkins), un sacerdote poco ortodoxo que le enseñará el lado oscuro de la Fe...",
+   "poster": "https://image.tmdb.org/t/p/w342/so8yL8Em4X9sZBksDxbyA9Fgw7M.jpg",
+   "reparto": [
+    {
+     "nombre": "Anthony Hopkins",
+     "foto": "https://image.tmdb.org/t/p/w185/cbFWUHhk6pZKTEm48OKVM5awNNn.jpg"
+    },
+    {
+     "nombre": "Colin O'Donoghue",
+     "foto": "https://image.tmdb.org/t/p/w185/8YF6zgCt1KUQ2VEx2RFP1P2CXCJ.jpg"
+    },
+    {
+     "nombre": "Alice Braga",
+     "foto": "https://image.tmdb.org/t/p/w185/d9JdgvUiqyWuGQLmozNfGZOpIBz.jpg"
+    },
+    {
+     "nombre": "Rutger Hauer",
+     "foto": "https://image.tmdb.org/t/p/w185/xyag0LbjocTwx2Ht7B3RofvCNMT.jpg"
+    },
+    {
+     "nombre": "Ciarán Hinds",
+     "foto": "https://image.tmdb.org/t/p/w185/lyaKf0FipuiYWsVEQ5Nt0v5KwYx.jpg"
+    },
+    {
+     "nombre": "Toby Jones",
+     "foto": "https://image.tmdb.org/t/p/w185/1qNisdp4f1KstdfvAgYXMdrhwfk.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=nPtuzw1PXgU",
+   "temporadas_det": []
+  },
+  {
+   "id": "27897788",
+   "titulo": "Zemsta",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "new",
+   "fecha": "2026-12-23",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia",
+    "Suspense"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 h 37 min",
+   "sinopsis": "It's said revenge is a dish best served cold, but the Cinema List is here to bring tales of fiery vengeance with Hamlet starring Riz Ahmed, the franchise-sparking Mad Max and much more.",
+   "poster": "https://image.tmdb.org/t/p/w342/ikx0nF6P1XBsOHvNaFjGHexlowI.jpg",
+   "reparto": [
+    {
+     "nombre": "Vanessa Aleksander",
+     "foto": "https://image.tmdb.org/t/p/w185/c7QZ7T7Tnxt9m7dS25wsOOvg0Iu.jpg"
+    },
+    {
+     "nombre": "Izabela Kuna",
+     "foto": "https://image.tmdb.org/t/p/w185/9HlH5BCTSOwcQ5H7c1M9iPtbddn.jpg"
+    },
+    {
+     "nombre": "Michał Żebrowski",
+     "foto": "https://image.tmdb.org/t/p/w185/4qzNrGn4V17nDPF3HmJcpk0rLb2.jpg"
+    },
+    {
+     "nombre": "Dawid Ptak",
+     "foto": "https://image.tmdb.org/t/p/w185/6TKHcsr6lkJpymAKoz0myHBrRYQ.jpg"
+    },
+    {
+     "nombre": "Adam Szustak",
+     "foto": null
     }
    ],
    "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "11334",
+   "titulo": "Asesinos de reemplazo",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "new",
+   "fecha": "2026-12-23",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Crimen",
+    "Suspense"
+   ],
+   "imdb": 6.1,
+   "rt": 39,
+   "duracion": "1 h 27 min",
+   "sinopsis": "Un asesino a sueldo chino, arrepentido por su pasado, se niega a trabajar para un mafioso que quiere que acabe con la vida de un detective. En consecuencia, el gángster le amenaza con acabar con la vida de su familia que vive en Beijing. Para impedirlo, y gracias a la ayuda de una joven, emprenderá una carrera contra reloj para tratar de salvar a sus seres queridos.",
+   "poster": "https://image.tmdb.org/t/p/w342/1xbVkp4gTKcgqfUMktft1SJQdZj.jpg",
+   "reparto": [
+    {
+     "nombre": "Chow Yun-fat",
+     "foto": "https://image.tmdb.org/t/p/w185/2Jybmz4PSuilsSnmQ4tYWXykPjC.jpg"
+    },
+    {
+     "nombre": "Mira Sorvino",
+     "foto": "https://image.tmdb.org/t/p/w185/3CPM8yvppihiKsA1pf4x8PJe4x6.jpg"
+    },
+    {
+     "nombre": "Michael Rooker",
+     "foto": "https://image.tmdb.org/t/p/w185/ngOuHNIAGrKyY1O7F0f9C5Q9ONg.jpg"
+    },
+    {
+     "nombre": "曾江",
+     "foto": "https://image.tmdb.org/t/p/w185/nqlO9OTaqPA38fEmWont8n6spms.jpg"
+    },
+    {
+     "nombre": "Jürgen Prochnow",
+     "foto": "https://image.tmdb.org/t/p/w185/4489XcYBPCY0CoqLHN04Bjz4A3q.jpg"
+    },
+    {
+     "nombre": "Til Schweiger",
+     "foto": "https://image.tmdb.org/t/p/w185/3Jk7y4sKgckrN9RzAAt0drlR0QG.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=_tZWcpRRgHs",
+   "temporadas_det": []
+  },
+  {
+   "id": "27886575",
+   "titulo": "Mickey+ Shorts: Mickey + Bluey",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-23",
+   "genero": "Animación",
+   "generos": [
+    "Animación"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "2 min",
+   "sinopsis": "Mickey tumbles into Bluey’s world, where he and pals play musical statues.",
+   "poster": "https://image.tmdb.org/t/p/w342/5qBeDx3zuSSEqS2IyRZKLmhivJQ.jpg",
+   "reparto": [
+    {
+     "nombre": "Bret Iwan",
+     "foto": "https://image.tmdb.org/t/p/w185/14m82iewt4tDjaaOmsYWMr6TKQ8.jpg"
+    },
+    {
+     "nombre": "Bill Farmer",
+     "foto": "https://image.tmdb.org/t/p/w185/lhezx68R12s5Bsv7d77BrQb7tWA.jpg"
+    },
+    {
+     "nombre": "Dave McCormack",
+     "foto": "https://image.tmdb.org/t/p/w185/tF2Xy0bqOf1C2CQjEX8TL9yuKSA.jpg"
+    },
+    {
+     "nombre": "Melanie Zanetti",
+     "foto": "https://image.tmdb.org/t/p/w185/lbUQ7ilvBtWMU23reKsHg3jRmsf.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27779369",
+   "titulo": "救命病棟24時",
+   "tipo": "s",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-23",
+   "genero": "Drama",
+   "generos": [
+    "Drama"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "6 temporadas, 64 episodios",
+   "sinopsis": "Genius surgeon Shindo and resident Kojima clash amid conflict and personal growth. This human drama compassionately portrays the joys and sorrows of patients, families, doctors, and nurses in the high-stakes world of emergency medicine.",
+   "poster": "https://image.tmdb.org/t/p/w342/ndJNopwRr3YAswtSUpcBk2inHhy.jpg",
+   "reparto": [
+    {
+     "nombre": "江口洋介",
+     "foto": "https://image.tmdb.org/t/p/w185/lRLNrQ4Nv4CdWxWwAUQsu3p3NGR.jpg"
+    },
+    {
+     "nombre": "松嶋菜々子",
+     "foto": "https://image.tmdb.org/t/p/w185/s8fAUcWvIBsax1chMjvNBFHV7qG.jpg"
+    },
+    {
+     "nombre": "木戸大聖",
+     "foto": "https://image.tmdb.org/t/p/w185/biKmbMevTPbIWjF9VBq2dMO8rcl.jpg"
+    },
+    {
+     "nombre": "Riku Hagiwara",
+     "foto": "https://image.tmdb.org/t/p/w185/yX2Zjhy7FdPwLexGxG8sgoSgakN.jpg"
+    },
+    {
+     "nombre": "Sei Shiraishi",
+     "foto": "https://image.tmdb.org/t/p/w185/ea06nmcTomfnkSaiueOFrS6HqP7.jpg"
+    },
+    {
+     "nombre": "横田真悠",
+     "foto": "https://image.tmdb.org/t/p/w185/exFfh2bBDBEMbUWAkvgmJfwk7i6.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "1999-01-05"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "1999-01-12"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "1999-01-19"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "1999-01-26"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "1999-02-02"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "1999-02-09"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "1999-02-16"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "1999-02-23"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "1999-03-02"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "1999-03-09"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "1999-03-16"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "1999-03-23"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2001-07-01"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2001-07-08"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2001-07-15"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2001-07-22"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2001-07-29"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2001-08-05"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2001-08-12"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2001-08-19"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2001-08-26"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2001-09-02"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2001-09-09"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2001-09-23"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2005-01-11"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2005-01-18"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2005-01-25"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2005-02-01"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2005-02-08"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2005-02-15"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2005-02-22"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2005-03-01"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2005-03-08"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2005-03-15"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2005-03-22"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2005-03-29"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2009-08-11"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2009-08-18"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2009-08-25"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2009-09-01"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2009-09-08"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2009-09-15"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2009-09-22"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2013-07-09"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2013-07-16"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2013-07-23"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2013-07-30"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2013-08-06"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2013-08-13"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2013-08-20"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2013-08-27"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2013-09-03"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2013-09-10"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2026-10-12"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2026-10-19"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2026-10-26"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2026-11-02"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2026-11-09"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2026-11-16"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2026-11-23"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2026-11-30"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2026-12-07"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2026-12-14"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2026-12-21"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "27897816",
+   "titulo": "Breaking Spencer Matthews",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-23",
+   "genero": "Documental",
+   "generos": [
+    "Documental"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 h 31 min",
+   "sinopsis": "Seven Ironmans. Seven continents. Twenty-one days. Spencer Matthews pushes himself to the limit.",
+   "poster": "https://image.tmdb.org/t/p/w342/uG5H9JWyz6TUphpEEjScixG6Z4v.jpg",
+   "reparto": [
+    {
+     "nombre": "Spencer Matthews",
+     "foto": "https://image.tmdb.org/t/p/w185/nSLBzqZOn6tK3t0HpkgzmGqJO9l.jpg"
+    },
+    {
+     "nombre": "Vogue Williams",
+     "foto": "https://image.tmdb.org/t/p/w185/yc8HIpse3ntiNmUC0YpDHjUernk.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "25169413",
+   "titulo": "Las nuevas desventuras de Cliff Booth",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "new",
+   "fecha": "2026-12-23",
+   "genero": "Suspense",
+   "generos": [
+    "Suspense",
+    "Crimen"
+   ],
+   "imdb": 7.3,
+   "rt": 77,
+   "duracion": "2 h 21 min",
+   "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+   "poster": "https://image.tmdb.org/t/p/w342/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
+   "reparto": [
+    {
+     "nombre": "Brad Pitt",
+     "foto": "https://image.tmdb.org/t/p/w185/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg"
+    },
+    {
+     "nombre": "Elizabeth Debicki",
+     "foto": "https://image.tmdb.org/t/p/w185/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg"
+    },
+    {
+     "nombre": "Scott Caan",
+     "foto": "https://image.tmdb.org/t/p/w185/hX5X4K7BfzOOGcxiNQ24EpPZrfC.jpg"
+    },
+    {
+     "nombre": "Yahya Abdul-Mateen II",
+     "foto": "https://image.tmdb.org/t/p/w185/38D1WYFVUlcuaVvMbyFvctrDlDR.jpg"
+    },
+    {
+     "nombre": "Carla Gugino",
+     "foto": "https://image.tmdb.org/t/p/w185/dAqGOsHSzlP6RhaUURX2NrwITaq.jpg"
+    },
+    {
+     "nombre": "Peter Weller",
+     "foto": "https://image.tmdb.org/t/p/w185/mVRJX38zabRadVPJe0XOTObVzhp.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=fJH-wfSXnWg",
+   "temporadas_det": []
+  },
+  {
+   "id": "995",
+   "titulo": "El fuego de la venganza",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "new",
+   "fecha": "2026-12-23",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Drama",
+    "Suspense"
+   ],
+   "imdb": 7.6,
+   "rt": 38,
+   "duracion": "2 h 50 min",
+   "sinopsis": "México D.F. Un agente del gobierno decepcionado con su vida, acepta a regañadientes un trabajo que consiste en proteger a una niña cuyos padres han recibido amenazas de secuestro. La relación con su pequeña protegida irá creciendo hasta despertar en él un espíritu perdido. Pero cuando la niña es secuestrada, su rabia se desatará contra los responsables.",
+   "poster": "https://image.tmdb.org/t/p/w342/Nsl1f7qLoe3ZGbb5kvhQQWBRx3.jpg",
+   "reparto": [
+    {
+     "nombre": "Denzel Washington",
+     "foto": "https://image.tmdb.org/t/p/w185/jj2Gcobpopokal0YstuCQW0ldJ4.jpg"
+    },
+    {
+     "nombre": "Dakota Fanning",
+     "foto": "https://image.tmdb.org/t/p/w185/hwcO08SVWkelfvgfIa5HsTMxsK8.jpg"
+    },
+    {
+     "nombre": "Christopher Walken",
+     "foto": "https://image.tmdb.org/t/p/w185/ApgDL7nudR9T2GpjCG4vESgymO2.jpg"
+    },
+    {
+     "nombre": "Radha Mitchell",
+     "foto": "https://image.tmdb.org/t/p/w185/8EVKyEkwPfIA6GxlIo0PJv0A5mm.jpg"
+    },
+    {
+     "nombre": "Marc Anthony",
+     "foto": "https://image.tmdb.org/t/p/w185/mOkqbV5iiusOLEOVPmepQcAGF8K.jpg"
+    },
+    {
+     "nombre": "Giancarlo Giannini",
+     "foto": "https://image.tmdb.org/t/p/w185/xsnoThKUjFlhmvXKS4ZqAx1x3zb.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=eDDh50B6kA4",
    "temporadas_det": []
   },
   {
@@ -4524,363 +5279,6 @@
    ]
   },
   {
-   "id": "25169413",
-   "titulo": "Las nuevas desventuras de Cliff Booth",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-23",
-   "genero": "Suspense",
-   "generos": [
-    "Suspense",
-    "Crimen"
-   ],
-   "imdb": 7.3,
-   "rt": null,
-   "duracion": "2 h 21 min",
-   "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
-   "poster": "https://image.tmdb.org/t/p/w342/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
-   "reparto": [
-    {
-     "nombre": "Brad Pitt",
-     "foto": "https://image.tmdb.org/t/p/w185/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg"
-    },
-    {
-     "nombre": "Elizabeth Debicki",
-     "foto": "https://image.tmdb.org/t/p/w185/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg"
-    },
-    {
-     "nombre": "Scott Caan",
-     "foto": "https://image.tmdb.org/t/p/w185/hX5X4K7BfzOOGcxiNQ24EpPZrfC.jpg"
-    },
-    {
-     "nombre": "Yahya Abdul-Mateen II",
-     "foto": "https://image.tmdb.org/t/p/w185/38D1WYFVUlcuaVvMbyFvctrDlDR.jpg"
-    },
-    {
-     "nombre": "Carla Gugino",
-     "foto": "https://image.tmdb.org/t/p/w185/dAqGOsHSzlP6RhaUURX2NrwITaq.jpg"
-    },
-    {
-     "nombre": "Peter Weller",
-     "foto": "https://image.tmdb.org/t/p/w185/mVRJX38zabRadVPJe0XOTObVzhp.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=fJH-wfSXnWg",
-   "temporadas_det": []
-  },
-  {
-   "id": "9884299",
-   "titulo": "Matlock",
-   "tipo": "s",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-23",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Crimen"
-   ],
-   "imdb": 7.1,
-   "rt": null,
-   "duracion": "3 temporadas, 36 episodios",
-   "sinopsis": "Madeline Matlock se reincorpora a un prestigioso bufete de abogados, donde utiliza sus astutas tácticas para ganar casos y sacar a la luz irregularidades.",
-   "poster": "https://image.tmdb.org/t/p/w342/nW0CEfL1u6JwTQ2wyEZbgMiClZl.jpg",
-   "reparto": [
-    {
-     "nombre": "Kathy Bates",
-     "foto": "https://image.tmdb.org/t/p/w185/3MsayDvY73uXGVbCFHyy1ABTacV.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=-StZwoYw2fg",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Piloto",
-       "f": "2024-09-22"
-      },
-      {
-       "n": 2,
-       "t": "Roma en un día",
-       "f": "2024-10-17"
-      },
-      {
-       "n": 3,
-       "t": "Un tipo llamado Greg",
-       "f": "2024-10-24"
-      },
-      {
-       "n": 4,
-       "t": "El conejo y el halcón",
-       "f": "2024-10-31"
-      },
-      {
-       "n": 5,
-       "t": "Garras",
-       "f": "2024-11-07"
-      },
-      {
-       "n": 6,
-       "t": "Dieciséis pasos",
-       "f": "2024-11-14"
-      },
-      {
-       "n": 7,
-       "t": "El vientre de la bestia",
-       "f": "2024-12-05"
-      },
-      {
-       "n": 8,
-       "t": "No, monstruos no",
-       "f": "2024-12-12"
-      },
-      {
-       "n": 9,
-       "t": "Amigos",
-       "f": "2025-01-30"
-      },
-      {
-       "n": 10,
-       "t": "Cascos puestos",
-       "f": "2025-02-06"
-      },
-      {
-       "n": 11,
-       "t": "Un traidor en su propia casa",
-       "f": "2025-02-13"
-      },
-      {
-       "n": 12,
-       "t": "Este es ese momento",
-       "f": "2025-02-20"
-      },
-      {
-       "n": 13,
-       "t": "Pre-juego",
-       "f": "2025-02-27"
-      },
-      {
-       "n": 14,
-       "t": "Día del juego",
-       "f": "2025-03-06"
-      },
-      {
-       "n": 15,
-       "t": "Cara de juego",
-       "f": "2025-03-13"
-      },
-      {
-       "n": 16,
-       "t": "El caso Johnson",
-       "f": "2025-04-03"
-      },
-      {
-       "n": 17,
-       "t": "Yo también fui eso",
-       "f": "2025-04-10"
-      },
-      {
-       "n": 18,
-       "t": "Trucos del oficio (1)",
-       "f": "2025-04-17"
-      },
-      {
-       "n": 19,
-       "t": "Trucos del oficio (2)",
-       "f": "2025-04-17"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Tiempos pasados",
-       "f": "2025-10-12"
-      },
-      {
-       "n": 2,
-       "t": "Otra Matlock",
-       "f": "2025-10-16"
-      },
-      {
-       "n": 3,
-       "t": "Mañana es todavía mañana",
-       "f": "2025-10-23"
-      },
-      {
-       "n": 4,
-       "t": "Un pedazo de mi corazón",
-       "f": "2025-10-30"
-      },
-      {
-       "n": 5,
-       "t": "Ratonera",
-       "f": "2025-11-06"
-      },
-      {
-       "n": 6,
-       "t": "Reducción de daños",
-       "f": "2025-11-13"
-      },
-      {
-       "n": 7,
-       "t": "Actos pasados",
-       "f": "2025-12-04"
-      },
-      {
-       "n": 8,
-       "t": "Llámalo un regalo de Navidad",
-       "f": "2025-12-11"
-      },
-      {
-       "n": 9,
-       "t": "Colateral",
-       "f": "2026-02-26"
-      },
-      {
-       "n": 10,
-       "t": "El bien mayor",
-       "f": "2026-03-05"
-      },
-      {
-       "n": 11,
-       "t": "Luces de cola",
-       "f": "2026-03-12"
-      },
-      {
-       "n": 12,
-       "t": "La caballería no va a venir",
-       "f": "2026-04-02"
-      },
-      {
-       "n": 13,
-       "t": "El futuro está cerca",
-       "f": "2026-04-09"
-      },
-      {
-       "n": 14,
-       "t": "Día uno",
-       "f": "2026-04-16"
-      },
-      {
-       "n": 15,
-       "t": "¿Quién eres tú?",
-       "f": "2026-04-23"
-      },
-      {
-       "n": 16,
-       "t": "Matty Matlock",
-       "f": "2026-04-23"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2027-01-21"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "11334",
-   "titulo": "Asesinos de reemplazo",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-23",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Crimen",
-    "Suspense"
-   ],
-   "imdb": 6.1,
-   "rt": null,
-   "duracion": "1 h 27 min",
-   "sinopsis": "Un asesino a sueldo chino, arrepentido por su pasado, se niega a trabajar para un mafioso que quiere que acabe con la vida de un detective. En consecuencia, el gángster le amenaza con acabar con la vida de su familia que vive en Beijing. Para impedirlo, y gracias a la ayuda de una joven, emprenderá una carrera contra reloj para tratar de salvar a sus seres queridos.",
-   "poster": "https://image.tmdb.org/t/p/w342/1xbVkp4gTKcgqfUMktft1SJQdZj.jpg",
-   "reparto": [
-    {
-     "nombre": "Chow Yun-fat",
-     "foto": "https://image.tmdb.org/t/p/w185/2Jybmz4PSuilsSnmQ4tYWXykPjC.jpg"
-    },
-    {
-     "nombre": "Mira Sorvino",
-     "foto": "https://image.tmdb.org/t/p/w185/3CPM8yvppihiKsA1pf4x8PJe4x6.jpg"
-    },
-    {
-     "nombre": "Michael Rooker",
-     "foto": "https://image.tmdb.org/t/p/w185/ngOuHNIAGrKyY1O7F0f9C5Q9ONg.jpg"
-    },
-    {
-     "nombre": "曾江",
-     "foto": "https://image.tmdb.org/t/p/w185/nqlO9OTaqPA38fEmWont8n6spms.jpg"
-    },
-    {
-     "nombre": "Jürgen Prochnow",
-     "foto": "https://image.tmdb.org/t/p/w185/4489XcYBPCY0CoqLHN04Bjz4A3q.jpg"
-    },
-    {
-     "nombre": "Til Schweiger",
-     "foto": "https://image.tmdb.org/t/p/w185/3Jk7y4sKgckrN9RzAAt0drlR0QG.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=_tZWcpRRgHs",
-   "temporadas_det": []
-  },
-  {
-   "id": "27897788",
-   "titulo": "Zemsta",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-23",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia",
-    "Suspense"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "10 min",
-   "sinopsis": "It's said revenge is a dish best served cold, but the Cinema List is here to bring tales of fiery vengeance with Hamlet starring Riz Ahmed, the franchise-sparking Mad Max and much more.",
-   "poster": "https://image.tmdb.org/t/p/w342/ikx0nF6P1XBsOHvNaFjGHexlowI.jpg",
-   "reparto": [
-    {
-     "nombre": "Vanessa Aleksander",
-     "foto": "https://image.tmdb.org/t/p/w185/c7QZ7T7Tnxt9m7dS25wsOOvg0Iu.jpg"
-    },
-    {
-     "nombre": "Izabela Kuna",
-     "foto": "https://image.tmdb.org/t/p/w185/9HlH5BCTSOwcQ5H7c1M9iPtbddn.jpg"
-    },
-    {
-     "nombre": "Michał Żebrowski",
-     "foto": "https://image.tmdb.org/t/p/w185/4qzNrGn4V17nDPF3HmJcpk0rLb2.jpg"
-    },
-    {
-     "nombre": "Dawid Ptak",
-     "foto": "https://image.tmdb.org/t/p/w185/6TKHcsr6lkJpymAKoz0myHBrRYQ.jpg"
-    },
-    {
-     "nombre": "Adam Szustak",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
    "id": "632",
    "titulo": "Top Gun: Maverick",
    "tipo": "p",
@@ -6892,6 +7290,152 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=eFDq1K4ZTls",
    "temporadas_det": []
+  },
+  {
+   "id": "27782446",
+   "titulo": "Delirio",
+   "tipo": "s",
+   "plataforma": "disney",
+   "estado": "upcoming",
+   "fecha": "2027-01-06",
+   "genero": "Misterio",
+   "generos": [
+    "Misterio",
+    "Drama",
+    "Ciencia ficción",
+    "Fantasía"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 temporada, 9 episodios",
+   "sinopsis": "En la Gyeongseong de 1935, un pintor es contratado para retratar a una mujer deslumbrante. Conforme pasa el tiempo, se desvela la verdadera identidad de la dama entre varios hechos misteriosos, y el artista no puede evitar sentirse fascinado por ella.",
+   "poster": "https://image.tmdb.org/t/p/w342/uLWEBIi4SXyMGmEsChTBjZUrn8Y.jpg",
+   "reparto": [
+    {
+     "nombre": "Suzy",
+     "foto": "https://image.tmdb.org/t/p/w185/xdmQeM0UuwVGyZucc3eLhynlb7b.jpg"
+    },
+    {
+     "nombre": "김선호",
+     "foto": "https://image.tmdb.org/t/p/w185/alng9fwgzTN1roULyQPKEtKSmk3.jpg"
+    },
+    {
+     "nombre": "허준호",
+     "foto": "https://image.tmdb.org/t/p/w185/t6wAW0pdbycCERKMdl4VF2Sm6E3.jpg"
+    },
+    {
+     "nombre": "최현욱",
+     "foto": "https://image.tmdb.org/t/p/w185/2s3xxkSPJMy8WFeyRd1lyFLYofk.jpg"
+    },
+    {
+     "nombre": "이학주",
+     "foto": "https://image.tmdb.org/t/p/w185/9PuGmzY1nm8uYYiOanEKJHEcdbZ.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=VzxMhU5Cx0k",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2027-01-06"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2027-01-06"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2027-01-06"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2027-01-06"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2027-01-13"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2027-01-13"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2027-01-13"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2027-01-20"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2027-01-20"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "27528739",
+   "titulo": "Kaleb Off the Farm",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "upcoming",
+   "fecha": "2027-01-08",
+   "genero": "Documental",
+   "generos": [
+    "Documental"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 temporada, 4 episodios",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/bezR4xJzBIEbLfnX6YfL1AGodXZ.jpg",
+   "reparto": [
+    {
+     "nombre": "Kaleb Cooper",
+     "foto": "https://image.tmdb.org/t/p/w185/2CmPu8wrrDhmQwYoHJAnJ4GC4F1.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2027-01-08"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2027-01-08"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2027-01-08"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2027-01-08"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
