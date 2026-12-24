@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T13:33:19+00:00",
+ "generado": "2026-12-24T22:37:41+00:00",
  "pais": "ES",
  "items": [
   {
@@ -1176,94 +1176,164 @@
    "temporadas_det": []
   },
   {
-   "id": "106251",
-   "titulo": "Operación Camarón",
+   "id": "8857104",
+   "titulo": "Bau, artista en guerra",
    "tipo": "p",
    "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-23",
-   "genero": "Comedia",
+   "estado": "expiring",
+   "fecha": "2026-12-27",
+   "genero": "Drama",
    "generos": [
-    "Comedia"
+    "Drama",
+    "Historia",
+    "Romance"
    ],
-   "imdb": 5.6,
+   "imdb": 5.5,
    "rt": null,
-   "duracion": "1 h 41 min",
-   "sinopsis": "Desconocido en el mundo del hampa, con aspecto de pringado y dotes de concertista clásico, Sebas, un policía novato, es perfecto para una peligrosa misión: infiltrarse como teclista en 'Los Lolos', una banda hortera de flamenco-trap que va a tocar en la boda de la hija de un traficante local... Remake del film italiano \"Song 'e Napule\" (2013).",
-   "poster": "https://image.tmdb.org/t/p/w342/lfXKIeaghRdRstu1CnRFxtq18VN.jpg",
+   "duracion": "2 h 10 min",
+   "sinopsis": "Basada en hechos reales, narra la historia de Joseph y Rebecca Bau, cuya boda tuvo lugar en el campo de concentración de Plaszow durante la Segunda Guerra Mundial. Gracias a su talento artístico, Joseph logra sobrevivir y ayudar a escapar a cientos de personas. Años después, deberá enfrentarse de nuevo a su pasado cuando es llamado a testificar contra el oficial nazi que lo torturó y asesinó a su padre.",
+   "poster": "https://image.tmdb.org/t/p/w342/aKRTAib5hAyH85TdxbJacuWgg2M.jpg",
    "reparto": [
     {
-     "nombre": "Julián López",
-     "foto": "https://image.tmdb.org/t/p/w185/aHbhMMVOvrPaN7ssIMezf2qVgHw.jpg"
+     "nombre": "Emile Hirsch",
+     "foto": "https://image.tmdb.org/t/p/w185/NQjX6KjtDDyLnvbxhrU9xQWaYJ.jpg"
     },
     {
-     "nombre": "Natalia de Molina",
-     "foto": "https://image.tmdb.org/t/p/w185/6wlQQgxW8sQTCQU79sNpEL4lYfs.jpg"
+     "nombre": "ענבר לביא",
+     "foto": "https://image.tmdb.org/t/p/w185/rdcdfVavWaKc0UCCV9ufdQaLIpc.jpg"
     },
     {
-     "nombre": "Carlos Librado \"Nene\"",
-     "foto": "https://image.tmdb.org/t/p/w185/eDFFkcbparnElg3Z0wtKnAJGuoB.jpg"
+     "nombre": "Yan Tual",
+     "foto": "https://image.tmdb.org/t/p/w185/znQALzXKje5aRUiZXEYfAaW8jKP.jpg"
     },
     {
-     "nombre": "Miren Ibarguren",
-     "foto": "https://image.tmdb.org/t/p/w185/ndusbJn7YggtKhz37dIla81c72p.jpg"
+     "nombre": "Adam Tsekhman",
+     "foto": "https://image.tmdb.org/t/p/w185/evZD3VsuNt6hvuXhpctwc5lCnVd.jpg"
     },
     {
-     "nombre": "Canco Rodríguez",
-     "foto": "https://image.tmdb.org/t/p/w185/elAZYFdEn6zYerF1qXCy4ynm2PS.jpg"
+     "nombre": "Edward Foy",
+     "foto": "https://image.tmdb.org/t/p/w185/trwmp8gSdgBN7rO0oq461URwgLm.jpg"
     },
     {
-     "nombre": "Julián Villagrán",
-     "foto": "https://image.tmdb.org/t/p/w185/fr3Srgr4Ta9okoigvY46Rj4Ht4k.jpg"
+     "nombre": "Chris Cope",
+     "foto": "https://image.tmdb.org/t/p/w185/ay70E8XX7TQgX5eH7uQE31QjjB5.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=ZITeNtc6dg0",
+   "trailer": "https://www.youtube.com/watch?v=N6zWWu0vNTg",
    "temporadas_det": []
   },
   {
-   "id": "27813381",
-   "titulo": "Great Voices Sing John Denver",
+   "id": "55498",
+   "titulo": "La Banda del patio ya esta en el 5º Curso",
    "tipo": "p",
-   "plataforma": "prime",
+   "plataforma": "disney",
    "estado": "new",
-   "fecha": "2026-12-23",
-   "genero": "Documental",
+   "fecha": "2026-12-24",
+   "genero": "Familia",
    "generos": [
-    "Documental",
-    "Música"
+    "Familia",
+    "Comedia",
+    "Animación"
    ],
-   "imdb": null,
+   "imdb": 5.9,
    "rt": null,
-   "duracion": "1 h 29 min",
-   "sinopsis": "Opera singers pick songs from John Denver's albums to perform.",
-   "poster": "https://cdn.movieofthenight.com/show/27813381/poster/vertical/en/240.jpg?Expires=1845185266&Signature=erNgK~~3BZP2E8iafTZrNV5kY5rq4DMCnYH58yiL60mYZTc~ar1bswWALdCwxK4BTyrBwTwPn9U2w32c1PyL0nvtBIORtBgEsQvTo78sIgdATmjjLV4eMiMkH3VcUhYv4KaPjs1kGZN2UugUngZe7waxauqqfl9RwzazX3Bou4XY56bcVXcWvAvY7ahS8SKE3UMiL8EBp85zwH71lhgj5VH4l2KXAdSgBnAHwdVDQY~wXq301DRzyIUk5xlNp37lWJfwJdwe2RXryl9B8mxHPA7icdPiW3bd7How5Bvz0nOfm9PJmBByOXeFt9iP6GHJUfav7EVw2osYHJuZtVVNAA__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "duracion": "1 h 02 min",
+   "sinopsis": "Aquí llega una nueva película para un nuevo año escolar. Es hora de volver a la Escuela de la Calle Tercera junto a la Banda del Patio, ¡que ya está en quinto curso!. La Pandilla se desanima al descubrir que se han producido en la escuela algunos cambios desagradables: ¡ya no habrá pizza, ni patio de juegos..., ni taquillas! Y, por si fuera poco, su nueva profesora resulta ser la señorita Finster! Todo esto es demasiado para T.J., que está decidido a encontrar la manera de defender aquello en lo que la Pandilla cree y a conseguir que la escuela vuelva a ser lo que era. Llena de emoción, suspense y montones de carcajadas, disfruta cómo el 5º curso conseguirá sacar lo mejor de cada uno... ¡incluyendo lo mejor de la señorita Finster y del Director Pickly! La Banda del Patio ya está en el 5º curso y te enseñará que trabajar juntos es la mejor manera para aprender sobre la amistad, el trabajo en equipo y, ante todo, la diversión",
+   "poster": "https://image.tmdb.org/t/p/w342/phdwTroFpF7E2E5G2p0ydi8gp9j.jpg",
+   "reparto": [
+    {
+     "nombre": "Rickey D'Shon Collins",
+     "foto": "https://image.tmdb.org/t/p/w185/rUNPlrNbCjX9CZeXIMZo802tPfe.jpg"
+    },
+    {
+     "nombre": "Jason Davis",
+     "foto": "https://image.tmdb.org/t/p/w185/aRyDbN7RB5yAwdTZIuefxtwNnvk.jpg"
+    },
+    {
+     "nombre": "Myles Jeffrey",
+     "foto": "https://image.tmdb.org/t/p/w185/7zklGdvYBBnL5wxNnj8BAxvFckm.jpg"
+    },
+    {
+     "nombre": "Ashley Johnson",
+     "foto": "https://image.tmdb.org/t/p/w185/8s36QwB7Zq3PrbY1W6a6ctTFFoe.jpg"
+    },
+    {
+     "nombre": "Courtland Mead",
+     "foto": "https://image.tmdb.org/t/p/w185/71Npi8B3YfSbOOXo5uvT5Nhn3Ah.jpg"
+    },
+    {
+     "nombre": "Pamela Adlon",
+     "foto": "https://image.tmdb.org/t/p/w185/5eIRHUbNOH7ibXa0IfUfFvj5I5L.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=Hn8AbmsS_8w",
+   "temporadas_det": []
+  },
+  {
+   "id": "27799929",
+   "titulo": "The Scariest Story Ever: A Mickey Mouse Halloween Spooktacular!",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Aventura",
+   "generos": [
+    "Aventura",
+    "Animación"
+   ],
+   "imdb": 5.4,
+   "rt": null,
+   "duracion": "22 min",
+   "sinopsis": "Mickey tells a scary story on Halloween.",
+   "poster": "https://image.tmdb.org/t/p/w342/9THGenuZLRaNX4aVAYxBWHeE6Wv.jpg",
    "reparto": [],
    "trailer": null,
    "temporadas_det": []
   },
   {
-   "id": "17530",
-   "titulo": "Louis Theroux's Forbidden America",
-   "tipo": "s",
-   "plataforma": "prime",
+   "id": "27805950",
+   "titulo": "Une Cheffe Et Sa Bonne Étoile",
+   "tipo": "p",
+   "plataforma": "disney",
    "estado": "new",
-   "fecha": "2026-12-23",
+   "fecha": "2026-12-24",
    "genero": "Documental",
    "generos": [
     "Documental"
    ],
-   "imdb": 5.8,
+   "imdb": null,
    "rt": null,
-   "duracion": "1 temporada, 3 episodios",
-   "sinopsis": "Louis Theroux returns to the USA to explore the impact of the internet and social media on some of the most controversial corners of American society.",
-   "poster": "https://image.tmdb.org/t/p/w342/i6ohSNAP52SNNkegGXkaWnex05r.jpg",
+   "duracion": "52 min",
+   "sinopsis": "A determined female chef fights to earn a Michelin star and save her restaurant in Brussels.",
+   "poster": "https://image.tmdb.org/t/p/w342/fTQ1eFRWjPzGixCPYIHctCr2zwz.jpg",
    "reparto": [
     {
-     "nombre": "Louis Theroux",
-     "foto": "https://image.tmdb.org/t/p/w185/bd1aUigEuidrND9C1vumCN3pC0o.jpg"
+     "nombre": "Isabelle Arpin",
+     "foto": null
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=fyIIMLFzSSs",
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "24333458",
+   "titulo": "Bluey Cookalongs",
+   "tipo": "s",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Infantil",
+   "generos": [
+    "Infantil",
+    "Familia"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 temporada, 10 episodios",
+   "sinopsis": "Australian families bring Bluey magic to the kitchen.",
+   "poster": "https://image.tmdb.org/t/p/w342/t3eirRLUSijWulibNUSnR7I1s9T.jpg",
+   "reparto": [],
+   "trailer": null,
    "temporadas_det": [
     {
      "n": 1,
@@ -1271,66 +1341,663 @@
       {
        "n": 1,
        "t": "Episodio 1",
-       "f": "2022-02-13"
+       "f": "2025-10-03"
       },
       {
        "n": 2,
        "t": "Episodio 2",
-       "f": "2022-02-20"
+       "f": "2025-10-03"
       },
       {
        "n": 3,
        "t": "Episodio 3",
-       "f": "2022-02-27"
+       "f": "2025-10-03"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2025-10-03"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2025-10-03"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2025-10-03"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2025-10-03"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2025-10-03"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2025-10-03"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2025-10-03"
       }
      ]
     }
    ]
   },
   {
-   "id": "26892560",
-   "titulo": "The Wargame",
-   "tipo": "s",
-   "plataforma": "prime",
+   "id": "27803204",
+   "titulo": "Asesinato en Aix-en-Provence",
+   "tipo": "p",
+   "plataforma": "disney",
    "estado": "new",
-   "fecha": "2026-12-23",
-   "genero": "Bélica",
+   "fecha": "2026-12-24",
+   "genero": "Suspense",
    "generos": [
-    "Bélica",
-    "Drama"
+    "Suspense",
+    "Crimen",
+    "Drama",
+    "Película de TV",
+    "Misterio"
    ],
-   "imdb": 5.6,
+   "imdb": 4.9,
    "rt": null,
-   "duracion": "1 temporada, 5 episodios",
-   "sinopsis": "Un grupo de altos cargos políticos, mandos militares y expertos en inteligencia participan en un simulacro de un ataque ruso en territorio británico.",
-   "poster": "https://image.tmdb.org/t/p/w342/hQMau6PTLOHBJ70f8J0GK9rGS12.jpg",
+   "duracion": "1 h 31 min",
+   "sinopsis": "En la cripta de la Catedral de Saint-Sauveur de Aix-en-Provence aparece un cadáver crucificado. Sobre él, la comisaria Anne Giudicelli encuentra un trozo de un viejo pergamino sobre una profecía de Nostradamus.",
+   "poster": "https://image.tmdb.org/t/p/w342/ley8R4dB4DFBL3juhkqQWISrrOt.jpg",
    "reparto": [
     {
-     "nombre": "Michael Gove",
-     "foto": "https://image.tmdb.org/t/p/w185/abg1NkJFUfO08g1fQHSGvZ9lxFE.jpg"
+     "nombre": "Astrid Veillon",
+     "foto": "https://image.tmdb.org/t/p/w185/1hA8L2NdWw07mLpV2gYAYAvlfdw.jpg"
     },
     {
-     "nombre": "Nicola Sturgeon",
-     "foto": "https://image.tmdb.org/t/p/w185/nKK61RSqix9K8qXsfMUcCfArSP.jpg"
+     "nombre": "Isabelle Vitari",
+     "foto": "https://image.tmdb.org/t/p/w185/dQFxzRXX2koVBq9Rly3k7wHq4xU.jpg"
     },
     {
-     "nombre": "Penny Mordaunt",
-     "foto": "https://image.tmdb.org/t/p/w185/tLWmnxNUhsboRK5N9O1YKpDm1mk.jpg"
+     "nombre": "Andréa Ferréol",
+     "foto": "https://image.tmdb.org/t/p/w185/l2JBvxmFHXAMXsSxK7x18LVykOe.jpg"
     },
     {
-     "nombre": "Harriet Harman",
-     "foto": "https://image.tmdb.org/t/p/w185/n0AUa0Bd9Ml5GjT1RjPgeHayLCt.jpg"
+     "nombre": "Christophe Rouzaud",
+     "foto": "https://image.tmdb.org/t/p/w185/dzYBANMfk7P6Mmgp2TARSaAxiFX.jpg"
     },
     {
-     "nombre": "Jim Murphy",
-     "foto": "https://image.tmdb.org/t/p/w185/4OS2QLgmJX6M04fpErNVmLhh3Sn.jpg"
+     "nombre": "Jérémie Covillault",
+     "foto": "https://image.tmdb.org/t/p/w185/z2Iya5Rm5UA31RDzBIkrabFboSQ.jpg"
     },
     {
-     "nombre": "Sayeeda Warsi",
-     "foto": "https://image.tmdb.org/t/p/w185/waUdddQ4cK2JvV5K7ddwdKZ4NiW.jpg"
+     "nombre": "François Feroleto",
+     "foto": "https://image.tmdb.org/t/p/w185/1mjzeVLBLGhayY0Xh6kMbotF4wu.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=m0zV0wrvKCg",
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "811",
+   "titulo": "El diablo viste de Prada",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Drama",
+   "generos": [
+    "Drama",
+    "Comedia"
+   ],
+   "imdb": 7.1,
+   "rt": 75,
+   "duracion": "1 h 49 min",
+   "sinopsis": "En el vertiginoso mundo de la moda en Nueva York, la revista 'Runway' es el Santo Grial. Dirigida con puño de hierro y elegante manicura por Miranda Priestly, trabajar en ella es un temible reto para todo aquel que quiera triunfar en ese mundo. Hacerlo como ayudante de Miranda podría abrirle cualquier puerta a Andy Sachs, recientemente graduada. Pero ella es una chica que destaca por su desaliño dentro del pequeño ejército de guapísimas redactoras de la revista. Andy comprende muy pronto que para triunfar en ese negocio va a necesitar algo más que iniciativa y determinación. Y la prueba definitiva está delante de ella, vestida de Prada de pies a cabeza.",
+   "poster": "https://image.tmdb.org/t/p/w342/gvBvYFS9LVeukBYcdBX2HJZN4DL.jpg",
+   "reparto": [
+    {
+     "nombre": "Meryl Streep",
+     "foto": "https://image.tmdb.org/t/p/w185/g5cVxQBAQ3AXt3LhdBXtbbN47Uc.jpg"
+    },
+    {
+     "nombre": "Anne Hathaway",
+     "foto": "https://image.tmdb.org/t/p/w185/uZoIcKYtjxrk5ItlJyUtKcGDZkH.jpg"
+    },
+    {
+     "nombre": "Emily Blunt",
+     "foto": "https://image.tmdb.org/t/p/w185/5nCSG5TL1bP1geD8aaBfaLnLLCD.jpg"
+    },
+    {
+     "nombre": "Stanley Tucci",
+     "foto": "https://image.tmdb.org/t/p/w185/q4TanMDI5Rgsvw4SfyNbPBh4URr.jpg"
+    },
+    {
+     "nombre": "Simon Baker",
+     "foto": "https://image.tmdb.org/t/p/w185/oay0Lo2zl0lJdguptxgx1BK9Xq7.jpg"
+    },
+    {
+     "nombre": "Adrian Grenier",
+     "foto": "https://image.tmdb.org/t/p/w185/ghSzUkiw7OjRq0poNOlCjbXbdU6.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=6ZOZwUQKu3E",
+   "temporadas_det": []
+  },
+  {
+   "id": "27826429",
+   "titulo": "The Riddle of the Leaning Tower",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Documental",
+   "generos": [
+    "Documental"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "51 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/eiXgOh6jGUhthJNYYgJKdyAHCYP.jpg",
+   "reparto": [
+    {
+     "nombre": "Michael Bywater",
+     "foto": null
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27812778",
+   "titulo": "Endloser Horizont - Afrika 3D",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Documental",
+   "generos": [
+    "Documental"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "45 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/oodbo2KHDbwZO2Jrhf0gtf3adeW.jpg",
+   "reparto": [],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27817623",
+   "titulo": "Watching",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Drama",
+   "generos": [
+    "Drama",
+    "Crimen",
+    "Suspense"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "14 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/vWvYPYtgfRDjQyL5wg1XgsaYwYj.jpg",
+   "reparto": [
+    {
+     "nombre": "Charlie Cattrall",
+     "foto": null
+    },
+    {
+     "nombre": "Ian Hart",
+     "foto": "https://image.tmdb.org/t/p/w185/xMC8aPDwhEZcjRHEFcgytSr3BzM.jpg"
+    },
+    {
+     "nombre": "Susannah Fielding",
+     "foto": "https://image.tmdb.org/t/p/w185/7RokiUB5BEJAS4MDLG9xpaZKdI7.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27918285",
+   "titulo": "The Celtic Cartel",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Documental",
+   "generos": [
+    "Documental"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 h 13 min",
+   "sinopsis": "Europe's largest drug cartel is torn apart by a bloody feud as authorities work across borders to dismantle its empire and end its quest.",
+   "poster": "https://image.tmdb.org/t/p/w342/iksrUONV3kz4ZGLMgyUJ6x9Ytdt.jpg",
+   "reparto": [],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27813435",
+   "titulo": "Portraits de Voyage: Pakistan - Le Basant",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Aventura"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "3 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/7by4y0prUxHUEduPr9uFQ1aC1mO.jpg",
+   "reparto": [],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27811851",
+   "titulo": "Portraits de Voyage: Dordogne - La Dordogne en radeau",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Aventura"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "3 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/lN27egkLyu1QrDbnTXEp85vdOy1.jpg",
+   "reparto": [],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27811865",
+   "titulo": "Portraits de Voyage: Colombie - Fourmis Gros Cul",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Aventura"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "3 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/iT3BVopVTSdEHU62cFwYRqDlga8.jpg",
+   "reparto": [],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27813273",
+   "titulo": "Portraits de Voyage: Sénégal - Sabar",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Aventura",
+    "Familia"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "3 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/WBkO015IOLrOBichE3BdN72d7R.jpg",
+   "reparto": [],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27812180",
+   "titulo": "Portraits de Voyage: Syrie - Les Kashashs",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Aventura",
+    "Familia"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "3 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/tUn2LFB9zbAqUVSsGnTD5lWHp87.jpg",
+   "reparto": [],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27805951",
+   "titulo": "Neighbourwood",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Animación",
+   "generos": [
+    "Animación"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "4 min",
+   "sinopsis": "An owl physicist's quest to solve a tough equation is disrupted by a new woodpecker neighbor.",
+   "poster": "https://image.tmdb.org/t/p/w342/syXMtRxIkWbrQIz6x4yCBzxxIOi.jpg",
+   "reparto": [],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27812196",
+   "titulo": "T'es pas bien là ?",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Documental",
+   "generos": [
+    "Documental"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "34 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/x4ivKYKDXjL03jfYSKaoR3HWbWY.jpg",
+   "reparto": [
+    {
+     "nombre": "Vivian Bruchez",
+     "foto": "https://image.tmdb.org/t/p/w185/4AVPqpuDWCr5bOwkgWc3mpytHKV.jpg"
+    },
+    {
+     "nombre": "Kilian Jornet",
+     "foto": "https://image.tmdb.org/t/p/w185/rUOXK78E55ZUVquy1ewnmWXHC4D.jpg"
+    },
+    {
+     "nombre": "Pierre Tardivel",
+     "foto": null
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=WLDVBsQGzLk",
+   "temporadas_det": []
+  },
+  {
+   "id": "19257173",
+   "titulo": "Neil Young: Under Review 1976 - 2006",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Documental",
+   "generos": [
+    "Documental"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 h 19 min",
+   "sinopsis": "Alongside live and studio recordings and rare footage, interviews and photos, music critics appraise the second half of the folk rocker’s career.",
+   "poster": "https://cdn.movieofthenight.com/show/19257173/poster/vertical/en/240.jpg?Expires=1845166226&Signature=Cmr6vJmNZqulHUrniiLljqjuH2-H~1JaBg5Au~6jxsywixM6w0FEjAAXI8hvSop0B5zjogdDrJHXqRLCnshi02BlEjUzvuYKIYOD6wX~1f5cmn0L8oqDW95fRXfuyZnrvaLTSfq2ejAt3~-2maLccdFNhUqGkgwiGORidVIOeCNPk0RXNz~7soHTT92st6JwB1AUiFBfztRDtx83MVHPGHxhNEEFieJfUqJMTYoaJksGVw-J2lfLc6Iu~Y4buofQ7TmbE88cl3P6xj6DyIDYLq-Tc8zeHjtcbLlAI8kJ0PcNXu5qVNZ5TKGoPaSEj7-3bTXluwHyd95P8pWwtN2WbQ__&Key-Pair-Id=KK4HN3OO4AT5R",
+   "reparto": [
+    {
+     "nombre": "Neil Young",
+     "foto": "https://image.tmdb.org/t/p/w185/pAEPuSZTK29JAzRkz5W1Vb1dTAe.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27812041",
+   "titulo": "Portraits de Voyage: Louisiane - La Boucherie",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Aventura"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "3 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/kDwQv4zB4D4iWTZwJGAO7zHijb6.jpg",
+   "reparto": [],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27812779",
+   "titulo": "Portraits de Voyage: NOROUZ - Le Nouvel an Iranien",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Aventura"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "3 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/543o4WgpYmegirHCOJfKtA8P0Tj.jpg",
+   "reparto": [],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27811873",
+   "titulo": "Portraits de Voyage: Mexique - Jesus Malverde",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Aventura"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "3 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/4r7v908aRws5S3zB62GV7JRJLbw.jpg",
+   "reparto": [],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27813525",
+   "titulo": "Portraits de Voyage: Côte d'Ivoire - Le Wax",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Aventura"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "3 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/iT3BVopVTSdEHU62cFwYRqDlga8.jpg",
+   "reparto": [],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27802569",
+   "titulo": "Der Bürgermeister-Macher",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Documental",
+   "generos": [
+    "Documental"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "44 min",
+   "sinopsis": "In southern Germany, one man secretly pulls the strings of local politics. He is the \"Mayor Maker.\"",
+   "poster": "https://image.tmdb.org/t/p/w342/blQ0QXCq3eMDQEvagK6x5J94hyk.jpg",
+   "reparto": [],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "24975950",
+   "titulo": "Santo António, o Casamenteiro de Lisboa",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia",
+    "Familia"
+   ],
+   "imdb": 5.8,
+   "rt": null,
+   "duracion": "1 h 59 min",
+   "sinopsis": "Las tradicionales bodas de San Antonio de Lisboa han tocado fondo. Al menos, eso es lo que cree Stardust, una importante multinacional francesa a punto de hacerse cargo del evento. Carmo y Valentim, dos empleados del Ayuntamiento de Lisboa que llevan más de 25 años organizando las celebraciones, reciben un duro ultimátum: reinventar el evento y convertirlo en un éxito moderno, o perder sus puestos de trabajo.",
+   "poster": "https://image.tmdb.org/t/p/w342/isoHopRbIc8ScJ6dx2vB4GOb820.jpg",
+   "reparto": [
+    {
+     "nombre": "Rita Blanco",
+     "foto": "https://image.tmdb.org/t/p/w185/cAVhna69CqjUwVdPdk72AqaYCka.jpg"
+    },
+    {
+     "nombre": "Joaquim Monchique",
+     "foto": "https://image.tmdb.org/t/p/w185/crEkQOcWcCcsCtNRF1VstaTiOQ6.jpg"
+    },
+    {
+     "nombre": "Ana Bola",
+     "foto": "https://image.tmdb.org/t/p/w185/5UYa0pHTxArsHR2kNKCvb0KUR5d.jpg"
+    },
+    {
+     "nombre": "Maria Rueff",
+     "foto": "https://image.tmdb.org/t/p/w185/zrmGnEKyFJizdDpfVDQqgsjvEIL.jpg"
+    },
+    {
+     "nombre": "Pedro Nercessian",
+     "foto": "https://image.tmdb.org/t/p/w185/eFTH1WOAySvUsf8N9HETeLS6fH.jpg"
+    },
+    {
+     "nombre": "Maria João Bastos",
+     "foto": "https://image.tmdb.org/t/p/w185/Er5iWHM6fEe2nXV5W27xZejgiw.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27800834",
+   "titulo": "Lost Memories",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Drama",
+   "generos": [
+    "Drama"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "15 min",
+   "sinopsis": "Sean races against the clock to reach his mother’s deathbed before it’s too late.",
+   "poster": "https://image.tmdb.org/t/p/w342/SchLrw5keekTRlBBs6IVPO3405.jpg",
+   "reparto": [
+    {
+     "nombre": "Emmet Kelly",
+     "foto": null
+    },
+    {
+     "nombre": "John Kavanagh",
+     "foto": "https://image.tmdb.org/t/p/w185/wG5dUlNS4b7eUof6m32MaVFWdla.jpg"
+    },
+    {
+     "nombre": "Aoife King",
+     "foto": null
+    },
+    {
+     "nombre": "Nicole Poletti",
+     "foto": null
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27811611",
+   "titulo": "Portraits de Voyage: Brésil - Candomblé",
+   "tipo": "p",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Aventura"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "4 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/jKA8qBCzoBhTJv0JFD9z4Ywbod.jpg",
+   "reparto": [],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27886764",
+   "titulo": "Wild Arabia",
+   "tipo": "s",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-24",
+   "genero": "Documental",
+   "generos": [
+    "Documental"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 temporada, 2 episodios",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/7x3zpM6TpxfkHAqRdFcG5YUclnr.jpg",
+   "reparto": [],
+   "trailer": null,
    "temporadas_det": [
     {
      "n": 1,
@@ -1338,27 +2005,12 @@
       {
        "n": 1,
        "t": "Episodio 1",
-       "f": "2026-09-21"
+       "f": "2024-09-21"
       },
       {
        "n": 2,
        "t": "Episodio 2",
-       "f": "2026-09-22"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2026-09-23"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2026-09-24"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2026-09-24"
+       "f": "2024-09-28"
       }
      ]
     }
@@ -4876,6385 +5528,6 @@
    "temporadas_det": []
   },
   {
-   "id": "8955289",
-   "titulo": "South Park: El fin de la obesidad",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Comedia",
-    "Película de TV"
-   ],
-   "imdb": 6.8,
-   "rt": null,
-   "duracion": "51 min",
-   "sinopsis": "La llegada de nuevos medicamentos para bajar de peso tiene un gran impacto en todos los habitantes de South Park. Cuando a Cartman se le niega el acceso a la medicina que le cambiará la vida, los niños entran en acción.",
-   "poster": "https://image.tmdb.org/t/p/w342/iNHa3E72FFVmOz7jmjXnNU27ys1.jpg",
-   "reparto": [
-    {
-     "nombre": "Trey Parker",
-     "foto": "https://image.tmdb.org/t/p/w185/3tJe8t90lrcQzXj9cRcpW9wmj2c.jpg"
-    },
-    {
-     "nombre": "Matt Stone",
-     "foto": "https://image.tmdb.org/t/p/w185/nS3BOaF0EHd7vyATV7WBnFEvTLr.jpg"
-    },
-    {
-     "nombre": "April Stewart",
-     "foto": "https://image.tmdb.org/t/p/w185/qmPAms01P6ZHp5wjQW2XkymwjCx.jpg"
-    },
-    {
-     "nombre": "Mona Marshall",
-     "foto": "https://image.tmdb.org/t/p/w185/A2RCAt0Xmm3jLBKZogQAJX6eD9n.jpg"
-    },
-    {
-     "nombre": "Kimberly Brooks",
-     "foto": "https://image.tmdb.org/t/p/w185/iPlCk1VQ8fnAtsMow6HlCZoQc0w.jpg"
-    },
-    {
-     "nombre": "Jessica Makinson",
-     "foto": "https://image.tmdb.org/t/p/w185/zX9ptpDjuBmG4Q2eALUxbabqbTa.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "13107",
-   "titulo": "Siete vidas, este gato es un peligro",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Fantasía",
-   "generos": [
-    "Fantasía",
-    "Comedia",
-    "Familia"
-   ],
-   "imdb": 5.4,
-   "rt": 14,
-   "duracion": "1 h 30 min",
-   "sinopsis": "Tom Brand es un osado multimillonario en la cima. Su compañía está a punto de terminar el rascacielos más alto en el Hemisferio Norte. Pero el estilo de vida adicto al trabajo de Tom lo ha desconectado de su familia, en especial de su esposa  y  de su hija . El cumpleaños  de su hija  está cerca, y ella desea un gato. Tom odia los gatos pero necesita un regalo. Él encuentra una tienda de mascotas mística donde el propietario, Felix Perkins (Christopher Walken), le obsequia un gato llamado Mr. Fuzzypants. En camino a la fiesta de su hija, Tom tiene un terrible accidente. Cuando despierta se encuentra atrapado en el cuerpo del gato. Adoptado por su propia familia, comienza a experimentar su vida desde una nueva perspectiva. Con el fin de volver a su familia como el marido y padre que se merecen, Tom tendrá que aprender por qué se le ha colocado en esta peculiar situación.",
-   "poster": "https://image.tmdb.org/t/p/w342/niPpFwLZJOA3zDgdoBbqnrVVXpe.jpg",
-   "reparto": [
-    {
-     "nombre": "Kevin Spacey",
-     "foto": "https://image.tmdb.org/t/p/w185/nPrUZDEbGQe6jwpVbHKJCXsMd7r.jpg"
-    },
-    {
-     "nombre": "Jennifer Garner",
-     "foto": "https://image.tmdb.org/t/p/w185/eiX083VOa0RCGSgwENZgVi5MgDi.jpg"
-    },
-    {
-     "nombre": "Robbie Amell",
-     "foto": "https://image.tmdb.org/t/p/w185/5MPx1TEdgPs9UEXV65nd80JikSH.jpg"
-    },
-    {
-     "nombre": "Cheryl Hines",
-     "foto": "https://image.tmdb.org/t/p/w185/jUW4xdla64Vtq1o2Ob8Oc7MjT9C.jpg"
-    },
-    {
-     "nombre": "Mark Consuelos",
-     "foto": "https://image.tmdb.org/t/p/w185/wz06awHQuxEwRiYgFl6f1iGLbJC.jpg"
-    },
-    {
-     "nombre": "Malina Weissman",
-     "foto": "https://image.tmdb.org/t/p/w185/5alONfoc28zHqCC6GP1DAgYFQoU.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=PX6kJrcPmrw",
-   "temporadas_det": []
-  },
-  {
-   "id": "38165",
-   "titulo": "South Park: Las Guerras de Streaming",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Comedia",
-    "Película de TV"
-   ],
-   "imdb": 6.6,
-   "rt": null,
-   "duracion": "49 min",
-   "sinopsis": "Cartman se enfrenta a su madre en una batalla de voluntades mientras se desarrolla un conflicto épico que amenaza la existencia misma de South Park.",
-   "poster": "https://image.tmdb.org/t/p/w342/dfgZJlKYg5xm6dBl05bOKhfunXb.jpg",
-   "reparto": [
-    {
-     "nombre": "Trey Parker",
-     "foto": "https://image.tmdb.org/t/p/w185/3tJe8t90lrcQzXj9cRcpW9wmj2c.jpg"
-    },
-    {
-     "nombre": "Matt Stone",
-     "foto": "https://image.tmdb.org/t/p/w185/nS3BOaF0EHd7vyATV7WBnFEvTLr.jpg"
-    },
-    {
-     "nombre": "April Stewart",
-     "foto": "https://image.tmdb.org/t/p/w185/qmPAms01P6ZHp5wjQW2XkymwjCx.jpg"
-    },
-    {
-     "nombre": "Kimberly Brooks",
-     "foto": "https://image.tmdb.org/t/p/w185/iPlCk1VQ8fnAtsMow6HlCZoQc0w.jpg"
-    },
-    {
-     "nombre": "Adrien Beard",
-     "foto": "https://image.tmdb.org/t/p/w185/1HCjjKM1IwHlsUaR4ruvIfoLz2L.jpg"
-    },
-    {
-     "nombre": "Vernon Chatman",
-     "foto": "https://image.tmdb.org/t/p/w185/1hY6RWVLbxSUXoF73FnbL4IllZ3.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "55686",
-   "titulo": "South Park: Las Guerras de Streaming - Parte 2",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Comedia",
-    "Película de TV"
-   ],
-   "imdb": 6.4,
-   "rt": null,
-   "duracion": "52 min",
-   "sinopsis": "Una sequía ha llevado al pueblo de South Park al borde del desastre.",
-   "poster": "https://image.tmdb.org/t/p/w342/rsfc5EVzWPtGcBiNKMXxDo2xvsQ.jpg",
-   "reparto": [
-    {
-     "nombre": "Trey Parker",
-     "foto": "https://image.tmdb.org/t/p/w185/3tJe8t90lrcQzXj9cRcpW9wmj2c.jpg"
-    },
-    {
-     "nombre": "Matt Stone",
-     "foto": "https://image.tmdb.org/t/p/w185/nS3BOaF0EHd7vyATV7WBnFEvTLr.jpg"
-    },
-    {
-     "nombre": "April Stewart",
-     "foto": "https://image.tmdb.org/t/p/w185/qmPAms01P6ZHp5wjQW2XkymwjCx.jpg"
-    },
-    {
-     "nombre": "Kimberly Brooks",
-     "foto": "https://image.tmdb.org/t/p/w185/iPlCk1VQ8fnAtsMow6HlCZoQc0w.jpg"
-    },
-    {
-     "nombre": "Adrien Beard",
-     "foto": "https://image.tmdb.org/t/p/w185/1HCjjKM1IwHlsUaR4ruvIfoLz2L.jpg"
-    },
-    {
-     "nombre": "Neyla Cantu",
-     "foto": "https://image.tmdb.org/t/p/w185/iAF6C2WYmrazzWIbXNFpYCRMy46.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "9561",
-   "titulo": "Dos canguros muy maduros",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia",
-    "Familia"
-   ],
-   "imdb": 5.3,
-   "rt": 6,
-   "duracion": "1 h 28 min",
-   "sinopsis": "Dan es un padre divorciado que tiene que hacerse cargo de sus gemelos de siete años y que intentará salir airoso de la prueba gracias a la ayuda de Charlie, un amigo soltero. Al mismo tiempo, la empresa en la que ambos trabajan tiene que firmar un importante acuerdo con una poderosa empresa japonesa. Menos mal que también contarán con la inestimable ayuda de Jimmy Lunchbox, un amigo suyo que conoce todos los trucos para entretener a los niños.",
-   "poster": "https://image.tmdb.org/t/p/w342/jCexRlvaPaGqIZvQKFV9KdcdseT.jpg",
-   "reparto": [
-    {
-     "nombre": "John Travolta",
-     "foto": "https://image.tmdb.org/t/p/w185/ap8eEYfBKTLixmVVpRlq4NslDD5.jpg"
-    },
-    {
-     "nombre": "Robin Williams",
-     "foto": "https://image.tmdb.org/t/p/w185/lu0gIoH4Bi2CiuMc6WHF9ZIK4PS.jpg"
-    },
-    {
-     "nombre": "Kelly Preston",
-     "foto": "https://image.tmdb.org/t/p/w185/q76vQ6yLDdkGPDSygf0ynM3GaXd.jpg"
-    },
-    {
-     "nombre": "Conner Rayburn",
-     "foto": "https://image.tmdb.org/t/p/w185/4csGDkG1eUzESzKAUrCnvy44OMv.jpg"
-    },
-    {
-     "nombre": "Ella Bleu Travolta",
-     "foto": "https://image.tmdb.org/t/p/w185/xivxftmt3FbvZOraKVBduSW3m99.jpg"
-    },
-    {
-     "nombre": "Lori Loughlin",
-     "foto": "https://image.tmdb.org/t/p/w185/uelwtzItSLYEgaSjfzxfQ1AE1YK.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=tM84AGZkdys",
-   "temporadas_det": []
-  },
-  {
-   "id": "5736973",
-   "titulo": "South Park (No apto para menores)",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Comedia",
-    "Película de TV"
-   ],
-   "imdb": 6.6,
-   "rt": null,
-   "duracion": "47 min",
-   "sinopsis": "Después de que se descubre que un maestro de la escuela primaria South Park tiene una página de Onlyfans, Randy se ve obligado a echar un vistazo más de cerca a la parte más vulnerable del mundo de los influencers en línea.",
-   "poster": "https://image.tmdb.org/t/p/w342/2OWYKGC3XmWOhcw66WkgUV0IV3g.jpg",
-   "reparto": [
-    {
-     "nombre": "Trey Parker",
-     "foto": "https://image.tmdb.org/t/p/w185/3tJe8t90lrcQzXj9cRcpW9wmj2c.jpg"
-    },
-    {
-     "nombre": "Matt Stone",
-     "foto": "https://image.tmdb.org/t/p/w185/nS3BOaF0EHd7vyATV7WBnFEvTLr.jpg"
-    },
-    {
-     "nombre": "April Stewart",
-     "foto": "https://image.tmdb.org/t/p/w185/qmPAms01P6ZHp5wjQW2XkymwjCx.jpg"
-    },
-    {
-     "nombre": "Kimberly Brooks",
-     "foto": "https://image.tmdb.org/t/p/w185/iPlCk1VQ8fnAtsMow6HlCZoQc0w.jpg"
-    },
-    {
-     "nombre": "Jessica Makinson",
-     "foto": "https://image.tmdb.org/t/p/w185/zX9ptpDjuBmG4Q2eALUxbabqbTa.jpg"
-    },
-    {
-     "nombre": "Christopher Borkovec",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=VWM4ejIfGA4",
-   "temporadas_det": []
-  },
-  {
-   "id": "5460534",
-   "titulo": "La familia de mi marido",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Película de TV",
-   "generos": [
-    "Película de TV",
-    "Suspense",
-    "Drama"
-   ],
-   "imdb": 4.9,
-   "rt": null,
-   "duracion": "1 h 30 min",
-   "sinopsis": "Tras un romance fugaz, Audrey se casa con Xander y se muda con él después de la muerte de su padre. Su intrigante madrastra, Marlena, podría tener las claves para desentrañar el misterio de su fallecimiento.",
-   "poster": "https://image.tmdb.org/t/p/w342/zC90Wcn8hGilv4TfdciZwpcLYw3.jpg",
-   "reparto": [
-    {
-     "nombre": "Brianna Cohen",
-     "foto": "https://image.tmdb.org/t/p/w185/w3lhUQGeeamDG0ncS0r1BzIFPtR.jpg"
-    },
-    {
-     "nombre": "Michael Woods",
-     "foto": "https://image.tmdb.org/t/p/w185/zm5ZhzYbY3wh5IPMDseYm45jkis.jpg"
-    },
-    {
-     "nombre": "Maurice Johnson",
-     "foto": "https://image.tmdb.org/t/p/w185/hw23CUDNN4X70auMqT5jdZqEQsN.jpg"
-    },
-    {
-     "nombre": "Kylie Delre",
-     "foto": "https://image.tmdb.org/t/p/w185/waMJsIBrat0J30KM9UzMjy7UZT4.jpg"
-    },
-    {
-     "nombre": "Gregory M. Mitchell",
-     "foto": "https://image.tmdb.org/t/p/w185/6pbhYpZBB09IiiZXyqQTIZvPE7o.jpg"
-    },
-    {
-     "nombre": "Dorothy Hadley Joly",
-     "foto": "https://image.tmdb.org/t/p/w185/wIwl8C5rPneKZiEyOacpI7W69ar.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=tS-83qa96sY",
-   "temporadas_det": []
-  },
-  {
-   "id": "18908933",
-   "titulo": "Promise",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Bélica",
-   "generos": [
-    "Bélica"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 17 min",
-   "sinopsis": "A young woman has to deal with the secrets of her origin after the untimely death of her mother in London. All she has to go on is a cabin in the woods, a family they ran away from in Nigeria and a voice in her head.",
-   "poster": "https://cdn.movieofthenight.com/show/18908933/poster/vertical/en/240.jpg?Expires=1845083735&Signature=dx3U9rOchjPaUWbUnNjHNSQfVpS9nGCvJbAFacyg~dpFjrQ5uXLtwhmlJ3Ym-wqsty5h~hl57xz1r1U9tnfjjuQeAql-Vvn4GpTd9B6cBf4FxmeoqbllUGpgeJm90mhYeZl599hkVGpMigzDZ6h2OMgmHKo21qcY-dpKRXt4oA-viidVzkdwP5y35K95zmy8YjtSOjZs1LLLQZB2SgKRywDAJQiJ39nbQ6-rTfSLF3WmnZ~6Ekef3ApJ6YX~NAGwG-7X9k9a60AKFCqMaaUmF5an-0eWQiQWb6tuChEY9qRnhQyDMgluOch5sKSXZqBUL9xZ6ntlL0BSiQ8BBrQUOQ__&Key-Pair-Id=KK4HN3OO4AT5R",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "27758844",
-   "titulo": "Crunchyroll Presents: The Anime Effect",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Entrevistas",
-   "generos": [
-    "Entrevistas"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 temporada, 3 episodios",
-   "sinopsis": "The Anime Effect is Crunchyroll’s award-winning weekly anime podcast, hosted by Nicholas Friedman, LeAlec Murray, and Leah President. Get the latest anime news, reviews, recommendations, interviews, and deep dives into how anime shapes gaming, music, sports, and pop culture. Discover what to watch, what fans are talking about, and what power anime holds.",
-   "poster": "https://image.tmdb.org/t/p/w342/pb8Xp33zy82oMcVNfnBQUkIfxTQ.jpg",
-   "reparto": [
-    {
-     "nombre": "Nicholas Friedman",
-     "foto": null
-    },
-    {
-     "nombre": "LeAlec Murray",
-     "foto": null
-    },
-    {
-     "nombre": "Leah President",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=hgJgE69p6e8",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2024-02-16"
-      },
-      {
-       "n": 138,
-       "t": "Episodio 138",
-       "f": "2026-11-13"
-      },
-      {
-       "n": 139,
-       "t": "Episodio 139",
-       "f": "2026-11-20"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "46744",
-   "titulo": "Pasapalabra",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Familia",
-   "generos": [
-    "Familia",
-    "Entrevistas",
-    "Reality"
-   ],
-   "imdb": 4.6,
-   "rt": null,
-   "duracion": "27 temporadas, 806 episodios",
-   "sinopsis": "Pasapalabra es un concurso de televisión español emitido desde el 24 de julio de 2000​ en diferentes cadenas.",
-   "poster": "https://image.tmdb.org/t/p/w342/7CPMCyC4AClvh77M35OT6hExsrC.jpg",
-   "reparto": [
-    {
-     "nombre": "Roberto Leal",
-     "foto": null
-    },
-    {
-     "nombre": "Christian Gálvez",
-     "foto": null
-    },
-    {
-     "nombre": "Silvia Jato",
-     "foto": null
-    },
-    {
-     "nombre": "Nerea Rodríguez",
-     "foto": null
-    },
-    {
-     "nombre": "Fernando Romay",
-     "foto": null
-    },
-    {
-     "nombre": "Natalia",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "24 de julio de 2000",
-       "f": "2000-07-24"
-      },
-      {
-       "n": 2,
-       "t": "25 de julio de 2000",
-       "f": "2000-07-25"
-      },
-      {
-       "n": 3,
-       "t": "26 de julio de 2000",
-       "f": "2000-07-26"
-      },
-      {
-       "n": 4,
-       "t": "27 de julio de 2000",
-       "f": "2000-07-27"
-      },
-      {
-       "n": 5,
-       "t": "28 de julio de 2000",
-       "f": "2000-07-28"
-      },
-      {
-       "n": 6,
-       "t": "31 de julio de 2000",
-       "f": "2000-07-31"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2001-01-08"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 500,
-       "t": "18 de noviembre de 2002",
-       "f": "2002-11-18"
-      }
-     ]
-    },
-    {
-     "n": 4,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2003-01-07"
-      }
-     ]
-    },
-    {
-     "n": 5,
-     "eps": [
-      {
-       "n": 1,
-       "t": "27 diciembre 2004",
-       "f": "2004-12-27"
-      },
-      {
-       "n": 2,
-       "t": "28 diciembre 2004",
-       "f": "2004-12-28"
-      },
-      {
-       "n": 3,
-       "t": "29 diciembre 2004",
-       "f": "2004-12-29"
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2005-01-10"
-      }
-     ]
-    },
-    {
-     "n": 7,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2006-01-09"
-      }
-     ]
-    },
-    {
-     "n": 8,
-     "eps": [
-      {
-       "n": 1,
-       "t": "26 julio 2007",
-       "f": "2007-07-26"
-      },
-      {
-       "n": 2,
-       "t": "27 julio 2007",
-       "f": "2007-07-27"
-      },
-      {
-       "n": 3,
-       "t": "30 julio 2007",
-       "f": "2007-07-30"
-      }
-     ]
-    },
-    {
-     "n": 9,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2008-01-07"
-      }
-     ]
-    },
-    {
-     "n": 10,
-     "eps": [
-      {
-       "n": 1,
-       "t": "28 agosto 2009",
-       "f": "2009-08-28"
-      },
-      {
-       "n": 2,
-       "t": "29 agosto 2009",
-       "f": "2009-08-29"
-      },
-      {
-       "n": 3,
-       "t": "30 agosto 2009",
-       "f": "2009-08-30"
-      }
-     ]
-    },
-    {
-     "n": 11,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2010-01-11"
-      }
-     ]
-    },
-    {
-     "n": 12,
-     "eps": [
-      {
-       "n": 1,
-       "t": "25 noviembre 2011",
-       "f": "2011-11-25"
-      },
-      {
-       "n": 2,
-       "t": "28 noviembre 2011",
-       "f": "2011-11-28"
-      },
-      {
-       "n": 3,
-       "t": "29 noviembre 2011",
-       "f": "2011-11-29"
-      }
-     ]
-    },
-    {
-     "n": 13,
-     "eps": [
-      {
-       "n": 1,
-       "t": "16 septiembre 2012",
-       "f": "2012-09-16"
-      },
-      {
-       "n": 2,
-       "t": "19 septiembre 2012",
-       "f": "2012-09-19"
-      },
-      {
-       "n": 3,
-       "t": "20 septiembre 2012",
-       "f": "2012-09-20"
-      }
-     ]
-    },
-    {
-     "n": 14,
-     "eps": [
-      {
-       "n": 1,
-       "t": "5 diciembre 2013",
-       "f": "2013-12-05"
-      },
-      {
-       "n": 2,
-       "t": "6 diciembre 2013",
-       "f": "2013-12-06"
-      },
-      {
-       "n": 3,
-       "t": "9 diciembre 2013",
-       "f": "2013-12-09"
-      }
-     ]
-    },
-    {
-     "n": 15,
-     "eps": [
-      {
-       "n": 1,
-       "t": "11 abril 2014",
-       "f": "2014-04-11"
-      },
-      {
-       "n": 2,
-       "t": "14 abril 2014",
-       "f": "2014-04-14"
-      },
-      {
-       "n": 3,
-       "t": "15 abril 2014",
-       "f": "2014-04-15"
-      },
-      {
-       "n": 4,
-       "t": "7 julio 2014",
-       "f": "2014-07-07"
-      },
-      {
-       "n": 5,
-       "t": "8 julio 2014",
-       "f": "2014-07-08"
-      },
-      {
-       "n": 6,
-       "t": "9 julio 2014",
-       "f": "2014-07-09"
-      }
-     ]
-    },
-    {
-     "n": 16,
-     "eps": [
-      {
-       "n": 1,
-       "t": "23 abril 2015",
-       "f": "2015-04-23"
-      },
-      {
-       "n": 2,
-       "t": "24 abril 2015",
-       "f": "2015-04-24"
-      },
-      {
-       "n": 3,
-       "t": "25 abril 2015",
-       "f": "2015-04-25"
-      },
-      {
-       "n": 4,
-       "t": "24 julio 2015",
-       "f": "2015-07-24"
-      },
-      {
-       "n": 5,
-       "t": "27 julio 2015",
-       "f": "2015-07-27"
-      },
-      {
-       "n": 6,
-       "t": "28 julio 2015",
-       "f": "2015-07-28"
-      },
-      {
-       "n": 7,
-       "t": "29 julio 2015",
-       "f": "2015-07-29"
-      },
-      {
-       "n": 8,
-       "t": "30 julio 2015",
-       "f": "2015-07-30"
-      },
-      {
-       "n": 9,
-       "t": "31 julio 2015",
-       "f": "2015-07-31"
-      },
-      {
-       "n": 10,
-       "t": "21 octubre 2015",
-       "f": "2015-10-21"
-      },
-      {
-       "n": 11,
-       "t": "22 octubre 2015",
-       "f": "2015-10-22"
-      },
-      {
-       "n": 12,
-       "t": "23 octubre 2015",
-       "f": "2015-10-23"
-      }
-     ]
-    },
-    {
-     "n": 17,
-     "eps": [
-      {
-       "n": 1,
-       "t": "8 febrero 2016",
-       "f": "2016-02-08"
-      },
-      {
-       "n": 2,
-       "t": "9 febrero 2016",
-       "f": "2016-02-09"
-      },
-      {
-       "n": 3,
-       "t": "10 febrero 2016",
-       "f": "2016-02-10"
-      }
-     ]
-    },
-    {
-     "n": 18,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2017-01-09"
-      }
-     ]
-    },
-    {
-     "n": 19,
-     "eps": [
-      {
-       "n": 1,
-       "t": "11 agosto 2018",
-       "f": "2018-08-11"
-      },
-      {
-       "n": 2,
-       "t": "14 agosto 2018",
-       "f": "2018-08-14"
-      },
-      {
-       "n": 3,
-       "t": "15 agosto 2018",
-       "f": "2018-08-15"
-      }
-     ]
-    },
-    {
-     "n": 20,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Especial Día de Reyes",
-       "f": "2019-01-04"
-      },
-      {
-       "n": 2,
-       "t": "16 julio 2019",
-       "f": "2019-07-16"
-      },
-      {
-       "n": 3,
-       "t": "17 julio 2019",
-       "f": "2019-07-17"
-      },
-      {
-       "n": 4,
-       "t": "18 julio 2019",
-       "f": "2019-07-18"
-      }
-     ]
-    },
-    {
-     "n": 21,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Programa 1",
-       "f": "2020-05-13"
-      },
-      {
-       "n": 2,
-       "t": "Programa 2",
-       "f": "2020-05-18"
-      }
-     ]
-    },
-    {
-     "n": 22,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2021-01-04"
-      }
-     ]
-    },
-    {
-     "n": 23,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2022-01-10"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2022-01-11"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2022-01-12"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2022-01-13"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2022-01-14"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2022-01-17"
-      }
-     ]
-    },
-    {
-     "n": 24,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2023-01-02"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2023-01-03"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2023-01-04"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2023-01-05"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2023-01-09"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2023-01-10"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2023-01-11"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2023-01-12"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2023-01-16"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2023-01-17"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2023-01-18"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2023-01-19"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2023-01-23"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2023-01-24"
-      },
-      {
-       "n": 15,
-       "t": "Episodio 15",
-       "f": "2023-01-25"
-      },
-      {
-       "n": 16,
-       "t": "Episodio 16",
-       "f": "2023-01-26"
-      },
-      {
-       "n": 17,
-       "t": "Episodio 17",
-       "f": "2023-01-30"
-      },
-      {
-       "n": 18,
-       "t": "Episodio 18",
-       "f": "2023-01-31"
-      },
-      {
-       "n": 19,
-       "t": "Episodio 19",
-       "f": "2023-02-01"
-      },
-      {
-       "n": 20,
-       "t": "Episodio 20",
-       "f": "2023-02-02"
-      },
-      {
-       "n": 21,
-       "t": "Episodio 21",
-       "f": "2023-02-06"
-      },
-      {
-       "n": 22,
-       "t": "Episodio 22",
-       "f": "2023-02-07"
-      },
-      {
-       "n": 23,
-       "t": "Episodio 23",
-       "f": "2023-02-08"
-      },
-      {
-       "n": 24,
-       "t": "Episodio 24",
-       "f": "2023-02-09"
-      },
-      {
-       "n": 25,
-       "t": "Episodio 25",
-       "f": "2023-02-13"
-      },
-      {
-       "n": 26,
-       "t": "Episodio 26",
-       "f": "2023-02-14"
-      },
-      {
-       "n": 27,
-       "t": "Episodio 27",
-       "f": "2023-02-15"
-      },
-      {
-       "n": 28,
-       "t": "Episodio 28",
-       "f": "2023-02-16"
-      },
-      {
-       "n": 29,
-       "t": "Episodio 29",
-       "f": "2023-02-20"
-      },
-      {
-       "n": 30,
-       "t": "Episodio 30",
-       "f": "2023-02-21"
-      },
-      {
-       "n": 31,
-       "t": "Episodio 31",
-       "f": "2023-02-22"
-      },
-      {
-       "n": 32,
-       "t": "Episodio 32",
-       "f": "2023-02-23"
-      },
-      {
-       "n": 33,
-       "t": "Episodio 33",
-       "f": "2023-02-27"
-      },
-      {
-       "n": 34,
-       "t": "Episodio 34",
-       "f": "2023-02-28"
-      },
-      {
-       "n": 35,
-       "t": "Episodio 35",
-       "f": "2023-03-01"
-      },
-      {
-       "n": 36,
-       "t": "Episodio 36",
-       "f": "2023-03-02"
-      },
-      {
-       "n": 37,
-       "t": "Episodio 37",
-       "f": "2023-03-06"
-      },
-      {
-       "n": 38,
-       "t": "Episodio 38",
-       "f": "2023-03-07"
-      },
-      {
-       "n": 39,
-       "t": "Episodio 39",
-       "f": "2023-03-08"
-      },
-      {
-       "n": 40,
-       "t": "Episodio 40",
-       "f": "2023-03-09"
-      },
-      {
-       "n": 41,
-       "t": "Episodio 41",
-       "f": "2023-03-13"
-      },
-      {
-       "n": 42,
-       "t": "Episodio 42",
-       "f": "2023-03-14"
-      },
-      {
-       "n": 43,
-       "t": "Episodio 43",
-       "f": "2023-03-15"
-      },
-      {
-       "n": 44,
-       "t": "Episodio 44",
-       "f": "2023-03-16"
-      },
-      {
-       "n": 45,
-       "t": "Episodio 45",
-       "f": "2023-03-20"
-      },
-      {
-       "n": 46,
-       "t": "Episodio 46",
-       "f": "2023-03-21"
-      },
-      {
-       "n": 47,
-       "t": "Episodio 47",
-       "f": "2023-03-22"
-      },
-      {
-       "n": 48,
-       "t": "Episodio 48",
-       "f": "2023-03-23"
-      },
-      {
-       "n": 49,
-       "t": "Episodio 49",
-       "f": "2023-03-27"
-      },
-      {
-       "n": 50,
-       "t": "Episodio 50",
-       "f": "2023-03-28"
-      },
-      {
-       "n": 51,
-       "t": "Episodio 51",
-       "f": "2023-03-29"
-      },
-      {
-       "n": 52,
-       "t": "Episodio 52",
-       "f": "2023-03-30"
-      },
-      {
-       "n": 53,
-       "t": "Episodio 53",
-       "f": "2023-04-03"
-      },
-      {
-       "n": 54,
-       "t": "Episodio 54",
-       "f": "2023-04-04"
-      },
-      {
-       "n": 55,
-       "t": "Episodio 55",
-       "f": "2023-04-05"
-      },
-      {
-       "n": 56,
-       "t": "Episodio 56",
-       "f": "2023-04-06"
-      },
-      {
-       "n": 57,
-       "t": "Episodio 57",
-       "f": "2023-04-10"
-      },
-      {
-       "n": 58,
-       "t": "Episodio 58",
-       "f": "2023-04-11"
-      },
-      {
-       "n": 59,
-       "t": "Episodio 59",
-       "f": "2023-04-12"
-      },
-      {
-       "n": 60,
-       "t": "Episodio 60",
-       "f": "2023-04-13"
-      },
-      {
-       "n": 61,
-       "t": "Episodio 61",
-       "f": "2023-04-17"
-      },
-      {
-       "n": 62,
-       "t": "Episodio 62",
-       "f": "2023-04-18"
-      },
-      {
-       "n": 63,
-       "t": "Episodio 63",
-       "f": "2023-04-19"
-      },
-      {
-       "n": 64,
-       "t": "Episodio 64",
-       "f": "2023-04-20"
-      },
-      {
-       "n": 65,
-       "t": "Episodio 65",
-       "f": "2023-04-24"
-      },
-      {
-       "n": 66,
-       "t": "Episodio 66",
-       "f": "2023-04-25"
-      },
-      {
-       "n": 67,
-       "t": "Episodio 67",
-       "f": "2023-04-26"
-      },
-      {
-       "n": 68,
-       "t": "Episodio 68",
-       "f": "2023-04-27"
-      },
-      {
-       "n": 69,
-       "t": "Episodio 69",
-       "f": "2023-05-01"
-      },
-      {
-       "n": 70,
-       "t": "Episodio 70",
-       "f": "2023-05-02"
-      },
-      {
-       "n": 71,
-       "t": "Episodio 71",
-       "f": "2023-05-03"
-      },
-      {
-       "n": 72,
-       "t": "Episodio 72",
-       "f": "2023-05-04"
-      },
-      {
-       "n": 73,
-       "t": "Episodio 73",
-       "f": "2023-05-08"
-      },
-      {
-       "n": 74,
-       "t": "Episodio 74",
-       "f": "2023-05-09"
-      },
-      {
-       "n": 75,
-       "t": "Episodio 75",
-       "f": "2023-05-10"
-      },
-      {
-       "n": 76,
-       "t": "Episodio 76",
-       "f": "2023-05-11"
-      },
-      {
-       "n": 77,
-       "t": "Episodio 77",
-       "f": "2023-05-15"
-      },
-      {
-       "n": 78,
-       "t": "Episodio 78",
-       "f": "2023-05-16"
-      },
-      {
-       "n": 79,
-       "t": "Episodio 79",
-       "f": "2023-05-17"
-      },
-      {
-       "n": 80,
-       "t": "Episodio 80",
-       "f": "2023-05-18"
-      },
-      {
-       "n": 81,
-       "t": "Episodio 81",
-       "f": "2023-05-22"
-      },
-      {
-       "n": 82,
-       "t": "Episodio 82",
-       "f": "2023-05-23"
-      },
-      {
-       "n": 83,
-       "t": "Episodio 83",
-       "f": "2023-05-24"
-      },
-      {
-       "n": 84,
-       "t": "Episodio 84",
-       "f": "2023-05-25"
-      },
-      {
-       "n": 85,
-       "t": "Episodio 85",
-       "f": "2023-05-29"
-      },
-      {
-       "n": 86,
-       "t": "Episodio 86",
-       "f": "2023-05-30"
-      },
-      {
-       "n": 87,
-       "t": "Episodio 87",
-       "f": "2023-05-31"
-      },
-      {
-       "n": 88,
-       "t": "Episodio 88",
-       "f": "2023-06-01"
-      },
-      {
-       "n": 89,
-       "t": "Episodio 89",
-       "f": "2023-06-05"
-      },
-      {
-       "n": 90,
-       "t": "Episodio 90",
-       "f": "2023-06-06"
-      },
-      {
-       "n": 91,
-       "t": "Episodio 91",
-       "f": "2023-06-07"
-      },
-      {
-       "n": 92,
-       "t": "Episodio 92",
-       "f": "2023-06-08"
-      },
-      {
-       "n": 93,
-       "t": "Episodio 93",
-       "f": "2023-06-12"
-      },
-      {
-       "n": 94,
-       "t": "Episodio 94",
-       "f": "2023-06-13"
-      },
-      {
-       "n": 95,
-       "t": "Episodio 95",
-       "f": "2023-06-14"
-      },
-      {
-       "n": 96,
-       "t": "Episodio 96",
-       "f": "2023-06-15"
-      },
-      {
-       "n": 97,
-       "t": "Episodio 97",
-       "f": "2023-06-19"
-      },
-      {
-       "n": 98,
-       "t": "Episodio 98",
-       "f": "2023-06-20"
-      },
-      {
-       "n": 99,
-       "t": "Episodio 99",
-       "f": "2023-06-21"
-      },
-      {
-       "n": 100,
-       "t": "Episodio 100",
-       "f": "2023-06-22"
-      },
-      {
-       "n": 101,
-       "t": "Episodio 101",
-       "f": "2023-06-26"
-      },
-      {
-       "n": 102,
-       "t": "Episodio 102",
-       "f": "2023-06-27"
-      },
-      {
-       "n": 103,
-       "t": "Episodio 103",
-       "f": "2023-06-28"
-      },
-      {
-       "n": 104,
-       "t": "Episodio 104",
-       "f": "2023-06-29"
-      },
-      {
-       "n": 105,
-       "t": "Episodio 105",
-       "f": "2023-07-03"
-      },
-      {
-       "n": 106,
-       "t": "Episodio 106",
-       "f": "2023-07-04"
-      },
-      {
-       "n": 107,
-       "t": "Episodio 107",
-       "f": "2023-07-05"
-      },
-      {
-       "n": 108,
-       "t": "Episodio 108",
-       "f": "2023-07-06"
-      },
-      {
-       "n": 109,
-       "t": "Episodio 109",
-       "f": "2023-07-10"
-      },
-      {
-       "n": 110,
-       "t": "Episodio 110",
-       "f": "2023-07-11"
-      },
-      {
-       "n": 111,
-       "t": "Episodio 111",
-       "f": "2023-07-12"
-      },
-      {
-       "n": 112,
-       "t": "Episodio 112",
-       "f": "2023-07-13"
-      },
-      {
-       "n": 113,
-       "t": "Episodio 113",
-       "f": "2023-07-17"
-      },
-      {
-       "n": 114,
-       "t": "Episodio 114",
-       "f": "2023-07-18"
-      },
-      {
-       "n": 115,
-       "t": "Episodio 115",
-       "f": "2023-07-19"
-      },
-      {
-       "n": 116,
-       "t": "Episodio 116",
-       "f": "2023-07-20"
-      },
-      {
-       "n": 117,
-       "t": "Episodio 117",
-       "f": "2023-07-24"
-      },
-      {
-       "n": 118,
-       "t": "Episodio 118",
-       "f": "2023-07-25"
-      },
-      {
-       "n": 119,
-       "t": "Episodio 119",
-       "f": "2023-07-26"
-      },
-      {
-       "n": 120,
-       "t": "Episodio 120",
-       "f": "2023-07-27"
-      },
-      {
-       "n": 121,
-       "t": "Episodio 121",
-       "f": "2023-07-31"
-      },
-      {
-       "n": 122,
-       "t": "Episodio 122",
-       "f": "2023-08-01"
-      },
-      {
-       "n": 123,
-       "t": "Episodio 123",
-       "f": "2023-08-02"
-      },
-      {
-       "n": 124,
-       "t": "Episodio 124",
-       "f": "2023-08-03"
-      },
-      {
-       "n": 125,
-       "t": "Episodio 125",
-       "f": "2023-08-07"
-      },
-      {
-       "n": 126,
-       "t": "Episodio 126",
-       "f": "2023-08-08"
-      },
-      {
-       "n": 127,
-       "t": "Episodio 127",
-       "f": "2023-08-09"
-      },
-      {
-       "n": 128,
-       "t": "Episodio 128",
-       "f": "2023-08-10"
-      },
-      {
-       "n": 129,
-       "t": "Episodio 129",
-       "f": "2023-08-14"
-      },
-      {
-       "n": 130,
-       "t": "Episodio 130",
-       "f": "2023-08-15"
-      },
-      {
-       "n": 131,
-       "t": "Episodio 131",
-       "f": "2023-08-16"
-      },
-      {
-       "n": 132,
-       "t": "Episodio 132",
-       "f": "2023-08-17"
-      },
-      {
-       "n": 133,
-       "t": "Episodio 133",
-       "f": "2023-08-21"
-      },
-      {
-       "n": 134,
-       "t": "Episodio 134",
-       "f": "2023-08-22"
-      },
-      {
-       "n": 135,
-       "t": "Episodio 135",
-       "f": "2023-08-23"
-      },
-      {
-       "n": 136,
-       "t": "Episodio 136",
-       "f": "2023-08-24"
-      },
-      {
-       "n": 137,
-       "t": "Episodio 137",
-       "f": "2023-08-28"
-      },
-      {
-       "n": 138,
-       "t": "Episodio 138",
-       "f": "2023-08-29"
-      },
-      {
-       "n": 139,
-       "t": "Episodio 139",
-       "f": "2023-08-30"
-      },
-      {
-       "n": 140,
-       "t": "Episodio 140",
-       "f": "2023-08-31"
-      },
-      {
-       "n": 141,
-       "t": "Episodio 141",
-       "f": "2023-09-04"
-      },
-      {
-       "n": 142,
-       "t": "Episodio 142",
-       "f": "2023-09-05"
-      },
-      {
-       "n": 143,
-       "t": "Episodio 143",
-       "f": "2023-09-06"
-      },
-      {
-       "n": 144,
-       "t": "Episodio 144",
-       "f": "2023-09-07"
-      },
-      {
-       "n": 145,
-       "t": "Episodio 145",
-       "f": "2023-09-11"
-      },
-      {
-       "n": 146,
-       "t": "Episodio 146",
-       "f": "2023-09-12"
-      },
-      {
-       "n": 147,
-       "t": "Episodio 147",
-       "f": "2023-09-13"
-      },
-      {
-       "n": 148,
-       "t": "Episodio 148",
-       "f": "2023-09-14"
-      },
-      {
-       "n": 149,
-       "t": "Episodio 149",
-       "f": "2023-09-18"
-      },
-      {
-       "n": 150,
-       "t": "Episodio 150",
-       "f": "2023-09-19"
-      },
-      {
-       "n": 151,
-       "t": "Episodio 151",
-       "f": "2023-09-20"
-      },
-      {
-       "n": 152,
-       "t": "Episodio 152",
-       "f": "2023-09-21"
-      },
-      {
-       "n": 153,
-       "t": "Episodio 153",
-       "f": "2023-09-25"
-      },
-      {
-       "n": 154,
-       "t": "Episodio 154",
-       "f": "2023-09-26"
-      },
-      {
-       "n": 155,
-       "t": "Episodio 155",
-       "f": "2023-09-27"
-      },
-      {
-       "n": 156,
-       "t": "Episodio 156",
-       "f": "2023-09-28"
-      },
-      {
-       "n": 157,
-       "t": "Episodio 157",
-       "f": "2023-10-02"
-      },
-      {
-       "n": 158,
-       "t": "Episodio 158",
-       "f": "2023-10-03"
-      },
-      {
-       "n": 159,
-       "t": "Episodio 159",
-       "f": "2023-10-04"
-      },
-      {
-       "n": 160,
-       "t": "Episodio 160",
-       "f": "2023-10-05"
-      },
-      {
-       "n": 161,
-       "t": "Episodio 161",
-       "f": "2023-10-09"
-      },
-      {
-       "n": 162,
-       "t": "Episodio 162",
-       "f": "2023-10-10"
-      },
-      {
-       "n": 163,
-       "t": "Episodio 163",
-       "f": "2023-10-11"
-      },
-      {
-       "n": 164,
-       "t": "Episodio 164",
-       "f": "2023-10-12"
-      },
-      {
-       "n": 165,
-       "t": "Episodio 165",
-       "f": "2023-10-16"
-      },
-      {
-       "n": 166,
-       "t": "Episodio 166",
-       "f": "2023-10-17"
-      },
-      {
-       "n": 167,
-       "t": "Episodio 167",
-       "f": "2023-10-18"
-      },
-      {
-       "n": 168,
-       "t": "Episodio 168",
-       "f": "2023-10-19"
-      },
-      {
-       "n": 169,
-       "t": "Episodio 169",
-       "f": "2023-10-23"
-      },
-      {
-       "n": 170,
-       "t": "Episodio 170",
-       "f": "2023-10-24"
-      },
-      {
-       "n": 171,
-       "t": "Episodio 171",
-       "f": "2023-10-25"
-      },
-      {
-       "n": 172,
-       "t": "Episodio 172",
-       "f": "2023-10-26"
-      },
-      {
-       "n": 173,
-       "t": "Episodio 173",
-       "f": "2023-10-30"
-      },
-      {
-       "n": 174,
-       "t": "Episodio 174",
-       "f": "2023-10-31"
-      },
-      {
-       "n": 175,
-       "t": "Episodio 175",
-       "f": "2023-11-02"
-      },
-      {
-       "n": 176,
-       "t": "Episodio 176",
-       "f": "2023-11-06"
-      },
-      {
-       "n": 177,
-       "t": "Episodio 177",
-       "f": "2023-11-07"
-      },
-      {
-       "n": 178,
-       "t": "Episodio 178",
-       "f": "2023-11-08"
-      },
-      {
-       "n": 179,
-       "t": "Episodio 179",
-       "f": "2023-11-09"
-      },
-      {
-       "n": 180,
-       "t": "Episodio 180",
-       "f": "2023-11-13"
-      },
-      {
-       "n": 181,
-       "t": "Episodio 181",
-       "f": "2023-11-14"
-      },
-      {
-       "n": 182,
-       "t": "Episodio 182",
-       "f": "2023-11-15"
-      },
-      {
-       "n": 183,
-       "t": "Episodio 183",
-       "f": "2023-11-16"
-      },
-      {
-       "n": 184,
-       "t": "Episodio 184",
-       "f": "2023-11-20"
-      },
-      {
-       "n": 185,
-       "t": "Episodio 185",
-       "f": "2023-11-21"
-      },
-      {
-       "n": 186,
-       "t": "Episodio 186",
-       "f": "2023-11-22"
-      },
-      {
-       "n": 187,
-       "t": "Episodio 187",
-       "f": "2023-11-23"
-      },
-      {
-       "n": 188,
-       "t": "Episodio 188",
-       "f": "2023-11-27"
-      },
-      {
-       "n": 189,
-       "t": "Episodio 189",
-       "f": "2023-11-28"
-      },
-      {
-       "n": 190,
-       "t": "Episodio 190",
-       "f": "2023-11-29"
-      },
-      {
-       "n": 191,
-       "t": "Episodio 191",
-       "f": "2023-11-30"
-      },
-      {
-       "n": 192,
-       "t": "Episodio 192",
-       "f": "2023-12-04"
-      },
-      {
-       "n": 193,
-       "t": "Episodio 193",
-       "f": "2023-12-05"
-      },
-      {
-       "n": 194,
-       "t": "Episodio 194",
-       "f": "2023-12-07"
-      },
-      {
-       "n": 195,
-       "t": "Episodio 195",
-       "f": "2023-12-11"
-      },
-      {
-       "n": 196,
-       "t": "Episodio 196",
-       "f": "2023-12-12"
-      },
-      {
-       "n": 197,
-       "t": "Episodio 197",
-       "f": "2023-12-13"
-      },
-      {
-       "n": 198,
-       "t": "Episodio 198",
-       "f": "2023-12-14"
-      },
-      {
-       "n": 199,
-       "t": "Episodio 199",
-       "f": "2023-12-18"
-      },
-      {
-       "n": 200,
-       "t": "Episodio 200",
-       "f": "2023-12-19"
-      },
-      {
-       "n": 201,
-       "t": "Episodio 201",
-       "f": "2023-12-20"
-      },
-      {
-       "n": 202,
-       "t": "Episodio 202",
-       "f": "2023-12-21"
-      }
-     ]
-    },
-    {
-     "n": 25,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2024-01-02"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2024-01-03"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2024-01-04"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2024-01-05"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2024-01-08"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2024-01-09"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2024-01-10"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2024-01-11"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2024-01-12"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2024-01-15"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2024-01-16"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2024-01-17"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2024-01-18"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2024-01-19"
-      },
-      {
-       "n": 15,
-       "t": "Episodio 15",
-       "f": "2024-01-22"
-      },
-      {
-       "n": 16,
-       "t": "Episodio 16",
-       "f": "2024-01-23"
-      },
-      {
-       "n": 17,
-       "t": "Episodio 17",
-       "f": "2024-01-24"
-      },
-      {
-       "n": 18,
-       "t": "Episodio 18",
-       "f": "2024-01-25"
-      },
-      {
-       "n": 19,
-       "t": "Episodio 19",
-       "f": "2024-01-26"
-      },
-      {
-       "n": 20,
-       "t": "Episodio 20",
-       "f": "2024-01-29"
-      },
-      {
-       "n": 21,
-       "t": "Episodio 21",
-       "f": "2024-01-30"
-      },
-      {
-       "n": 22,
-       "t": "Episodio 22",
-       "f": "2024-01-31"
-      },
-      {
-       "n": 23,
-       "t": "Episodio 23",
-       "f": "2024-02-01"
-      },
-      {
-       "n": 24,
-       "t": "Episodio 24",
-       "f": "2024-02-02"
-      },
-      {
-       "n": 25,
-       "t": "Episodio 25",
-       "f": "2024-02-05"
-      },
-      {
-       "n": 26,
-       "t": "Episodio 26",
-       "f": "2024-02-06"
-      },
-      {
-       "n": 27,
-       "t": "Episodio 27",
-       "f": "2024-02-07"
-      },
-      {
-       "n": 28,
-       "t": "Episodio 28",
-       "f": "2024-02-08"
-      },
-      {
-       "n": 29,
-       "t": "Episodio 29",
-       "f": "2024-02-09"
-      },
-      {
-       "n": 30,
-       "t": "Episodio 30",
-       "f": "2024-02-12"
-      },
-      {
-       "n": 31,
-       "t": "Episodio 31",
-       "f": "2024-02-13"
-      },
-      {
-       "n": 32,
-       "t": "Episodio 32",
-       "f": "2024-02-14"
-      },
-      {
-       "n": 33,
-       "t": "Episodio 33",
-       "f": "2024-02-15"
-      },
-      {
-       "n": 34,
-       "t": "Episodio 34",
-       "f": "2024-02-16"
-      },
-      {
-       "n": 35,
-       "t": "Episodio 35",
-       "f": "2024-02-19"
-      },
-      {
-       "n": 36,
-       "t": "Episodio 36",
-       "f": "2024-02-20"
-      },
-      {
-       "n": 37,
-       "t": "Episodio 37",
-       "f": "2024-02-21"
-      },
-      {
-       "n": 38,
-       "t": "Episodio 38",
-       "f": "2024-02-23"
-      },
-      {
-       "n": 39,
-       "t": "Episodio 39",
-       "f": "2024-02-26"
-      },
-      {
-       "n": 40,
-       "t": "Episodio 40",
-       "f": "2024-02-27"
-      },
-      {
-       "n": 41,
-       "t": "Episodio 41",
-       "f": "2024-02-28"
-      },
-      {
-       "n": 42,
-       "t": "Episodio 42",
-       "f": "2024-02-29"
-      },
-      {
-       "n": 43,
-       "t": "Episodio 43",
-       "f": "2024-03-01"
-      },
-      {
-       "n": 44,
-       "t": "Episodio 44",
-       "f": "2024-03-04"
-      },
-      {
-       "n": 45,
-       "t": "Episodio 45",
-       "f": "2024-03-05"
-      },
-      {
-       "n": 46,
-       "t": "Episodio 46",
-       "f": "2024-03-06"
-      },
-      {
-       "n": 47,
-       "t": "Episodio 47",
-       "f": "2024-03-07"
-      },
-      {
-       "n": 48,
-       "t": "Episodio 48",
-       "f": "2024-03-08"
-      },
-      {
-       "n": 49,
-       "t": "Episodio 49",
-       "f": "2024-03-11"
-      },
-      {
-       "n": 50,
-       "t": "Episodio 50",
-       "f": "2024-03-12"
-      },
-      {
-       "n": 51,
-       "t": "Episodio 51",
-       "f": "2024-03-13"
-      },
-      {
-       "n": 52,
-       "t": "Episodio 52",
-       "f": "2024-03-14"
-      },
-      {
-       "n": 53,
-       "t": "Episodio 53",
-       "f": "2024-03-15"
-      },
-      {
-       "n": 54,
-       "t": "Episodio 54",
-       "f": "2024-03-18"
-      },
-      {
-       "n": 55,
-       "t": "Episodio 55",
-       "f": "2024-03-19"
-      },
-      {
-       "n": 56,
-       "t": "Episodio 56",
-       "f": "2024-03-20"
-      },
-      {
-       "n": 57,
-       "t": "Episodio 57",
-       "f": "2024-03-21"
-      },
-      {
-       "n": 58,
-       "t": "Episodio 58",
-       "f": "2024-03-22"
-      },
-      {
-       "n": 59,
-       "t": "Episodio 59",
-       "f": "2024-03-25"
-      },
-      {
-       "n": 60,
-       "t": "Episodio 60",
-       "f": "2024-03-26"
-      },
-      {
-       "n": 61,
-       "t": "Episodio 61",
-       "f": "2024-03-27"
-      },
-      {
-       "n": 62,
-       "t": "Episodio 62",
-       "f": "2024-03-28"
-      },
-      {
-       "n": 63,
-       "t": "Episodio 63",
-       "f": "2024-04-01"
-      },
-      {
-       "n": 64,
-       "t": "Episodio 64",
-       "f": "2024-04-02"
-      },
-      {
-       "n": 65,
-       "t": "Episodio 65",
-       "f": "2024-04-03"
-      },
-      {
-       "n": 66,
-       "t": "Episodio 66",
-       "f": "2024-04-04"
-      },
-      {
-       "n": 67,
-       "t": "Episodio 67",
-       "f": "2024-04-05"
-      },
-      {
-       "n": 68,
-       "t": "Episodio 68",
-       "f": "2024-04-08"
-      },
-      {
-       "n": 69,
-       "t": "Episodio 69",
-       "f": "2024-04-09"
-      },
-      {
-       "n": 70,
-       "t": "Episodio 70",
-       "f": "2024-04-10"
-      },
-      {
-       "n": 71,
-       "t": "Episodio 71",
-       "f": "2024-04-11"
-      },
-      {
-       "n": 72,
-       "t": "Episodio 72",
-       "f": "2024-04-12"
-      },
-      {
-       "n": 73,
-       "t": "Episodio 73",
-       "f": "2024-04-15"
-      },
-      {
-       "n": 74,
-       "t": "Episodio 74",
-       "f": "2024-04-16"
-      },
-      {
-       "n": 75,
-       "t": "Episodio 75",
-       "f": "2024-04-17"
-      },
-      {
-       "n": 76,
-       "t": "Episodio 76",
-       "f": "2024-04-18"
-      },
-      {
-       "n": 77,
-       "t": "Episodio 77",
-       "f": "2024-04-19"
-      },
-      {
-       "n": 78,
-       "t": "Episodio 78",
-       "f": "2024-04-22"
-      },
-      {
-       "n": 79,
-       "t": "Episodio 79",
-       "f": "2024-04-23"
-      },
-      {
-       "n": 80,
-       "t": "Episodio 80",
-       "f": "2024-04-24"
-      },
-      {
-       "n": 81,
-       "t": "Episodio 81",
-       "f": "2024-04-25"
-      },
-      {
-       "n": 82,
-       "t": "Episodio 82",
-       "f": "2024-04-26"
-      },
-      {
-       "n": 83,
-       "t": "Episodio 83",
-       "f": "2024-04-29"
-      },
-      {
-       "n": 84,
-       "t": "Episodio 84",
-       "f": "2024-04-30"
-      },
-      {
-       "n": 85,
-       "t": "Episodio 85",
-       "f": "2024-05-02"
-      },
-      {
-       "n": 86,
-       "t": "Episodio 86",
-       "f": "2024-05-03"
-      },
-      {
-       "n": 87,
-       "t": "Episodio 87",
-       "f": "2024-05-06"
-      },
-      {
-       "n": 88,
-       "t": "Episodio 88",
-       "f": "2024-05-07"
-      },
-      {
-       "n": 89,
-       "t": "Episodio 89",
-       "f": "2024-05-08"
-      },
-      {
-       "n": 90,
-       "t": "Episodio 90",
-       "f": "2024-05-09"
-      },
-      {
-       "n": 91,
-       "t": "Episodio 91",
-       "f": "2024-05-10"
-      },
-      {
-       "n": 92,
-       "t": "Episodio 92",
-       "f": "2024-05-13"
-      },
-      {
-       "n": 93,
-       "t": "Episodio 93",
-       "f": "2024-05-14"
-      },
-      {
-       "n": 94,
-       "t": "Episodio 94",
-       "f": "2024-05-15"
-      },
-      {
-       "n": 95,
-       "t": "Episodio 95",
-       "f": "2024-05-16"
-      },
-      {
-       "n": 96,
-       "t": "Episodio 96",
-       "f": "2024-05-17"
-      },
-      {
-       "n": 97,
-       "t": "Episodio 97",
-       "f": "2024-05-20"
-      },
-      {
-       "n": 98,
-       "t": "Episodio 98",
-       "f": "2024-05-21"
-      },
-      {
-       "n": 99,
-       "t": "Episodio 99",
-       "f": "2024-05-22"
-      },
-      {
-       "n": 100,
-       "t": "Episodio 100",
-       "f": "2024-05-23"
-      },
-      {
-       "n": 101,
-       "t": "Episodio 101",
-       "f": "2024-05-24"
-      },
-      {
-       "n": 102,
-       "t": "Episodio 102",
-       "f": "2024-05-27"
-      },
-      {
-       "n": 103,
-       "t": "Episodio 103",
-       "f": "2024-05-28"
-      },
-      {
-       "n": 104,
-       "t": "Episodio 104",
-       "f": "2024-05-29"
-      },
-      {
-       "n": 105,
-       "t": "Episodio 105",
-       "f": "2024-05-30"
-      },
-      {
-       "n": 106,
-       "t": "Episodio 106",
-       "f": "2024-05-31"
-      },
-      {
-       "n": 107,
-       "t": "Episodio 107",
-       "f": "2024-06-03"
-      },
-      {
-       "n": 108,
-       "t": "Episodio 108",
-       "f": "2024-06-04"
-      },
-      {
-       "n": 109,
-       "t": "Episodio 109",
-       "f": "2024-06-05"
-      },
-      {
-       "n": 110,
-       "t": "Episodio 110",
-       "f": "2024-06-06"
-      },
-      {
-       "n": 111,
-       "t": "Episodio 111",
-       "f": "2024-06-07"
-      },
-      {
-       "n": 112,
-       "t": "Episodio 112",
-       "f": "2024-06-10"
-      },
-      {
-       "n": 113,
-       "t": "Episodio 113",
-       "f": "2024-06-11"
-      },
-      {
-       "n": 114,
-       "t": "Episodio 114",
-       "f": "2024-06-12"
-      },
-      {
-       "n": 115,
-       "t": "Episodio 115",
-       "f": "2024-06-13"
-      },
-      {
-       "n": 116,
-       "t": "Episodio 116",
-       "f": "2024-06-14"
-      },
-      {
-       "n": 117,
-       "t": "Episodio 117",
-       "f": "2024-06-17"
-      },
-      {
-       "n": 118,
-       "t": "Episodio 118",
-       "f": "2024-06-18"
-      },
-      {
-       "n": 119,
-       "t": "Episodio 119",
-       "f": "2024-06-19"
-      },
-      {
-       "n": 120,
-       "t": "Episodio 120",
-       "f": "2024-06-20"
-      },
-      {
-       "n": 121,
-       "t": "Episodio 121",
-       "f": "2024-06-21"
-      },
-      {
-       "n": 122,
-       "t": "Episodio 122",
-       "f": "2024-06-24"
-      },
-      {
-       "n": 123,
-       "t": "Episodio 123",
-       "f": "2024-06-25"
-      },
-      {
-       "n": 124,
-       "t": "Episodio 124",
-       "f": "2024-06-26"
-      },
-      {
-       "n": 125,
-       "t": "Episodio 125",
-       "f": "2024-06-27"
-      },
-      {
-       "n": 126,
-       "t": "Episodio 126",
-       "f": "2024-06-28"
-      },
-      {
-       "n": 127,
-       "t": "Episodio 127",
-       "f": "2024-07-01"
-      },
-      {
-       "n": 128,
-       "t": "Episodio 128",
-       "f": "2024-07-02"
-      },
-      {
-       "n": 129,
-       "t": "Episodio 129",
-       "f": "2024-07-03"
-      },
-      {
-       "n": 130,
-       "t": "Episodio 130",
-       "f": "2024-07-04"
-      },
-      {
-       "n": 131,
-       "t": "Episodio 131",
-       "f": "2024-07-05"
-      },
-      {
-       "n": 132,
-       "t": "Episodio 132",
-       "f": "2024-07-08"
-      },
-      {
-       "n": 133,
-       "t": "Episodio 133",
-       "f": "2024-07-09"
-      },
-      {
-       "n": 134,
-       "t": "Episodio 134",
-       "f": "2024-07-10"
-      },
-      {
-       "n": 135,
-       "t": "Episodio 135",
-       "f": "2024-07-11"
-      },
-      {
-       "n": 136,
-       "t": "Episodio 136",
-       "f": "2024-07-12"
-      },
-      {
-       "n": 137,
-       "t": "Episodio 137",
-       "f": "2024-07-15"
-      },
-      {
-       "n": 138,
-       "t": "Episodio 138",
-       "f": "2024-07-16"
-      },
-      {
-       "n": 139,
-       "t": "Episodio 139",
-       "f": "2024-07-17"
-      },
-      {
-       "n": 140,
-       "t": "Episodio 140",
-       "f": "2024-07-18"
-      },
-      {
-       "n": 141,
-       "t": "Episodio 141",
-       "f": "2024-07-19"
-      },
-      {
-       "n": 142,
-       "t": "Episodio 142",
-       "f": "2024-07-22"
-      },
-      {
-       "n": 143,
-       "t": "Episodio 143",
-       "f": "2024-07-23"
-      },
-      {
-       "n": 144,
-       "t": "Episodio 144",
-       "f": "2024-07-24"
-      },
-      {
-       "n": 145,
-       "t": "Episodio 145",
-       "f": "2024-07-25"
-      },
-      {
-       "n": 146,
-       "t": "Episodio 146",
-       "f": "2024-07-26"
-      },
-      {
-       "n": 147,
-       "t": "Episodio 147",
-       "f": "2024-07-29"
-      },
-      {
-       "n": 148,
-       "t": "Episodio 148",
-       "f": "2024-07-30"
-      },
-      {
-       "n": 149,
-       "t": "Episodio 149",
-       "f": "2024-07-31"
-      },
-      {
-       "n": 150,
-       "t": "Episodio 150",
-       "f": "2024-08-01"
-      },
-      {
-       "n": 151,
-       "t": "Episodio 151",
-       "f": "2024-08-02"
-      },
-      {
-       "n": 152,
-       "t": "Episodio 152",
-       "f": "2024-08-05"
-      },
-      {
-       "n": 153,
-       "t": "Episodio 153",
-       "f": "2024-08-06"
-      },
-      {
-       "n": 154,
-       "t": "Episodio 154",
-       "f": "2024-08-07"
-      },
-      {
-       "n": 155,
-       "t": "Episodio 155",
-       "f": "2024-08-08"
-      },
-      {
-       "n": 156,
-       "t": "Episodio 156",
-       "f": "2024-08-09"
-      },
-      {
-       "n": 157,
-       "t": "Episodio 157",
-       "f": "2024-08-12"
-      },
-      {
-       "n": 158,
-       "t": "Episodio 158",
-       "f": "2024-08-13"
-      },
-      {
-       "n": 159,
-       "t": "Episodio 159",
-       "f": "2024-08-14"
-      },
-      {
-       "n": 160,
-       "t": "Episodio 160",
-       "f": "2024-08-16"
-      },
-      {
-       "n": 161,
-       "t": "Episodio 161",
-       "f": "2024-08-19"
-      },
-      {
-       "n": 162,
-       "t": "Episodio 162",
-       "f": "2024-08-20"
-      },
-      {
-       "n": 163,
-       "t": "Episodio 163",
-       "f": "2024-08-21"
-      },
-      {
-       "n": 164,
-       "t": "Episodio 164",
-       "f": "2024-08-22"
-      },
-      {
-       "n": 165,
-       "t": "Episodio 165",
-       "f": "2024-08-23"
-      },
-      {
-       "n": 166,
-       "t": "Episodio 166",
-       "f": "2024-08-26"
-      },
-      {
-       "n": 167,
-       "t": "Episodio 167",
-       "f": "2024-08-27"
-      },
-      {
-       "n": 168,
-       "t": "Episodio 168",
-       "f": "2024-08-28"
-      },
-      {
-       "n": 169,
-       "t": "Episodio 169",
-       "f": "2024-08-29"
-      },
-      {
-       "n": 170,
-       "t": "Episodio 170",
-       "f": "2024-08-30"
-      },
-      {
-       "n": 171,
-       "t": "Episodio 171",
-       "f": "2024-09-02"
-      },
-      {
-       "n": 172,
-       "t": "Episodio 172",
-       "f": "2024-09-03"
-      },
-      {
-       "n": 173,
-       "t": "Episodio 173",
-       "f": "2024-09-04"
-      },
-      {
-       "n": 174,
-       "t": "Episodio 174",
-       "f": "2024-09-05"
-      },
-      {
-       "n": 175,
-       "t": "Episodio 175",
-       "f": "2024-09-06"
-      },
-      {
-       "n": 176,
-       "t": "Episodio 176",
-       "f": "2024-09-09"
-      },
-      {
-       "n": 177,
-       "t": "Episodio 177",
-       "f": "2024-09-10"
-      },
-      {
-       "n": 178,
-       "t": "Episodio 178",
-       "f": "2024-09-11"
-      },
-      {
-       "n": 179,
-       "t": "Episodio 179",
-       "f": "2024-09-12"
-      },
-      {
-       "n": 180,
-       "t": "Episodio 180",
-       "f": "2024-09-13"
-      },
-      {
-       "n": 181,
-       "t": "Episodio 181",
-       "f": "2024-09-16"
-      },
-      {
-       "n": 182,
-       "t": "Episodio 182",
-       "f": "2024-09-17"
-      },
-      {
-       "n": 183,
-       "t": "Episodio 183",
-       "f": "2024-09-18"
-      },
-      {
-       "n": 184,
-       "t": "Episodio 184",
-       "f": "2024-09-19"
-      },
-      {
-       "n": 185,
-       "t": "Episodio 185",
-       "f": "2024-09-20"
-      },
-      {
-       "n": 186,
-       "t": "Episodio 186",
-       "f": "2024-09-23"
-      },
-      {
-       "n": 187,
-       "t": "Episodio 187",
-       "f": "2024-09-24"
-      },
-      {
-       "n": 188,
-       "t": "Episodio 188",
-       "f": "2024-09-25"
-      },
-      {
-       "n": 189,
-       "t": "Episodio 189",
-       "f": "2024-09-26"
-      },
-      {
-       "n": 190,
-       "t": "Episodio 190",
-       "f": "2024-09-27"
-      },
-      {
-       "n": 191,
-       "t": "Episodio 191",
-       "f": "2024-09-30"
-      },
-      {
-       "n": 192,
-       "t": "Episodio 192",
-       "f": "2024-10-01"
-      },
-      {
-       "n": 193,
-       "t": "Episodio 193",
-       "f": "2024-10-02"
-      },
-      {
-       "n": 194,
-       "t": "Episodio 194",
-       "f": "2024-10-03"
-      },
-      {
-       "n": 195,
-       "t": "Episodio 195",
-       "f": "2024-10-04"
-      },
-      {
-       "n": 196,
-       "t": "Episodio 196",
-       "f": "2024-10-07"
-      },
-      {
-       "n": 197,
-       "t": "Episodio 197",
-       "f": "2024-10-08"
-      },
-      {
-       "n": 198,
-       "t": "Episodio 198",
-       "f": "2024-10-09"
-      },
-      {
-       "n": 199,
-       "t": "Episodio 199",
-       "f": "2024-10-10"
-      },
-      {
-       "n": 200,
-       "t": "Episodio 200",
-       "f": "2024-10-11"
-      },
-      {
-       "n": 201,
-       "t": "Episodio 201",
-       "f": "2024-10-14"
-      },
-      {
-       "n": 202,
-       "t": "Episodio 202",
-       "f": "2024-10-15"
-      },
-      {
-       "n": 203,
-       "t": "Episodio 203",
-       "f": "2024-10-16"
-      },
-      {
-       "n": 204,
-       "t": "Episodio 204",
-       "f": "2024-10-17"
-      },
-      {
-       "n": 205,
-       "t": "Episodio 205",
-       "f": "2024-10-18"
-      },
-      {
-       "n": 206,
-       "t": "Episodio 206",
-       "f": "2024-10-21"
-      },
-      {
-       "n": 207,
-       "t": "Episodio 207",
-       "f": "2024-10-22"
-      },
-      {
-       "n": 208,
-       "t": "Episodio 208",
-       "f": "2024-10-23"
-      },
-      {
-       "n": 209,
-       "t": "Episodio 209",
-       "f": "2024-10-24"
-      },
-      {
-       "n": 210,
-       "t": "Episodio 210",
-       "f": "2024-10-25"
-      },
-      {
-       "n": 211,
-       "t": "Episodio 211",
-       "f": "2024-10-28"
-      },
-      {
-       "n": 212,
-       "t": "Episodio 212",
-       "f": "2024-10-29"
-      },
-      {
-       "n": 213,
-       "t": "Episodio 213",
-       "f": "2024-10-31"
-      },
-      {
-       "n": 214,
-       "t": "Episodio 214",
-       "f": "2024-11-01"
-      },
-      {
-       "n": 215,
-       "t": "Episodio 215",
-       "f": "2024-11-05"
-      },
-      {
-       "n": 216,
-       "t": "Episodio 216",
-       "f": "2024-11-06"
-      },
-      {
-       "n": 217,
-       "t": "Episodio 217",
-       "f": "2024-11-07"
-      },
-      {
-       "n": 218,
-       "t": "Episodio 218",
-       "f": "2024-11-08"
-      },
-      {
-       "n": 219,
-       "t": "Episodio 219",
-       "f": "2024-11-11"
-      },
-      {
-       "n": 220,
-       "t": "Episodio 220",
-       "f": "2024-11-12"
-      },
-      {
-       "n": 221,
-       "t": "Episodio 221",
-       "f": "2024-11-13"
-      },
-      {
-       "n": 222,
-       "t": "Episodio 222",
-       "f": "2024-11-14"
-      },
-      {
-       "n": 223,
-       "t": "Episodio 223",
-       "f": "2024-11-15"
-      },
-      {
-       "n": 224,
-       "t": "Episodio 224",
-       "f": "2024-11-18"
-      },
-      {
-       "n": 225,
-       "t": "Episodio 225",
-       "f": "2024-11-19"
-      },
-      {
-       "n": 226,
-       "t": "Episodio 226",
-       "f": "2024-11-20"
-      },
-      {
-       "n": 227,
-       "t": "Episodio 227",
-       "f": "2024-11-21"
-      },
-      {
-       "n": 228,
-       "t": "Episodio 228",
-       "f": "2024-11-22"
-      },
-      {
-       "n": 229,
-       "t": "Episodio 229",
-       "f": "2024-11-25"
-      },
-      {
-       "n": 230,
-       "t": "Episodio 230",
-       "f": "2024-11-26"
-      },
-      {
-       "n": 231,
-       "t": "Episodio 231",
-       "f": "2024-11-27"
-      },
-      {
-       "n": 232,
-       "t": "Episodio 232",
-       "f": "2024-11-28"
-      },
-      {
-       "n": 233,
-       "t": "Episodio 233",
-       "f": "2024-11-29"
-      },
-      {
-       "n": 234,
-       "t": "Episodio 234",
-       "f": "2024-12-02"
-      },
-      {
-       "n": 235,
-       "t": "Episodio 235",
-       "f": "2024-12-03"
-      },
-      {
-       "n": 236,
-       "t": "Episodio 236",
-       "f": "2024-12-04"
-      },
-      {
-       "n": 237,
-       "t": "Episodio 237",
-       "f": "2024-12-05"
-      },
-      {
-       "n": 238,
-       "t": "Episodio 238",
-       "f": "2024-12-09"
-      },
-      {
-       "n": 239,
-       "t": "Episodio 239",
-       "f": "2024-12-10"
-      },
-      {
-       "n": 240,
-       "t": "Episodio 240",
-       "f": "2024-12-11"
-      },
-      {
-       "n": 241,
-       "t": "Episodio 241",
-       "f": "2024-12-12"
-      },
-      {
-       "n": 242,
-       "t": "Episodio 242",
-       "f": "2024-12-13"
-      },
-      {
-       "n": 243,
-       "t": "Episodio 243",
-       "f": "2024-12-16"
-      },
-      {
-       "n": 244,
-       "t": "Episodio 244",
-       "f": "2024-12-17"
-      },
-      {
-       "n": 245,
-       "t": "Episodio 245",
-       "f": "2024-12-18"
-      },
-      {
-       "n": 246,
-       "t": "Episodio 246",
-       "f": "2024-12-19"
-      },
-      {
-       "n": 247,
-       "t": "Episodio 247",
-       "f": "2024-12-20"
-      },
-      {
-       "n": 248,
-       "t": "Episodio 248",
-       "f": "2024-12-23"
-      },
-      {
-       "n": 249,
-       "t": "Episodio 249",
-       "f": "2024-12-24"
-      },
-      {
-       "n": 250,
-       "t": "Episodio 250",
-       "f": "2024-12-26"
-      },
-      {
-       "n": 251,
-       "t": "Episodio 251",
-       "f": "2024-12-27"
-      },
-      {
-       "n": 252,
-       "t": "Episodio 252",
-       "f": "2024-12-30"
-      },
-      {
-       "n": 253,
-       "t": "Episodio 253",
-       "f": "2024-12-31"
-      }
-     ]
-    },
-    {
-     "n": 26,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2025-01-02"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2025-01-03"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2025-01-07"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2025-01-08"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2025-01-09"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2025-01-10"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2025-01-13"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2025-01-14"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2025-01-15"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2025-01-16"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2025-01-17"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2025-01-20"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2025-01-21"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2025-01-22"
-      },
-      {
-       "n": 15,
-       "t": "Episodio 15",
-       "f": "2025-01-23"
-      },
-      {
-       "n": 16,
-       "t": "Episodio 16",
-       "f": "2025-01-24"
-      },
-      {
-       "n": 17,
-       "t": "Episodio 17",
-       "f": "2025-01-27"
-      },
-      {
-       "n": 18,
-       "t": "Episodio 18",
-       "f": "2025-01-28"
-      },
-      {
-       "n": 19,
-       "t": "Episodio 19",
-       "f": "2025-01-29"
-      },
-      {
-       "n": 20,
-       "t": "Episodio 20",
-       "f": "2025-01-30"
-      },
-      {
-       "n": 21,
-       "t": "Episodio 21",
-       "f": "2025-01-31"
-      },
-      {
-       "n": 22,
-       "t": "Episodio 22",
-       "f": "2025-02-03"
-      },
-      {
-       "n": 23,
-       "t": "Episodio 23",
-       "f": "2025-02-04"
-      },
-      {
-       "n": 24,
-       "t": "Episodio 24",
-       "f": "2025-02-05"
-      },
-      {
-       "n": 25,
-       "t": "Episodio 25",
-       "f": "2025-02-06"
-      },
-      {
-       "n": 26,
-       "t": "Episodio 26",
-       "f": "2025-02-07"
-      },
-      {
-       "n": 27,
-       "t": "Episodio 27",
-       "f": "2025-02-10"
-      },
-      {
-       "n": 28,
-       "t": "Episodio 28",
-       "f": "2025-02-11"
-      },
-      {
-       "n": 29,
-       "t": "Episodio 29",
-       "f": "2025-02-12"
-      },
-      {
-       "n": 30,
-       "t": "Episodio 30",
-       "f": "2025-02-13"
-      },
-      {
-       "n": 31,
-       "t": "Episodio 31",
-       "f": "2025-02-14"
-      },
-      {
-       "n": 32,
-       "t": "Episodio 32",
-       "f": "2025-02-17"
-      },
-      {
-       "n": 33,
-       "t": "Episodio 33",
-       "f": "2025-02-18"
-      },
-      {
-       "n": 34,
-       "t": "Episodio 34",
-       "f": "2025-02-19"
-      },
-      {
-       "n": 35,
-       "t": "Episodio 35",
-       "f": "2025-02-20"
-      },
-      {
-       "n": 36,
-       "t": "Episodio 36",
-       "f": "2025-02-21"
-      },
-      {
-       "n": 37,
-       "t": "Episodio 37",
-       "f": "2025-02-24"
-      },
-      {
-       "n": 38,
-       "t": "Episodio 38",
-       "f": "2025-02-25"
-      },
-      {
-       "n": 39,
-       "t": "Episodio 39",
-       "f": "2025-02-26"
-      },
-      {
-       "n": 40,
-       "t": "Episodio 40",
-       "f": "2025-02-27"
-      },
-      {
-       "n": 41,
-       "t": "Episodio 41",
-       "f": "2025-02-28"
-      },
-      {
-       "n": 42,
-       "t": "Episodio 42",
-       "f": "2025-03-03"
-      },
-      {
-       "n": 43,
-       "t": "Episodio 43",
-       "f": "2025-03-04"
-      },
-      {
-       "n": 44,
-       "t": "Episodio 44",
-       "f": "2025-03-05"
-      },
-      {
-       "n": 45,
-       "t": "Episodio 45",
-       "f": "2025-03-06"
-      },
-      {
-       "n": 46,
-       "t": "Episodio 46",
-       "f": "2025-03-07"
-      },
-      {
-       "n": 47,
-       "t": "Episodio 47",
-       "f": "2025-03-10"
-      },
-      {
-       "n": 48,
-       "t": "Episodio 48",
-       "f": "2025-03-11"
-      },
-      {
-       "n": 49,
-       "t": "Episodio 49",
-       "f": "2025-03-12"
-      },
-      {
-       "n": 50,
-       "t": "Episodio 50",
-       "f": "2025-03-13"
-      },
-      {
-       "n": 51,
-       "t": "Episodio 51",
-       "f": "2025-03-14"
-      },
-      {
-       "n": 52,
-       "t": "Episodio 52",
-       "f": "2025-03-17"
-      },
-      {
-       "n": 53,
-       "t": "Episodio 53",
-       "f": "2025-03-18"
-      },
-      {
-       "n": 54,
-       "t": "Episodio 54",
-       "f": "2025-03-19"
-      },
-      {
-       "n": 55,
-       "t": "Episodio 55",
-       "f": "2025-03-20"
-      },
-      {
-       "n": 56,
-       "t": "Episodio 56",
-       "f": "2025-03-21"
-      },
-      {
-       "n": 57,
-       "t": "Episodio 57",
-       "f": "2025-03-24"
-      },
-      {
-       "n": 58,
-       "t": "Episodio 58",
-       "f": "2025-03-25"
-      },
-      {
-       "n": 59,
-       "t": "Episodio 59",
-       "f": "2025-03-26"
-      },
-      {
-       "n": 60,
-       "t": "Episodio 60",
-       "f": "2025-03-27"
-      },
-      {
-       "n": 61,
-       "t": "Episodio 61",
-       "f": "2025-03-28"
-      },
-      {
-       "n": 62,
-       "t": "Episodio 62",
-       "f": "2025-03-31"
-      },
-      {
-       "n": 63,
-       "t": "Episodio 63",
-       "f": "2025-04-01"
-      },
-      {
-       "n": 64,
-       "t": "Episodio 64",
-       "f": "2025-04-02"
-      },
-      {
-       "n": 65,
-       "t": "Episodio 65",
-       "f": "2025-04-03"
-      },
-      {
-       "n": 66,
-       "t": "Episodio 66",
-       "f": "2025-04-04"
-      },
-      {
-       "n": 67,
-       "t": "Episodio 67",
-       "f": "2025-04-07"
-      },
-      {
-       "n": 68,
-       "t": "Episodio 68",
-       "f": "2025-04-08"
-      },
-      {
-       "n": 69,
-       "t": "Episodio 69",
-       "f": "2025-04-09"
-      },
-      {
-       "n": 70,
-       "t": "Episodio 70",
-       "f": "2025-04-10"
-      },
-      {
-       "n": 71,
-       "t": "Episodio 71",
-       "f": "2025-04-11"
-      },
-      {
-       "n": 72,
-       "t": "Episodio 72",
-       "f": "2025-04-14"
-      },
-      {
-       "n": 73,
-       "t": "Episodio 73",
-       "f": "2025-04-15"
-      },
-      {
-       "n": 74,
-       "t": "Episodio 74",
-       "f": "2025-04-16"
-      },
-      {
-       "n": 75,
-       "t": "Episodio 75",
-       "f": "2025-04-17"
-      },
-      {
-       "n": 76,
-       "t": "Episodio 76",
-       "f": "2025-04-21"
-      },
-      {
-       "n": 77,
-       "t": "Episodio 77",
-       "f": "2025-04-22"
-      },
-      {
-       "n": 78,
-       "t": "Episodio 78",
-       "f": "2025-04-23"
-      },
-      {
-       "n": 79,
-       "t": "Episodio 79",
-       "f": "2025-04-24"
-      },
-      {
-       "n": 80,
-       "t": "Episodio 80",
-       "f": "2025-04-25"
-      },
-      {
-       "n": 81,
-       "t": "Episodio 81",
-       "f": "2025-04-29"
-      },
-      {
-       "n": 82,
-       "t": "Episodio 82",
-       "f": "2025-04-30"
-      },
-      {
-       "n": 83,
-       "t": "Episodio 83",
-       "f": "2025-04-30"
-      },
-      {
-       "n": 84,
-       "t": "Episodio 84",
-       "f": "2025-05-02"
-      },
-      {
-       "n": 85,
-       "t": "Episodio 85",
-       "f": "2025-05-05"
-      },
-      {
-       "n": 86,
-       "t": "Episodio 86",
-       "f": "2025-05-06"
-      },
-      {
-       "n": 87,
-       "t": "Episodio 87",
-       "f": "2025-05-07"
-      },
-      {
-       "n": 88,
-       "t": "Episodio 88",
-       "f": "2025-05-08"
-      },
-      {
-       "n": 89,
-       "t": "Episodio 89",
-       "f": "2025-05-09"
-      },
-      {
-       "n": 90,
-       "t": "Episodio 90",
-       "f": "2025-05-12"
-      },
-      {
-       "n": 91,
-       "t": "Episodio 91",
-       "f": "2025-05-13"
-      },
-      {
-       "n": 92,
-       "t": "Episodio 92",
-       "f": "2025-05-14"
-      },
-      {
-       "n": 93,
-       "t": "Episodio 93",
-       "f": "2025-05-15"
-      },
-      {
-       "n": 94,
-       "t": "Episodio 94",
-       "f": "2025-05-16"
-      },
-      {
-       "n": 95,
-       "t": "Episodio 95",
-       "f": "2025-05-19"
-      },
-      {
-       "n": 96,
-       "t": "Episodio 96",
-       "f": "2025-05-20"
-      },
-      {
-       "n": 97,
-       "t": "Episodio 97",
-       "f": "2025-05-21"
-      },
-      {
-       "n": 98,
-       "t": "Episodio 98",
-       "f": "2025-05-22"
-      },
-      {
-       "n": 99,
-       "t": "Episodio 99",
-       "f": "2025-05-23"
-      },
-      {
-       "n": 100,
-       "t": "Episodio 100",
-       "f": "2025-05-26"
-      },
-      {
-       "n": 101,
-       "t": "Episodio 101",
-       "f": "2025-05-27"
-      },
-      {
-       "n": 102,
-       "t": "Episodio 102",
-       "f": "2025-05-28"
-      },
-      {
-       "n": 103,
-       "t": "Episodio 103",
-       "f": "2025-05-29"
-      },
-      {
-       "n": 104,
-       "t": "Episodio 104",
-       "f": "2025-05-30"
-      },
-      {
-       "n": 105,
-       "t": "Episodio 105",
-       "f": "2025-06-02"
-      },
-      {
-       "n": 106,
-       "t": "Episodio 106",
-       "f": "2025-06-03"
-      },
-      {
-       "n": 107,
-       "t": "Episodio 107",
-       "f": "2025-06-04"
-      },
-      {
-       "n": 108,
-       "t": "Episodio 108",
-       "f": "2025-06-05"
-      },
-      {
-       "n": 109,
-       "t": "Episodio 109",
-       "f": "2025-06-06"
-      },
-      {
-       "n": 110,
-       "t": "Episodio 110",
-       "f": "2025-06-09"
-      },
-      {
-       "n": 111,
-       "t": "Episodio 111",
-       "f": "2025-06-10"
-      },
-      {
-       "n": 112,
-       "t": "Episodio 112",
-       "f": "2025-06-11"
-      },
-      {
-       "n": 113,
-       "t": "Episodio 113",
-       "f": "2025-06-12"
-      },
-      {
-       "n": 114,
-       "t": "Episodio 114",
-       "f": "2025-06-13"
-      },
-      {
-       "n": 115,
-       "t": "Episodio 115",
-       "f": "2025-06-16"
-      },
-      {
-       "n": 116,
-       "t": "Episodio 116",
-       "f": "2025-06-17"
-      },
-      {
-       "n": 117,
-       "t": "Episodio 117",
-       "f": "2025-06-18"
-      },
-      {
-       "n": 118,
-       "t": "Episodio 118",
-       "f": "2025-06-19"
-      },
-      {
-       "n": 119,
-       "t": "Episodio 119",
-       "f": "2025-06-20"
-      },
-      {
-       "n": 120,
-       "t": "Episodio 120",
-       "f": "2025-06-23"
-      },
-      {
-       "n": 121,
-       "t": "Episodio 121",
-       "f": "2025-06-24"
-      },
-      {
-       "n": 122,
-       "t": "Episodio 122",
-       "f": "2025-06-25"
-      },
-      {
-       "n": 123,
-       "t": "Episodio 123",
-       "f": "2025-06-26"
-      },
-      {
-       "n": 124,
-       "t": "Episodio 124",
-       "f": "2025-06-27"
-      },
-      {
-       "n": 125,
-       "t": "Episodio 125",
-       "f": "2025-06-30"
-      },
-      {
-       "n": 126,
-       "t": "Episodio 126",
-       "f": "2025-07-01"
-      },
-      {
-       "n": 127,
-       "t": "Episodio 127",
-       "f": "2025-07-02"
-      },
-      {
-       "n": 128,
-       "t": "Episodio 128",
-       "f": "2025-07-03"
-      },
-      {
-       "n": 129,
-       "t": "Episodio 129",
-       "f": "2025-07-04"
-      },
-      {
-       "n": 130,
-       "t": "Episodio 130",
-       "f": "2025-07-07"
-      },
-      {
-       "n": 131,
-       "t": "Episodio 131",
-       "f": "2025-07-08"
-      },
-      {
-       "n": 132,
-       "t": "Episodio 132",
-       "f": "2025-07-09"
-      },
-      {
-       "n": 133,
-       "t": "Episodio 133",
-       "f": "2025-07-10"
-      },
-      {
-       "n": 134,
-       "t": "Episodio 134",
-       "f": "2025-07-11"
-      },
-      {
-       "n": 135,
-       "t": "Episodio 135",
-       "f": "2025-07-14"
-      },
-      {
-       "n": 136,
-       "t": "Episodio 136",
-       "f": "2025-07-15"
-      },
-      {
-       "n": 137,
-       "t": "Episodio 137",
-       "f": "2025-07-16"
-      },
-      {
-       "n": 138,
-       "t": "Episodio 138",
-       "f": "2025-07-17"
-      },
-      {
-       "n": 139,
-       "t": "Episodio 139",
-       "f": "2025-07-18"
-      },
-      {
-       "n": 140,
-       "t": "Episodio 140",
-       "f": "2025-07-21"
-      },
-      {
-       "n": 141,
-       "t": "Episodio 141",
-       "f": "2025-07-22"
-      },
-      {
-       "n": 142,
-       "t": "Episodio 142",
-       "f": "2025-07-23"
-      },
-      {
-       "n": 143,
-       "t": "Episodio 143",
-       "f": "2025-07-24"
-      },
-      {
-       "n": 144,
-       "t": "Episodio 144",
-       "f": "2025-07-25"
-      },
-      {
-       "n": 145,
-       "t": "Episodio 145",
-       "f": "2025-07-28"
-      },
-      {
-       "n": 146,
-       "t": "Episodio 146",
-       "f": "2025-07-29"
-      },
-      {
-       "n": 147,
-       "t": "Episodio 147",
-       "f": "2025-07-30"
-      },
-      {
-       "n": 148,
-       "t": "Episodio 148",
-       "f": "2025-07-31"
-      },
-      {
-       "n": 149,
-       "t": "Episodio 149",
-       "f": "2025-08-01"
-      },
-      {
-       "n": 150,
-       "t": "Episodio 150",
-       "f": "2025-08-04"
-      },
-      {
-       "n": 151,
-       "t": "Episodio 151",
-       "f": "2025-08-05"
-      },
-      {
-       "n": 152,
-       "t": "Episodio 152",
-       "f": "2025-08-06"
-      },
-      {
-       "n": 153,
-       "t": "Episodio 153",
-       "f": "2025-08-07"
-      },
-      {
-       "n": 154,
-       "t": "Episodio 154",
-       "f": "2025-08-08"
-      },
-      {
-       "n": 155,
-       "t": "Episodio 155",
-       "f": "2025-08-11"
-      },
-      {
-       "n": 156,
-       "t": "Episodio 156",
-       "f": "2025-08-12"
-      },
-      {
-       "n": 157,
-       "t": "Episodio 157",
-       "f": "2025-08-13"
-      },
-      {
-       "n": 158,
-       "t": "Episodio 158",
-       "f": "2025-08-14"
-      },
-      {
-       "n": 159,
-       "t": "Episodio 159",
-       "f": "2025-08-18"
-      },
-      {
-       "n": 160,
-       "t": "Episodio 160",
-       "f": "2025-08-19"
-      },
-      {
-       "n": 161,
-       "t": "Episodio 161",
-       "f": "2025-08-20"
-      },
-      {
-       "n": 162,
-       "t": "Episodio 162",
-       "f": "2025-08-21"
-      },
-      {
-       "n": 163,
-       "t": "Episodio 163",
-       "f": "2025-08-22"
-      },
-      {
-       "n": 164,
-       "t": "Episodio 164",
-       "f": "2025-08-25"
-      },
-      {
-       "n": 165,
-       "t": "Episodio 165",
-       "f": "2025-08-26"
-      },
-      {
-       "n": 166,
-       "t": "Episodio 166",
-       "f": "2025-08-27"
-      },
-      {
-       "n": 167,
-       "t": "Episodio 167",
-       "f": "2025-08-28"
-      },
-      {
-       "n": 168,
-       "t": "Episodio 168",
-       "f": "2025-08-29"
-      },
-      {
-       "n": 169,
-       "t": "Episodio 169",
-       "f": "2025-09-01"
-      },
-      {
-       "n": 170,
-       "t": "Episodio 170",
-       "f": "2025-09-02"
-      },
-      {
-       "n": 171,
-       "t": "Episodio 171",
-       "f": "2025-09-03"
-      },
-      {
-       "n": 172,
-       "t": "Episodio 172",
-       "f": "2025-09-04"
-      },
-      {
-       "n": 173,
-       "t": "Episodio 173",
-       "f": "2025-09-05"
-      },
-      {
-       "n": 174,
-       "t": "Episodio 174",
-       "f": "2025-09-08"
-      },
-      {
-       "n": 175,
-       "t": "Episodio 175",
-       "f": "2025-09-09"
-      },
-      {
-       "n": 176,
-       "t": "Episodio 176",
-       "f": "2025-09-10"
-      },
-      {
-       "n": 177,
-       "t": "Episodio 177",
-       "f": "2025-09-11"
-      },
-      {
-       "n": 178,
-       "t": "Episodio 178",
-       "f": "2025-09-12"
-      },
-      {
-       "n": 179,
-       "t": "Episodio 179",
-       "f": "2025-09-15"
-      },
-      {
-       "n": 180,
-       "t": "Episodio 180",
-       "f": "2025-09-16"
-      },
-      {
-       "n": 181,
-       "t": "Episodio 181",
-       "f": "2025-09-17"
-      },
-      {
-       "n": 182,
-       "t": "Episodio 182",
-       "f": "2025-09-18"
-      },
-      {
-       "n": 183,
-       "t": "Episodio 183",
-       "f": "2025-09-19"
-      },
-      {
-       "n": 184,
-       "t": "Episodio 184",
-       "f": "2025-09-22"
-      },
-      {
-       "n": 185,
-       "t": "Episodio 185",
-       "f": "2025-09-23"
-      },
-      {
-       "n": 186,
-       "t": "Episodio 186",
-       "f": "2025-09-24"
-      },
-      {
-       "n": 187,
-       "t": "Episodio 187",
-       "f": "2025-09-25"
-      },
-      {
-       "n": 188,
-       "t": "Episodio 188",
-       "f": "2025-09-26"
-      },
-      {
-       "n": 189,
-       "t": "Episodio 189",
-       "f": "2025-09-29"
-      },
-      {
-       "n": 190,
-       "t": "Episodio 190",
-       "f": "2025-09-30"
-      },
-      {
-       "n": 191,
-       "t": "Episodio 191",
-       "f": "2025-10-01"
-      },
-      {
-       "n": 192,
-       "t": "Episodio 192",
-       "f": "2025-10-02"
-      },
-      {
-       "n": 193,
-       "t": "Episodio 193",
-       "f": "2025-10-03"
-      },
-      {
-       "n": 194,
-       "t": "Episodio 194",
-       "f": "2025-10-06"
-      },
-      {
-       "n": 195,
-       "t": "Episodio 195",
-       "f": "2025-10-07"
-      },
-      {
-       "n": 196,
-       "t": "Episodio 196",
-       "f": "2025-10-08"
-      },
-      {
-       "n": 197,
-       "t": "Episodio 197",
-       "f": "2025-10-09"
-      },
-      {
-       "n": 198,
-       "t": "Episodio 198",
-       "f": "2025-10-10"
-      },
-      {
-       "n": 199,
-       "t": "Episodio 199",
-       "f": "2025-10-13"
-      },
-      {
-       "n": 200,
-       "t": "Episodio 200",
-       "f": "2025-10-14"
-      },
-      {
-       "n": 201,
-       "t": "Episodio 201",
-       "f": "2025-10-15"
-      },
-      {
-       "n": 202,
-       "t": "Episodio 202",
-       "f": "2025-10-16"
-      },
-      {
-       "n": 203,
-       "t": "Episodio 203",
-       "f": "2025-10-17"
-      },
-      {
-       "n": 204,
-       "t": "Episodio 204",
-       "f": "2025-10-20"
-      },
-      {
-       "n": 205,
-       "t": "Episodio 205",
-       "f": "2025-10-21"
-      },
-      {
-       "n": 206,
-       "t": "Episodio 206",
-       "f": "2025-10-22"
-      },
-      {
-       "n": 207,
-       "t": "Episodio 207",
-       "f": "2025-10-23"
-      },
-      {
-       "n": 208,
-       "t": "Episodio 208",
-       "f": "2025-10-24"
-      },
-      {
-       "n": 209,
-       "t": "Episodio 209",
-       "f": "2025-10-27"
-      },
-      {
-       "n": 210,
-       "t": "Episodio 210",
-       "f": "2025-10-28"
-      },
-      {
-       "n": 211,
-       "t": "Episodio 211",
-       "f": "2025-10-29"
-      },
-      {
-       "n": 212,
-       "t": "Episodio 212",
-       "f": "2025-10-30"
-      },
-      {
-       "n": 213,
-       "t": "Episodio 213",
-       "f": "2025-10-31"
-      },
-      {
-       "n": 214,
-       "t": "Episodio 214",
-       "f": "2025-11-03"
-      },
-      {
-       "n": 215,
-       "t": "Episodio 215",
-       "f": "2025-11-04"
-      },
-      {
-       "n": 216,
-       "t": "Episodio 216",
-       "f": "2025-11-05"
-      },
-      {
-       "n": 217,
-       "t": "Episodio 217",
-       "f": "2025-11-06"
-      },
-      {
-       "n": 218,
-       "t": "Episodio 218",
-       "f": "2025-11-07"
-      },
-      {
-       "n": 219,
-       "t": "Episodio 219",
-       "f": "2025-11-10"
-      },
-      {
-       "n": 220,
-       "t": "Episodio 220",
-       "f": "2025-11-11"
-      },
-      {
-       "n": 221,
-       "t": "Episodio 221",
-       "f": "2025-11-12"
-      },
-      {
-       "n": 222,
-       "t": "Episodio 222",
-       "f": "2025-11-13"
-      },
-      {
-       "n": 223,
-       "t": "Episodio 223",
-       "f": "2025-11-14"
-      },
-      {
-       "n": 224,
-       "t": "Episodio 224",
-       "f": "2025-11-17"
-      },
-      {
-       "n": 225,
-       "t": "Episodio 225",
-       "f": "2025-11-18"
-      },
-      {
-       "n": 226,
-       "t": "Episodio 226",
-       "f": "2025-11-19"
-      },
-      {
-       "n": 227,
-       "t": "Episodio 227",
-       "f": "2025-11-20"
-      },
-      {
-       "n": 228,
-       "t": "Episodio 228",
-       "f": "2025-11-21"
-      },
-      {
-       "n": 229,
-       "t": "Episodio 229",
-       "f": "2025-11-24"
-      },
-      {
-       "n": 230,
-       "t": "Episodio 230",
-       "f": "2025-11-25"
-      },
-      {
-       "n": 231,
-       "t": "Episodio 231",
-       "f": "2025-11-26"
-      },
-      {
-       "n": 232,
-       "t": "Episodio 232",
-       "f": "2025-11-27"
-      },
-      {
-       "n": 233,
-       "t": "Episodio 233",
-       "f": "2025-11-28"
-      },
-      {
-       "n": 234,
-       "t": "Episodio 234",
-       "f": "2025-12-01"
-      },
-      {
-       "n": 235,
-       "t": "Episodio 235",
-       "f": "2025-12-02"
-      },
-      {
-       "n": 236,
-       "t": "Episodio 236",
-       "f": "2025-12-03"
-      },
-      {
-       "n": 237,
-       "t": "Episodio 237",
-       "f": "2025-12-04"
-      },
-      {
-       "n": 238,
-       "t": "Episodio 238",
-       "f": "2025-12-05"
-      },
-      {
-       "n": 239,
-       "t": "Episodio 239",
-       "f": "2025-12-08"
-      },
-      {
-       "n": 240,
-       "t": "Episodio 240",
-       "f": "2025-12-09"
-      },
-      {
-       "n": 241,
-       "t": "Episodio 241",
-       "f": "2025-12-10"
-      },
-      {
-       "n": 242,
-       "t": "Episodio 242",
-       "f": "2025-12-11"
-      },
-      {
-       "n": 243,
-       "t": "Episodio 243",
-       "f": "2025-12-12"
-      },
-      {
-       "n": 244,
-       "t": "Episodio 244",
-       "f": "2025-12-15"
-      },
-      {
-       "n": 245,
-       "t": "Episodio 245",
-       "f": "2025-12-16"
-      },
-      {
-       "n": 246,
-       "t": "Episodio 246",
-       "f": "2025-12-17"
-      },
-      {
-       "n": 247,
-       "t": "Episodio 247",
-       "f": "2025-12-18"
-      },
-      {
-       "n": 248,
-       "t": "Episodio 248",
-       "f": "2025-12-19"
-      },
-      {
-       "n": 249,
-       "t": "Episodio 249",
-       "f": "2025-12-22"
-      },
-      {
-       "n": 250,
-       "t": "Episodio 250",
-       "f": "2025-12-23"
-      },
-      {
-       "n": 251,
-       "t": "Episodio 251",
-       "f": "2025-12-24"
-      },
-      {
-       "n": 252,
-       "t": "Episodio 252",
-       "f": "2025-12-26"
-      },
-      {
-       "n": 253,
-       "t": "Episodio 253",
-       "f": "2025-12-29"
-      },
-      {
-       "n": 254,
-       "t": "Episodio 254",
-       "f": "2025-12-30"
-      },
-      {
-       "n": 255,
-       "t": "Episodio 255",
-       "f": "2025-12-31"
-      }
-     ]
-    },
-    {
-     "n": 27,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2026-01-02"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2026-01-05"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2026-01-07"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2026-01-08"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2026-01-09"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2026-01-12"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2026-01-13"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2026-01-14"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2026-01-15"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2026-01-16"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2026-01-19"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2026-01-20"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2026-01-21"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2026-01-22"
-      },
-      {
-       "n": 15,
-       "t": "Episodio 15",
-       "f": "2026-01-23"
-      },
-      {
-       "n": 16,
-       "t": "Episodio 16",
-       "f": "2026-01-26"
-      },
-      {
-       "n": 17,
-       "t": "Episodio 17",
-       "f": "2026-01-27"
-      },
-      {
-       "n": 18,
-       "t": "Episodio 18",
-       "f": "2026-01-28"
-      },
-      {
-       "n": 19,
-       "t": "Episodio 19",
-       "f": "2026-01-29"
-      },
-      {
-       "n": 20,
-       "t": "Episodio 20",
-       "f": "2026-01-30"
-      },
-      {
-       "n": 21,
-       "t": "Episodio 21",
-       "f": "2026-02-02"
-      },
-      {
-       "n": 22,
-       "t": "Episodio 22",
-       "f": "2026-02-03"
-      },
-      {
-       "n": 23,
-       "t": "Episodio 23",
-       "f": "2026-02-04"
-      },
-      {
-       "n": 24,
-       "t": "Episodio 24",
-       "f": "2026-02-05"
-      },
-      {
-       "n": 25,
-       "t": "Episodio 25",
-       "f": "2026-02-06"
-      },
-      {
-       "n": 26,
-       "t": "Episodio 26",
-       "f": "2026-02-09"
-      },
-      {
-       "n": 27,
-       "t": "Episodio 27",
-       "f": "2026-02-10"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "21078",
-   "titulo": "South Park: Post Covid",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Comedia",
-    "Película de TV"
-   ],
-   "imdb": 6.9,
-   "rt": null,
-   "duracion": "59 min",
-   "sinopsis": "¿Qué pasó con los niños que vivieron la pandemia? Stan, Kyle, Cartman y Kenny sobrevivieron, pero nunca volverán a ser el mismo Post Covid.",
-   "poster": "https://image.tmdb.org/t/p/w342/abDxPtElhJnLnnJxgMqJ1N2H8yl.jpg",
-   "reparto": [
-    {
-     "nombre": "Trey Parker",
-     "foto": "https://image.tmdb.org/t/p/w185/3tJe8t90lrcQzXj9cRcpW9wmj2c.jpg"
-    },
-    {
-     "nombre": "Matt Stone",
-     "foto": "https://image.tmdb.org/t/p/w185/nS3BOaF0EHd7vyATV7WBnFEvTLr.jpg"
-    },
-    {
-     "nombre": "April Stewart",
-     "foto": "https://image.tmdb.org/t/p/w185/qmPAms01P6ZHp5wjQW2XkymwjCx.jpg"
-    },
-    {
-     "nombre": "Mona Marshall",
-     "foto": "https://image.tmdb.org/t/p/w185/A2RCAt0Xmm3jLBKZogQAJX6eD9n.jpg"
-    },
-    {
-     "nombre": "Kimberly Brooks",
-     "foto": "https://image.tmdb.org/t/p/w185/iPlCk1VQ8fnAtsMow6HlCZoQc0w.jpg"
-    },
-    {
-     "nombre": "Adrien Beard",
-     "foto": "https://image.tmdb.org/t/p/w185/1HCjjKM1IwHlsUaR4ruvIfoLz2L.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=DhVsTHZvOPw",
-   "temporadas_det": []
-  },
-  {
-   "id": "27517",
-   "titulo": "South Park. Post Covid: El retorno del Covid",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Comedia",
-    "Película de TV"
-   ],
-   "imdb": 6.7,
-   "rt": null,
-   "duracion": "1 h 02 min",
-   "sinopsis": "Si Stan, Kyle y Cartman pudieran trabajar juntos, podrían retroceder en el tiempo para asegurarse de que Covid nunca sucediera y salvar la vida de Kenny. Viajar al pasado parece ser la respuesta fácil hasta que conocen a Victor Chaos.",
-   "poster": "https://image.tmdb.org/t/p/w342/xD88mrJ8hsqYVqQ6kinNNGQLdg1.jpg",
-   "reparto": [
-    {
-     "nombre": "Trey Parker",
-     "foto": "https://image.tmdb.org/t/p/w185/3tJe8t90lrcQzXj9cRcpW9wmj2c.jpg"
-    },
-    {
-     "nombre": "Matt Stone",
-     "foto": "https://image.tmdb.org/t/p/w185/nS3BOaF0EHd7vyATV7WBnFEvTLr.jpg"
-    },
-    {
-     "nombre": "April Stewart",
-     "foto": "https://image.tmdb.org/t/p/w185/qmPAms01P6ZHp5wjQW2XkymwjCx.jpg"
-    },
-    {
-     "nombre": "Kimberly Brooks",
-     "foto": "https://image.tmdb.org/t/p/w185/iPlCk1VQ8fnAtsMow6HlCZoQc0w.jpg"
-    },
-    {
-     "nombre": "Mona Marshall",
-     "foto": "https://image.tmdb.org/t/p/w185/A2RCAt0Xmm3jLBKZogQAJX6eD9n.jpg"
-    },
-    {
-     "nombre": "Delilah Kujala",
-     "foto": null
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "5459226",
-   "titulo": "South Park: Bienvenidos al Complaciverso",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Comedia",
-    "Ciencia ficción",
-    "Película de TV"
-   ],
-   "imdb": 6.9,
-   "rt": null,
-   "duracion": "49 min",
-   "sinopsis": "El final de la vida familiar y querida de Cartman está predicho por sus sueños increíblemente inquietantes. Mientras la llegada de la inteligencia artificial trastorna su sociedad, los adultos de South Park también se enfrentan a sus propias decisiones personales.",
-   "poster": "https://image.tmdb.org/t/p/w342/urmwWHh76hacY7yQA5lkX0By6oN.jpg",
-   "reparto": [
-    {
-     "nombre": "Trey Parker",
-     "foto": "https://image.tmdb.org/t/p/w185/3tJe8t90lrcQzXj9cRcpW9wmj2c.jpg"
-    },
-    {
-     "nombre": "Matt Stone",
-     "foto": "https://image.tmdb.org/t/p/w185/nS3BOaF0EHd7vyATV7WBnFEvTLr.jpg"
-    },
-    {
-     "nombre": "April Stewart",
-     "foto": "https://image.tmdb.org/t/p/w185/qmPAms01P6ZHp5wjQW2XkymwjCx.jpg"
-    },
-    {
-     "nombre": "Kimberly Brooks",
-     "foto": "https://image.tmdb.org/t/p/w185/iPlCk1VQ8fnAtsMow6HlCZoQc0w.jpg"
-    },
-    {
-     "nombre": "Mona Marshall",
-     "foto": "https://image.tmdb.org/t/p/w185/A2RCAt0Xmm3jLBKZogQAJX6eD9n.jpg"
-    },
-    {
-     "nombre": "Adrien Beard",
-     "foto": "https://image.tmdb.org/t/p/w185/1HCjjKM1IwHlsUaR4ruvIfoLz2L.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "25886909",
-   "titulo": "Forever Yours",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Suspense",
-   "generos": [
-    "Suspense",
-    "Romance",
-    "Terror"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "16 min",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/32l54JWWX1OiroITzwNXG2FpBlG.jpg",
-   "reparto": [
-    {
-     "nombre": "Andrea Ariel",
-     "foto": null
-    },
-    {
-     "nombre": "James Tuft",
-     "foto": null
-    },
-    {
-     "nombre": "Simone Bucio",
-     "foto": "https://image.tmdb.org/t/p/w185/tsYQy4yTrdBtvRbvmgcFyQsXQzG.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "7547081",
-   "titulo": "Renacer",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Familia",
-   "generos": [
-    "Familia",
-    "Drama"
-   ],
-   "imdb": 6.2,
-   "rt": null,
-   "duracion": "3 temporadas, 64 episodios",
-   "sinopsis": "Cuando Bahar se enfrenta a la muerte, se encontrará con otro lado de su familia, especialmente con su marido Timur, que parece \"perfecto\" desde fuera. La repentina enfermedad de Bahar cambiará toda la dinámica de la familia. En este período, Evren se convertirá en el rival de Timur en todos los sentidos. La reconstrucción de su vida por parte de Bahar infundirá esperanza en los espectadores con historias a menudo tragicómicas.",
-   "poster": "https://image.tmdb.org/t/p/w342/nvRuGsibq4z2prDu10bWiszugIE.jpg",
-   "reparto": [
-    {
-     "nombre": "Demet Evgar",
-     "foto": "https://image.tmdb.org/t/p/w185/gFsCR7xYkYYDikR0hWF3cujGi6i.jpg"
-    },
-    {
-     "nombre": "Buğra Gülsoy",
-     "foto": "https://image.tmdb.org/t/p/w185/czraxtVbKkDEhX7HPRlQc3mH1AP.jpg"
-    },
-    {
-     "nombre": "Elit Andaç Çam",
-     "foto": "https://image.tmdb.org/t/p/w185/qcy8TRfq1ymeJnd1ZpHjBFR4LNw.jpg"
-    },
-    {
-     "nombre": "Ecem Özkaya",
-     "foto": "https://image.tmdb.org/t/p/w185/2sxv2r3MCKwf4TBAhPKrOpleHL2.jpg"
-    },
-    {
-     "nombre": "Demirhan Demircioğlu",
-     "foto": "https://image.tmdb.org/t/p/w185/l42s4D3iT8lEXgMG6YgEbSOswZU.jpg"
-    },
-    {
-     "nombre": "Nil Sude Albayrak",
-     "foto": "https://image.tmdb.org/t/p/w185/o3JfnrfgJYgk1uo1US5cWseOEKY.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2024-02-13"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2024-02-20"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2024-02-27"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2024-03-05"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2024-03-12"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2024-03-19"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2024-03-26"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2024-04-02"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2024-04-16"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2024-04-23"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2024-04-30"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2024-05-14"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2024-05-21"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2024-05-28"
-      },
-      {
-       "n": 15,
-       "t": "Episodio 15",
-       "f": "2024-06-04"
-      },
-      {
-       "n": 16,
-       "t": "Episodio 16",
-       "f": "2024-06-11"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2024-09-24"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2024-10-01"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2024-10-08"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2024-10-15"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2024-10-22"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2024-10-29"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2024-11-05"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2024-11-12"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2024-11-19"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2024-11-26"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2024-12-03"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2024-12-10"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2024-12-17"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2024-12-24"
-      },
-      {
-       "n": 15,
-       "t": "Episodio 15",
-       "f": "2025-01-14"
-      },
-      {
-       "n": 16,
-       "t": "Episodio 16",
-       "f": "2025-01-28"
-      },
-      {
-       "n": 17,
-       "t": "Episodio 17",
-       "f": "2025-02-04"
-      },
-      {
-       "n": 18,
-       "t": "Episodio 18",
-       "f": "2025-02-11"
-      },
-      {
-       "n": 19,
-       "t": "Episodio 19",
-       "f": "2025-02-18"
-      },
-      {
-       "n": 20,
-       "t": "Episodio 20",
-       "f": "2025-02-25"
-      },
-      {
-       "n": 21,
-       "t": "Episodio 21",
-       "f": "2025-03-04"
-      },
-      {
-       "n": 22,
-       "t": "Episodio 22",
-       "f": "2025-03-11"
-      },
-      {
-       "n": 23,
-       "t": "Episodio 23",
-       "f": "2025-03-18"
-      },
-      {
-       "n": 24,
-       "t": "Episodio 24",
-       "f": "2025-03-25"
-      },
-      {
-       "n": 25,
-       "t": "Episodio 25",
-       "f": "2025-04-08"
-      },
-      {
-       "n": 26,
-       "t": "Episodio 26",
-       "f": "2025-04-15"
-      },
-      {
-       "n": 27,
-       "t": "Episodio 27",
-       "f": "2025-04-22"
-      },
-      {
-       "n": 28,
-       "t": "Episodio 28",
-       "f": "2025-04-29"
-      },
-      {
-       "n": 29,
-       "t": "Episodio 29",
-       "f": "2025-05-06"
-      },
-      {
-       "n": 30,
-       "t": "Episodio 30",
-       "f": "2025-05-13"
-      },
-      {
-       "n": 31,
-       "t": "Episodio 31",
-       "f": "2025-05-20"
-      },
-      {
-       "n": 32,
-       "t": "Episodio 32",
-       "f": "2025-05-27"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Capitulo 1",
-       "f": "2025-09-09"
-      },
-      {
-       "n": 2,
-       "t": "Capitulo 2",
-       "f": "2025-09-16"
-      },
-      {
-       "n": 3,
-       "t": "Capitulo 3",
-       "f": "2025-09-23"
-      },
-      {
-       "n": 4,
-       "t": "Capitulo 4",
-       "f": "2025-09-30"
-      },
-      {
-       "n": 5,
-       "t": "Capitulo 5",
-       "f": "2025-10-07"
-      },
-      {
-       "n": 6,
-       "t": "Capitulo 6",
-       "f": "2025-10-14"
-      },
-      {
-       "n": 7,
-       "t": "Capitulo 7",
-       "f": "2025-10-21"
-      },
-      {
-       "n": 8,
-       "t": "Capitulo 8A",
-       "f": "2025-10-28"
-      },
-      {
-       "n": 9,
-       "t": "Capitulo 8B",
-       "f": "2025-11-04"
-      },
-      {
-       "n": 10,
-       "t": "Capitulo 9A",
-       "f": "2025-11-11"
-      },
-      {
-       "n": 11,
-       "t": "Capitulo 9B",
-       "f": "2025-11-18"
-      },
-      {
-       "n": 12,
-       "t": "Capitulo 10",
-       "f": "2025-11-25"
-      },
-      {
-       "n": 13,
-       "t": "Capitulo 11",
-       "f": "2025-12-07"
-      },
-      {
-       "n": 14,
-       "t": "Capitulo 12",
-       "f": "2025-12-14"
-      },
-      {
-       "n": 15,
-       "t": "Capitulo 13",
-       "f": "2025-12-21"
-      },
-      {
-       "n": 16,
-       "t": "Capitulo 14",
-       "f": "2025-12-28"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "8040",
-   "titulo": "Secretos de familia",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Familia",
-   "generos": [
-    "Familia",
-    "Drama",
-    "Crimen"
-   ],
-   "imdb": 6.6,
-   "rt": null,
-   "duracion": "3 temporadas, 95 episodios",
-   "sinopsis": "Dos desconocidos cuyos caminos se cruzan para siempre de manera inesperada a raíz de un asesinato. Por accidente, su vida quedará ligada de manera permanente. Ilgaz y Ceylin son dos desconocidos cuyos caminos se cruzan para siempre de manera inesperada. Surge a raíz de un asesinato, a partir del cual empezarán a trabajar juntos para dar con el asesino. No lo habían buscado y ha surgido por accidente, pero su vida quedará ligada de manera permanente.",
-   "poster": "https://image.tmdb.org/t/p/w342/hakFTvmGVLcV3nMaKA8HhyMarzp.jpg",
-   "reparto": [
-    {
-     "nombre": "Kaan Urgancıoğlu",
-     "foto": "https://image.tmdb.org/t/p/w185/oWYb9CAkBLh0ojzsO3OySduVjpM.jpg"
-    },
-    {
-     "nombre": "Pınar Deniz",
-     "foto": "https://image.tmdb.org/t/p/w185/zZj5nq9dP3otwFBmEgvSHiBaNqO.jpg"
-    },
-    {
-     "nombre": "Uğur Polat",
-     "foto": "https://image.tmdb.org/t/p/w185/gjlBUlvNtdtevadu1CI5F8sJNhs.jpg"
-    },
-    {
-     "nombre": "Zeyno Eracar",
-     "foto": "https://image.tmdb.org/t/p/w185/iq5YvCCM7mZPYCq6CSdspXAMe5a.jpg"
-    },
-    {
-     "nombre": "Uğur Aslan",
-     "foto": "https://image.tmdb.org/t/p/w185/kcTO3E60pdG2ofCkfPkI809IebE.jpg"
-    },
-    {
-     "nombre": "Arda Anarat",
-     "foto": "https://image.tmdb.org/t/p/w185/mKyFub7hO45PDHVYXpW2JkYeyNF.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=7TnWM7PwOHg",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Secretos de Familia (I)",
-       "f": "2021-09-19"
-      },
-      {
-       "n": 2,
-       "t": "Secretos de Familia (II)",
-       "f": "2021-09-26"
-      },
-      {
-       "n": 3,
-       "t": "¿Quién es el asesino?",
-       "f": "2021-10-03"
-      },
-      {
-       "n": 4,
-       "t": "Estrechamiento del círculo",
-       "f": "2021-10-10"
-      },
-      {
-       "n": 5,
-       "t": "Asesino atrapado",
-       "f": "2021-10-17"
-      },
-      {
-       "n": 6,
-       "t": "Mentira",
-       "f": "2021-10-24"
-      },
-      {
-       "n": 7,
-       "t": "Conciencia",
-       "f": "2021-10-31"
-      },
-      {
-       "n": 8,
-       "t": "Verdad",
-       "f": "2021-11-07"
-      },
-      {
-       "n": 9,
-       "t": "Traición (I)",
-       "f": "2021-11-14"
-      },
-      {
-       "n": 10,
-       "t": "Negligencia",
-       "f": "2021-11-21"
-      },
-      {
-       "n": 11,
-       "t": "Confrontación",
-       "f": "2021-11-28"
-      },
-      {
-       "n": 12,
-       "t": "Precio",
-       "f": "2021-12-05"
-      },
-      {
-       "n": 13,
-       "t": "Sospecha",
-       "f": "2021-12-12"
-      },
-      {
-       "n": 14,
-       "t": "¿Quién es Inocente?",
-       "f": "2021-12-19"
-      },
-      {
-       "n": 15,
-       "t": "No te rindas",
-       "f": "2022-01-09"
-      },
-      {
-       "n": 16,
-       "t": "Último deseo",
-       "f": "2022-01-16"
-      },
-      {
-       "n": 17,
-       "t": "Último romántico",
-       "f": "2022-01-23"
-      },
-      {
-       "n": 18,
-       "t": "Uno de nosotros",
-       "f": "2022-01-30"
-      },
-      {
-       "n": 19,
-       "t": "El Topo",
-       "f": "2022-02-06"
-      },
-      {
-       "n": 20,
-       "t": "Traición (II)",
-       "f": "2022-02-13"
-      },
-      {
-       "n": 21,
-       "t": "Sin reglas",
-       "f": "2022-02-20"
-      },
-      {
-       "n": 22,
-       "t": "Esperanza",
-       "f": "2022-02-27"
-      },
-      {
-       "n": 23,
-       "t": "Herida",
-       "f": "2022-03-06"
-      },
-      {
-       "n": 24,
-       "t": "Mentira",
-       "f": "2022-03-13"
-      },
-      {
-       "n": 25,
-       "t": "Perdido",
-       "f": "2022-03-20"
-      },
-      {
-       "n": 26,
-       "t": "Mi querido hogar",
-       "f": "2022-03-27"
-      },
-      {
-       "n": 27,
-       "t": "Daga",
-       "f": "2022-04-03"
-      },
-      {
-       "n": 28,
-       "t": "Confesión",
-       "f": "2022-04-10"
-      },
-      {
-       "n": 29,
-       "t": "Vergüenza",
-       "f": "2022-04-17"
-      },
-      {
-       "n": 30,
-       "t": "Posibilidad",
-       "f": "2022-04-24"
-      },
-      {
-       "n": 31,
-       "t": "Destino",
-       "f": "2022-05-08"
-      },
-      {
-       "n": 32,
-       "t": "Sueños",
-       "f": "2022-05-15"
-      },
-      {
-       "n": 33,
-       "t": "Tengo esperanza",
-       "f": "2022-05-22"
-      },
-      {
-       "n": 34,
-       "t": "6 meses después...",
-       "f": "2022-05-29"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Juicio (I)",
-       "f": "2022-09-18"
-      },
-      {
-       "n": 2,
-       "t": "Decisión difícil",
-       "f": "2022-09-25"
-      },
-      {
-       "n": 3,
-       "t": "Coraje",
-       "f": "2022-10-02"
-      },
-      {
-       "n": 4,
-       "t": "Ansiedad",
-       "f": "2022-10-09"
-      },
-      {
-       "n": 5,
-       "t": "Juicio (II)",
-       "f": "2022-10-16"
-      },
-      {
-       "n": 6,
-       "t": "Juicio (III)",
-       "f": "2022-10-23"
-      },
-      {
-       "n": 7,
-       "t": "Pesadilla",
-       "f": "2022-10-30"
-      },
-      {
-       "n": 8,
-       "t": "Conciencia",
-       "f": "2022-11-06"
-      },
-      {
-       "n": 9,
-       "t": "Familia",
-       "f": "2022-11-13"
-      },
-      {
-       "n": 10,
-       "t": "Juicio (IV)",
-       "f": "2022-11-20"
-      },
-      {
-       "n": 11,
-       "t": "Juicio (V)",
-       "f": "2022-11-27"
-      },
-      {
-       "n": 12,
-       "t": "Confesión",
-       "f": "2022-12-04"
-      },
-      {
-       "n": 13,
-       "t": "Escapar",
-       "f": "2022-12-11"
-      },
-      {
-       "n": 14,
-       "t": "Permanecer en el medio",
-       "f": "2022-12-18"
-      },
-      {
-       "n": 15,
-       "t": "Juicio (VI)",
-       "f": "2022-12-25"
-      },
-      {
-       "n": 16,
-       "t": "Juicio (VII)",
-       "f": "2023-01-15"
-      },
-      {
-       "n": 17,
-       "t": "Juicio (VIII)",
-       "f": "2023-01-22"
-      },
-      {
-       "n": 18,
-       "t": "Juicio (IX)",
-       "f": "2023-01-29"
-      },
-      {
-       "n": 19,
-       "t": "Juicio (X)",
-       "f": "2023-02-05"
-      },
-      {
-       "n": 20,
-       "t": "Juicio (XI)",
-       "f": "2023-02-26"
-      },
-      {
-       "n": 21,
-       "t": "Venganza",
-       "f": "2023-03-05"
-      },
-      {
-       "n": 22,
-       "t": "Episodio 22",
-       "f": "2023-03-12"
-      },
-      {
-       "n": 23,
-       "t": "Episodio 23",
-       "f": "2023-03-19"
-      },
-      {
-       "n": 24,
-       "t": "Episodio 24",
-       "f": "2023-03-26"
-      },
-      {
-       "n": 25,
-       "t": "Episodio 25",
-       "f": "2023-04-02"
-      },
-      {
-       "n": 26,
-       "t": "Episodio 26",
-       "f": "2023-04-09"
-      },
-      {
-       "n": 27,
-       "t": "Episodio 27",
-       "f": "2023-04-16"
-      },
-      {
-       "n": 28,
-       "t": "Episodio 28",
-       "f": "2023-04-30"
-      },
-      {
-       "n": 29,
-       "t": "Episodio 29",
-       "f": "2023-05-07"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2023-09-24"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2023-10-01"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2023-10-08"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2023-10-15"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2023-10-22"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2023-10-29"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2023-11-05"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2023-11-12"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2023-11-19"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2023-11-26"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2023-12-03"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2023-12-10"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2023-12-17"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2023-12-24"
-      },
-      {
-       "n": 15,
-       "t": "Episodio 15",
-       "f": "2024-01-14"
-      },
-      {
-       "n": 16,
-       "t": "Episodio 16",
-       "f": "2024-01-21"
-      },
-      {
-       "n": 17,
-       "t": "Episodio 17",
-       "f": "2024-01-28"
-      },
-      {
-       "n": 18,
-       "t": "Episodio 18",
-       "f": "2024-02-04"
-      },
-      {
-       "n": 19,
-       "t": "Episodio 19",
-       "f": "2024-02-11"
-      },
-      {
-       "n": 20,
-       "t": "Episodio 20",
-       "f": "2024-02-18"
-      },
-      {
-       "n": 21,
-       "t": "Episodio 21",
-       "f": "2024-02-25"
-      },
-      {
-       "n": 22,
-       "t": "Episodio 22",
-       "f": "2024-03-03"
-      },
-      {
-       "n": 23,
-       "t": "Episodio 23",
-       "f": "2024-03-10"
-      },
-      {
-       "n": 24,
-       "t": "Episodio 24",
-       "f": "2024-03-17"
-      },
-      {
-       "n": 25,
-       "t": "Episodio 25",
-       "f": "2024-03-24"
-      },
-      {
-       "n": 26,
-       "t": "Episodio 26",
-       "f": "2024-04-14"
-      },
-      {
-       "n": 27,
-       "t": "Episodio 27",
-       "f": "2024-04-21"
-      },
-      {
-       "n": 28,
-       "t": "Episodio 28",
-       "f": "2024-04-28"
-      },
-      {
-       "n": 29,
-       "t": "Episodio 29",
-       "f": "2024-05-05"
-      },
-      {
-       "n": 30,
-       "t": "Episodio 30",
-       "f": "2024-05-12"
-      },
-      {
-       "n": 31,
-       "t": "Episodio 31",
-       "f": "2024-05-19"
-      },
-      {
-       "n": 32,
-       "t": "Episodio 32",
-       "f": "2024-05-26"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "3475",
-   "titulo": "Bordertown",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Crimen",
-    "Misterio"
-   ],
-   "imdb": 6.7,
-   "rt": null,
-   "duracion": "3 temporadas, 31 episodios",
-   "sinopsis": "La familia y el crimen se interconectan a la perfección en este último ejercicio de noir nórdico proveniente de Finlandia. El detective Kari Sorjonen es uno de los más respetados en la Oficina Nacional de Investigación en Finlandia. Cuando su esposa sobrevive a un cáncer cerebral, Sorjonen decide llevar a su familia al pequeño pueblo de Lappeenranta para vivir una vida tranquila y pacífica. Pero parece que la vida idílica que esperaban está lejos de la realidad de esta ciudad fronteriza entre Finlandia y Rusia. Como nuevo jefe de policía, Sorjonen tiene que usar su mente brillante y habilidades deductivas excepcionales para investigar varios casos de asesinato junto con un asesino en serie que está atormentando a la comunidad. Sin embargo, pronto descubrirá que estos sucesivos crímenes están relacionados no solo entre sí, sino también con su familia.",
-   "poster": "https://image.tmdb.org/t/p/w342/lGses7HbyZeHJu97quAeAjhiXjs.jpg",
-   "reparto": [
-    {
-     "nombre": "Ville Virtanen",
-     "foto": "https://image.tmdb.org/t/p/w185/8MdixCyOV8YRh9YySQwXPtGPwz5.jpg"
-    },
-    {
-     "nombre": "Matleena Kuusniemi",
-     "foto": "https://image.tmdb.org/t/p/w185/kawg2mLejX4VYflgUpGhfQXuczy.jpg"
-    },
-    {
-     "nombre": "Olivia Ainali",
-     "foto": "https://image.tmdb.org/t/p/w185/v7z8t61vW0wvMLU7glDaRieZSjN.jpg"
-    },
-    {
-     "nombre": "Anu Sinisalo",
-     "foto": "https://image.tmdb.org/t/p/w185/mGSmN7EOuuQ53ZH3yvRBgOZfboM.jpg"
-    },
-    {
-     "nombre": "Lenita Susi",
-     "foto": "https://image.tmdb.org/t/p/w185/aI0mzxoE5hSJ9uQt1qoPZK8HkKs.jpg"
-    },
-    {
-     "nombre": "Kristiina Halttu",
-     "foto": "https://image.tmdb.org/t/p/w185/xavVhqBMfVLCeAab4ZPclYQzdc.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=DjOFzeVynVY",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "La casa de muñecas (parte 1)",
-       "f": "2016-10-16"
-      },
-      {
-       "n": 2,
-       "t": "La casa de muñecas (parte 2)",
-       "f": "2016-10-23"
-      },
-      {
-       "n": 3,
-       "t": "La casa de muñecas (parte 3)",
-       "f": "2016-10-30"
-      },
-      {
-       "n": 4,
-       "t": "Libélulas (parte 1)",
-       "f": "2016-11-06"
-      },
-      {
-       "n": 5,
-       "t": "Libélulas (parte 2)",
-       "f": "2016-11-13"
-      },
-      {
-       "n": 6,
-       "t": "La rabia (Parte 1)",
-       "f": "2016-11-20"
-      },
-      {
-       "n": 7,
-       "t": "La rabia (parte 2)",
-       "f": "2016-11-27"
-      },
-      {
-       "n": 8,
-       "t": "La Dama en el Lago (Parte 1)",
-       "f": "2016-12-04"
-      },
-      {
-       "n": 9,
-       "t": "La Dama en el Lago (Parte 2)",
-       "f": "2016-12-11"
-      },
-      {
-       "n": 10,
-       "t": "El fin del juego (Parte 1)",
-       "f": "2016-12-18"
-      },
-      {
-       "n": 11,
-       "t": "El fin del juego (Parte 2)",
-       "f": "2016-12-25"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Ejercicio de cinco dedos Parte 1",
-       "f": "2018-10-07"
-      },
-      {
-       "n": 2,
-       "t": "Ejercicio de cinco dedos Parte 2",
-       "f": "2018-10-14"
-      },
-      {
-       "n": 3,
-       "t": "Ritual de primavera Parte 1",
-       "f": "2018-10-21"
-      },
-      {
-       "n": 4,
-       "t": "Ritual de primavera Parte 2",
-       "f": "2018-10-28"
-      },
-      {
-       "n": 5,
-       "t": "Gato de cuna Parte 1",
-       "f": "2018-11-04"
-      },
-      {
-       "n": 6,
-       "t": "Gato de cuna Parte 2",
-       "f": "2018-11-11"
-      },
-      {
-       "n": 7,
-       "t": "La doncella sangrienta Parte 1",
-       "f": "2018-11-18"
-      },
-      {
-       "n": 8,
-       "t": "La doncella sangrienta Parte 2",
-       "f": "2018-11-25"
-      },
-      {
-       "n": 9,
-       "t": "Sin sombra Parte 1",
-       "f": "2018-12-02"
-      },
-      {
-       "n": 10,
-       "t": "Sin sombra Parte 2",
-       "f": "2018-12-09"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "La mancha humana",
-       "f": "2019-12-01"
-      },
-      {
-       "n": 2,
-       "t": "La bestia humana 1/2",
-       "f": "2019-12-08"
-      },
-      {
-       "n": 3,
-       "t": "La bestia humana 2/2",
-       "f": "2019-12-15"
-      },
-      {
-       "n": 4,
-       "t": "Hijos y amantes 1/3",
-       "f": "2019-12-22"
-      },
-      {
-       "n": 5,
-       "t": "Hijos y amantes 2/3",
-       "f": "2019-12-29"
-      },
-      {
-       "n": 6,
-       "t": "Hijos y amantes 3/3",
-       "f": "2020-01-05"
-      },
-      {
-       "n": 7,
-       "t": "La mujer del espejo 1/2",
-       "f": "2020-01-12"
-      },
-      {
-       "n": 8,
-       "t": "La mujer del espejo 2/2",
-       "f": "2020-01-19"
-      },
-      {
-       "n": 9,
-       "t": "Historia de ajedrez 1/2",
-       "f": "2020-01-26"
-      },
-      {
-       "n": 10,
-       "t": "Historia de ajedrez 2/2",
-       "f": "2020-02-02"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "248540",
-   "titulo": "Metamorphosis",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Animación",
-   "generos": [
-    "Animación"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "15 min",
-   "sinopsis": "A sus treinta y aún viviendo con su madre, un hombre decide liberarse de sus demonios internos.",
-   "poster": "https://image.tmdb.org/t/p/w342/5qGslOAVwVXNHPZzKmKFOGmQ1PV.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "26121787",
-   "titulo": "Confinement",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Suspense",
-   "generos": [
-    "Suspense",
-    "Terror"
-   ],
-   "imdb": 4.7,
-   "rt": null,
-   "duracion": "1 h 32 min",
-   "sinopsis": "Embarazada y viuda desde hace poco, Stella es acogida por la familia de su difunto marido, con la que no tenía relación. Pero tras su generosidad se esconde algo profundamente inquietante, lo que lleva a Stella a luchar por su vida cuando la obsesión de ellos por su hijo aún no nacido se vuelve mortal. Cuando se ve obligada a quedarse hasta dar a luz, debe enfrentarse a la duda de si su hijo está maldito o si ella está perdiendo la cabeza.",
-   "poster": "https://image.tmdb.org/t/p/w342/i92X6pBSqZgHAvIX28p0AZJU8xz.jpg",
-   "reparto": [
-    {
-     "nombre": "Nathalie Emmanuel",
-     "foto": "https://image.tmdb.org/t/p/w185/uh8EIhxKJxK7xsJlWcIgBkqyAKq.jpg"
-    },
-    {
-     "nombre": "Eloise Lovell Anderson",
-     "foto": "https://image.tmdb.org/t/p/w185/lC63Ik3IImhE1t2ifWwZvITqKTg.jpg"
-    },
-    {
-     "nombre": "Charlie Hiscock",
-     "foto": "https://image.tmdb.org/t/p/w185/1Tzjrh1mnarinpNZMReK0rVfjVS.jpg"
-    },
-    {
-     "nombre": "Ben Cura",
-     "foto": "https://image.tmdb.org/t/p/w185/zQu260CHVj1Ai507FZ3cLL4DUox.jpg"
-    },
-    {
-     "nombre": "Tina Gray",
-     "foto": "https://image.tmdb.org/t/p/w185/vhONlfbRSDqdHYbmvCGHzhwGx5I.jpg"
-    },
-    {
-     "nombre": "Adam Woodward",
-     "foto": "https://image.tmdb.org/t/p/w185/vzVxcLEg4MkYc133fxEouhHZkM9.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=pKD5M0JAH3w",
-   "temporadas_det": []
-  },
-  {
-   "id": "1946",
-   "titulo": "Big",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Fantasía",
-   "generos": [
-    "Fantasía",
-    "Drama",
-    "Comedia"
-   ],
-   "imdb": 7.2,
-   "rt": 97,
-   "duracion": "1 h 44 min",
-   "sinopsis": "Josh Baskin tiene trece años pero, cansado de que las chicas no le hagan caso y de que sus padres le traten como a un niño, desea ser mayor. Una noche, encuentra, en una feria, una vieja máquina que concede un deseo a cambio de una moneda. Josh, sin dudarlo un instante, pide hacerse mayor. A la mañana siguiente, descubre en el espejo un cuerpo de adulto. La otra cara de la moneda serán los problemas y responsabilidades que debe asumir sin ninguna experiencia previa.",
-   "poster": "https://image.tmdb.org/t/p/w342/ri6DEF9rul9Z0nOkPdTWHilZgJd.jpg",
-   "reparto": [
-    {
-     "nombre": "Tom Hanks",
-     "foto": "https://image.tmdb.org/t/p/w185/oFvZoKI6lvU03n4YoNGAll9rkas.jpg"
-    },
-    {
-     "nombre": "Elizabeth Perkins",
-     "foto": "https://image.tmdb.org/t/p/w185/t9Cfx8R8hxB1Od46s9CXJMwwNTA.jpg"
-    },
-    {
-     "nombre": "Robert Loggia",
-     "foto": "https://image.tmdb.org/t/p/w185/mRSUgJnfprCNw83pyVfpfW7ryfK.jpg"
-    },
-    {
-     "nombre": "John Heard",
-     "foto": "https://image.tmdb.org/t/p/w185/zjhcxrCFK4q0C1gtVmeN8FeqCw0.jpg"
-    },
-    {
-     "nombre": "Jared Rushton",
-     "foto": "https://image.tmdb.org/t/p/w185/vxH7gfxznPWWKB5zE0J0lsOApgP.jpg"
-    },
-    {
-     "nombre": "Jon Lovitz",
-     "foto": "https://image.tmdb.org/t/p/w185/jBXSLoDEVwYkNqSVWHV9yDo8whA.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=YM8zgY7sG_g",
-   "temporadas_det": []
-  },
-  {
-   "id": "47004",
-   "titulo": "La zapatilla y la rosa: La historia de Cenicienta",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Fantasía",
-   "generos": [
-    "Fantasía",
-    "Romance",
-    "Música"
-   ],
-   "imdb": 6.8,
-   "rt": null,
-   "duracion": "2 h 26 min",
-   "sinopsis": "En el pequeño reino de Euphrania, el Rey y su corte esperan ansiosos que el príncipe Eduard se case. Pero el joven quiere casarse por amor y no por obligación. Tras la muerte de su padre, Cenicienta se convierte, en su propia casa, en la criada de su madrastra y de sus hermanastras. Pero su hada madrina le ayudará en sus duras tareas domésticas y, además, conseguirá que asista a una fiesta en palacio y conozca al príncipe. Sin embargo, cuando la magia desaparece, la única prueba que Eduard tiene de la existencia de Cenicienta es un pequeño zapato de cristal con el que intentará localizarla.",
-   "poster": "https://image.tmdb.org/t/p/w342/o7tQ79sqZwt5dQskCW5ymjtd13r.jpg",
-   "reparto": [
-    {
-     "nombre": "Richard Chamberlain",
-     "foto": "https://image.tmdb.org/t/p/w185/cfMMR8EZrqMzjGExZ4Hb0fCFuLw.jpg"
-    },
-    {
-     "nombre": "Gemma Craven",
-     "foto": "https://image.tmdb.org/t/p/w185/hUsbrOk8kqYU8ROCKA9T6efzGe9.jpg"
-    },
-    {
-     "nombre": "Annette Crosbie",
-     "foto": "https://image.tmdb.org/t/p/w185/1ZuyTZbVJRfJ6HxxHL0XcL9GKYo.jpg"
-    },
-    {
-     "nombre": "Edith Evans",
-     "foto": "https://image.tmdb.org/t/p/w185/huC59QKyC6icoedwZc3yXBzNubc.jpg"
-    },
-    {
-     "nombre": "Christopher Gable",
-     "foto": "https://image.tmdb.org/t/p/w185/pZPJwn8eFcVWtLRPek1gpVm9cKX.jpg"
-    },
-    {
-     "nombre": "Michael Hordern",
-     "foto": "https://image.tmdb.org/t/p/w185/kUoLy41uASBp4OHtqAYqkBcB1Rr.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=wrFY2-fyX0c",
-   "temporadas_det": []
-  },
-  {
-   "id": "73584",
-   "titulo": "Siempre hay una mujer",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Romance",
-   "generos": [
-    "Romance",
-    "Comedia",
-    "Fantasía"
-   ],
-   "imdb": 5.6,
-   "rt": 43,
-   "duracion": "1 h 44 min",
-   "sinopsis": "Rodrigo (Sharif) es un apuesto príncipe que se desvive por sus corceles. El rey (su padre) le exige apresurarse a encontrar esposa, por lo que Rodrigo se ve obligado a elegirla, escogiendo entre siete princesas de Italia, pero ninguna de ellas despiertan en el joven príncipe, el sentimiento necesario para decidirse entre ninguna de ellas.",
-   "poster": "https://image.tmdb.org/t/p/w342/msCkjl0V450wuT3T3orBTLncnF.jpg",
-   "reparto": [
-    {
-     "nombre": "Sophia Loren",
-     "foto": "https://image.tmdb.org/t/p/w185/lxhkn933v8EuBHvfTWSS5SQQnJ4.jpg"
-    },
-    {
-     "nombre": "Omar Sharif",
-     "foto": "https://image.tmdb.org/t/p/w185/pnDxqehpEwmJhXdS3SMxKCfDuHD.jpg"
-    },
-    {
-     "nombre": "Georges Wilson",
-     "foto": "https://image.tmdb.org/t/p/w185/hifU1QhRKnX44VyrRBHmPldTsRy.jpg"
-    },
-    {
-     "nombre": "Leslie French",
-     "foto": "https://image.tmdb.org/t/p/w185/S00hRG12XIqRZCoILm7zfAPHXS.jpg"
-    },
-    {
-     "nombre": "Dolores del Río",
-     "foto": "https://image.tmdb.org/t/p/w185/3wVDSqQBkRpKlIi3iQ74FRS5zI9.jpg"
-    },
-    {
-     "nombre": "Marina Malfatti",
-     "foto": "https://image.tmdb.org/t/p/w185/vW6U0N4H9vzPalcCbM6shtYTJAJ.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=HJXp9oZ5zK0",
-   "temporadas_det": []
-  },
-  {
-   "id": "25734",
-   "titulo": "El acontecimiento",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": 6.9,
-   "rt": 99,
-   "duracion": "1 h 39 min",
-   "sinopsis": "Francia, 1963. Anne, una joven y brillante estudiante con un futuro prometedor, descubre que está embarazada. De la noche a la mañana ve truncada la oportunidad de terminar sus estudios y huir de las asfixiantes restricciones de su entorno. Con los exámenes finales acercándose y un vientre que no para de crecer, Anne decide actuar, incluso si supone confrontar la vergüenza, el dolor y hasta ir a la cárcel por ello.",
-   "poster": "https://image.tmdb.org/t/p/w342/3EwqppBdI3n42tgecg01fVeDOsb.jpg",
-   "reparto": [
-    {
-     "nombre": "Anamaria Vartolomei",
-     "foto": "https://image.tmdb.org/t/p/w185/jRU3453OyqirChIl2EEevhliAjq.jpg"
-    },
-    {
-     "nombre": "Kacey Mottet Klein",
-     "foto": "https://image.tmdb.org/t/p/w185/ggOHPk5DHQzf9t4Qm4sohmtcNVf.jpg"
-    },
-    {
-     "nombre": "Luàna Bajrami",
-     "foto": "https://image.tmdb.org/t/p/w185/yjA6oAhxtRZfrC68VvAI8yOttA7.jpg"
-    },
-    {
-     "nombre": "Louise Orry-Diquéro",
-     "foto": "https://image.tmdb.org/t/p/w185/lxKug8NJTUvPCfr3CPTFmTj3Jk8.jpg"
-    },
-    {
-     "nombre": "Pio Marmaï",
-     "foto": "https://image.tmdb.org/t/p/w185/3DlfGGHAcJUI5pHzDBYQz7JsxoM.jpg"
-    },
-    {
-     "nombre": "Sandrine Bonnaire",
-     "foto": "https://image.tmdb.org/t/p/w185/iTHkJuVdFcAuZZtBH2frKTeujKG.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=ONGL8j_zb7E",
-   "temporadas_det": []
-  },
-  {
-   "id": "117364",
-   "titulo": "Los hijos de otros",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Comedia"
-   ],
-   "imdb": 6.3,
-   "rt": 91,
-   "duracion": "1 h 44 min",
-   "sinopsis": "Rachel tiene 40 años, no tiene hijos. Ella ama su vida: sus estudiantes de secundaria, sus amigos, sus ex, sus lecciones de guitarra. Al enamorarse de Ali, se encariña con Leila, su hija de 4 años. Ella la arropa y la ama como si fuera suya. Pero amar a los hijos de otras personas es un riesgo que vale la pena correr...",
-   "poster": "https://image.tmdb.org/t/p/w342/2tAxIZ1XlvOXo2m0pBuY0xT0BP8.jpg",
-   "reparto": [
-    {
-     "nombre": "Virginie Efira",
-     "foto": "https://image.tmdb.org/t/p/w185/sJFBDkZ2AMAkQBsSZricrUnZv50.jpg"
-    },
-    {
-     "nombre": "Roschdy Zem",
-     "foto": "https://image.tmdb.org/t/p/w185/kx6FWwIKPDxFg3KNhGwctEjqWxX.jpg"
-    },
-    {
-     "nombre": "Chiara Mastroianni",
-     "foto": "https://image.tmdb.org/t/p/w185/tFqa9RlIFn2wxI4TTK5btzvJxVq.jpg"
-    },
-    {
-     "nombre": "Callie Ferreira-Goncalves",
-     "foto": "https://image.tmdb.org/t/p/w185/gUiPgoQVuhFXs9jVDEIVsPce8O9.jpg"
-    },
-    {
-     "nombre": "Yamée Couture",
-     "foto": "https://image.tmdb.org/t/p/w185/4u1CYE3PQ3iZ4Z52gicJSNsI7J3.jpg"
-    },
-    {
-     "nombre": "Henri-Noël Tabary",
-     "foto": "https://image.tmdb.org/t/p/w185/ePnqxQ9pCEj7UdnBfDMQs5pSVX3.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=qT4So01MJL0",
-   "temporadas_det": []
-  },
-  {
-   "id": "26030125",
-   "titulo": "House Hunters: Paradise",
-   "tipo": "s",
-   "plataforma": "disney",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Reality",
-   "generos": [
-    "Reality"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "2 temporadas, 15 episodios",
-   "sinopsis": "Follow buyers as they search for the paradise home of their dreams.",
-   "poster": "https://image.tmdb.org/t/p/w342/tmDbeQRkm0llHekE80Wsh3xwTST.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2026-01-03"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2026-01-10"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2026-01-17"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2026-01-24"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2026-01-31"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2026-02-07"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2026-02-14"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2026-02-21"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2026-02-28"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2026-03-07"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2026-03-14"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2026-03-21"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2026-03-28"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2026-04-04"
-      },
-      {
-       "n": 15,
-       "t": "Episodio 15",
-       "f": "2026-04-11"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": []
-    }
-   ]
-  },
-  {
-   "id": "24601074",
-   "titulo": "Verity. La sombra de un engaño",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-24",
-   "genero": "Misterio",
-   "generos": [
-    "Misterio",
-    "Suspense"
-   ],
-   "imdb": 6.2,
-   "rt": 31,
-   "duracion": "1 h 57 min",
-   "sinopsis": "Lowen Ashleigh es contratada como escritora fantasma por Jeremy Crawford para escribir las novelas de su esposa Verity, autora de bestsellers, impedida tras un accidente. Lowen descubre las inquietantes verdades de Verity mientras reside en casa de los Crawford para trabajar.",
-   "poster": "https://image.tmdb.org/t/p/w342/5j1YUuamobLACkzlkzvWfNuzFNg.jpg",
-   "reparto": [
-    {
-     "nombre": "Dakota Johnson",
-     "foto": "https://image.tmdb.org/t/p/w185/bSfVBJ8S3F1MPpCmIWb8UJcUZGP.jpg"
-    },
-    {
-     "nombre": "Anne Hathaway",
-     "foto": "https://image.tmdb.org/t/p/w185/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg"
-    },
-    {
-     "nombre": "Josh Hartnett",
-     "foto": "https://image.tmdb.org/t/p/w185/5eMo8D7h1XrSu6ZN4UXhPcS6YNG.jpg"
-    },
-    {
-     "nombre": "Brady Wagner",
-     "foto": "https://image.tmdb.org/t/p/w185/9zwYF2aPqotnCknqXktEbZ9wdg7.jpg"
-    },
-    {
-     "nombre": "Ismael Cruz Cordova",
-     "foto": "https://image.tmdb.org/t/p/w185/oXcrsQGndk60iFkNB8qFnMHlNzL.jpg"
-    },
-    {
-     "nombre": "Iryna Dvorovenko",
-     "foto": "https://image.tmdb.org/t/p/w185/hGmlhlYZEU73AlaiUqAcoIWtYU8.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=xdPMKhjMSFs",
-   "temporadas_det": []
-  },
-  {
    "id": "24974430",
    "titulo": "Harry Potter",
    "tipo": "s",
@@ -11789,6 +6062,53 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=stABLuz3uds",
+   "temporadas_det": []
+  },
+  {
+   "id": "14625214",
+   "titulo": "Pitufos",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "upcoming",
+   "fecha": "2026-12-30",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Familia",
+    "Fantasía"
+   ],
+   "imdb": 4.6,
+   "rt": null,
+   "duracion": "1 h 29 min",
+   "sinopsis": "Película musical de animación centrada en las icónicas creaciones de Peyo. Cuando Papá Pitufo es secuestrado de forma misteriosa por los malvados brujos Razamel y Gargamel, Pitufina lleva a los Pitufos a una misión al mundo real para salvarle. Con la ayuda de nuevos amigos, los Pitufos deberán descubrir qué define su destino para salvar el universo.",
+   "poster": "https://image.tmdb.org/t/p/w342/zBdQclxQnEDOhDOjkKgKPW6jEHh.jpg",
+   "reparto": [
+    {
+     "nombre": "Rihanna",
+     "foto": "https://image.tmdb.org/t/p/w185/feEyYnFaLsqHUnBNPlkkrqs9TeM.jpg"
+    },
+    {
+     "nombre": "James Corden",
+     "foto": "https://image.tmdb.org/t/p/w185/xGB0gfZ48M27gQjjL7inJIh1Pqj.jpg"
+    },
+    {
+     "nombre": "Nick Offerman",
+     "foto": "https://image.tmdb.org/t/p/w185/f6z3mPVtaF40ewfdmZydprAjmYd.jpg"
+    },
+    {
+     "nombre": "JP Karliak",
+     "foto": "https://image.tmdb.org/t/p/w185/7Rc3n8KmKUaztqfsIpddO1a2ggn.jpg"
+    },
+    {
+     "nombre": "Dan Levy",
+     "foto": "https://image.tmdb.org/t/p/w185/2O9KqgCLHHMw5xmUpNexfWr2QVA.jpg"
+    },
+    {
+     "nombre": "Amy Sedaris",
+     "foto": "https://image.tmdb.org/t/p/w185/AjVjRYI1PaC11i4FqGSK1TkwOmq.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=jYtjerVhaSA",
    "temporadas_det": []
   },
   {
@@ -13035,166 +7355,6 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=fR5E5XkPvLk",
    "temporadas_det": []
-  },
-  {
-   "id": "16245748",
-   "titulo": "YAIBA: Samurai Legend",
-   "tipo": "s",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2027-01-01",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Animación",
-    "Ciencia ficción",
-    "Fantasía",
-    "Comedia"
-   ],
-   "imdb": 5.6,
-   "rt": null,
-   "duracion": "1 temporada, 24 episodios",
-   "sinopsis": "El viaje de un chico para convertirse en un verdadero samurái lo lleva desde su hogar en el bosque hasta una ajetreada ciudad llena de rivales, amistades y poderes ancestrales.",
-   "poster": "https://image.tmdb.org/t/p/w342/1jltcsz17CkfyhpcsSlmVC6pQGh.jpg",
-   "reparto": [
-    {
-     "nombre": "Minami Takayama",
-     "foto": "https://image.tmdb.org/t/p/w185/4Gunxt2UWnAX74ZoXKtqK2rI0e.jpg"
-    },
-    {
-     "nombre": "Manaka Iwami",
-     "foto": "https://image.tmdb.org/t/p/w185/leKMaCBswXG8u4mfQNQ7J3y6Xow.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=vanJ-gn2dQc",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "La presentación de Yaiba",
-       "f": "2025-04-05"
-      },
-      {
-       "n": 2,
-       "t": "Fujinken renacida",
-       "f": "2025-04-12"
-      },
-      {
-       "n": 3,
-       "t": "Otra espada mágica",
-       "f": "2025-04-19"
-      },
-      {
-       "n": 4,
-       "t": "El ataque de los Ocho Onis",
-       "f": "2025-04-26"
-      },
-      {
-       "n": 5,
-       "t": "Diversión en el Onsen",
-       "f": "2025-05-03"
-      },
-      {
-       "n": 6,
-       "t": "El hombre murciélago inesperado",
-       "f": "2025-05-10"
-      },
-      {
-       "n": 7,
-       "t": "La resurrección de Kojiro",
-       "f": "2025-05-17"
-      },
-      {
-       "n": 8,
-       "t": "La batalla de Ganryujima",
-       "f": "2025-05-24"
-      },
-      {
-       "n": 9,
-       "t": "El nacimiento del Corte del Trueno",
-       "f": "2025-05-31"
-      },
-      {
-       "n": 10,
-       "t": "Los reyes demonios de Onimaru",
-       "f": "2025-06-07"
-      },
-      {
-       "n": 11,
-       "t": "Raijinken vs. Fujinken",
-       "f": "2025-06-14"
-      },
-      {
-       "n": 12,
-       "t": "La llegada de Yamato Nadeshiko",
-       "f": "2025-06-21"
-      },
-      {
-       "n": 13,
-       "t": "En busca del orbe del Dios Dragón",
-       "f": "2025-06-28"
-      },
-      {
-       "n": 14,
-       "t": "La aparición del ninja Kotaro",
-       "f": "2025-07-12"
-      },
-      {
-       "n": 15,
-       "t": "¡El duelo! El mago contra Yaiba",
-       "f": "2025-07-19"
-      },
-      {
-       "n": 16,
-       "t": "Duelo de gigantes",
-       "f": "2025-07-26"
-      },
-      {
-       "n": 17,
-       "t": "El hombre de la escuela de la Sombra de Yagyu",
-       "f": "2025-08-02"
-      },
-      {
-       "n": 18,
-       "t": "Duelo épico en Kawanakajima",
-       "f": "2025-08-09"
-      },
-      {
-       "n": 19,
-       "t": "Entrenamiento especial para escapar del Orbe de la Oscuridad",
-       "f": "2025-08-16"
-      },
-      {
-       "n": 20,
-       "t": "Las artimañas del mono Basho",
-       "f": "2025-08-23"
-      },
-      {
-       "n": 21,
-       "t": "Esperando en la cima del monte Fuji",
-       "f": "2025-09-06"
-      },
-      {
-       "n": 22,
-       "t": "La encrucijada del corazón",
-       "f": "2025-09-13"
-      },
-      {
-       "n": 23,
-       "t": "¡Resurrección! El orbe del Dios Dragón",
-       "f": "2025-09-20"
-      },
-      {
-       "n": 24,
-       "t": "La invasora de la Luna",
-       "f": "2025-09-27"
-      }
-     ]
-    }
-   ]
   },
   {
    "id": "2519",
