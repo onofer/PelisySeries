@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T13:24:08+00:00",
+ "generado": "2026-12-25T22:38:22+00:00",
  "pais": "ES",
  "items": [
   {
@@ -988,48 +988,1009 @@
    "temporadas_det": []
   },
   {
-   "id": "5459083",
-   "titulo": "Saben aquell",
+   "id": "24592291",
+   "titulo": "The Rocky Mountain Mortician Murder",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-27",
+   "genero": "Documental",
+   "generos": [
+    "Documental",
+    "Crimen"
+   ],
+   "imdb": 5.6,
+   "rt": null,
+   "duracion": "1 temporada, 3 episodios",
+   "sinopsis": "A small-town murder exposes a bizarre world of con artists, undertakers, and hitmen. This true-crime series explores the mystery behind an elderly mortician's killing, and the mountain of lies that shook a once-charming community to its core.",
+   "poster": "https://image.tmdb.org/t/p/w342/nfs9nimnBWupjk7YjxQtImq4TYM.jpg",
+   "reparto": [],
+   "trailer": "https://www.youtube.com/watch?v=3cvnCVSeFv0",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2025-11-26"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2025-11-26"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2025-11-26"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11716580",
+   "titulo": "Escape",
    "tipo": "p",
-   "plataforma": "hbo",
+   "plataforma": "prime",
    "estado": "expiring",
    "fecha": "2026-12-27",
    "genero": "Drama",
    "generos": [
-    "Drama"
+    "Drama",
+    "Suspense"
    ],
-   "imdb": 6.1,
-   "rt": 100,
-   "duracion": "1 h 49 min",
-   "sinopsis": "Barcelona, España, a finales de los años sesenta. Eugenio, un joven joyero que se ha enamorado de Conchita, una cantante, hasta el punto de aprender a tocar la guitarra para acompañarla en sus actuaciones, tendrá que aprender primero a superar su miedo escénico.",
-   "poster": "https://image.tmdb.org/t/p/w342/43OFnIfH09qwj8uTDNKEvgAGa73.jpg",
+   "imdb": 5.6,
+   "rt": 71,
+   "duracion": "2 h 09 min",
+   "sinopsis": "Un joven se convence de que la solución a todos sus problemas es vivir en la cárcel, y hará lo que sea necesario para conseguirlo.",
+   "poster": "https://image.tmdb.org/t/p/w342/mvVaRdsMLUpM0D2IXmo53qXZZo0.jpg",
    "reparto": [
     {
-     "nombre": "David Verdaguer",
-     "foto": "https://image.tmdb.org/t/p/w185/6TreWuZXVK9qYoHC0qLSbnHA1e0.jpg"
+     "nombre": "Mario Casas",
+     "foto": "https://image.tmdb.org/t/p/w185/y0H8jDiOZqYKZkamv2z4cV9FLsl.jpg"
     },
     {
-     "nombre": "Carolina Yuste",
-     "foto": "https://image.tmdb.org/t/p/w185/WbPX1SzFmAEaF4ioMEwgumvqzW.jpg"
+     "nombre": "Anna Castillo",
+     "foto": "https://image.tmdb.org/t/p/w185/skQ9HzWM4Ya9YB6J9QSRPVgjfNG.jpg"
     },
     {
-     "nombre": "César Tormo",
-     "foto": "https://image.tmdb.org/t/p/w185/iVc7J1Uirh3eKabXzc4HcuJdXp9.jpg"
+     "nombre": "José Garcia",
+     "foto": "https://image.tmdb.org/t/p/w185/ml8JHunZl2TCBrcaseqtiEfpykm.jpg"
     },
     {
-     "nombre": "Francesc Ferrer",
-     "foto": "https://image.tmdb.org/t/p/w185/hfsVZcUTljEl1tux69cqXmThqXt.jpg"
+     "nombre": "Juanjo Puigcorbé",
+     "foto": "https://image.tmdb.org/t/p/w185/5UZEGVdqQIHiTn6LXo0qVrsKzwi.jpg"
     },
     {
-     "nombre": "Sigfrid Monleón",
-     "foto": null
+     "nombre": "Josep Maria Pou",
+     "foto": "https://image.tmdb.org/t/p/w185/dlrkGiYFUguEBdf19CLWHF1vGCj.jpg"
     },
     {
-     "nombre": "Candela Serrat",
-     "foto": "https://image.tmdb.org/t/p/w185/rHUqDGcbJkzQwPKsyOOwblYTQJJ.jpg"
+     "nombre": "Blanca Portillo",
+     "foto": "https://image.tmdb.org/t/p/w185/v4qOmywLSpM9vrlyKJYX6OYNehE.jpg"
     }
    ],
-   "trailer": "https://www.youtube.com/watch?v=CjHzIOQeZkk",
+   "trailer": "https://www.youtube.com/watch?v=1hVNn7vrpdU",
+   "temporadas_det": []
+  },
+  {
+   "id": "30021",
+   "titulo": "Los gemelos reforman dos veces: Edición Celebrity",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-27",
+   "genero": "Reality",
+   "generos": [
+    "Reality"
+   ],
+   "imdb": 5.5,
+   "rt": null,
+   "duracion": "11 temporadas, 76 episodios",
+   "sinopsis": "Jonathan Scott ayudan a los más famosos de Hollywood a darles las gracias a las personas que los han marcado reformando sus viviendas.",
+   "poster": "https://image.tmdb.org/t/p/w342/ysGaRkcqFHDFcGJ3PolYUShjWxo.jpg",
+   "reparto": [
+    {
+     "nombre": "Jonathan Silver Scott",
+     "foto": "https://image.tmdb.org/t/p/w185/zZ6WcKpmhiuuZjfZI3TS7hq8pBX.jpg"
+    },
+    {
+     "nombre": "Drew Scott",
+     "foto": "https://image.tmdb.org/t/p/w185/1Z2OmJWJSRlb7x5z196xWTYHNAW.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Brad Pitt regala un apartamento en un jardín",
+       "f": "2020-04-13"
+      },
+      {
+       "n": 2,
+       "t": "Los héroes de Melissa McCarthy",
+       "f": "2020-04-20"
+      },
+      {
+       "n": 3,
+       "t": "Viola Davis regala una casa de ensueño",
+       "f": "2020-04-27"
+      },
+      {
+       "n": 4,
+       "t": "La sorpresa impactante de Michael Buble",
+       "f": "2020-05-04"
+      },
+      {
+       "n": 5,
+       "t": "El oasis sorpresa de Rebel Wilson",
+       "f": "2020-05-11"
+      },
+      {
+       "n": 6,
+       "t": "Unas vacaciones para la madre de Jeremy Renner",
+       "f": "2020-05-18"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "eps": [
+      {
+       "n": 1,
+       "t": "La maravilla de Zooey Deschanel",
+       "f": "2020-12-14"
+      },
+      {
+       "n": 2,
+       "t": "Una reforma sensacional de Allison Janney",
+       "f": "2020-12-21"
+      },
+      {
+       "n": 3,
+       "t": "El bombazo de Justin Hartley",
+       "f": "2020-12-28"
+      },
+      {
+       "n": 4,
+       "t": "La sorpresa de Rainn Wilson",
+       "f": "2021-01-04"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "eps": [
+      {
+       "n": 1,
+       "t": "El oasis de Kris Jenner",
+       "f": "2021-06-21"
+      },
+      {
+       "n": 2,
+       "t": "El salvavidas de Leann Rimes",
+       "f": "2021-06-28"
+      },
+      {
+       "n": 3,
+       "t": "Kevin Hart de corazón",
+       "f": "2021-07-05"
+      },
+      {
+       "n": 4,
+       "t": "Un cable para Gwyneth Paltrow",
+       "f": "2021-07-12"
+      },
+      {
+       "n": 5,
+       "t": "Darren Criss renueva un garaje",
+       "f": "2021-07-19"
+      },
+      {
+       "n": 6,
+       "t": "La banda de Josh Groban",
+       "f": "2021-07-26"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Tiffany devuelve el amor",
+       "f": "2022-04-18"
+      },
+      {
+       "n": 2,
+       "t": "La sensacional sorpresa de Howie",
+       "f": "2022-04-25"
+      },
+      {
+       "n": 3,
+       "t": "El atractivo regalo de Snoop Dogg",
+       "f": "2022-05-02"
+      },
+      {
+       "n": 4,
+       "t": "La renovación sorpresa de Ali Wong",
+       "f": "2022-05-09"
+      },
+      {
+       "n": 5,
+       "t": "La sorpresa de Lisa Kudrow",
+       "f": "2022-05-16"
+      },
+      {
+       "n": 6,
+       "t": "La cabaña funky de John C. Reilly",
+       "f": "2022-05-23"
+      },
+      {
+       "n": 7,
+       "t": "La gratitud de Anthony Anderson",
+       "f": "2022-05-30"
+      },
+      {
+       "n": 8,
+       "t": "El hermoso regalo de Halle Berry",
+       "f": "2022-06-06"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Leslie Jordan que cambia vidas",
+       "f": "2022-11-14"
+      },
+      {
+       "n": 2,
+       "t": "Idina Menzel encesta una reforma",
+       "f": "2022-11-21"
+      },
+      {
+       "n": 3,
+       "t": "La renovación del exterior de Terry Crews",
+       "f": "2022-11-28"
+      },
+      {
+       "n": 4,
+       "t": "El extravagante patio de Kate Hudson",
+       "f": "2022-12-05"
+      },
+      {
+       "n": 5,
+       "t": "El remodelado de Cindy Crawford",
+       "f": "2022-12-12"
+      },
+      {
+       "n": 6,
+       "t": "El garaje de Cheryl Hines",
+       "f": "2022-12-19"
+      },
+      {
+       "n": 7,
+       "t": "La sorpresa de Wilmer Valderrama",
+       "f": "2022-12-26"
+      },
+      {
+       "n": 8,
+       "t": "La espectacular reforma de Drew Barrymore",
+       "f": "2023-01-02"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Remodelar el legado de Heidi Klum",
+       "f": "2023-05-15"
+      },
+      {
+       "n": 2,
+       "t": "El regalo multigeneracional de Kristin Chenoweth",
+       "f": "2023-05-22"
+      },
+      {
+       "n": 3,
+       "t": "Los regalos de Glenn Close para un hogar único",
+       "f": "2023-05-29"
+      },
+      {
+       "n": 4,
+       "t": "La sorpresa de Kristin Davis",
+       "f": "2023-06-05"
+      },
+      {
+       "n": 5,
+       "t": "Renovación multigeneracional de Jay Leno",
+       "f": "2023-06-12"
+      },
+      {
+       "n": 6,
+       "t": "Renovación de Derek y Julianne Houghs",
+       "f": "2023-06-19"
+      },
+      {
+       "n": 7,
+       "t": "Sorpresa jardinera de Taraji P. Henson",
+       "f": "2023-06-26"
+      },
+      {
+       "n": 8,
+       "t": "Transformación de Emma Roberts para la Tía Moo",
+       "f": "2023-07-03"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2024-01-01"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2024-01-01"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2024-01-08"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2024-01-15"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2024-01-22"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2024-01-29"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2024-02-05"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2024-02-12"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2024-06-02"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2024-06-09"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2024-06-16"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2024-06-23"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2024-08-12"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2024-08-19"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2024-08-26"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2024-09-02"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2024-09-09"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2024-09-17"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2024-09-24"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2025-02-03"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2025-02-10"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2025-02-17"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2025-02-24"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2025-03-03"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2025-03-10"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2025-07-09"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2025-07-16"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2025-07-23"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2025-07-30"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2025-08-06"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2025-08-13"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2025-12-28"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2026-01-04"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2026-01-11"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2026-01-18"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2026-01-25"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4412014",
+   "titulo": "Windy City Rehab",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-27",
+   "genero": "Reality",
+   "generos": [
+    "Reality"
+   ],
+   "imdb": 5.4,
+   "rt": null,
+   "duracion": "5 temporadas, 48 episodios",
+   "sinopsis": "Interior designer Alison Victoria buys and restores historic Chicago homes. No matter what challenges lie beneath decades of paint and plaster, she works to save unique features while updating the space with her luxurious style.",
+   "poster": "https://image.tmdb.org/t/p/w342/8ffopA1iySWfkWD9NwaS1DMLZFF.jpg",
+   "reparto": [
+    {
+     "nombre": "Alison Victoria",
+     "foto": "https://image.tmdb.org/t/p/w185/b6zwSvyEeveNz6C8YId8wCDDZFK.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=C2rUeF0fzek",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2019-01-01"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2019-01-08"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2019-01-15"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2019-01-22"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2019-01-29"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2019-02-05"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2019-02-12"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2019-02-19"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2019-02-26"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2019-03-05"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2019-03-12"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": ""
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2020-09-15"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2020-09-22"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2020-09-29"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2020-10-06"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2020-10-13"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2020-10-20"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2020-11-08"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2022-04-21"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2022-04-28"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2022-05-05"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2022-05-12"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2022-05-19"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2022-05-26"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2022-06-02"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2022-06-09"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2022-06-16"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2023-05-23"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2023-05-30"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2023-06-06"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2023-06-13"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2023-06-20"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2023-06-27"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2023-07-04"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2023-07-11"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2024-09-24"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2024-10-01"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2024-10-08"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2024-10-15"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2024-10-22"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2024-10-29"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2024-11-12"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2024-11-19"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2024-11-26"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2024-12-03"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2024-12-10"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2024-12-17"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "27897608",
+   "titulo": "NFL Netflix Gameday: Thanksgiving Eve, Packers vs. Rams",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "new",
+   "fecha": "2026-12-25",
+   "genero": "Familia",
+   "generos": [
+    "Familia"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "6 h 19 min",
+   "sinopsis": "The Packers sleigh into Bear country for a holiday tilt to kick off the festivities, then we jingle all the way to Denver for Bills vs. Broncos.",
+   "poster": "https://image.tmdb.org/t/p/w342/2lbMJUln8u3z3CBBkmVxZ9Eh7u6.jpg",
+   "reparto": [],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "97930",
+   "titulo": "Angel 3",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "new",
+   "fecha": "2026-12-25",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Suspense",
+    "Crimen"
+   ],
+   "imdb": 5.0,
+   "rt": null,
+   "duracion": "1 h 39 min",
+   "sinopsis": "Angel trabaja como fotógrafa en Nueva York y ha abandonado la prostitución, pero sin olvidar a las que siguen llevando esa vida. Mientras cubre la inauguración de una galería de arte, y al revelar las fotos, en el fondo de una de ellas, ve un rostro familiar, un rostro que la persigue desde niña: su madre. Determinada a encontrar a su madre y resolver los enigmas de su pasado. Angel vuelve a Los Ángeles.",
+   "poster": "https://image.tmdb.org/t/p/w342/g5H5CVyfQIMBJCK0UaVog3fapmn.jpg",
+   "reparto": [
+    {
+     "nombre": "Mitzi Kapture",
+     "foto": "https://image.tmdb.org/t/p/w185/z87pkD0cqV4YMXD6947BFWVQRVk.jpg"
+    },
+    {
+     "nombre": "Maud Adams",
+     "foto": "https://image.tmdb.org/t/p/w185/iJMwjbngYgfh4LELSV8HPI9QeJT.jpg"
+    },
+    {
+     "nombre": "Mark Blankfield",
+     "foto": "https://image.tmdb.org/t/p/w185/2yHHfAixG6CafuKMy3MgpqS2pL2.jpg"
+    },
+    {
+     "nombre": "Kin Shriner",
+     "foto": "https://image.tmdb.org/t/p/w185/qWnX1bbfl3J9ahqRZZwvPHokMDq.jpg"
+    },
+    {
+     "nombre": "Tawny Fere",
+     "foto": "https://image.tmdb.org/t/p/w185/xRmweWcl6fAgLRqd5YuGVoRD8Y8.jpg"
+    },
+    {
+     "nombre": "Emile Beaucard",
+     "foto": null
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=1srI81AKdp4",
+   "temporadas_det": []
+  },
+  {
+   "id": "36771",
+   "titulo": "Hombres de acero",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "new",
+   "fecha": "2026-12-25",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Drama",
+    "Suspense",
+    "Bélica"
+   ],
+   "imdb": 5.5,
+   "rt": null,
+   "duracion": "1 h 43 min",
+   "sinopsis": "Nick Gunar (Dolph Lundgren) lidera un grupo de mercenarios internacionales en su camino a una isla de los mares del sur. Su misión es obtener los derechos sobre un excepcional tesoro que se encuentra en la isla. A Nick no le hace ninguna gracia el trabajo, pero lo hace porque necesita el dinero que le ofrece la importante corporación que lo ha ideado todo. Una vez en la isla, Nick y los mercenarios deberán presionar a los nativos que la habitan, para que la abandonen y para que les cedan sus valiosos recursos minerales. Para su sorpresa, el pueblo tiene un fuerte espíritu de lucha, y se niegan a dejar lo que les pertenece. Nick se identifica con los nativos...",
+   "poster": "https://image.tmdb.org/t/p/w342/rrwG9foUMulWBI2Nk7s6Bcgwfim.jpg",
+   "reparto": [
+    {
+     "nombre": "Dolph Lundgren",
+     "foto": "https://image.tmdb.org/t/p/w185/fB1tOws6Gav0xE8LYlELEb82hJt.jpg"
+    },
+    {
+     "nombre": "Charlotte Lewis",
+     "foto": "https://image.tmdb.org/t/p/w185/17nWvGDfg4lJmtMR2WdhsDwnuUb.jpg"
+    },
+    {
+     "nombre": "BD Wong",
+     "foto": "https://image.tmdb.org/t/p/w185/w7Hs9m6ocS2qlibvrLOvmyCKbAN.jpg"
+    },
+    {
+     "nombre": "Tim Guinee",
+     "foto": "https://image.tmdb.org/t/p/w185/4ceLJK0hD8DhRBARGxfodluK8Bh.jpg"
+    },
+    {
+     "nombre": "Catherine Bell",
+     "foto": "https://image.tmdb.org/t/p/w185/hziXYpU5nDWUAdoPZy6spHBH2pf.jpg"
+    },
+    {
+     "nombre": "Trevor Goddard",
+     "foto": "https://image.tmdb.org/t/p/w185/hQvYSwjP8beKIKyAf2N5OlPkW7Q.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "24973769",
+   "titulo": "Su propio infierno",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "new",
+   "fecha": "2026-12-25",
+   "genero": "Terror",
+   "generos": [
+    "Terror",
+    "Suspense",
+    "Ciencia ficción"
+   ],
+   "imdb": 4.7,
+   "rt": 40,
+   "duracion": "1 h 50 min",
+   "sinopsis": "Cuando una misteriosa niebla envuelve una metrópolis futurista, liberando a una presencia esquiva y letal, una atormentada joven se lanza a la búsqueda de su padre. Su búsqueda se cruza con la de un soldado estadounidense inmerso en una angustiosa odisea para rescatar a su hija del infierno.",
+   "poster": "https://image.tmdb.org/t/p/w342/esXMZXygfz2x0rs0TfUak6LEuzD.jpg",
+   "reparto": [
+    {
+     "nombre": "Sophie Thatcher",
+     "foto": "https://image.tmdb.org/t/p/w185/sDE5TVGjVXbjLZWez9Qh7nSv01u.jpg"
+    },
+    {
+     "nombre": "Charles Melton",
+     "foto": "https://image.tmdb.org/t/p/w185/sxWslNRZdiBcPgwdVqoj7nSclr6.jpg"
+    },
+    {
+     "nombre": "Havana Rose Liu",
+     "foto": "https://image.tmdb.org/t/p/w185/lqdialbfdj5l4KYMSlL4aausMaV.jpg"
+    },
+    {
+     "nombre": "Kristine Froseth",
+     "foto": "https://image.tmdb.org/t/p/w185/plgE7OleHgqZrdazFzbkv18UsRN.jpg"
+    },
+    {
+     "nombre": "Shioli Kutsuna",
+     "foto": "https://image.tmdb.org/t/p/w185/5EdMbcRIemzLszjEr36Ic0Obmdb.jpg"
+    },
+    {
+     "nombre": "山田 葵",
+     "foto": "https://image.tmdb.org/t/p/w185/4VJzAyq9gZxUxdzk0u8bNwGkhDS.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=C7E-0t1TfzM",
    "temporadas_det": []
   },
   {
@@ -1471,7 +2432,7 @@
    "generos": [
     "Reality"
    ],
-   "imdb": null,
+   "imdb": 4.9,
    "rt": null,
    "duracion": "1 temporada, 8 episodios",
    "sinopsis": "La superestrella Nick Cannon desvela el mediático drama que supone criar a doce hijos junto con sus seis madres.",
@@ -2939,480 +3900,6 @@
    "temporadas_det": []
   },
   {
-   "id": "11709584",
-   "titulo": "Who's Watching",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-25",
-   "genero": "Terror",
-   "generos": [
-    "Terror",
-    "Suspense"
-   ],
-   "imdb": 4.9,
-   "rt": null,
-   "duracion": "1 h 26 min",
-   "sinopsis": "Caleb is a metalhead loner who becomes obsessed with his new coworker, Krista. Determined to make a film about his newfound 'object of beauty', he begins invading every aspect of Krista’s life. As his infatuation escalates from inappropriate to criminal, we are left questioning who is really watching who in this horror/thriller written and directed by Tim Kasher.",
-   "poster": "https://image.tmdb.org/t/p/w342/qqQ0i5CoOv3omNuzQu1jkxeJDRb.jpg",
-   "reparto": [
-    {
-     "nombre": "Gracie Gillam",
-     "foto": "https://image.tmdb.org/t/p/w185/3iQ6g0OdUkHXRE0mZVKuwCK8WuP.jpg"
-    },
-    {
-     "nombre": "Zachary Ray Sherman",
-     "foto": "https://image.tmdb.org/t/p/w185/x7e3V8YA4IHtYEgxgPH2kBUENVJ.jpg"
-    },
-    {
-     "nombre": "Olivia Luccardi",
-     "foto": "https://image.tmdb.org/t/p/w185/ziFOKDl9PPPteadAPkcyR3etcjq.jpg"
-    },
-    {
-     "nombre": "Steve Berg",
-     "foto": "https://image.tmdb.org/t/p/w185/rXYD0Zqx4lqz7c3XWwA6TG75AzB.jpg"
-    },
-    {
-     "nombre": "Catie Zaleski",
-     "foto": null
-    },
-    {
-     "nombre": "Ruth Rath",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=zc74__1FTFg",
-   "temporadas_det": []
-  },
-  {
-   "id": "24593645",
-   "titulo": "Skin Flick",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-25",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Aventura",
-    "Comedia",
-    "Terror"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "8 min",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/fcbmq2u4S4wWGbmxdHARj2IMnPj.jpg",
-   "reparto": [
-    {
-     "nombre": "Lisa Delamar",
-     "foto": "https://image.tmdb.org/t/p/w185/bHHKsBKT4DT9u9F846v61PNHgcW.jpg"
-    },
-    {
-     "nombre": "Nathalie Jablonski",
-     "foto": null
-    },
-    {
-     "nombre": "Daniel Lee",
-     "foto": null
-    },
-    {
-     "nombre": "Wilson Hinh",
-     "foto": null
-    },
-    {
-     "nombre": "Clément Naline",
-     "foto": "https://image.tmdb.org/t/p/w185/Yj37ucr6VJ6P4fqX9p791EKy3B.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "122880",
-   "titulo": "Vivos o preferiblemente muertos",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-25",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Comedia",
-    "Western"
-   ],
-   "imdb": 5.1,
-   "rt": null,
-   "duracion": "1 h 43 min",
-   "sinopsis": "Un hombre tiene dos hijos, Monty y Ted, que no se pueden ver entre ellos, pero en su lecho de muerte, expresa su última voluntad. Dispone que el hijo al que tiene designado como su único heredero, si quiere recibir el legado, deberá convivir con el odiado hermano, un periodo mínimo de seis meses e intentar así una posible reconciliación.",
-   "poster": "https://image.tmdb.org/t/p/w342/qqR4uYWRSdfNI1dLNbBvKNv16Oe.jpg",
-   "reparto": [
-    {
-     "nombre": "Giuliano Gemma",
-     "foto": "https://image.tmdb.org/t/p/w185/hpWbvBhSFklP9rMms1iA5NvXHNZ.jpg"
-    },
-    {
-     "nombre": "Nino Benvenuti",
-     "foto": null
-    },
-    {
-     "nombre": "Sydne Rome",
-     "foto": "https://image.tmdb.org/t/p/w185/1Yyk3Xp8jvfiLKKvku0LTMWF52x.jpg"
-    },
-    {
-     "nombre": "Cris Huerta",
-     "foto": "https://image.tmdb.org/t/p/w185/nqhksVqJnSCrpJ559OuHj6N70d3.jpg"
-    },
-    {
-     "nombre": "Antonio Casas",
-     "foto": "https://image.tmdb.org/t/p/w185/x3CWO3b5ZlJiAXWtMvnF5n3ntwB.jpg"
-    },
-    {
-     "nombre": "Julio Peña",
-     "foto": "https://image.tmdb.org/t/p/w185/thc9CZR9gdITUHUwxJxPDacWFTW.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=MuLTBAJljNM",
-   "temporadas_det": []
-  },
-  {
-   "id": "45705",
-   "titulo": "Droppin' Cash: Los Angeles",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-25",
-   "genero": "Reality",
-   "generos": [
-    "Reality"
-   ],
-   "imdb": 3.5,
-   "rt": null,
-   "duracion": "2 temporadas, 25 episodios",
-   "sinopsis": "Esta serie de Complex sigue el rastro de dinero que dejan a su paso influencers, músicos y atletas en Los Ángeles mientras dilapidan sus fortunas en todo tipo de lujos.",
-   "poster": "https://image.tmdb.org/t/p/w342/18KibkWUNxuci2XveWtFlF1zjTu.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2018-12-31"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2018-12-31"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2018-12-31"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2018-12-31"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2018-12-31"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2018-12-31"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2018-12-31"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2018-12-31"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2018-12-31"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2018-12-31"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2018-12-31"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2018-12-31"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Trippie Redd y Fetty Wap",
-       "f": "2019-08-28"
-      },
-      {
-       "n": 2,
-       "t": "Soulja Boy y Bow Wow",
-       "f": "2019-08-28"
-      },
-      {
-       "n": 3,
-       "t": "Chief Keef y Dre London",
-       "f": "2019-08-28"
-      },
-      {
-       "n": 4,
-       "t": "Erica Mena y Bella Thorne",
-       "f": "2019-08-28"
-      },
-      {
-       "n": 5,
-       "t": "Deontay Wilder y JaVale McGee",
-       "f": "2019-08-28"
-      },
-      {
-       "n": 6,
-       "t": "Waka Flocka Flame y Jacquees",
-       "f": "2019-08-28"
-      },
-      {
-       "n": 7,
-       "t": "Yvng Swag y Rotimi",
-       "f": "2019-08-28"
-      },
-      {
-       "n": 8,
-       "t": "Rico Nasty y Toni Romiti",
-       "f": "2019-08-28"
-      },
-      {
-       "n": 9,
-       "t": "DJ Tay James y Kyle Massey",
-       "f": "2019-08-28"
-      },
-      {
-       "n": 10,
-       "t": "DeAndre Ayton y Kickstradomis",
-       "f": "2019-08-28"
-      },
-      {
-       "n": 11,
-       "t": "A1 Bentley y Cdot Honcho",
-       "f": "2019-08-28"
-      },
-      {
-       "n": 12,
-       "t": "Blake Kelly y Marteen",
-       "f": "2019-08-28"
-      },
-      {
-       "n": 13,
-       "t": "Alfredo Flores y Ayo y Teo",
-       "f": "2019-08-28"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "52505",
-   "titulo": "Camp Getaway",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-25",
-   "genero": "Reality",
-   "generos": [
-    "Reality"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 temporada, 8 episodios",
-   "sinopsis": "The staff of an ultimate adult playground steer the challenges and surprises that come with working for a camp that offers nonstop fun.",
-   "poster": "https://image.tmdb.org/t/p/w342/g4XYAuq1wuoDuoDl8TBrn7Y1mAY.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2020-05-04"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2020-05-11"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2020-05-18"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2020-05-25"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2020-06-01"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2020-06-08"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2020-06-15"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2020-06-22"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "26030256",
-   "titulo": "Enjambre",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-25",
-   "genero": "Suspense",
-   "generos": [
-    "Suspense",
-    "Misterio"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 40 min",
-   "sinopsis": "Lluc  lo ha perdido todo cuando Alba  le ofrece una salida: integrarse en una aldea aislada donde un grupo de desheredados convive en aparente armonía. Lluc se agarra a esta segunda oportunidad, aprende a vivir bajo las normas comunitarias y encuentra el amor de Silvia. Pero el espejismo se resquebraja, revelando la perversión del sistema creado por Alba y los oscuros secretos de su origen. En su intento por recuperar su libertad, Lluc se juega lo único que le queda: su vida.",
-   "poster": "https://image.tmdb.org/t/p/w342/kcRsKLIYiFI9L9F1ukhuRfImLPl.jpg",
-   "reparto": [
-    {
-     "nombre": "Cristina Fernández Pintado",
-     "foto": "https://image.tmdb.org/t/p/w185/uyWWoyT9ynX5AcOAdcHzcYEBKrz.jpg"
-    },
-    {
-     "nombre": "Pablo Molinero",
-     "foto": "https://image.tmdb.org/t/p/w185/mtoRws2DEpETuGJGmvI5DALUcce.jpg"
-    },
-    {
-     "nombre": "María Maroto",
-     "foto": "https://image.tmdb.org/t/p/w185/uXA6MlApppuPKdHCRPEuzANyZBN.jpg"
-    },
-    {
-     "nombre": "Pablo Derqui",
-     "foto": "https://image.tmdb.org/t/p/w185/aqwJOsmnqbigPR5tZ6QFp4Q25XM.jpg"
-    },
-    {
-     "nombre": "Gloria March",
-     "foto": "https://image.tmdb.org/t/p/w185/seAKgaUsfKj3PdtcVi97bXm5z0c.jpg"
-    },
-    {
-     "nombre": "Marta Belenguer",
-     "foto": "https://image.tmdb.org/t/p/w185/gS8Oq2zWZPoCHP4yGzGTwotJcVL.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "61957",
-   "titulo": "Pokémon: Hoopa y un duelo histórico",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-25",
-   "genero": "Familia",
-   "generos": [
-    "Familia",
-    "Aventura",
-    "Animación",
-    "Acción",
-    "Fantasía"
-   ],
-   "imdb": 6.1,
-   "rt": null,
-   "duracion": "1 h 11 min",
-   "sinopsis": "Ash, Pikachu y sus amigos se encuentran en un hotel, cuando de repente aparecen unos anillos dorados que los transporta a Ciudad Desert, donde se encuentran con Hoopa, el cual que tiene la habilidad de hacerse con todo lo que se desee (incluyendo a personas y Pokémon) con ayuda de sus anillos mágicos...",
-   "poster": "https://image.tmdb.org/t/p/w342/8Xpjk4WX2l1LnvW4A13uLWWYC8g.jpg",
-   "reparto": [
-    {
-     "nombre": "松本梨香",
-     "foto": "https://image.tmdb.org/t/p/w185/8kGjV2Ke6MVaR2UGtO9YpFkvuTu.jpg"
-    },
-    {
-     "nombre": "Ikue Otani",
-     "foto": "https://image.tmdb.org/t/p/w185/my8LBLQ4MsK4hRz1PAATIqtieaI.jpg"
-    },
-    {
-     "nombre": "Mayuki Makiguchi",
-     "foto": "https://image.tmdb.org/t/p/w185/u9ankcyRGXNRqBxijqp5CbXyUOu.jpg"
-    },
-    {
-     "nombre": "Yuki Kaji",
-     "foto": "https://image.tmdb.org/t/p/w185/8wKdPV11IwowfwoqGqMMNt9hmp6.jpg"
-    },
-    {
-     "nombre": "Mariya Ise",
-     "foto": "https://image.tmdb.org/t/p/w185/uMHWTKGolzzjXCiv20F0n8h2Pqu.jpg"
-    },
-    {
-     "nombre": "Megumi Satou",
-     "foto": "https://image.tmdb.org/t/p/w185/x7rHBrQZzrcHkvq3nkVPBusnJPi.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=mi-fahz-YY4",
-   "temporadas_det": []
-  },
-  {
-   "id": "27897608",
-   "titulo": "NFL Netflix Gameday: Thanksgiving Eve, Packers vs. Rams",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-25",
-   "genero": "Familia",
-   "generos": [
-    "Familia"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "6 h 19 min",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/2lbMJUln8u3z3CBBkmVxZ9Eh7u6.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
    "id": "27883795",
    "titulo": "Animal Oddballs",
    "tipo": "s",
@@ -3955,6 +4442,53 @@
      ]
     }
    ]
+  },
+  {
+   "id": "84",
+   "titulo": "El señor de los anillos: El retorno del rey",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "upcoming",
+   "fecha": "2027-01-01",
+   "genero": "Aventura",
+   "generos": [
+    "Aventura",
+    "Fantasía",
+    "Acción"
+   ],
+   "imdb": 8.8,
+   "rt": null,
+   "duracion": "3 h 22 min",
+   "sinopsis": "Las fuerzas de Saruman han sido destruidas, y su fortaleza sitiada. Ha llegado el momento de que se decida el destino de la Tierra Media, y por primera vez en mucho tiempo, parece que hay una pequeña esperanza. La atención del señor oscuro Sauron se centra ahora en Gondor, el último reducto de los hombres, y del cual Aragorn tendrá que reclamar el trono para ocupar su puesto de rey. Pero las fuerzas de Sauron ya se preparan para lanzar el último y definitivo ataque contra el reino de Gondor, la batalla que decidirá el destino de todos. Mientras tanto, Frodo y Sam continuan su camino hacia Mordor, a la espera de que Sauron no repare en que dos pequeños Hobbits se acercan cada día más al final de su camino, el Monte del Destino.",
+   "poster": "https://image.tmdb.org/t/p/w342/mWuFbQrXyLk2kMBKF9TUPtDwuPx.jpg",
+   "reparto": [
+    {
+     "nombre": "Elijah Wood",
+     "foto": "https://image.tmdb.org/t/p/w185/7UKRbJBNG7mxBl2QQc5XsAh6F8B.jpg"
+    },
+    {
+     "nombre": "Ian McKellen",
+     "foto": "https://image.tmdb.org/t/p/w185/5cnnnpnJG6TiYUSS7qgJheUZgnv.jpg"
+    },
+    {
+     "nombre": "Viggo Mortensen",
+     "foto": "https://image.tmdb.org/t/p/w185/vH5gVSpHAMhDaFWfh0Q7BG61O1y.jpg"
+    },
+    {
+     "nombre": "Sean Astin",
+     "foto": "https://image.tmdb.org/t/p/w185/As3ctGUtBYmG4zj4Ifyrcqd71HP.jpg"
+    },
+    {
+     "nombre": "Andy Serkis",
+     "foto": "https://image.tmdb.org/t/p/w185/eNGqhebQ4cDssjVeNFrKtUvweV5.jpg"
+    },
+    {
+     "nombre": "Dominic Monaghan",
+     "foto": "https://image.tmdb.org/t/p/w185/h3VEhi6cMaEdmmvoH3keWTv4vEb.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=zckJCxYxn1g",
+   "temporadas_det": []
   },
   {
    "id": "5932",
@@ -4699,6 +5233,52 @@
    "temporadas_det": []
   },
   {
+   "id": "28678138",
+   "titulo": "Hasta que el infierno nos separe",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "upcoming",
+   "fecha": "2027-01-06",
+   "genero": "Romance",
+   "generos": [
+    "Romance",
+    "Comedia"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 h 41 min",
+   "sinopsis": "En esta comedia romántica, Naomi y Nick parecen la pareja perfecta. Pero, a medida que se acerca la boda, ambos recurren a bromas, sabotajes y juegos psicológicos para conseguir que el otro rompa el compromiso. Sin embargo, cuanto más se recrudece su guerra particular, más chispas saltan entre ellos y poco a poco vuelven a encontrarse.",
+   "poster": "https://image.tmdb.org/t/p/w342/p9V2fdB0nxkmooPe3XJ12THYKwf.jpg",
+   "reparto": [
+    {
+     "nombre": "Penn Badgley",
+     "foto": "https://image.tmdb.org/t/p/w185/3ekfkoj3YmRlCtez4OOZoVPiO7a.jpg"
+    },
+    {
+     "nombre": "Meghann Fahy",
+     "foto": "https://image.tmdb.org/t/p/w185/vn1JwgdLoFerqqgzcg61tgCJ0ZE.jpg"
+    },
+    {
+     "nombre": "Justin Long",
+     "foto": "https://image.tmdb.org/t/p/w185/7TGXeHw4o86IBm6xknQotpludXK.jpg"
+    },
+    {
+     "nombre": "Natalie Morales",
+     "foto": "https://image.tmdb.org/t/p/w185/4azsKjgJ18l0EiJBwtuHklnKH1t.jpg"
+    },
+    {
+     "nombre": "Ana Gasteyer",
+     "foto": "https://image.tmdb.org/t/p/w185/p4OQPL9Ety0jxq8k8SqFoBPZsrn.jpg"
+    },
+    {
+     "nombre": "Hope Davis",
+     "foto": "https://image.tmdb.org/t/p/w185/t2cuZK3D4x2j2DaDbD5lu0SM2Lv.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=JvFfs0KuWC4",
+   "temporadas_det": []
+  },
+  {
    "id": "27782446",
    "titulo": "Delirio",
    "tipo": "s",
@@ -4792,52 +5372,6 @@
      ]
     }
    ]
-  },
-  {
-   "id": "28678138",
-   "titulo": "Hasta que el infierno nos separe",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "upcoming",
-   "fecha": "2027-01-06",
-   "genero": "Romance",
-   "generos": [
-    "Romance",
-    "Comedia"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 41 min",
-   "sinopsis": "En esta comedia romántica, Naomi y Nick parecen la pareja perfecta. Pero, a medida que se acerca la boda, ambos recurren a bromas, sabotajes y juegos psicológicos para conseguir que el otro rompa el compromiso. Sin embargo, cuanto más se recrudece su guerra particular, más chispas saltan entre ellos y poco a poco vuelven a encontrarse.",
-   "poster": "https://image.tmdb.org/t/p/w342/p9V2fdB0nxkmooPe3XJ12THYKwf.jpg",
-   "reparto": [
-    {
-     "nombre": "Penn Badgley",
-     "foto": "https://image.tmdb.org/t/p/w185/3ekfkoj3YmRlCtez4OOZoVPiO7a.jpg"
-    },
-    {
-     "nombre": "Meghann Fahy",
-     "foto": "https://image.tmdb.org/t/p/w185/vn1JwgdLoFerqqgzcg61tgCJ0ZE.jpg"
-    },
-    {
-     "nombre": "Justin Long",
-     "foto": "https://image.tmdb.org/t/p/w185/7TGXeHw4o86IBm6xknQotpludXK.jpg"
-    },
-    {
-     "nombre": "Natalie Morales",
-     "foto": "https://image.tmdb.org/t/p/w185/4azsKjgJ18l0EiJBwtuHklnKH1t.jpg"
-    },
-    {
-     "nombre": "Ana Gasteyer",
-     "foto": "https://image.tmdb.org/t/p/w185/p4OQPL9Ety0jxq8k8SqFoBPZsrn.jpg"
-    },
-    {
-     "nombre": "Hope Davis",
-     "foto": "https://image.tmdb.org/t/p/w185/t2cuZK3D4x2j2DaDbD5lu0SM2Lv.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=JvFfs0KuWC4",
-   "temporadas_det": []
   },
   {
    "id": "28678011",
