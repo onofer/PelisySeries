@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T05:38:32+00:00",
+ "generado": "2026-12-28T15:58:55+00:00",
  "pais": "ES",
  "items": [
   {
@@ -177,6 +177,53 @@
    ]
   },
   {
+   "id": "14625214",
+   "titulo": "Pitufos",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-28",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Familia",
+    "Fantasía"
+   ],
+   "imdb": 4.6,
+   "rt": 21,
+   "duracion": "1 h 29 min",
+   "sinopsis": "Película musical de animación centrada en las icónicas creaciones de Peyo. Cuando Papá Pitufo es secuestrado de forma misteriosa por los malvados brujos Razamel y Gargamel, Pitufina lleva a los Pitufos a una misión al mundo real para salvarle. Con la ayuda de nuevos amigos, los Pitufos deberán descubrir qué define su destino para salvar el universo.",
+   "poster": "https://image.tmdb.org/t/p/w342/zBdQclxQnEDOhDOjkKgKPW6jEHh.jpg",
+   "reparto": [
+    {
+     "nombre": "Rihanna",
+     "foto": "https://image.tmdb.org/t/p/w185/feEyYnFaLsqHUnBNPlkkrqs9TeM.jpg"
+    },
+    {
+     "nombre": "James Corden",
+     "foto": "https://image.tmdb.org/t/p/w185/xGB0gfZ48M27gQjjL7inJIh1Pqj.jpg"
+    },
+    {
+     "nombre": "Nick Offerman",
+     "foto": "https://image.tmdb.org/t/p/w185/f6z3mPVtaF40ewfdmZydprAjmYd.jpg"
+    },
+    {
+     "nombre": "JP Karliak",
+     "foto": "https://image.tmdb.org/t/p/w185/7Rc3n8KmKUaztqfsIpddO1a2ggn.jpg"
+    },
+    {
+     "nombre": "Dan Levy",
+     "foto": "https://image.tmdb.org/t/p/w185/2O9KqgCLHHMw5xmUpNexfWr2QVA.jpg"
+    },
+    {
+     "nombre": "Amy Sedaris",
+     "foto": "https://image.tmdb.org/t/p/w185/AjVjRYI1PaC11i4FqGSK1TkwOmq.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=jYtjerVhaSA",
+   "temporadas_det": []
+  },
+  {
    "id": "17587347",
    "titulo": "El sentido de las cosas",
    "tipo": "s",
@@ -267,53 +314,6 @@
      ]
     }
    ]
-  },
-  {
-   "id": "14625214",
-   "titulo": "Pitufos",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-28",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Familia",
-    "Fantasía"
-   ],
-   "imdb": 4.6,
-   "rt": 21,
-   "duracion": "1 h 29 min",
-   "sinopsis": "Película musical de animación centrada en las icónicas creaciones de Peyo. Cuando Papá Pitufo es secuestrado de forma misteriosa por los malvados brujos Razamel y Gargamel, Pitufina lleva a los Pitufos a una misión al mundo real para salvarle. Con la ayuda de nuevos amigos, los Pitufos deberán descubrir qué define su destino para salvar el universo.",
-   "poster": "https://image.tmdb.org/t/p/w342/zBdQclxQnEDOhDOjkKgKPW6jEHh.jpg",
-   "reparto": [
-    {
-     "nombre": "Rihanna",
-     "foto": "https://image.tmdb.org/t/p/w185/feEyYnFaLsqHUnBNPlkkrqs9TeM.jpg"
-    },
-    {
-     "nombre": "James Corden",
-     "foto": "https://image.tmdb.org/t/p/w185/xGB0gfZ48M27gQjjL7inJIh1Pqj.jpg"
-    },
-    {
-     "nombre": "Nick Offerman",
-     "foto": "https://image.tmdb.org/t/p/w185/f6z3mPVtaF40ewfdmZydprAjmYd.jpg"
-    },
-    {
-     "nombre": "JP Karliak",
-     "foto": "https://image.tmdb.org/t/p/w185/7Rc3n8KmKUaztqfsIpddO1a2ggn.jpg"
-    },
-    {
-     "nombre": "Dan Levy",
-     "foto": "https://image.tmdb.org/t/p/w185/2O9KqgCLHHMw5xmUpNexfWr2QVA.jpg"
-    },
-    {
-     "nombre": "Amy Sedaris",
-     "foto": "https://image.tmdb.org/t/p/w185/AjVjRYI1PaC11i4FqGSK1TkwOmq.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=jYtjerVhaSA",
-   "temporadas_det": []
   },
   {
    "id": "4500407",
@@ -515,6 +515,203 @@
    ]
   },
   {
+   "id": "11253265",
+   "titulo": "Detener el robo",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-28",
+   "genero": "Documental",
+   "generos": [
+    "Documental"
+   ],
+   "imdb": 6.0,
+   "rt": null,
+   "duracion": "1 h 29 min",
+   "sinopsis": "Un relato interno del desafío del presidente Trump a los resultados de las elecciones presidenciales de 2020 contado por ex empleados y personas designadas de la Casa Blanca, incluido el ex fiscal general William Barr, y funcionarios republicanos electos en Arizona y Georgia que resistieron la presión para cambiar los resultados de la votación. en sus estados.",
+   "poster": "https://image.tmdb.org/t/p/w342/x7p4AhZK0X2w43P3pPoyYvfMY3b.jpg",
+   "reparto": [
+    {
+     "nombre": "William Barr",
+     "foto": null
+    },
+    {
+     "nombre": "Marc Short",
+     "foto": "https://image.tmdb.org/t/p/w185/uKyUCyFqHXbu7QQV5pnJlYDvpLL.jpg"
+    },
+    {
+     "nombre": "Alyssa Farah Griffin",
+     "foto": null
+    },
+    {
+     "nombre": "Greg Jacob",
+     "foto": null
+    },
+    {
+     "nombre": "Clint Hickman",
+     "foto": null
+    },
+    {
+     "nombre": "Steve Gallardo",
+     "foto": null
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=DYiPxpSBhRo",
+   "temporadas_det": []
+  },
+  {
+   "id": "26522727",
+   "titulo": "Süsteemist väljas",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-28",
+   "genero": "Documental",
+   "generos": [
+    "Documental"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 h 29 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/tPjIGe9VfWz2KyYwQZOOFgvYoks.jpg",
+   "reparto": [],
+   "trailer": "https://www.youtube.com/watch?v=nA2b6JQQYrk",
+   "temporadas_det": []
+  },
+  {
+   "id": "24337428",
+   "titulo": "Maintenant ou Jamais : FC Montfermeil",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-28",
+   "genero": "Documental",
+   "generos": [
+    "Documental"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 temporada, 5 episodios",
+   "sinopsis": "Follow the teen football players in the notorious Parisian suburb of Montfermeil in a critical season that will determine their future.",
+   "poster": "https://image.tmdb.org/t/p/w342/uVvIDX1usXitC1B6tNMZb6GXDcg.jpg",
+   "reparto": [],
+   "trailer": null,
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2025-06-20"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2025-06-27"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2025-07-04"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2025-07-11"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2025-07-18"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "45585",
+   "titulo": "Cómo mandarlo todo a la mierda",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-28",
+   "genero": "Drama",
+   "generos": [
+    "Drama"
+   ],
+   "imdb": 5.1,
+   "rt": null,
+   "duracion": "1 temporada, 6 episodios",
+   "sinopsis": "Un grupo de amigos se lanzan a la carretera sin rumbo fijado. El viaje no tiene destino, pero en ese trayecto puede que acaben encontrándose a sí mismos.",
+   "poster": "https://image.tmdb.org/t/p/w342/8GLjiInqDKL65aikTOIcOkdIzUN.jpg",
+   "reparto": [
+    {
+     "nombre": "Naira Lleó",
+     "foto": "https://image.tmdb.org/t/p/w185/i1QKyd85Zx8gxJ3V3Uq6zIxT1FQ.jpg"
+    },
+    {
+     "nombre": "Malva Vela",
+     "foto": "https://image.tmdb.org/t/p/w185/zqoL1xIk756l8ful8Z7Gwn1KfPt.jpg"
+    },
+    {
+     "nombre": "Nadia Al Saidi",
+     "foto": "https://image.tmdb.org/t/p/w185/nMCWCQOriQrlA0MCdS4TASwYUbM.jpg"
+    },
+    {
+     "nombre": "Óscar Ortuño",
+     "foto": "https://image.tmdb.org/t/p/w185/8tlvae8kVWkWWEMd2JE0HB1BwRl.jpg"
+    },
+    {
+     "nombre": "Gabriel Guevara",
+     "foto": "https://image.tmdb.org/t/p/w185/pviRYKEEmoPUfLYwP1VHJ6LQcRg.jpg"
+    },
+    {
+     "nombre": "Sergi Méndez",
+     "foto": "https://image.tmdb.org/t/p/w185/81oyFiJwGT5vv9hMeradOCvurPm.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2022-07-01"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2022-07-01"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2022-07-01"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2022-07-01"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2022-07-01"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2022-07-01"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "65684",
    "titulo": "La magia de Luna",
    "tipo": "s",
@@ -617,129 +814,45 @@
    ]
   },
   {
-   "id": "2437141",
-   "titulo": "Bring Back Alice",
+   "id": "8847087",
+   "titulo": "Los dos lados del puente",
    "tipo": "s",
    "plataforma": "prime",
    "estado": "expiring",
    "fecha": "2026-12-28",
-   "genero": "Misterio",
+   "genero": "Drama",
    "generos": [
-    "Misterio",
-    "Drama",
-    "Crimen"
-   ],
-   "imdb": 5.6,
-   "rt": null,
-   "duracion": "1 temporada, 6 episodios",
-   "sinopsis": "La influencer Alicja vuelve tras un año desaparecida en extrañas circunstancias. El regreso de la joven cambiará las vidas de sus amigos para siempre. Alicja conoce a un chico que dice que su hermana desapareció el mismo día que ella.",
-   "poster": "https://image.tmdb.org/t/p/w342/pJQisUYDWXmSrJUb7L47gop3vuF.jpg",
-   "reparto": [
-    {
-     "nombre": "Helena Englert",
-     "foto": "https://image.tmdb.org/t/p/w185/uWrr2Q89HwIpuIIINMGMDUzTH1L.jpg"
-    },
-    {
-     "nombre": "Sebastian Dela",
-     "foto": "https://image.tmdb.org/t/p/w185/9r5obFaEXWQDtmlsLTPe67K1aGX.jpg"
-    },
-    {
-     "nombre": "Bartłomiej Deklewa",
-     "foto": "https://image.tmdb.org/t/p/w185/46nH6x3vT1MnXXQ5Wxlsd3Pwtdg.jpg"
-    },
-    {
-     "nombre": "Katarzyna Gałązka",
-     "foto": "https://image.tmdb.org/t/p/w185/tCqLF94CMC8XudWZeus0krIkHwi.jpg"
-    },
-    {
-     "nombre": "Vitalik Havryla",
-     "foto": null
-    },
-    {
-     "nombre": "Marcel Opaliński",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=BUU-fqspnuM",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2023-04-14"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2023-04-14"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2023-04-21"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2023-04-28"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2023-05-05"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2023-05-12"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "24811912",
-   "titulo": "Banksters",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-28",
-   "genero": "Crimen",
-   "generos": [
-    "Crimen",
     "Drama"
    ],
-   "imdb": 5.2,
+   "imdb": 5.0,
    "rt": null,
-   "duracion": "1 temporada, 6 episodios",
-   "sinopsis": "Yusuf, un modélico aprendiz de banquero, es detenido en medio de un partido de fútbol. El cargo: seis atracos a bancos en el plazo de un año, con un botín total de más de un millón de euros. Se enfrenta a diez años de prisión, a menos que delate a sus cómplices y devuelva el dinero. Pero le han robado su parte y Yusuf permanece en silencio. ¿Quién le ha delatado, y solo a él?",
-   "poster": "https://image.tmdb.org/t/p/w342/1dEM6FwHhbm4eQRyi18RrsRAE4i.jpg",
+   "duracion": "1 temporada, 7 episodios",
+   "sinopsis": "Tras la muerte de su amigo Ícaro, el aspirante a rapero Malu no cree que este adolescente transgénero se suicidase y decide investigar. Serie que muestra las diferencias sociales y culturales entre jóvenes de la periferia y los del centro de las grandes ciudades, además de los retos a los que se enfrentan en las batallas poéticas, incluyendo el trap y el rap en São Paulo.",
+   "poster": "https://image.tmdb.org/t/p/w342/aD6v32kvszf8Gvjq2QYeL6cF74O.jpg",
    "reparto": [
     {
-     "nombre": "Eren M. Güvercin",
-     "foto": "https://image.tmdb.org/t/p/w185/9fc6NMguf4MJAvDrvXC4tKTDdiD.jpg"
+     "nombre": "Gabz",
+     "foto": "https://image.tmdb.org/t/p/w185/ryuAfiHreLdp5WjXrwYGBMfGOzl.jpg"
     },
     {
-     "nombre": "Merlin Von Garnier",
-     "foto": "https://image.tmdb.org/t/p/w185/rBkMLk8mZiMdZ45ox36z8hSO8BG.jpg"
+     "nombre": "Victor Liam",
+     "foto": "https://image.tmdb.org/t/p/w185/zbQwwWRK6zV6ykKN55DD5LgiQUz.jpg"
     },
     {
-     "nombre": "Michelangelo Fortuzzi",
-     "foto": "https://image.tmdb.org/t/p/w185/zGOM9MrlYQ7voQLXO0Ea7VdZ1ND.jpg"
+     "nombre": "João Guilherme Ávila",
+     "foto": "https://image.tmdb.org/t/p/w185/nqdbtum0AgOflNV4JTZsWem89ZB.jpg"
     },
     {
-     "nombre": "Maria Dragus",
-     "foto": "https://image.tmdb.org/t/p/w185/4AiU1EdwWlNuxBbYV1qLxc09mv1.jpg"
+     "nombre": "Esther Tinman",
+     "foto": "https://image.tmdb.org/t/p/w185/dbgoCLlFqGWm3AedUdhKCzDHXd5.jpg"
     },
     {
-     "nombre": "Zoe Fürmann",
-     "foto": "https://image.tmdb.org/t/p/w185/eHRRFQOpxGpeQhaZQa1HW9u3FRj.jpg"
+     "nombre": "Nina Tomsic",
+     "foto": "https://image.tmdb.org/t/p/w185/cMq7WNTQwMpsxgtHTxggGbe90A2.jpg"
     },
     {
-     "nombre": "Anna Bardavelidze",
-     "foto": "https://image.tmdb.org/t/p/w185/upRaacEobYMHazc4Nt1xxTxg4ea.jpg"
+     "nombre": "Manu Morelli",
+     "foto": "https://image.tmdb.org/t/p/w185/1KTnIoPxV2cz5W0U9BfOc8Kk7jR.jpg"
     }
    ],
    "trailer": null,
@@ -749,242 +862,38 @@
      "eps": [
       {
        "n": 1,
-       "t": "Yusuf",
-       "f": "2026-02-20"
+       "t": "Perro azul",
+       "f": "2024-04-04"
       },
       {
        "n": 2,
-       "t": "Steven y Melanie",
-       "f": "2026-02-27"
+       "t": "El monstruo es inocente",
+       "f": "2024-04-04"
       },
       {
        "n": 3,
-       "t": "Malte",
-       "f": "2026-03-06"
+       "t": "Cuerpos extraños",
+       "f": "2024-04-04"
       },
       {
        "n": 4,
-       "t": "Cem",
-       "f": "2026-03-13"
+       "t": "Disforia",
+       "f": "2024-04-11"
       },
       {
        "n": 5,
-       "t": "Charlotte",
-       "f": "2026-03-20"
+       "t": "Cuando todos los accidentes ocurren",
+       "f": "2024-04-11"
       },
       {
        "n": 6,
-       "t": "Episodio 6",
-       "f": "2026-03-27"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "45585",
-   "titulo": "Cómo mandarlo todo a la mierda",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-28",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": 5.1,
-   "rt": null,
-   "duracion": "1 temporada, 6 episodios",
-   "sinopsis": "Un grupo de amigos se lanzan a la carretera sin rumbo fijado. El viaje no tiene destino, pero en ese trayecto puede que acaben encontrándose a sí mismos.",
-   "poster": "https://image.tmdb.org/t/p/w342/8GLjiInqDKL65aikTOIcOkdIzUN.jpg",
-   "reparto": [
-    {
-     "nombre": "Naira Lleó",
-     "foto": "https://image.tmdb.org/t/p/w185/i1QKyd85Zx8gxJ3V3Uq6zIxT1FQ.jpg"
-    },
-    {
-     "nombre": "Malva Vela",
-     "foto": "https://image.tmdb.org/t/p/w185/zqoL1xIk756l8ful8Z7Gwn1KfPt.jpg"
-    },
-    {
-     "nombre": "Nadia Al Saidi",
-     "foto": "https://image.tmdb.org/t/p/w185/nMCWCQOriQrlA0MCdS4TASwYUbM.jpg"
-    },
-    {
-     "nombre": "Óscar Ortuño",
-     "foto": "https://image.tmdb.org/t/p/w185/8tlvae8kVWkWWEMd2JE0HB1BwRl.jpg"
-    },
-    {
-     "nombre": "Gabriel Guevara",
-     "foto": "https://image.tmdb.org/t/p/w185/pviRYKEEmoPUfLYwP1VHJ6LQcRg.jpg"
-    },
-    {
-     "nombre": "Sergi Méndez",
-     "foto": "https://image.tmdb.org/t/p/w185/81oyFiJwGT5vv9hMeradOCvurPm.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2022-07-01"
+       "t": "El abismo te mira",
+       "f": "2024-04-18"
       },
       {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2022-07-01"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2022-07-01"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2022-07-01"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2022-07-01"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2022-07-01"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "168206",
-   "titulo": "El refugio",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-28",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia"
-   ],
-   "imdb": 3.5,
-   "rt": null,
-   "duracion": "1 h 25 min",
-   "sinopsis": "¿Qué sucedería si un temporal de nieve deja aisladas a un grupo de personas en un hotel de montaña durante un fin de semana navideño? Pues que, para bien o para mal, la locura está servida.",
-   "poster": "https://image.tmdb.org/t/p/w342/iC1CkyRwsurocvBouJgtMixYyUO.jpg",
-   "reparto": [
-    {
-     "nombre": "Loles León",
-     "foto": "https://image.tmdb.org/t/p/w185/tGzS0iV3K4fTGIiOb1UJRpMOL8u.jpg"
-    },
-    {
-     "nombre": "María Barranco",
-     "foto": "https://image.tmdb.org/t/p/w185/47iVJl6a8oOenab7LeYEnBO40xe.jpg"
-    },
-    {
-     "nombre": "Sara Sálamo",
-     "foto": "https://image.tmdb.org/t/p/w185/oFCyXMAZktpOpxnUyjPfLiWdE2i.jpg"
-    },
-    {
-     "nombre": "Mariam Hernández",
-     "foto": "https://image.tmdb.org/t/p/w185/dnajO4auqajU63IIqZcuZfxJ41e.jpg"
-    },
-    {
-     "nombre": "Antonio Dechent",
-     "foto": "https://image.tmdb.org/t/p/w185/3aZ2VQrsGmZl5QKlS5Z4kth5ch8.jpg"
-    },
-    {
-     "nombre": "Leo Harlem",
-     "foto": "https://image.tmdb.org/t/p/w185/nVlxRKjijyxLOslF8xCNGt20EBv.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=u4HkKHPV9Q8",
-   "temporadas_det": []
-  },
-  {
-   "id": "2699976",
-   "titulo": "Spy/Master",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-28",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Acción",
-    "Aventura"
-   ],
-   "imdb": 6.5,
-   "rt": null,
-   "duracion": "1 temporada, 6 episodios",
-   "sinopsis": "Durante el apogeo de la Guerra Fría, Victor Godeanu, la mano derecha y el asesor más cercano del dictador rumano Nicolae Ceaușescu, y agente secreto de la KGB, debe escapar de Rumania y Ceaușescu antes de que se descubra su tapadera. Con la ayuda de un agente encubierto de la Stasi y un prometedor agente de la CIA, Godeanu debe eludir a la KGB y a los espías de su propio país, plenamente consciente de que su deserción está poniendo a su familia en peligro de muerte.",
-   "poster": "https://image.tmdb.org/t/p/w342/A592TzF9GGjIlyopVc8Gj9NZqqX.jpg",
-   "reparto": [
-    {
-     "nombre": "Alec Secăreanu",
-     "foto": "https://image.tmdb.org/t/p/w185/faV10C9gsWfF7E5HwKoqymhbDPb.jpg"
-    },
-    {
-     "nombre": "Svenja Jung",
-     "foto": "https://image.tmdb.org/t/p/w185/j8x2jGFNf3gDDhIKqmrgAt4S6kH.jpg"
-    },
-    {
-     "nombre": "Parker Sawyers",
-     "foto": "https://image.tmdb.org/t/p/w185/9YonM2rlIEV9rwGbIcX6uB8bJZW.jpg"
-    },
-    {
-     "nombre": "Ana Ularu",
-     "foto": "https://image.tmdb.org/t/p/w185/ZIRcuu7SEhZXBUFH8W5Yfe1r27.jpg"
-    },
-    {
-     "nombre": "Aidan McArdle",
-     "foto": "https://image.tmdb.org/t/p/w185/u4WvfQQ89EgsRJCz4lKduO6avC7.jpg"
-    },
-    {
-     "nombre": "Nico Mirallegro",
-     "foto": "https://image.tmdb.org/t/p/w185/zcrGmKeabSpL5ftVwyRBCeBxjsF.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=uGE2W7PQk9o",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2023-05-19"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2023-05-19"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2023-05-26"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2023-06-02"
-      },
-      {
-       "n": 5,
-       "t": "El fabricante de bombas",
-       "f": "2023-06-09"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2023-06-16"
+       "n": 7,
+       "t": "Un minuto de ruido",
+       "f": "2024-04-18"
       }
      ]
     }
@@ -1075,33 +984,406 @@
    ]
   },
   {
-   "id": "11729543",
-   "titulo": "Roller Jam",
+   "id": "20873",
+   "titulo": "La pesca del oro:Bajo el hielo",
    "tipo": "s",
    "plataforma": "prime",
    "estado": "expiring",
    "fecha": "2026-12-28",
    "genero": "Reality",
    "generos": [
-    "Reality"
+    "Reality",
+    "Documental",
+    "Drama"
    ],
-   "imdb": 5.0,
+   "imdb": 5.4,
    "rt": null,
-   "duracion": "1 temporada, 6 episodios",
-   "sinopsis": "This first-of-its-kind competition series will feature America's best roller-skating teams dancing through the decades, as expert judges and pop culture icons decide which team is worthy to win Roller Jam and $150,000.",
-   "poster": "https://image.tmdb.org/t/p/w342/dd8HwYfVTILStTuLr1ivB5J9KV6.jpg",
+   "duracion": "3 temporadas, 18 episodios",
+   "sinopsis": "La pesca del oro: Bajo el hielo es una serie reality televisión, de los creadores de la captura más mortal,establecido en Nome, Alaska. A diferencia de la versión de verano, La pesca del oro, con los barcos y las cuestiones de mar picado, esta serie sigue dragas alojados en refugios temporales establecidos sobre los agujeros en el hielo.\n\n Los espectadores de La pesca del oro reconocerán varios miembros de la tripulación. La primera temporada se ajusta a las tripulaciones en el Lazy Gator, Shamrock y el Clark.",
+   "poster": "https://image.tmdb.org/t/p/w342/x3pdfX9Q6Zx4zUhMwcSA81rUc1o.jpg",
    "reparto": [
     {
-     "nombre": "Jordin Sparks",
-     "foto": "https://image.tmdb.org/t/p/w185/aScYc7I0vK0QmuXTr37N0nYtpbp.jpg"
+     "nombre": "Mike Rowe",
+     "foto": "https://image.tmdb.org/t/p/w185/rkNnugOmkMD1sXPCSQK1UZFAoWE.jpg"
     },
     {
-     "nombre": "Johnny Weir",
-     "foto": "https://image.tmdb.org/t/p/w185/kyYUpoQQmhzV8iYinK0hXmBFEWi.jpg"
+     "nombre": "Zeke Tenhoff",
+     "foto": "https://image.tmdb.org/t/p/w185/8OmiDRJfo5JNdjsJEHpgcgYR5CA.jpg"
     },
     {
-     "nombre": "Terrell Ferguson",
+     "nombre": "Emily Riedel",
+     "foto": "https://image.tmdb.org/t/p/w185/b50Oykc18RIVXzVxl1wzoEFwNvH.jpg"
+    },
+    {
+     "nombre": "Shawn Pomrenke",
+     "foto": "https://image.tmdb.org/t/p/w185/3DpeQUMLvBywWDnfTHo2bK4vU0y.jpg"
+    },
+    {
+     "nombre": "Steve Riedel",
+     "foto": "https://image.tmdb.org/t/p/w185/pvvevuZBm6Mikj0N9zjyCBCFNQe.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=Uo3eyPZYCIU",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "The Gold Don't Care",
+       "f": "2012-08-24"
+      },
+      {
+       "n": 2,
+       "t": "Smoke Under Ice",
+       "f": "2012-08-31"
+      },
+      {
+       "n": 3,
+       "t": "All for Naught",
+       "f": "2012-09-07"
+      },
+      {
+       "n": 4,
+       "t": "Fractures on the Mend",
+       "f": "2012-09-14"
+      },
+      {
+       "n": 5,
+       "t": "Leads to an End",
+       "f": "2012-09-21"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "eps": [
+      {
+       "n": 1,
+       "t": "We Are Gonna Be Golden",
+       "f": "2013-11-08"
+      },
+      {
+       "n": 2,
+       "t": "Dozers and Dragons",
+       "f": "2013-11-15"
+      },
+      {
+       "n": 3,
+       "t": "No Fuel To Burn",
+       "f": "2013-11-22"
+      },
+      {
+       "n": 4,
+       "t": "Waterfalls of Gold",
+       "f": "2013-11-29"
+      },
+      {
+       "n": 5,
+       "t": "The Thaw",
+       "f": "2013-12-06"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2014-08-22"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2014-08-29"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2014-09-05"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2014-09-12"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2014-09-19"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2014-09-26"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2014-10-03"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2014-10-10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5510",
+   "titulo": "Saw VIII",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-28",
+   "genero": "Terror",
+   "generos": [
+    "Terror",
+    "Misterio",
+    "Suspense"
+   ],
+   "imdb": 5.8,
+   "rt": 32,
+   "duracion": "1 h 40 min",
+   "sinopsis": "Están apareciendo cuerpos por la ciudad, cada uno con signos de un espantoso final. Conforme avanza la investigación, la evidencia apunta a un sospechoso: John Kramer, el hombre conocido como Jigsaw, que fue dado por muerto durante diez años.",
+   "poster": "https://image.tmdb.org/t/p/w342/90T0Cjx2yl6RaFhxas1eKnCphh5.jpg",
+   "reparto": [
+    {
+     "nombre": "Tobin Bell",
+     "foto": "https://image.tmdb.org/t/p/w185/wyyfG5Pml4G1Y3Aw873LIe32wsl.jpg"
+    },
+    {
+     "nombre": "Matt Passmore",
+     "foto": "https://image.tmdb.org/t/p/w185/wpEuBfFMvL6dAOFFQsZW2JtcYTj.jpg"
+    },
+    {
+     "nombre": "Callum Keith Rennie",
+     "foto": "https://image.tmdb.org/t/p/w185/zOeA4IR4xYde2VlDsHZy2SoPZkc.jpg"
+    },
+    {
+     "nombre": "Hannah Emily Anderson",
+     "foto": "https://image.tmdb.org/t/p/w185/fSyNGF4pZQj9Ne9IKv9kfimECzk.jpg"
+    },
+    {
+     "nombre": "Clé Bennett",
+     "foto": "https://image.tmdb.org/t/p/w185/1q3tnlfS56wuzjBDf9ahhG169aP.jpg"
+    },
+    {
+     "nombre": "Laura Vandervoort",
+     "foto": "https://image.tmdb.org/t/p/w185/y3geQGnFG8Sbr7smthUTa84fv9v.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=oiKjzFfX44Q",
+   "temporadas_det": []
+  },
+  {
+   "id": "24811912",
+   "titulo": "Banksters",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-28",
+   "genero": "Crimen",
+   "generos": [
+    "Crimen",
+    "Drama"
+   ],
+   "imdb": 5.2,
+   "rt": null,
+   "duracion": "1 temporada, 6 episodios",
+   "sinopsis": "Yusuf, un modélico aprendiz de banquero, es detenido en medio de un partido de fútbol. El cargo: seis atracos a bancos en el plazo de un año, con un botín total de más de un millón de euros. Se enfrenta a diez años de prisión, a menos que delate a sus cómplices y devuelva el dinero. Pero le han robado su parte y Yusuf permanece en silencio. ¿Quién le ha delatado, y solo a él?",
+   "poster": "https://image.tmdb.org/t/p/w342/1dEM6FwHhbm4eQRyi18RrsRAE4i.jpg",
+   "reparto": [
+    {
+     "nombre": "Eren M. Güvercin",
+     "foto": "https://image.tmdb.org/t/p/w185/9fc6NMguf4MJAvDrvXC4tKTDdiD.jpg"
+    },
+    {
+     "nombre": "Merlin Von Garnier",
+     "foto": "https://image.tmdb.org/t/p/w185/rBkMLk8mZiMdZ45ox36z8hSO8BG.jpg"
+    },
+    {
+     "nombre": "Michelangelo Fortuzzi",
+     "foto": "https://image.tmdb.org/t/p/w185/zGOM9MrlYQ7voQLXO0Ea7VdZ1ND.jpg"
+    },
+    {
+     "nombre": "Maria Dragus",
+     "foto": "https://image.tmdb.org/t/p/w185/4AiU1EdwWlNuxBbYV1qLxc09mv1.jpg"
+    },
+    {
+     "nombre": "Zoe Fürmann",
+     "foto": "https://image.tmdb.org/t/p/w185/eHRRFQOpxGpeQhaZQa1HW9u3FRj.jpg"
+    },
+    {
+     "nombre": "Anna Bardavelidze",
+     "foto": "https://image.tmdb.org/t/p/w185/upRaacEobYMHazc4Nt1xxTxg4ea.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Yusuf",
+       "f": "2026-02-20"
+      },
+      {
+       "n": 2,
+       "t": "Steven y Melanie",
+       "f": "2026-02-27"
+      },
+      {
+       "n": 3,
+       "t": "Malte",
+       "f": "2026-03-06"
+      },
+      {
+       "n": 4,
+       "t": "Cem",
+       "f": "2026-03-13"
+      },
+      {
+       "n": 5,
+       "t": "Charlotte",
+       "f": "2026-03-20"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2026-03-27"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2437141",
+   "titulo": "Bring Back Alice",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-28",
+   "genero": "Misterio",
+   "generos": [
+    "Misterio",
+    "Drama",
+    "Crimen"
+   ],
+   "imdb": 5.6,
+   "rt": null,
+   "duracion": "1 temporada, 6 episodios",
+   "sinopsis": "La influencer Alicja vuelve tras un año desaparecida en extrañas circunstancias. El regreso de la joven cambiará las vidas de sus amigos para siempre. Alicja conoce a un chico que dice que su hermana desapareció el mismo día que ella.",
+   "poster": "https://image.tmdb.org/t/p/w342/pJQisUYDWXmSrJUb7L47gop3vuF.jpg",
+   "reparto": [
+    {
+     "nombre": "Helena Englert",
+     "foto": "https://image.tmdb.org/t/p/w185/uWrr2Q89HwIpuIIINMGMDUzTH1L.jpg"
+    },
+    {
+     "nombre": "Sebastian Dela",
+     "foto": "https://image.tmdb.org/t/p/w185/9r5obFaEXWQDtmlsLTPe67K1aGX.jpg"
+    },
+    {
+     "nombre": "Bartłomiej Deklewa",
+     "foto": "https://image.tmdb.org/t/p/w185/46nH6x3vT1MnXXQ5Wxlsd3Pwtdg.jpg"
+    },
+    {
+     "nombre": "Katarzyna Gałązka",
+     "foto": "https://image.tmdb.org/t/p/w185/tCqLF94CMC8XudWZeus0krIkHwi.jpg"
+    },
+    {
+     "nombre": "Vitalik Havryla",
      "foto": null
+    },
+    {
+     "nombre": "Marcel Opaliński",
+     "foto": null
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=BUU-fqspnuM",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2023-04-14"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2023-04-14"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2023-04-21"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2023-04-28"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2023-05-05"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2023-05-12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5288190",
+   "titulo": "El Beso Adolescente",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-28",
+   "genero": "Drama",
+   "generos": [
+    "Drama"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 temporada, 8 episodios",
+   "sinopsis": "Una ola de asesinatos de jóvenes pone en duda la existencia de BA, un grupo revolucionario de adolescentes con poderes especiales, que buscan escapar de la monotonía de un futuro distópico y decadente.",
+   "poster": "https://image.tmdb.org/t/p/w342/gEmz8c9iDH261jiiCKVcVXT06D6.jpg",
+   "reparto": [
+    {
+     "nombre": "Benjamin Damini",
+     "foto": "https://image.tmdb.org/t/p/w185/tROXrq0P9FqcerCmTYkYJYsDdn8.jpg"
+    },
+    {
+     "nombre": "Pedro Goifman",
+     "foto": "https://image.tmdb.org/t/p/w185/sZohT8QhtZK8mRoKN8mFYBChjSl.jpg"
+    },
+    {
+     "nombre": "Giulia Del Bel",
+     "foto": "https://image.tmdb.org/t/p/w185/uWFMFYLaLJOKg6DvckJZJ3NCs4U.jpg"
+    },
+    {
+     "nombre": "Shaolin",
+     "foto": null
+    },
+    {
+     "nombre": "Milhem Cortaz",
+     "foto": "https://image.tmdb.org/t/p/w185/vA9hgFemy6JHxgjdbQW78xZyAnq.jpg"
+    },
+    {
+     "nombre": "Ingrid Gaigher",
+     "foto": "https://image.tmdb.org/t/p/w185/kFo5faGaMtF5Gh76kfhVkZiJMFH.jpg"
     }
    ],
    "trailer": null,
@@ -1112,32 +1394,465 @@
       {
        "n": 1,
        "t": "Episodio 1",
-       "f": "2024-10-10"
+       "f": "2023-10-19"
       },
       {
        "n": 2,
        "t": "Episodio 2",
-       "f": "2024-10-17"
+       "f": "2023-10-19"
       },
       {
        "n": 3,
        "t": "Episodio 3",
-       "f": "2024-10-24"
+       "f": "2023-10-19"
       },
       {
        "n": 4,
        "t": "Episodio 4",
-       "f": "2024-10-31"
+       "f": "2023-10-26"
       },
       {
        "n": 5,
        "t": "Episodio 5",
-       "f": "2024-11-07"
+       "f": "2023-10-26"
       },
       {
        "n": 6,
        "t": "Episodio 6",
-       "f": "2024-11-14"
+       "f": "2023-10-26"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2023-11-02"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2023-11-02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "168206",
+   "titulo": "El refugio",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-28",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia"
+   ],
+   "imdb": 3.5,
+   "rt": null,
+   "duracion": "1 h 25 min",
+   "sinopsis": "¿Qué sucedería si un temporal de nieve deja aisladas a un grupo de personas en un hotel de montaña durante un fin de semana navideño? Pues que, para bien o para mal, la locura está servida.",
+   "poster": "https://image.tmdb.org/t/p/w342/iC1CkyRwsurocvBouJgtMixYyUO.jpg",
+   "reparto": [
+    {
+     "nombre": "Loles León",
+     "foto": "https://image.tmdb.org/t/p/w185/tGzS0iV3K4fTGIiOb1UJRpMOL8u.jpg"
+    },
+    {
+     "nombre": "María Barranco",
+     "foto": "https://image.tmdb.org/t/p/w185/47iVJl6a8oOenab7LeYEnBO40xe.jpg"
+    },
+    {
+     "nombre": "Sara Sálamo",
+     "foto": "https://image.tmdb.org/t/p/w185/oFCyXMAZktpOpxnUyjPfLiWdE2i.jpg"
+    },
+    {
+     "nombre": "Mariam Hernández",
+     "foto": "https://image.tmdb.org/t/p/w185/dnajO4auqajU63IIqZcuZfxJ41e.jpg"
+    },
+    {
+     "nombre": "Antonio Dechent",
+     "foto": "https://image.tmdb.org/t/p/w185/3aZ2VQrsGmZl5QKlS5Z4kth5ch8.jpg"
+    },
+    {
+     "nombre": "Leo Harlem",
+     "foto": "https://image.tmdb.org/t/p/w185/nVlxRKjijyxLOslF8xCNGt20EBv.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=u4HkKHPV9Q8",
+   "temporadas_det": []
+  },
+  {
+   "id": "7866016",
+   "titulo": "Justice, USA",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-28",
+   "genero": "Documental",
+   "generos": [
+    "Documental",
+    "Crimen"
+   ],
+   "imdb": 5.0,
+   "rt": null,
+   "duracion": "1 temporada, 6 episodios",
+   "sinopsis": "Una visión de 360 grados del sistema de justicia penal.",
+   "poster": "https://image.tmdb.org/t/p/w342/p2U7LnhTydxKIFMx3wXVmajucSy.jpg",
+   "reparto": [],
+   "trailer": "https://www.youtube.com/watch?v=AaDMUimehlE",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2024-03-14"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2024-03-14"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2024-03-21"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2024-03-21"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2024-03-28"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2024-03-28"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "230388",
+   "titulo": "Boy",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-28",
+   "genero": "Drama",
+   "generos": [
+    "Drama"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "48 min",
+   "sinopsis": "BOY is a story that zooms in on an invisible member of society, an illegal Filipino cleaner. He has no name. He lives between seen and not seen, between his life with his boyfriend, an erotic dancer, and his role as lender of his family home. This will change when his boyfriend can audition for a dance company and one of his employer commits suicide.",
+   "poster": "https://image.tmdb.org/t/p/w342/5NrNNsBYneuR1yiCox15tFlxKng.jpg",
+   "reparto": [
+    {
+     "nombre": "Gerald Gonzales",
+     "foto": null
+    },
+    {
+     "nombre": "Bart Klever",
+     "foto": "https://image.tmdb.org/t/p/w185/yct6bi3Ro8kVAIogea2KlrLPeXj.jpg"
+    },
+    {
+     "nombre": "Arvin Quirante",
+     "foto": null
+    },
+    {
+     "nombre": "René van Zinnicq Bergmann",
+     "foto": "https://image.tmdb.org/t/p/w185/kCrCdqb4FuxgjdvvigJicQs74td.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "19826619",
+   "titulo": "Malditos",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-28",
+   "genero": "Crimen",
+   "generos": [
+    "Crimen",
+    "Drama"
+   ],
+   "imdb": 5.2,
+   "rt": null,
+   "duracion": "1 temporada, 7 episodios",
+   "sinopsis": "Ante una expulsión inminente, una matriarca gitana y sus hijos luchan por salvar su clan, mientras ocultan un oscuro secreto que podría destruirlos.",
+   "poster": "https://image.tmdb.org/t/p/w342/5erzJrE8lpoK7YMDSpqCcUv5FJv.jpg",
+   "reparto": [
+    {
+     "nombre": "Céline Sallette",
+     "foto": "https://image.tmdb.org/t/p/w185/naoGnttKfFKYfEbJcOcUKF2of41.jpg"
+    },
+    {
+     "nombre": "Damien Bonnard",
+     "foto": "https://image.tmdb.org/t/p/w185/jZLowoW3gGxKbrscwZintPBsQR5.jpg"
+    },
+    {
+     "nombre": "Pablo Cobo",
+     "foto": "https://image.tmdb.org/t/p/w185/6UZYU3owWmdwLWM2R8YG2T2kMa8.jpg"
+    },
+    {
+     "nombre": "Darren Muselet",
+     "foto": "https://image.tmdb.org/t/p/w185/n3cFlgTV8el8eQGO3IDJ0GhqjGf.jpg"
+    },
+    {
+     "nombre": "Raïka Hazanavicius",
+     "foto": "https://image.tmdb.org/t/p/w185/dCOXjzfLCiLznRSOAyN54XFri8X.jpg"
+    },
+    {
+     "nombre": "Jérôme Niel",
+     "foto": "https://image.tmdb.org/t/p/w185/2gCaopWoxvPaL3gyPkYyZnzAY9U.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=B-SpQfHRQio",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2025-05-02"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2025-05-09"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2025-05-16"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2025-05-23"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2025-05-30"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2025-06-06"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2025-06-13"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5286517",
+   "titulo": "为有暗香来",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-28",
+   "genero": "Drama",
+   "generos": [
+    "Drama"
+   ],
+   "imdb": 5.4,
+   "rt": null,
+   "duracion": "1 temporada, 30 episodios",
+   "sinopsis": "A hardworking young woman is transported into her favorite novel and must live the life of a character.",
+   "poster": "https://image.tmdb.org/t/p/w342/6CeWUzi6OSdu7lHyCyMQ0hngpeW.jpg",
+   "reparto": [
+    {
+     "nombre": "周也",
+     "foto": "https://image.tmdb.org/t/p/w185/alqSqe6RmhIkZ6eUcjDXS6QTJhS.jpg"
+    },
+    {
+     "nombre": "王星越",
+     "foto": "https://image.tmdb.org/t/p/w185/mi4dqtBt53fRpRWFTgCf9GHgOA7.jpg"
+    },
+    {
+     "nombre": "Peng Chuyue",
+     "foto": "https://image.tmdb.org/t/p/w185/q2sFfZZHdK2z8DhNd8ziVLpGSMZ.jpg"
+    },
+    {
+     "nombre": "张逸杰",
+     "foto": null
+    },
+    {
+     "nombre": "赵晴",
+     "foto": "https://image.tmdb.org/t/p/w185/ribX33OKeV7LLGo4N4aLW5a14Wc.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=EGSg16bcvvg",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2023-10-13"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2023-10-13"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2023-10-13"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2023-10-13"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2023-10-13"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2023-10-14"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2023-10-14"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2023-10-15"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2023-10-15"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2023-10-16"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2023-10-16"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2023-10-17"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2023-10-18"
+      },
+      {
+       "n": 14,
+       "t": "Episodio 14",
+       "f": "2023-10-18"
+      },
+      {
+       "n": 15,
+       "t": "Episodio 15",
+       "f": "2023-10-19"
+      },
+      {
+       "n": 16,
+       "t": "Episodio 16",
+       "f": "2023-10-20"
+      },
+      {
+       "n": 17,
+       "t": "Episodio 17",
+       "f": "2023-10-21"
+      },
+      {
+       "n": 18,
+       "t": "Episodio 18",
+       "f": "2023-10-22"
+      },
+      {
+       "n": 19,
+       "t": "Episodio 19",
+       "f": "2023-10-23"
+      },
+      {
+       "n": 20,
+       "t": "Episodio 20",
+       "f": "2023-10-23"
+      },
+      {
+       "n": 21,
+       "t": "Episodio 21",
+       "f": "2023-10-24"
+      },
+      {
+       "n": 22,
+       "t": "Episodio 22",
+       "f": "2023-10-25"
+      },
+      {
+       "n": 23,
+       "t": "Episodio 23",
+       "f": "2023-10-25"
+      },
+      {
+       "n": 24,
+       "t": "Episodio 24",
+       "f": "2023-10-26"
+      },
+      {
+       "n": 25,
+       "t": "Episodio 25",
+       "f": "2023-10-27"
+      },
+      {
+       "n": 26,
+       "t": "Episodio 26",
+       "f": "2023-10-28"
+      },
+      {
+       "n": 27,
+       "t": "Episodio 27",
+       "f": "2023-10-29"
+      },
+      {
+       "n": 28,
+       "t": "Episodio 28",
+       "f": "2023-10-31"
+      },
+      {
+       "n": 29,
+       "t": "Episodio 29",
+       "f": "2023-11-01"
+      },
+      {
+       "n": 30,
+       "t": "Episodio 30",
+       "f": "2023-11-01"
       }
      ]
     }
@@ -1651,441 +2366,6 @@
    ]
   },
   {
-   "id": "230388",
-   "titulo": "Boy",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-28",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "48 min",
-   "sinopsis": "BOY is a story that zooms in on an invisible member of society, an illegal Filipino cleaner. He has no name. He lives between seen and not seen, between his life with his boyfriend, an erotic dancer, and his role as lender of his family home. This will change when his boyfriend can audition for a dance company and one of his employer commits suicide.",
-   "poster": "https://image.tmdb.org/t/p/w342/5NrNNsBYneuR1yiCox15tFlxKng.jpg",
-   "reparto": [
-    {
-     "nombre": "Gerald Gonzales",
-     "foto": null
-    },
-    {
-     "nombre": "Bart Klever",
-     "foto": "https://image.tmdb.org/t/p/w185/yct6bi3Ro8kVAIogea2KlrLPeXj.jpg"
-    },
-    {
-     "nombre": "Arvin Quirante",
-     "foto": null
-    },
-    {
-     "nombre": "René van Zinnicq Bergmann",
-     "foto": "https://image.tmdb.org/t/p/w185/kCrCdqb4FuxgjdvvigJicQs74td.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "7866016",
-   "titulo": "Justice, USA",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-28",
-   "genero": "Documental",
-   "generos": [
-    "Documental",
-    "Crimen"
-   ],
-   "imdb": 5.0,
-   "rt": null,
-   "duracion": "1 temporada, 6 episodios",
-   "sinopsis": "Una visión de 360 grados del sistema de justicia penal.",
-   "poster": "https://image.tmdb.org/t/p/w342/p2U7LnhTydxKIFMx3wXVmajucSy.jpg",
-   "reparto": [],
-   "trailer": "https://www.youtube.com/watch?v=AaDMUimehlE",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2024-03-14"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2024-03-14"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2024-03-21"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2024-03-21"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2024-03-28"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2024-03-28"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "11253265",
-   "titulo": "Detener el robo",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-28",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": 6.0,
-   "rt": null,
-   "duracion": "1 h 29 min",
-   "sinopsis": "Un relato interno del desafío del presidente Trump a los resultados de las elecciones presidenciales de 2020 contado por ex empleados y personas designadas de la Casa Blanca, incluido el ex fiscal general William Barr, y funcionarios republicanos electos en Arizona y Georgia que resistieron la presión para cambiar los resultados de la votación. en sus estados.",
-   "poster": "https://image.tmdb.org/t/p/w342/x7p4AhZK0X2w43P3pPoyYvfMY3b.jpg",
-   "reparto": [
-    {
-     "nombre": "William Barr",
-     "foto": null
-    },
-    {
-     "nombre": "Marc Short",
-     "foto": "https://image.tmdb.org/t/p/w185/uKyUCyFqHXbu7QQV5pnJlYDvpLL.jpg"
-    },
-    {
-     "nombre": "Alyssa Farah Griffin",
-     "foto": null
-    },
-    {
-     "nombre": "Greg Jacob",
-     "foto": null
-    },
-    {
-     "nombre": "Clint Hickman",
-     "foto": null
-    },
-    {
-     "nombre": "Steve Gallardo",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=DYiPxpSBhRo",
-   "temporadas_det": []
-  },
-  {
-   "id": "19826619",
-   "titulo": "Malditos",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-28",
-   "genero": "Crimen",
-   "generos": [
-    "Crimen",
-    "Drama"
-   ],
-   "imdb": 5.2,
-   "rt": null,
-   "duracion": "1 temporada, 7 episodios",
-   "sinopsis": "Ante una expulsión inminente, una matriarca gitana y sus hijos luchan por salvar su clan, mientras ocultan un oscuro secreto que podría destruirlos.",
-   "poster": "https://image.tmdb.org/t/p/w342/5erzJrE8lpoK7YMDSpqCcUv5FJv.jpg",
-   "reparto": [
-    {
-     "nombre": "Céline Sallette",
-     "foto": "https://image.tmdb.org/t/p/w185/naoGnttKfFKYfEbJcOcUKF2of41.jpg"
-    },
-    {
-     "nombre": "Damien Bonnard",
-     "foto": "https://image.tmdb.org/t/p/w185/jZLowoW3gGxKbrscwZintPBsQR5.jpg"
-    },
-    {
-     "nombre": "Pablo Cobo",
-     "foto": "https://image.tmdb.org/t/p/w185/6UZYU3owWmdwLWM2R8YG2T2kMa8.jpg"
-    },
-    {
-     "nombre": "Darren Muselet",
-     "foto": "https://image.tmdb.org/t/p/w185/n3cFlgTV8el8eQGO3IDJ0GhqjGf.jpg"
-    },
-    {
-     "nombre": "Raïka Hazanavicius",
-     "foto": "https://image.tmdb.org/t/p/w185/dCOXjzfLCiLznRSOAyN54XFri8X.jpg"
-    },
-    {
-     "nombre": "Jérôme Niel",
-     "foto": "https://image.tmdb.org/t/p/w185/2gCaopWoxvPaL3gyPkYyZnzAY9U.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=B-SpQfHRQio",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2025-05-02"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2025-05-09"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2025-05-16"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2025-05-23"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2025-05-30"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2025-06-06"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2025-06-13"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "5288190",
-   "titulo": "El Beso Adolescente",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-28",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 temporada, 8 episodios",
-   "sinopsis": "Una ola de asesinatos de jóvenes pone en duda la existencia de BA, un grupo revolucionario de adolescentes con poderes especiales, que buscan escapar de la monotonía de un futuro distópico y decadente.",
-   "poster": "https://image.tmdb.org/t/p/w342/gEmz8c9iDH261jiiCKVcVXT06D6.jpg",
-   "reparto": [
-    {
-     "nombre": "Benjamin Damini",
-     "foto": "https://image.tmdb.org/t/p/w185/tROXrq0P9FqcerCmTYkYJYsDdn8.jpg"
-    },
-    {
-     "nombre": "Pedro Goifman",
-     "foto": "https://image.tmdb.org/t/p/w185/sZohT8QhtZK8mRoKN8mFYBChjSl.jpg"
-    },
-    {
-     "nombre": "Giulia Del Bel",
-     "foto": "https://image.tmdb.org/t/p/w185/uWFMFYLaLJOKg6DvckJZJ3NCs4U.jpg"
-    },
-    {
-     "nombre": "Shaolin",
-     "foto": null
-    },
-    {
-     "nombre": "Milhem Cortaz",
-     "foto": "https://image.tmdb.org/t/p/w185/vA9hgFemy6JHxgjdbQW78xZyAnq.jpg"
-    },
-    {
-     "nombre": "Ingrid Gaigher",
-     "foto": "https://image.tmdb.org/t/p/w185/kFo5faGaMtF5Gh76kfhVkZiJMFH.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2023-10-19"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2023-10-19"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2023-10-19"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2023-10-26"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2023-10-26"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2023-10-26"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2023-11-02"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2023-11-02"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "24337428",
-   "titulo": "Maintenant ou Jamais : FC Montfermeil",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-28",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 temporada, 5 episodios",
-   "sinopsis": "Follow the teen football players in the notorious Parisian suburb of Montfermeil in a critical season that will determine their future.",
-   "poster": "https://image.tmdb.org/t/p/w342/uVvIDX1usXitC1B6tNMZb6GXDcg.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2025-06-20"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2025-06-27"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2025-07-04"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2025-07-11"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2025-07-18"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "5510",
-   "titulo": "Saw VIII",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-28",
-   "genero": "Terror",
-   "generos": [
-    "Terror",
-    "Misterio",
-    "Suspense"
-   ],
-   "imdb": 5.8,
-   "rt": 32,
-   "duracion": "1 h 40 min",
-   "sinopsis": "Están apareciendo cuerpos por la ciudad, cada uno con signos de un espantoso final. Conforme avanza la investigación, la evidencia apunta a un sospechoso: John Kramer, el hombre conocido como Jigsaw, que fue dado por muerto durante diez años.",
-   "poster": "https://image.tmdb.org/t/p/w342/90T0Cjx2yl6RaFhxas1eKnCphh5.jpg",
-   "reparto": [
-    {
-     "nombre": "Tobin Bell",
-     "foto": "https://image.tmdb.org/t/p/w185/wyyfG5Pml4G1Y3Aw873LIe32wsl.jpg"
-    },
-    {
-     "nombre": "Matt Passmore",
-     "foto": "https://image.tmdb.org/t/p/w185/wpEuBfFMvL6dAOFFQsZW2JtcYTj.jpg"
-    },
-    {
-     "nombre": "Callum Keith Rennie",
-     "foto": "https://image.tmdb.org/t/p/w185/zOeA4IR4xYde2VlDsHZy2SoPZkc.jpg"
-    },
-    {
-     "nombre": "Hannah Emily Anderson",
-     "foto": "https://image.tmdb.org/t/p/w185/fSyNGF4pZQj9Ne9IKv9kfimECzk.jpg"
-    },
-    {
-     "nombre": "Clé Bennett",
-     "foto": "https://image.tmdb.org/t/p/w185/1q3tnlfS56wuzjBDf9ahhG169aP.jpg"
-    },
-    {
-     "nombre": "Laura Vandervoort",
-     "foto": "https://image.tmdb.org/t/p/w185/y3geQGnFG8Sbr7smthUTa84fv9v.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=oiKjzFfX44Q",
-   "temporadas_det": []
-  },
-  {
-   "id": "26522727",
-   "titulo": "Süsteemist väljas",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-28",
-   "genero": "Documental",
-   "generos": [
-    "Documental"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 29 min",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/tPjIGe9VfWz2KyYwQZOOFgvYoks.jpg",
-   "reparto": [],
-   "trailer": "https://www.youtube.com/watch?v=nA2b6JQQYrk",
-   "temporadas_det": []
-  },
-  {
    "id": "5144",
    "titulo": "The Head",
    "tipo": "s",
@@ -2238,391 +2518,33 @@
    ]
   },
   {
-   "id": "5286517",
-   "titulo": "为有暗香来",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-28",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": 5.4,
-   "rt": null,
-   "duracion": "1 temporada, 30 episodios",
-   "sinopsis": "A hardworking young woman is transported into her favorite novel and must live the life of a character.",
-   "poster": "https://image.tmdb.org/t/p/w342/6CeWUzi6OSdu7lHyCyMQ0hngpeW.jpg",
-   "reparto": [
-    {
-     "nombre": "周也",
-     "foto": "https://image.tmdb.org/t/p/w185/alqSqe6RmhIkZ6eUcjDXS6QTJhS.jpg"
-    },
-    {
-     "nombre": "王星越",
-     "foto": "https://image.tmdb.org/t/p/w185/mi4dqtBt53fRpRWFTgCf9GHgOA7.jpg"
-    },
-    {
-     "nombre": "Peng Chuyue",
-     "foto": "https://image.tmdb.org/t/p/w185/q2sFfZZHdK2z8DhNd8ziVLpGSMZ.jpg"
-    },
-    {
-     "nombre": "张逸杰",
-     "foto": null
-    },
-    {
-     "nombre": "赵晴",
-     "foto": "https://image.tmdb.org/t/p/w185/ribX33OKeV7LLGo4N4aLW5a14Wc.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=EGSg16bcvvg",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2023-10-13"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2023-10-13"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2023-10-13"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2023-10-13"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2023-10-13"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2023-10-14"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2023-10-14"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2023-10-15"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2023-10-15"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2023-10-16"
-      },
-      {
-       "n": 11,
-       "t": "Episodio 11",
-       "f": "2023-10-16"
-      },
-      {
-       "n": 12,
-       "t": "Episodio 12",
-       "f": "2023-10-17"
-      },
-      {
-       "n": 13,
-       "t": "Episodio 13",
-       "f": "2023-10-18"
-      },
-      {
-       "n": 14,
-       "t": "Episodio 14",
-       "f": "2023-10-18"
-      },
-      {
-       "n": 15,
-       "t": "Episodio 15",
-       "f": "2023-10-19"
-      },
-      {
-       "n": 16,
-       "t": "Episodio 16",
-       "f": "2023-10-20"
-      },
-      {
-       "n": 17,
-       "t": "Episodio 17",
-       "f": "2023-10-21"
-      },
-      {
-       "n": 18,
-       "t": "Episodio 18",
-       "f": "2023-10-22"
-      },
-      {
-       "n": 19,
-       "t": "Episodio 19",
-       "f": "2023-10-23"
-      },
-      {
-       "n": 20,
-       "t": "Episodio 20",
-       "f": "2023-10-23"
-      },
-      {
-       "n": 21,
-       "t": "Episodio 21",
-       "f": "2023-10-24"
-      },
-      {
-       "n": 22,
-       "t": "Episodio 22",
-       "f": "2023-10-25"
-      },
-      {
-       "n": 23,
-       "t": "Episodio 23",
-       "f": "2023-10-25"
-      },
-      {
-       "n": 24,
-       "t": "Episodio 24",
-       "f": "2023-10-26"
-      },
-      {
-       "n": 25,
-       "t": "Episodio 25",
-       "f": "2023-10-27"
-      },
-      {
-       "n": 26,
-       "t": "Episodio 26",
-       "f": "2023-10-28"
-      },
-      {
-       "n": 27,
-       "t": "Episodio 27",
-       "f": "2023-10-29"
-      },
-      {
-       "n": 28,
-       "t": "Episodio 28",
-       "f": "2023-10-31"
-      },
-      {
-       "n": 29,
-       "t": "Episodio 29",
-       "f": "2023-11-01"
-      },
-      {
-       "n": 30,
-       "t": "Episodio 30",
-       "f": "2023-11-01"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "20873",
-   "titulo": "La pesca del oro:Bajo el hielo",
+   "id": "11729543",
+   "titulo": "Roller Jam",
    "tipo": "s",
    "plataforma": "prime",
    "estado": "expiring",
    "fecha": "2026-12-28",
    "genero": "Reality",
    "generos": [
-    "Reality",
-    "Documental",
-    "Drama"
-   ],
-   "imdb": 5.4,
-   "rt": null,
-   "duracion": "3 temporadas, 18 episodios",
-   "sinopsis": "La pesca del oro: Bajo el hielo es una serie reality televisión, de los creadores de la captura más mortal,establecido en Nome, Alaska. A diferencia de la versión de verano, La pesca del oro, con los barcos y las cuestiones de mar picado, esta serie sigue dragas alojados en refugios temporales establecidos sobre los agujeros en el hielo.\n\n Los espectadores de La pesca del oro reconocerán varios miembros de la tripulación. La primera temporada se ajusta a las tripulaciones en el Lazy Gator, Shamrock y el Clark.",
-   "poster": "https://image.tmdb.org/t/p/w342/x3pdfX9Q6Zx4zUhMwcSA81rUc1o.jpg",
-   "reparto": [
-    {
-     "nombre": "Mike Rowe",
-     "foto": "https://image.tmdb.org/t/p/w185/rkNnugOmkMD1sXPCSQK1UZFAoWE.jpg"
-    },
-    {
-     "nombre": "Zeke Tenhoff",
-     "foto": "https://image.tmdb.org/t/p/w185/8OmiDRJfo5JNdjsJEHpgcgYR5CA.jpg"
-    },
-    {
-     "nombre": "Emily Riedel",
-     "foto": "https://image.tmdb.org/t/p/w185/b50Oykc18RIVXzVxl1wzoEFwNvH.jpg"
-    },
-    {
-     "nombre": "Shawn Pomrenke",
-     "foto": "https://image.tmdb.org/t/p/w185/3DpeQUMLvBywWDnfTHo2bK4vU0y.jpg"
-    },
-    {
-     "nombre": "Steve Riedel",
-     "foto": "https://image.tmdb.org/t/p/w185/pvvevuZBm6Mikj0N9zjyCBCFNQe.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Uo3eyPZYCIU",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "The Gold Don't Care",
-       "f": "2012-08-24"
-      },
-      {
-       "n": 2,
-       "t": "Smoke Under Ice",
-       "f": "2012-08-31"
-      },
-      {
-       "n": 3,
-       "t": "All for Naught",
-       "f": "2012-09-07"
-      },
-      {
-       "n": 4,
-       "t": "Fractures on the Mend",
-       "f": "2012-09-14"
-      },
-      {
-       "n": 5,
-       "t": "Leads to an End",
-       "f": "2012-09-21"
-      }
-     ]
-    },
-    {
-     "n": 2,
-     "eps": [
-      {
-       "n": 1,
-       "t": "We Are Gonna Be Golden",
-       "f": "2013-11-08"
-      },
-      {
-       "n": 2,
-       "t": "Dozers and Dragons",
-       "f": "2013-11-15"
-      },
-      {
-       "n": 3,
-       "t": "No Fuel To Burn",
-       "f": "2013-11-22"
-      },
-      {
-       "n": 4,
-       "t": "Waterfalls of Gold",
-       "f": "2013-11-29"
-      },
-      {
-       "n": 5,
-       "t": "The Thaw",
-       "f": "2013-12-06"
-      }
-     ]
-    },
-    {
-     "n": 3,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2014-08-22"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2014-08-29"
-      },
-      {
-       "n": 3,
-       "t": "Episodio 3",
-       "f": "2014-09-05"
-      },
-      {
-       "n": 4,
-       "t": "Episodio 4",
-       "f": "2014-09-12"
-      },
-      {
-       "n": 5,
-       "t": "Episodio 5",
-       "f": "2014-09-19"
-      },
-      {
-       "n": 6,
-       "t": "Episodio 6",
-       "f": "2014-09-26"
-      },
-      {
-       "n": 7,
-       "t": "Episodio 7",
-       "f": "2014-10-03"
-      },
-      {
-       "n": 8,
-       "t": "Episodio 8",
-       "f": "2014-10-10"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "8847087",
-   "titulo": "Los dos lados del puente",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-28",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
+    "Reality"
    ],
    "imdb": 5.0,
    "rt": null,
-   "duracion": "1 temporada, 7 episodios",
-   "sinopsis": "Tras la muerte de su amigo Ícaro, el aspirante a rapero Malu no cree que este adolescente transgénero se suicidase y decide investigar. Serie que muestra las diferencias sociales y culturales entre jóvenes de la periferia y los del centro de las grandes ciudades, además de los retos a los que se enfrentan en las batallas poéticas, incluyendo el trap y el rap en São Paulo.",
-   "poster": "https://image.tmdb.org/t/p/w342/aD6v32kvszf8Gvjq2QYeL6cF74O.jpg",
+   "duracion": "1 temporada, 6 episodios",
+   "sinopsis": "This first-of-its-kind competition series will feature America's best roller-skating teams dancing through the decades, as expert judges and pop culture icons decide which team is worthy to win Roller Jam and $150,000.",
+   "poster": "https://image.tmdb.org/t/p/w342/dd8HwYfVTILStTuLr1ivB5J9KV6.jpg",
    "reparto": [
     {
-     "nombre": "Gabz",
-     "foto": "https://image.tmdb.org/t/p/w185/ryuAfiHreLdp5WjXrwYGBMfGOzl.jpg"
+     "nombre": "Jordin Sparks",
+     "foto": "https://image.tmdb.org/t/p/w185/aScYc7I0vK0QmuXTr37N0nYtpbp.jpg"
     },
     {
-     "nombre": "Victor Liam",
-     "foto": "https://image.tmdb.org/t/p/w185/zbQwwWRK6zV6ykKN55DD5LgiQUz.jpg"
+     "nombre": "Johnny Weir",
+     "foto": "https://image.tmdb.org/t/p/w185/kyYUpoQQmhzV8iYinK0hXmBFEWi.jpg"
     },
     {
-     "nombre": "João Guilherme Ávila",
-     "foto": "https://image.tmdb.org/t/p/w185/nqdbtum0AgOflNV4JTZsWem89ZB.jpg"
-    },
-    {
-     "nombre": "Esther Tinman",
-     "foto": "https://image.tmdb.org/t/p/w185/dbgoCLlFqGWm3AedUdhKCzDHXd5.jpg"
-    },
-    {
-     "nombre": "Nina Tomsic",
-     "foto": "https://image.tmdb.org/t/p/w185/cMq7WNTQwMpsxgtHTxggGbe90A2.jpg"
-    },
-    {
-     "nombre": "Manu Morelli",
-     "foto": "https://image.tmdb.org/t/p/w185/1KTnIoPxV2cz5W0U9BfOc8Kk7jR.jpg"
+     "nombre": "Terrell Ferguson",
+     "foto": null
     }
    ],
    "trailer": null,
@@ -2632,38 +2554,116 @@
      "eps": [
       {
        "n": 1,
-       "t": "Perro azul",
-       "f": "2024-04-04"
+       "t": "Episodio 1",
+       "f": "2024-10-10"
       },
       {
        "n": 2,
-       "t": "El monstruo es inocente",
-       "f": "2024-04-04"
+       "t": "Episodio 2",
+       "f": "2024-10-17"
       },
       {
        "n": 3,
-       "t": "Cuerpos extraños",
-       "f": "2024-04-04"
+       "t": "Episodio 3",
+       "f": "2024-10-24"
       },
       {
        "n": 4,
-       "t": "Disforia",
-       "f": "2024-04-11"
+       "t": "Episodio 4",
+       "f": "2024-10-31"
       },
       {
        "n": 5,
-       "t": "Cuando todos los accidentes ocurren",
-       "f": "2024-04-11"
+       "t": "Episodio 5",
+       "f": "2024-11-07"
       },
       {
        "n": 6,
-       "t": "El abismo te mira",
-       "f": "2024-04-18"
+       "t": "Episodio 6",
+       "f": "2024-11-14"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2699976",
+   "titulo": "Spy/Master",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-28",
+   "genero": "Drama",
+   "generos": [
+    "Drama",
+    "Acción",
+    "Aventura"
+   ],
+   "imdb": 6.5,
+   "rt": null,
+   "duracion": "1 temporada, 6 episodios",
+   "sinopsis": "Durante el apogeo de la Guerra Fría, Victor Godeanu, la mano derecha y el asesor más cercano del dictador rumano Nicolae Ceaușescu, y agente secreto de la KGB, debe escapar de Rumania y Ceaușescu antes de que se descubra su tapadera. Con la ayuda de un agente encubierto de la Stasi y un prometedor agente de la CIA, Godeanu debe eludir a la KGB y a los espías de su propio país, plenamente consciente de que su deserción está poniendo a su familia en peligro de muerte.",
+   "poster": "https://image.tmdb.org/t/p/w342/A592TzF9GGjIlyopVc8Gj9NZqqX.jpg",
+   "reparto": [
+    {
+     "nombre": "Alec Secăreanu",
+     "foto": "https://image.tmdb.org/t/p/w185/faV10C9gsWfF7E5HwKoqymhbDPb.jpg"
+    },
+    {
+     "nombre": "Svenja Jung",
+     "foto": "https://image.tmdb.org/t/p/w185/j8x2jGFNf3gDDhIKqmrgAt4S6kH.jpg"
+    },
+    {
+     "nombre": "Parker Sawyers",
+     "foto": "https://image.tmdb.org/t/p/w185/9YonM2rlIEV9rwGbIcX6uB8bJZW.jpg"
+    },
+    {
+     "nombre": "Ana Ularu",
+     "foto": "https://image.tmdb.org/t/p/w185/ZIRcuu7SEhZXBUFH8W5Yfe1r27.jpg"
+    },
+    {
+     "nombre": "Aidan McArdle",
+     "foto": "https://image.tmdb.org/t/p/w185/u4WvfQQ89EgsRJCz4lKduO6avC7.jpg"
+    },
+    {
+     "nombre": "Nico Mirallegro",
+     "foto": "https://image.tmdb.org/t/p/w185/zcrGmKeabSpL5ftVwyRBCeBxjsF.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=uGE2W7PQk9o",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2023-05-19"
       },
       {
-       "n": 7,
-       "t": "Un minuto de ruido",
-       "f": "2024-04-18"
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2023-05-19"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2023-05-26"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2023-06-02"
+      },
+      {
+       "n": 5,
+       "t": "El fabricante de bombas",
+       "f": "2023-06-09"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2023-06-16"
       }
      ]
     }
@@ -2798,7 +2798,53 @@
     }
    ],
    "trailer": null,
-   "temporadas_det": []
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "El olvido al estilo Jalisco",
+       "f": "2023-03-02"
+      },
+      {
+       "n": 2,
+       "t": "EL Rey",
+       "f": "2023-03-02"
+      },
+      {
+       "n": 3,
+       "t": "Si nos dejan",
+       "f": "2023-03-02"
+      },
+      {
+       "n": 4,
+       "t": "Así será",
+       "f": "2023-03-09"
+      },
+      {
+       "n": 5,
+       "t": "Sabes una cosa",
+       "f": "2023-03-16"
+      },
+      {
+       "n": 6,
+       "t": "Vámonos",
+       "f": "2023-03-23"
+      },
+      {
+       "n": 7,
+       "t": "Se Me Olvidó Otra Vez",
+       "f": "2023-03-30"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2023-04-06"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "2437141",
@@ -3079,7 +3125,143 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=7eQxAzhgA08",
-   "temporadas_det": []
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Cuando parecía que había llegado el momento",
+       "f": "2024-03-10"
+      },
+      {
+       "n": 2,
+       "t": "El tiovivo de los recuerdos",
+       "f": "2024-03-10"
+      },
+      {
+       "n": 3,
+       "t": "Aella le queda bien, pero a mí no",
+       "f": "2024-03-10"
+      },
+      {
+       "n": 4,
+       "t": "Gánate tus propios méritos",
+       "f": "2024-03-17"
+      },
+      {
+       "n": 5,
+       "t": "Se rumorea que Red está buenísima",
+       "f": "2024-03-17"
+      },
+      {
+       "n": 6,
+       "t": "Como en casa de los Ho, en ningún sitio",
+       "f": "2024-03-17"
+      },
+      {
+       "n": 7,
+       "t": "El novio de Vivian lo va a hacer",
+       "f": "2024-03-24"
+      },
+      {
+       "n": 8,
+       "t": "Piernas abiertas, corazones abiertos",
+       "f": "2024-03-24"
+      },
+      {
+       "n": 9,
+       "t": "Las citas a ciegas y las entrevistas son iguales",
+       "f": "2024-03-24"
+      },
+      {
+       "n": 10,
+       "t": "Chihming Chou, el omnipresente",
+       "f": "2024-03-31"
+      },
+      {
+       "n": 11,
+       "t": "¿Adiós o me alegro de verte?",
+       "f": "2024-03-31"
+      },
+      {
+       "n": 12,
+       "t": "El mundo de una influencer es voluble",
+       "f": "2024-03-31"
+      },
+      {
+       "n": 13,
+       "t": "¿Qué pasa con mi final feliz?",
+       "f": "2024-03-31"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2026-01-04"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2026-01-04"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2026-01-11"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2026-01-11"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2026-01-18"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2026-01-18"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2026-01-25"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2026-01-25"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2026-02-01"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2026-02-01"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2026-02-08"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2026-02-08"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "7866016",
@@ -3255,7 +3437,88 @@
     }
    ],
    "trailer": null,
-   "temporadas_det": []
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2021-09-29"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2021-10-06"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2021-10-13"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2021-10-20"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2021-10-27"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2021-11-03"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2023-04-08"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2023-04-15"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2023-04-22"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2023-05-20"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2023-05-27"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2023-06-03"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2023-06-10"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2023-06-17"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "5286517",
@@ -3473,7 +3736,43 @@
    "poster": "https://image.tmdb.org/t/p/w342/7X51Yu0h9ES0WGxeydLracNiAcI.jpg",
    "reparto": [],
    "trailer": null,
-   "temporadas_det": []
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2024-09-04"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2024-09-11"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2024-09-18"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2024-09-25"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2024-10-02"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2024-10-09"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "10265903",
@@ -3506,7 +3805,53 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=gABQeNeZQ9w",
-   "temporadas_det": []
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2024-11-21"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2024-11-21"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2024-11-21"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2024-11-21"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2024-11-21"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2024-11-21"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2024-11-21"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2024-11-21"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "11729543",
@@ -3712,236 +4057,88 @@
    "temporadas_det": []
   },
   {
-   "id": "27897608",
-   "titulo": "NFL Netflix Gameday: Thanksgiving Eve, Packers vs. Rams",
+   "id": "3844",
+   "titulo": "Campo de sueños",
    "tipo": "p",
    "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-25",
-   "genero": "Familia",
+   "estado": "expiring",
+   "fecha": "2026-12-28",
+   "genero": "Drama",
    "generos": [
-    "Familia"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "6 h 19 min",
-   "sinopsis": "The Packers sleigh into Bear country for a holiday tilt to kick off the festivities, then we jingle all the way to Denver for Bills vs. Broncos.",
-   "poster": "https://image.tmdb.org/t/p/w342/2lbMJUln8u3z3CBBkmVxZ9Eh7u6.jpg",
-   "reparto": [],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
-   "id": "97930",
-   "titulo": "Angel 3",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-25",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Suspense",
-    "Crimen"
-   ],
-   "imdb": 5.0,
-   "rt": null,
-   "duracion": "1 h 39 min",
-   "sinopsis": "Angel trabaja como fotógrafa en Nueva York y ha abandonado la prostitución, pero sin olvidar a las que siguen llevando esa vida. Mientras cubre la inauguración de una galería de arte, y al revelar las fotos, en el fondo de una de ellas, ve un rostro familiar, un rostro que la persigue desde niña: su madre. Determinada a encontrar a su madre y resolver los enigmas de su pasado. Angel vuelve a Los Ángeles.",
-   "poster": "https://image.tmdb.org/t/p/w342/g5H5CVyfQIMBJCK0UaVog3fapmn.jpg",
-   "reparto": [
-    {
-     "nombre": "Mitzi Kapture",
-     "foto": "https://image.tmdb.org/t/p/w185/z87pkD0cqV4YMXD6947BFWVQRVk.jpg"
-    },
-    {
-     "nombre": "Maud Adams",
-     "foto": "https://image.tmdb.org/t/p/w185/iJMwjbngYgfh4LELSV8HPI9QeJT.jpg"
-    },
-    {
-     "nombre": "Mark Blankfield",
-     "foto": "https://image.tmdb.org/t/p/w185/2yHHfAixG6CafuKMy3MgpqS2pL2.jpg"
-    },
-    {
-     "nombre": "Kin Shriner",
-     "foto": "https://image.tmdb.org/t/p/w185/qWnX1bbfl3J9ahqRZZwvPHokMDq.jpg"
-    },
-    {
-     "nombre": "Tawny Fere",
-     "foto": "https://image.tmdb.org/t/p/w185/xRmweWcl6fAgLRqd5YuGVoRD8Y8.jpg"
-    },
-    {
-     "nombre": "Emile Beaucard",
-     "foto": null
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=1srI81AKdp4",
-   "temporadas_det": []
-  },
-  {
-   "id": "36771",
-   "titulo": "Hombres de acero",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-25",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
     "Drama",
-    "Suspense",
-    "Bélica"
+    "Fantasía"
    ],
-   "imdb": 5.5,
-   "rt": null,
-   "duracion": "1 h 43 min",
-   "sinopsis": "Nick Gunar (Dolph Lundgren) lidera un grupo de mercenarios internacionales en su camino a una isla de los mares del sur. Su misión es obtener los derechos sobre un excepcional tesoro que se encuentra en la isla. A Nick no le hace ninguna gracia el trabajo, pero lo hace porque necesita el dinero que le ofrece la importante corporación que lo ha ideado todo. Una vez en la isla, Nick y los mercenarios deberán presionar a los nativos que la habitan, para que la abandonen y para que les cedan sus valiosos recursos minerales. Para su sorpresa, el pueblo tiene un fuerte espíritu de lucha, y se niegan a dejar lo que les pertenece. Nick se identifica con los nativos...",
-   "poster": "https://image.tmdb.org/t/p/w342/rrwG9foUMulWBI2Nk7s6Bcgwfim.jpg",
+   "imdb": 7.4,
+   "rt": 87,
+   "duracion": "1 h 46 min",
+   "sinopsis": "Un granjero de Iowa (Kevin Costner), casado y con una hija, tiene un día una experiencia sobrenatural: una misteriosa voz le ordena construir en sus tierras de cultivo un campo de béisbol para que las viejas glorias de ese deporte bajen del cielo y vuelvan a jugar...",
+   "poster": "https://image.tmdb.org/t/p/w342/lVjjHrlx7ohGRiMdAkvq3F8Q0uh.jpg",
    "reparto": [
     {
-     "nombre": "Dolph Lundgren",
-     "foto": "https://image.tmdb.org/t/p/w185/fB1tOws6Gav0xE8LYlELEb82hJt.jpg"
+     "nombre": "Kevin Costner",
+     "foto": "https://image.tmdb.org/t/p/w185/bykmxJHLfbFM3NT05RZXhx8YTzF.jpg"
     },
     {
-     "nombre": "Charlotte Lewis",
-     "foto": "https://image.tmdb.org/t/p/w185/17nWvGDfg4lJmtMR2WdhsDwnuUb.jpg"
+     "nombre": "Amy Madigan",
+     "foto": "https://image.tmdb.org/t/p/w185/xgtQOuPAmQZXWUO2PXetNpXm08A.jpg"
     },
     {
-     "nombre": "BD Wong",
-     "foto": "https://image.tmdb.org/t/p/w185/w7Hs9m6ocS2qlibvrLOvmyCKbAN.jpg"
+     "nombre": "Gaby Hoffmann",
+     "foto": "https://image.tmdb.org/t/p/w185/bMdxuHqCJkf4dAFKleYRs2GXDN9.jpg"
     },
     {
-     "nombre": "Tim Guinee",
-     "foto": "https://image.tmdb.org/t/p/w185/4ceLJK0hD8DhRBARGxfodluK8Bh.jpg"
+     "nombre": "Ray Liotta",
+     "foto": "https://image.tmdb.org/t/p/w185/ve9sB0o1MYTaL2SXEisVW2RMkD5.jpg"
     },
     {
-     "nombre": "Catherine Bell",
-     "foto": "https://image.tmdb.org/t/p/w185/hziXYpU5nDWUAdoPZy6spHBH2pf.jpg"
+     "nombre": "Timothy Busfield",
+     "foto": "https://image.tmdb.org/t/p/w185/r2VQ4Ar1WCISJoTqOOcO3HEgN4p.jpg"
     },
     {
-     "nombre": "Trevor Goddard",
-     "foto": "https://image.tmdb.org/t/p/w185/hQvYSwjP8beKIKyAf2N5OlPkW7Q.jpg"
+     "nombre": "James Earl Jones",
+     "foto": "https://image.tmdb.org/t/p/w185/sgc8yxYr8ecNn1TXjWXWx3wmUYA.jpg"
     }
    ],
-   "trailer": null,
+   "trailer": "https://www.youtube.com/watch?v=-jUOGhUqGdk",
    "temporadas_det": []
   },
   {
-   "id": "24973769",
-   "titulo": "Su propio infierno",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-25",
-   "genero": "Terror",
-   "generos": [
-    "Terror",
-    "Suspense",
-    "Ciencia ficción"
-   ],
-   "imdb": 4.7,
-   "rt": 40,
-   "duracion": "1 h 50 min",
-   "sinopsis": "Cuando una misteriosa niebla envuelve una metrópolis futurista, liberando a una presencia esquiva y letal, una atormentada joven se lanza a la búsqueda de su padre. Su búsqueda se cruza con la de un soldado estadounidense inmerso en una angustiosa odisea para rescatar a su hija del infierno.",
-   "poster": "https://image.tmdb.org/t/p/w342/esXMZXygfz2x0rs0TfUak6LEuzD.jpg",
-   "reparto": [
-    {
-     "nombre": "Sophie Thatcher",
-     "foto": "https://image.tmdb.org/t/p/w185/sDE5TVGjVXbjLZWez9Qh7nSv01u.jpg"
-    },
-    {
-     "nombre": "Charles Melton",
-     "foto": "https://image.tmdb.org/t/p/w185/sxWslNRZdiBcPgwdVqoj7nSclr6.jpg"
-    },
-    {
-     "nombre": "Havana Rose Liu",
-     "foto": "https://image.tmdb.org/t/p/w185/lqdialbfdj5l4KYMSlL4aausMaV.jpg"
-    },
-    {
-     "nombre": "Kristine Froseth",
-     "foto": "https://image.tmdb.org/t/p/w185/plgE7OleHgqZrdazFzbkv18UsRN.jpg"
-    },
-    {
-     "nombre": "Shioli Kutsuna",
-     "foto": "https://image.tmdb.org/t/p/w185/5EdMbcRIemzLszjEr36Ic0Obmdb.jpg"
-    },
-    {
-     "nombre": "山田 葵",
-     "foto": "https://image.tmdb.org/t/p/w185/4VJzAyq9gZxUxdzk0u8bNwGkhDS.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=C7E-0t1TfzM",
-   "temporadas_det": []
-  },
-  {
-   "id": "24600831",
-   "titulo": "Vanishing Goats",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-25",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 25 min",
-   "sinopsis": "Nada va bien en la vida de Elise: atrapada en una relación tóxica, se ve obligada a asumir el papel de directora tras la repentina muerte del famoso Groutchov, a quien asistía. Un extraño síntoma, el trastorno de pánico, la abruma. Elise intenta mostrarse valiente, pero su relación con el mundo ha cambiado por completo. ¿Podría ser esta una oportunidad para ver la vida de otra manera?",
-   "poster": "https://image.tmdb.org/t/p/w342/jUqVCXGWjSOTsY0WSXxlzNOobqS.jpg",
-   "reparto": [
-    {
-     "nombre": "Marie Rémond",
-     "foto": "https://image.tmdb.org/t/p/w185/hxcEAQYZz4gMqKmOzXJ36UiS4i3.jpg"
-    },
-    {
-     "nombre": "Yannick Choirat",
-     "foto": "https://image.tmdb.org/t/p/w185/e731ITPWEOjD1xY4TH6VvO8qY7v.jpg"
-    },
-    {
-     "nombre": "Olivia Côte",
-     "foto": "https://image.tmdb.org/t/p/w185/1ZOrkqlyDsGDUDEvbrSfU4Gx5iB.jpg"
-    },
-    {
-     "nombre": "Lolita Chammah",
-     "foto": "https://image.tmdb.org/t/p/w185/1A8NamRmw1DHRRIqkioenRDDouf.jpg"
-    },
-    {
-     "nombre": "José Garcia",
-     "foto": "https://image.tmdb.org/t/p/w185/ml8JHunZl2TCBrcaseqtiEfpykm.jpg"
-    },
-    {
-     "nombre": "Gustave Kervern",
-     "foto": "https://image.tmdb.org/t/p/w185/cRbHFJJ5yAWUbENYhcLDmnCZUHX.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=DfoW6EU_t7k",
-   "temporadas_det": []
-  },
-  {
-   "id": "28709892",
-   "titulo": "Love Is Blind: South Africa",
+   "id": "13158",
+   "titulo": "La pesca del oro",
    "tipo": "s",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-25",
-   "genero": "Reality",
+   "plataforma": "hbo",
+   "estado": "expiring",
+   "fecha": "2026-12-28",
+   "genero": "Documental",
    "generos": [
+    "Documental",
     "Reality"
    ],
-   "imdb": null,
+   "imdb": 5.9,
    "rt": null,
-   "duracion": "1 temporada, 10 episodios",
-   "sinopsis": "Love triangles, second thoughts and side-eyes, yoh! South African singles take on this dating experiment where pod feelings get messy way before the vows.",
-   "poster": "https://image.tmdb.org/t/p/w342/5vxweLB8xLb6QaQ2IUgH48gXOD4.jpg",
+   "duracion": "19 temporadas, 201 episodios",
+   "sinopsis": "Cada verano, cuando se produce el deshielo, un grupo de \"cazafortunas\" busca oro en las profundidades de uno de los lugares más peligrosos del planeta: el Mar de Bering. 'La Pesca del Oro', acompaña a algunos intrépidos, y en ocasiones temerarios y excéntricos personajes en su imparable búsqueda de la fortuna en las aguas de este amenazador océano.",
+   "poster": "https://image.tmdb.org/t/p/w342/jrMvJCbdBEA6UphJhL4kgtmY5Pw.jpg",
    "reparto": [
     {
-     "nombre": "Dineo Langa",
-     "foto": "https://image.tmdb.org/t/p/w185/aIREv0VaEWWtYUQzJUlafC0H3Fl.jpg"
+     "nombre": "Shawn Pomrenke",
+     "foto": "https://image.tmdb.org/t/p/w185/3DpeQUMLvBywWDnfTHo2bK4vU0y.jpg"
     },
     {
-     "nombre": "Solo Langa",
-     "foto": null
+     "nombre": "Vernon Adkison",
+     "foto": "https://image.tmdb.org/t/p/w185/mK7MFmb6EOfvax5sR1p3uOceMVb.jpg"
+    },
+    {
+     "nombre": "Zeke Tenhoff",
+     "foto": "https://image.tmdb.org/t/p/w185/8OmiDRJfo5JNdjsJEHpgcgYR5CA.jpg"
+    },
+    {
+     "nombre": "Kris Kelly",
+     "foto": "https://image.tmdb.org/t/p/w185/pH6aerkqblBCLvHXzJLZKbhTgCt.jpg"
+    },
+    {
+     "nombre": "Mike Rowe",
+     "foto": "https://image.tmdb.org/t/p/w185/rkNnugOmkMD1sXPCSQK1UZFAoWE.jpg"
     }
    ],
    "trailer": null,
@@ -3952,353 +4149,1120 @@
       {
        "n": 1,
        "t": "Episodio 1",
-       "f": "2026-12-04"
+       "f": "2012-01-27"
       },
       {
        "n": 2,
        "t": "Episodio 2",
-       "f": "2026-12-04"
+       "f": "2012-02-03"
       },
       {
        "n": 3,
        "t": "Episodio 3",
-       "f": "2026-12-04"
+       "f": "2012-02-10"
       },
       {
        "n": 4,
        "t": "Episodio 4",
-       "f": "2026-12-04"
+       "f": "2012-02-17"
       },
       {
        "n": 5,
        "t": "Episodio 5",
-       "f": "2026-12-04"
+       "f": "2012-02-24"
       },
       {
        "n": 6,
        "t": "Episodio 6",
-       "f": "2026-12-04"
+       "f": "2012-03-02"
       },
       {
        "n": 7,
        "t": "Episodio 7",
-       "f": "2026-12-11"
+       "f": "2012-03-09"
       },
       {
        "n": 8,
        "t": "Episodio 8",
-       "f": "2026-12-11"
-      },
-      {
-       "n": 9,
-       "t": "Episodio 9",
-       "f": "2026-12-18"
-      },
-      {
-       "n": 10,
-       "t": "Episodio 10",
-       "f": "2026-12-26"
+       "f": "2012-03-16"
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "28737758",
-   "titulo": "Trampa de seducción",
-   "tipo": "s",
-   "plataforma": "netflix",
-   "estado": "new",
-   "fecha": "2026-12-25",
-   "genero": "Reality",
-   "generos": [
-    "Reality"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 temporada, 5 episodios",
-   "sinopsis": "Amor verdadero, devaneos, estafas amorosas, clubs de alterne… Seis famosos son víctimas de timos románticos simultáneos que se entreveran y cobran tintes inesperados.",
-   "poster": "https://image.tmdb.org/t/p/w342/vhH8lY3BTCt8r4QhsfIZSmGIct2.jpg",
-   "reparto": [
-    {
-     "nombre": "川島明",
-     "foto": "https://image.tmdb.org/t/p/w185/8HErL23nWKXKBRnCHHNaNMxcNCN.jpg"
     },
     {
-     "nombre": "ano",
-     "foto": "https://image.tmdb.org/t/p/w185/7FS98utkE1kfnejc9I8OlVCDKGB.jpg"
-    },
-    {
-     "nombre": "せいや",
-     "foto": "https://image.tmdb.org/t/p/w185/hy2yTN1zS1JPUludFozXtDGEBcv.jpg"
-    },
-    {
-     "nombre": "野呂佳代",
-     "foto": "https://image.tmdb.org/t/p/w185/7yVoln6lLAidsVKS02LKjiAoCed.jpg"
-    },
-    {
-     "nombre": "屋敷裕政",
-     "foto": null
-    },
-    {
-     "nombre": "お見送り芸人しんいち",
-     "foto": "https://image.tmdb.org/t/p/w185/i32lFb3XU74k4Onc1lWlE781bKM.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
+     "n": 2,
      "eps": [
       {
        "n": 1,
        "t": "Episodio 1",
-       "f": "2026-12-01"
+       "f": "2013-01-04"
       },
       {
        "n": 2,
        "t": "Episodio 2",
-       "f": "2026-12-01"
+       "f": "2013-01-11"
       },
       {
        "n": 3,
        "t": "Episodio 3",
-       "f": "2026-12-01"
+       "f": "2013-01-18"
       },
       {
        "n": 4,
        "t": "Episodio 4",
-       "f": "2026-12-01"
+       "f": "2013-01-25"
       },
       {
        "n": 5,
        "t": "Episodio 5",
-       "f": "2026-12-01"
+       "f": "2013-02-01"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2013-02-08"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2013-02-15"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2013-03-01"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2013-03-08"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2013-03-15"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2013-03-22"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2013-03-29"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2013-12-13"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2013-12-20"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2013-12-27"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2014-01-03"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2014-01-10"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2014-01-17"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2014-01-24"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2014-01-31"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2014-02-07"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2014-02-14"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2014-02-21"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2015-03-13"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2015-03-20"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2015-03-27"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2015-04-03"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2015-04-10"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2015-04-17"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2015-04-24"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2015-05-01"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2015-05-08"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2015-05-15"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2015-09-04"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2015-09-11"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2015-09-18"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2015-09-25"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2015-10-02"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2015-10-09"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2016-03-30"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2016-04-06"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2016-04-13"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2016-04-20"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2016-04-27"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2016-05-04"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2016-05-11"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2016-05-18"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2016-05-25"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2016-06-01"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2016-08-26"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2016-09-02"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2016-09-09"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2016-09-16"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2016-09-23"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2016-09-30"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2016-10-07"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2016-10-07"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2017-02-01"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2017-02-08"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2017-02-15"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2017-02-22"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2017-03-01"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2017-03-08"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2017-03-15"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2017-03-22"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2017-03-29"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2017-04-05"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2017-08-11"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2017-08-18"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2017-08-25"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2017-09-01"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2017-09-08"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2017-09-15"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2017-09-22"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2017-09-29"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Una draga gigante",
+       "f": "2018-03-30"
+      },
+      {
+       "n": 2,
+       "t": "Un posible choque",
+       "f": "2018-04-06"
+      },
+      {
+       "n": 3,
+       "t": "El lejano oeste",
+       "f": "2018-04-13"
+      },
+      {
+       "n": 4,
+       "t": "Al limite",
+       "f": "2018-04-20"
+      },
+      {
+       "n": 5,
+       "t": "La gran tormenta",
+       "f": "2018-04-27"
+      },
+      {
+       "n": 6,
+       "t": "Mineros de la tormenta",
+       "f": "2018-05-04"
+      },
+      {
+       "n": 7,
+       "t": "El segundo viento",
+       "f": "2018-05-11"
+      },
+      {
+       "n": 8,
+       "t": "Cada onza cuenta",
+       "f": "2018-05-18"
+      },
+      {
+       "n": 9,
+       "t": "A toda marcha",
+       "f": "2018-05-25"
+      },
+      {
+       "n": 10,
+       "t": "Innovar y superar",
+       "f": "2018-06-01"
+      },
+      {
+       "n": 11,
+       "t": "El rey de Nome",
+       "f": "2018-06-08"
+      },
+      {
+       "n": 12,
+       "t": "Mas grande y mas malo",
+       "f": "2018-06-15"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Redoblar",
+       "f": "2019-09-17"
+      },
+      {
+       "n": 2,
+       "t": "Soltar a la bestia",
+       "f": "2019-09-24"
+      },
+      {
+       "n": 3,
+       "t": "Furia de Titanes",
+       "f": "2019-10-01"
+      },
+      {
+       "n": 4,
+       "t": "El sonido del dinero",
+       "f": "2019-10-08"
+      },
+      {
+       "n": 5,
+       "t": "La destrucción de la tormenta",
+       "f": "2019-10-15"
+      },
+      {
+       "n": 6,
+       "t": "Valentia",
+       "f": "2019-10-22"
+      },
+      {
+       "n": 7,
+       "t": "Sangre dorada",
+       "f": "2019-10-29"
+      },
+      {
+       "n": 8,
+       "t": "Desaparecido en combate",
+       "f": "2019-11-05"
+      },
+      {
+       "n": 9,
+       "t": "Plan de batalla",
+       "f": "2019-11-05"
+      },
+      {
+       "n": 10,
+       "t": "Enfrentarse en la tormenta",
+       "f": "2019-11-12"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "eps": [
+      {
+       "n": 1,
+       "t": "El amanecer de la draga",
+       "f": "2020-05-15"
+      },
+      {
+       "n": 2,
+       "t": "De vuelta al ring",
+       "f": "2020-05-22"
+      },
+      {
+       "n": 3,
+       "t": "Dulce niño de la mineria",
+       "f": "2020-05-29"
+      },
+      {
+       "n": 4,
+       "t": "El cambio ocurre",
+       "f": "2020-05-29"
+      },
+      {
+       "n": 5,
+       "t": "Listo, territorio, fuego",
+       "f": "2020-06-05"
+      },
+      {
+       "n": 6,
+       "t": "El oro, el malo y el feo",
+       "f": "2020-06-05"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2020-06-12"
+      },
+      {
+       "n": 8,
+       "t": "A zambullirse",
+       "f": "2020-06-19"
+      },
+      {
+       "n": 9,
+       "t": "El oro es mas espeso que la sangre",
+       "f": "2020-06-26"
+      },
+      {
+       "n": 10,
+       "t": "El calor se fue",
+       "f": "2020-07-10"
+      },
+      {
+       "n": 11,
+       "t": "Reclamo del trono",
+       "f": "2020-07-17"
+      },
+      {
+       "n": 12,
+       "t": "Como se desarrolla todo",
+       "f": "2020-07-24"
+      },
+      {
+       "n": 13,
+       "t": "La mina de hielo",
+       "f": "2020-07-31"
+      },
+      {
+       "n": 14,
+       "t": "Asfixia",
+       "f": "2020-08-07"
+      },
+      {
+       "n": 15,
+       "t": "Ciega la nieve",
+       "f": "2020-08-21"
+      },
+      {
+       "n": 16,
+       "t": "Dolor en el hielo",
+       "f": "2020-08-28"
+      },
+      {
+       "n": 17,
+       "t": "Colapso total",
+       "f": "2020-09-04"
+      },
+      {
+       "n": 18,
+       "t": "El hombre frio y el mar",
+       "f": "2020-09-11"
+      },
+      {
+       "n": 19,
+       "t": "Derretir el hielo",
+       "f": "2020-09-18"
+      },
+      {
+       "n": 20,
+       "t": "En llamas",
+       "f": "2020-09-25"
+      },
+      {
+       "n": 21,
+       "t": "No mas señor hielo chicos",
+       "f": "2020-10-02"
+      },
+      {
+       "n": 22,
+       "t": "El invierno de lleva todo",
+       "f": "2020-10-09"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Lanzadores de oro",
+       "f": "2021-04-30"
+      },
+      {
+       "n": 2,
+       "t": "Una draga llena de dolares",
+       "f": "2021-05-07"
+      },
+      {
+       "n": 3,
+       "t": "Papa tiene una draga nueva",
+       "f": "2021-05-14"
+      },
+      {
+       "n": 4,
+       "t": "Barco de tontos",
+       "f": "2021-05-21"
+      },
+      {
+       "n": 5,
+       "t": "Ametralladora Kellys",
+       "f": "2021-05-28"
+      },
+      {
+       "n": 6,
+       "t": "Desnudo y sin miedo",
+       "f": "2021-06-04"
+      },
+      {
+       "n": 7,
+       "t": "El juego de las citas de reclamo",
+       "f": "2021-06-11"
+      },
+      {
+       "n": 8,
+       "t": "Draga de la locura",
+       "f": "2021-06-18"
+      },
+      {
+       "n": 9,
+       "t": "Erase una vez una mina",
+       "f": "2021-06-25"
+      },
+      {
+       "n": 10,
+       "t": "Ultima llamada",
+       "f": "2021-07-02"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Invierno, perder o dibujar",
+       "f": "2021-10-26"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2021-11-02"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2021-11-09"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2021-11-16"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2021-11-23"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2021-11-30"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2021-12-07"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2021-12-14"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2021-12-21"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2021-12-28"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2022-12-06"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2022-12-13"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2022-12-20"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2022-12-27"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2023-01-03"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2023-01-10"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2023-01-17"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2023-01-24"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2023-01-31"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2023-02-07"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2023-08-01"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2023-08-08"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2023-08-15"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2023-08-22"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2023-08-29"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2023-09-05"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2023-09-12"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2023-09-19"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2023-09-26"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2023-10-03"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2023-10-06"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2023-10-13"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2023-10-20"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2023-10-27"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2023-11-03"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2023-11-10"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2023-11-17"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2023-11-24"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2023-12-01"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2023-12-08"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2023-12-15"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2023-12-22"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2024-08-16"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2024-08-23"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2024-08-30"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2024-09-06"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2024-09-13"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2024-09-13"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2024-09-20"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2024-09-20"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2024-09-27"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2024-10-04"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2024-10-11"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2024-10-18"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2025-08-08"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2025-08-15"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2025-08-22"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2025-08-29"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2025-09-05"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2025-09-12"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2025-09-19"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2025-09-26"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2025-10-03"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2025-10-10"
       }
      ]
     }
    ]
   },
   {
-   "id": "27887304",
-   "titulo": "El zoo de los horrores",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-25",
+   "id": "26522727",
+   "titulo": "Süsteemist väljas",
+   "tipo": "p",
+   "plataforma": "hbo",
+   "estado": "expiring",
+   "fecha": "2026-12-28",
    "genero": "Documental",
    "generos": [
     "Documental"
    ],
    "imdb": null,
    "rt": null,
-   "duracion": "1 temporada, 2 episodios",
-   "sinopsis": "En 2007, abre un pequeño zoológico en Næstved, Dinamarca. Cuatro años después, tres personas mueren por hechos ligados al parque.",
-   "poster": "https://image.tmdb.org/t/p/w342/3Vbpr8TjrDoZ0NyNzC5tLr0CHhH.jpg",
+   "duracion": "1 h 29 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/tPjIGe9VfWz2KyYwQZOOFgvYoks.jpg",
    "reparto": [],
-   "trailer": null,
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Episodio 1",
-       "f": "2026-11-27"
-      },
-      {
-       "n": 2,
-       "t": "Episodio 2",
-       "f": "2026-11-27"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "152038",
-   "titulo": "L'esigenza di unirmi ogni volta con te",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-25",
-   "genero": "Drama",
-   "generos": [
-    "Drama"
-   ],
-   "imdb": 4.1,
-   "rt": null,
-   "duracion": "1 h 30 min",
-   "sinopsis": "Giuliana's life is forever changed when she is taken hostage during a robbery and saved by a daring police officer.",
-   "poster": "https://image.tmdb.org/t/p/w342/bH1oXKvoZN5NEBk5fUOjODa7wTq.jpg",
-   "reparto": [
-    {
-     "nombre": "Claudia Gerini",
-     "foto": "https://image.tmdb.org/t/p/w185/QFBen9LPrKuSr9awe0Go3gl6sG.jpg"
-    },
-    {
-     "nombre": "Marco Bocci",
-     "foto": "https://image.tmdb.org/t/p/w185/77bRG1tuVR2zr7BN42FEZuAjcJ4.jpg"
-    },
-    {
-     "nombre": "Marc Duret",
-     "foto": "https://image.tmdb.org/t/p/w185/jOLK1qN6z3P1dnxYPrYxe0OV0CE.jpg"
-    },
-    {
-     "nombre": "Antonino Iuorio",
-     "foto": "https://image.tmdb.org/t/p/w185/267gN3jvjC7ljaqjgiiw15xoZ9K.jpg"
-    },
-    {
-     "nombre": "Daniela Amato",
-     "foto": "https://image.tmdb.org/t/p/w185/ni7gdW2e6JCoytqlDv9nW7nIKSM.jpg"
-    },
-    {
-     "nombre": "Luca Cirasola",
-     "foto": "https://image.tmdb.org/t/p/w185/bE7Ra80wG3Ttod0j1n5495s0BVn.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=pUa2-8doxtA",
-   "temporadas_det": []
-  },
-  {
-   "id": "9840",
-   "titulo": "Ejecución inminente",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-25",
-   "genero": "Crimen",
-   "generos": [
-    "Crimen",
-    "Suspense",
-    "Misterio",
-    "Drama"
-   ],
-   "imdb": 6.5,
-   "rt": 59,
-   "duracion": "2 h 07 min",
-   "sinopsis": "Steve Everett es un periodista de investigación que tiene serios problemas: es un alcohólico que lleva sólo dos meses sin beber, pero es, sobre todo, un mujeriego impenitente. Este tipo de vida no sólo lo ha desprestigiado profesionalmente, sino que también ha arruinado su matrimonio. Encuentra una inesperada oportunidad de rehabilitación cuando le encargan una entrevista con un condenado a muerte en la víspera de su ejecución. A pesar de ello, decide investigar por su cuenta y ciertos indicios le hacen sospechar que el hombre que va a ser ejecutado es inocente. Sin embargo, dispone de muy poco tiempo para conseguir la información necesaria que haga posible el indulto e impida la ejecución de la sentencia.",
-   "poster": "https://image.tmdb.org/t/p/w342/68rY8lVr8rSg5Lh0PNyvhxuDWKU.jpg",
-   "reparto": [
-    {
-     "nombre": "Clint Eastwood",
-     "foto": "https://image.tmdb.org/t/p/w185/8TwdCfeOZH7ucRlfLZ6wObxa7cO.jpg"
-    },
-    {
-     "nombre": "Isaiah Washington",
-     "foto": "https://image.tmdb.org/t/p/w185/3yY5h1t7AKZpf4lfdSMwDQvCroQ.jpg"
-    },
-    {
-     "nombre": "LisaGay Hamilton",
-     "foto": "https://image.tmdb.org/t/p/w185/bqfowff4gF0cGaQ1c7F89HAL3DH.jpg"
-    },
-    {
-     "nombre": "James Woods",
-     "foto": "https://image.tmdb.org/t/p/w185/tLH7mpH4KqkWL5VgjueTbewGsfK.jpg"
-    },
-    {
-     "nombre": "Denis Leary",
-     "foto": "https://image.tmdb.org/t/p/w185/ph4hP11V1GpiOegnSklflqdo62G.jpg"
-    },
-    {
-     "nombre": "Bernard Hill",
-     "foto": "https://image.tmdb.org/t/p/w185/5i8bj2nsTrFU2ddSynleOjapxor.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=vL3TFv5H794",
-   "temporadas_det": []
-  },
-  {
-   "id": "94074",
-   "titulo": "Bajo vigilancia",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-25",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Crimen"
-   ],
-   "imdb": 4.2,
-   "rt": null,
-   "duracion": "1 h 37 min",
-   "sinopsis": "Mientras está de servicio en la sala de cables, un agente federal escucha mientras el objetivo es atacado en su casa por un escuadrón de asesinos. Sin quemar el cable, debe proteger la investigación y la vida del objetivo de los confines de una habitación a cincuenta millas de distancia.",
-   "poster": "https://image.tmdb.org/t/p/w342/jwGSzu7Nd5hUWCLMhdxKln8fsjd.jpg",
-   "reparto": [
-    {
-     "nombre": "Kevin Dillon",
-     "foto": "https://image.tmdb.org/t/p/w185/wfBEjFfkJt1dORR0mKPu89qCcJK.jpg"
-    },
-    {
-     "nombre": "Bruce Willis",
-     "foto": "https://image.tmdb.org/t/p/w185/w3aXr1e7gQCn8MSp1vW4sXHn99P.jpg"
-    },
-    {
-     "nombre": "Oliver Trevena",
-     "foto": "https://image.tmdb.org/t/p/w185/j0ejU7vdE7lRxYKKrhA5aWw1zCT.jpg"
-    },
-    {
-     "nombre": "Texas Battle",
-     "foto": "https://image.tmdb.org/t/p/w185/zPzagAtKxbHKrQLAQ69KSYLZxjA.jpg"
-    },
-    {
-     "nombre": "Cameron Douglas",
-     "foto": null
-    },
-    {
-     "nombre": "Shelby Cobb",
-     "foto": "https://image.tmdb.org/t/p/w185/vmHwUhFultUuMw1CzAyV5azujhX.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=6sYwbNzRKXc",
-   "temporadas_det": []
-  },
-  {
-   "id": "59526",
-   "titulo": "Cumbres borrascosas",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-25",
-   "genero": "Aventura",
-   "generos": [
-    "Aventura",
-    "Drama",
-    "Romance"
-   ],
-   "imdb": 5.8,
-   "rt": 60,
-   "duracion": "1 h 42 min",
-   "sinopsis": "Allá por la zona conocida como Yorkshire, se encuentra la deslumbrante mansión llamada \"Cumbres Borrascosas\", y que pertenece a una familia de aristócratas. Para ellos trabaja el joven Heathcliff, quien fue acogido de pequeño por los propietarios y que ahora es el mozo de cuadra. Aparte de su trabajo, mantiene un apasionado romance con la hija de la casa, Cathy. Pero la situación da un inesperado giro cuando ésta le abandona para casarse con un rico heredero. Heathcliff, entonces, dará rienda suelta a su instinto vengador y se cebará salvajemente contra toda la familia. (FILMAFFINITY)",
-   "poster": "https://image.tmdb.org/t/p/w342/gOK1fb5nvk6IXTRmOr1pPsNr8Zu.jpg",
-   "reparto": [
-    {
-     "nombre": "Anna Calder-Marshall",
-     "foto": "https://image.tmdb.org/t/p/w185/sqMiCiWSNxqdoSNauvUao2hGlD1.jpg"
-    },
-    {
-     "nombre": "Timothy Dalton",
-     "foto": "https://image.tmdb.org/t/p/w185/rKYQd6ihqWiOaCHEDrvgV2VPtAo.jpg"
-    },
-    {
-     "nombre": "Harry Andrews",
-     "foto": "https://image.tmdb.org/t/p/w185/bKuzFkPNvvuqlxnJD06WT0r9WK4.jpg"
-    },
-    {
-     "nombre": "Pamela Brown",
-     "foto": "https://image.tmdb.org/t/p/w185/mDEDRlKcI7OnB3jbfD6FcNct3wk.jpg"
-    },
-    {
-     "nombre": "Judy Cornwell",
-     "foto": "https://image.tmdb.org/t/p/w185/6jyYOPeE9vXngm8xaQw6p6LPHPE.jpg"
-    },
-    {
-     "nombre": "James Cossins",
-     "foto": "https://image.tmdb.org/t/p/w185/i0xmXmli13odEyslR85JhlkQ7wI.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Jl-PjHZ6ITY",
+   "trailer": "https://www.youtube.com/watch?v=nA2b6JQQYrk",
    "temporadas_det": []
   },
   {
@@ -4589,53 +5553,6 @@
    "temporadas_det": []
   },
   {
-   "id": "24885704",
-   "titulo": "En la zona gris",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-26",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Crimen",
-    "Suspense"
-   ],
-   "imdb": 6.5,
-   "rt": 53,
-   "duracion": "1 h 37 min",
-   "sinopsis": "Un equipo encubierto de agentes de élite viven en la sombra, tan cómodos manejando el poder y la influencia como armas automáticas y explosivos de gran potencia. Cuando un déspota roba una fortuna de mil millones de dólares, son enviados a recuperarla en lo que para cualquier otro sería una misión suicida. Lo que comienza como un atraco imposible empeora aún más y se convierte en una guerra total de estrategia, engaño y supervivencia.",
-   "poster": "https://image.tmdb.org/t/p/w342/i8jvejucyFK1afDFJj6O9iJVbaX.jpg",
-   "reparto": [
-    {
-     "nombre": "Henry Cavill",
-     "foto": "https://image.tmdb.org/t/p/w185/kN3A5oLgtKYAxa9lAkpsIGYKYVo.jpg"
-    },
-    {
-     "nombre": "Jake Gyllenhaal",
-     "foto": "https://image.tmdb.org/t/p/w185/ct2Gh2sJSxd4yaMrSsqSt1HpIC3.jpg"
-    },
-    {
-     "nombre": "Eiza González",
-     "foto": "https://image.tmdb.org/t/p/w185/v8CnaoJqdPwkQhJeGwgJDnESOd6.jpg"
-    },
-    {
-     "nombre": "Carlos Bardem",
-     "foto": "https://image.tmdb.org/t/p/w185/4eVSnaYe4O06BNZjuw8UHnWaqB5.jpg"
-    },
-    {
-     "nombre": "Michael Vu",
-     "foto": "https://image.tmdb.org/t/p/w185/rHtIIqQvViPHovSJkDzDegBU6nb.jpg"
-    },
-    {
-     "nombre": "Fisher Stevens",
-     "foto": "https://image.tmdb.org/t/p/w185/7BQcIRP53YOsKTkVmwI2h6oUodq.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Unsa8AcHo0A",
-   "temporadas_det": []
-  },
-  {
    "id": "1417",
    "titulo": "Terminator Génesis",
    "tipo": "p",
@@ -4753,6 +5670,77 @@
     }
    ],
    "trailer": null,
+   "temporadas_det": []
+  },
+  {
+   "id": "27883795",
+   "titulo": "Animal Oddballs",
+   "tipo": "s",
+   "plataforma": "disney",
+   "estado": "new",
+   "fecha": "2026-12-28",
+   "genero": "Documental",
+   "generos": [
+    "Documental"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 temporada, 1 episodios",
+   "sinopsis": "Ryan Reynolds shines a spotlight on nature’s quirkiest creatures and their oddball behavior, proving there’s more than one way to thrive in the wild. From rock-sliding penguins to vegetarian spiders, these guys take a different path in life. Filled with humor, heart and surprising discoveries, these remarkable animals prove that in the wild, doing things differently can be a superpower.",
+   "poster": "https://image.tmdb.org/t/p/w342/aE1K5oMLprf5IjtHnB0tr9GoEs5.jpg",
+   "reparto": [
+    {
+     "nombre": "Ryan Reynolds",
+     "foto": "https://image.tmdb.org/t/p/w185/trzgptffGvAlAT6MEu01fz47cLW.jpg"
+    }
+   ],
+   "trailer": null,
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2026-12-26"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2026-12-26"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2026-12-27"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "28815548",
+   "titulo": "Dolphins: My Close Encounters",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "new",
+   "fecha": "2026-12-28",
+   "genero": "Documental",
+   "generos": [
+    "Documental"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 h 20 min",
+   "sinopsis": "Over more than a decade, a pioneering marine biologist follows a pod of Red Sea dolphins to shed light on their behavior and uncover new mysteries.",
+   "poster": "https://image.tmdb.org/t/p/w342/xye1J91GtNmz7Rpzdizp5OeqRd9.jpg",
+   "reparto": [
+    {
+     "nombre": "Angela Ziltener",
+     "foto": null
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=xBtNEDsRp_U",
    "temporadas_det": []
   },
   {
@@ -4945,171 +5933,6 @@
    "temporadas_det": []
   },
   {
-   "id": "2699925",
-   "titulo": "Operación Kandahar",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-28",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Suspense",
-    "Bélica"
-   ],
-   "imdb": 6.2,
-   "rt": null,
-   "duracion": "1 h 59 min",
-   "sinopsis": "Tras sabotear un reactor nuclear iraní, el agente de la CIA Tom Harris (Gerard Butler) descubre que su identidad ha sido revelada a los medios después de que un informante expusiera la implicación de la CIA en la destrucción del reactor. Harris dispone de sólo 30 horas para llegar al aeropuerto de Kandahar (Afganistán) y evitar su muerte y captura. Para conseguirlo, necesitará la ayuda de un traductor afgano llamado Mo (Navid Negahban) que desprecia la violencia y el derramamiento de sangre causado por el conflicto bélico. Perseguidos por peligrosas amenazas, entre las que se encuentra el despiadado asesino Kahil (Ali Fazal), Tom y Mo se verán obligados a unir fuerzas para llegar, de una pieza, a Kandahar.",
-   "poster": "https://image.tmdb.org/t/p/w342/qE2EsMv37IjXLjc6ixOU3LeRtZl.jpg",
-   "reparto": [
-    {
-     "nombre": "Gerard Butler",
-     "foto": "https://image.tmdb.org/t/p/w185/i54XoxYieuff2w6MwyfwVUBvmR0.jpg"
-    },
-    {
-     "nombre": "Navid Negahban",
-     "foto": "https://image.tmdb.org/t/p/w185/pWi5tINf4mDvTYbNKZDJPODYKra.jpg"
-    },
-    {
-     "nombre": "Travis Fimmel",
-     "foto": "https://image.tmdb.org/t/p/w185/kuTSw3I2hqb5N1QqYrXPX8zd8EA.jpg"
-    },
-    {
-     "nombre": "Ali Fazal",
-     "foto": "https://image.tmdb.org/t/p/w185/lLDmx3RDuMXObASvdFXeUh1GOgd.jpg"
-    },
-    {
-     "nombre": "Bahador Foladi",
-     "foto": "https://image.tmdb.org/t/p/w185/iciyiV1tj2osd3JTOInoc24e4r3.jpg"
-    },
-    {
-     "nombre": "Nina Toussaint-White",
-     "foto": "https://image.tmdb.org/t/p/w185/pnuX4VjMKvIrddthUPKq5xebEmM.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=W57zTuI6Wwo",
-   "temporadas_det": []
-  },
-  {
-   "id": "9934564",
-   "titulo": "Misión en Taipei",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-28",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Aventura",
-    "Suspense"
-   ],
-   "imdb": 5.8,
-   "rt": null,
-   "duracion": "1 h 41 min",
-   "sinopsis": "John Lawlor (Luke Evans) es un agente de la DEA casado con su trabajo: no hay malhechor que no pueda detener ni nada que no sacrifique para cerrar un caso. Joey Kang (Lun-Mei Gwei) es una de las mejores \"transportadoras\" de Taipei (Taiwán), de conducción y pensamiento rápidos, difícil de localizar e imposible de atrapar. Se suponía que ambos no debían enamorarse, pero el destino los unió... antes de que las fuerzas del crimen y la corrupción los separaran. Ahora, 15 años después, el destino pone a Joey y John en rumbo de colisión durante un fin de semana en Taipei. Y ambos descubrirán que lo único más difícil que enamorarse... es volver a enamorarse.",
-   "poster": "https://image.tmdb.org/t/p/w342/mMXop0s2MFstyODZvRliy4yzZW6.jpg",
-   "reparto": [
-    {
-     "nombre": "Luke Evans",
-     "foto": "https://image.tmdb.org/t/p/w185/qUkYJcrDc4M0LHNYASs30luFvw0.jpg"
-    },
-    {
-     "nombre": "Gwei Lun-mei",
-     "foto": "https://image.tmdb.org/t/p/w185/tXnaRb95Mv3fR84xw0doJX8DWQt.jpg"
-    },
-    {
-     "nombre": "Sung Kang",
-     "foto": "https://image.tmdb.org/t/p/w185/ox4ti0WmpJoN19n3iYJ2T2vHP5f.jpg"
-    },
-    {
-     "nombre": "Wyatt Yang",
-     "foto": "https://image.tmdb.org/t/p/w185/xJZAFUcH0OhD9n14jp3hnYBS7J8.jpg"
-    },
-    {
-     "nombre": "Pernell Walker",
-     "foto": "https://image.tmdb.org/t/p/w185/2BvLTNYVCZPI2QFAAAZosov4RYA.jpg"
-    },
-    {
-     "nombre": "左右",
-     "foto": "https://image.tmdb.org/t/p/w185/g5YPSDiuUZjRjbkn5hIAloNeX5R.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=GlRRhAF5TVM",
-   "temporadas_det": []
-  },
-  {
-   "id": "5460735",
-   "titulo": "Noche de paz",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-28",
-   "genero": "Acción",
-   "generos": [
-    "Acción",
-    "Suspense",
-    "Crimen",
-    "Drama"
-   ],
-   "imdb": 5.5,
-   "rt": null,
-   "duracion": "1 h 44 min",
-   "sinopsis": "Es Nochebuena y un padre es testigo de la muerte de su hijo cuando este queda atrapado en un fuego cruzado entre bandas. Roto de dolor y sin voz, debido a una herida profunda que afecta a sus cuerdas vocales, decidirá someterse a un estricto entrenamiento para vengar su muerte.",
-   "poster": "https://image.tmdb.org/t/p/w342/pea7Wjf7c7siaXrlzLD7XYXubbI.jpg",
-   "reparto": [
-    {
-     "nombre": "Joel Kinnaman",
-     "foto": "https://image.tmdb.org/t/p/w185/c4TTWy1WntzDxpgIe8kbODjWOfD.jpg"
-    },
-    {
-     "nombre": "Kid Cudi",
-     "foto": "https://image.tmdb.org/t/p/w185/z5TRmx4WQB9Ge1WQa6VdxBKnwmC.jpg"
-    },
-    {
-     "nombre": "Harold Torres",
-     "foto": "https://image.tmdb.org/t/p/w185/lOAED2Que041vtPP0bKuBYE2xVr.jpg"
-    },
-    {
-     "nombre": "Catalina Sandino Moreno",
-     "foto": "https://image.tmdb.org/t/p/w185/ngXdX7EnGFC4dsPdQmDdfUxXDm6.jpg"
-    },
-    {
-     "nombre": "Valeria Santaella",
-     "foto": "https://image.tmdb.org/t/p/w185/mp7RdKj44Fx0hkJnrUtqO7GgOI7.jpg"
-    },
-    {
-     "nombre": "Vinny O'Brien",
-     "foto": "https://image.tmdb.org/t/p/w185/7N0xG2bvAXtJX4BOr4Djl92T1FI.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=eKmEdwQLzoA",
-   "temporadas_det": []
-  },
-  {
-   "id": "24859396",
-   "titulo": "Locked",
-   "tipo": "p",
-   "plataforma": "hbo",
-   "estado": "upcoming",
-   "fecha": "2026-12-30",
-   "genero": "",
-   "generos": [],
-   "imdb": null,
-   "rt": null,
-   "duracion": "2 min",
-   "sinopsis": "",
-   "poster": "https://image.tmdb.org/t/p/w342/2HyT670ymsOmIa9Wd8i6MdWpQnS.jpg",
-   "reparto": [
-    {
-     "nombre": "Tobias Gruber",
-     "foto": "https://image.tmdb.org/t/p/w185/4mrEtb7aOOhyKwKRw3kSYTkI9SY.jpg"
-    }
-   ],
-   "trailer": null,
-   "temporadas_det": []
-  },
-  {
    "id": "49584",
    "titulo": "Repentance",
    "tipo": "p",
@@ -5246,6 +6069,29 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=jYtjerVhaSA",
+   "temporadas_det": []
+  },
+  {
+   "id": "24859396",
+   "titulo": "Locked",
+   "tipo": "p",
+   "plataforma": "hbo",
+   "estado": "upcoming",
+   "fecha": "2026-12-30",
+   "genero": "",
+   "generos": [],
+   "imdb": null,
+   "rt": null,
+   "duracion": "2 min",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/2HyT670ymsOmIa9Wd8i6MdWpQnS.jpg",
+   "reparto": [
+    {
+     "nombre": "Tobias Gruber",
+     "foto": "https://image.tmdb.org/t/p/w185/4mrEtb7aOOhyKwKRw3kSYTkI9SY.jpg"
+    }
+   ],
+   "trailer": null,
    "temporadas_det": []
   },
   {
@@ -6242,6 +7088,52 @@
    "temporadas_det": []
   },
   {
+   "id": "28678138",
+   "titulo": "Hasta que el infierno nos separe",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "upcoming",
+   "fecha": "2027-01-06",
+   "genero": "Romance",
+   "generos": [
+    "Romance",
+    "Comedia"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 h 41 min",
+   "sinopsis": "En esta comedia romántica, Naomi y Nick parecen la pareja perfecta. Pero, a medida que se acerca la boda, ambos recurren a bromas, sabotajes y juegos psicológicos para conseguir que el otro rompa el compromiso. Sin embargo, cuanto más se recrudece su guerra particular, más chispas saltan entre ellos y poco a poco vuelven a encontrarse.",
+   "poster": "https://image.tmdb.org/t/p/w342/p9V2fdB0nxkmooPe3XJ12THYKwf.jpg",
+   "reparto": [
+    {
+     "nombre": "Penn Badgley",
+     "foto": "https://image.tmdb.org/t/p/w185/3ekfkoj3YmRlCtez4OOZoVPiO7a.jpg"
+    },
+    {
+     "nombre": "Meghann Fahy",
+     "foto": "https://image.tmdb.org/t/p/w185/vn1JwgdLoFerqqgzcg61tgCJ0ZE.jpg"
+    },
+    {
+     "nombre": "Justin Long",
+     "foto": "https://image.tmdb.org/t/p/w185/7TGXeHw4o86IBm6xknQotpludXK.jpg"
+    },
+    {
+     "nombre": "Natalie Morales",
+     "foto": "https://image.tmdb.org/t/p/w185/4azsKjgJ18l0EiJBwtuHklnKH1t.jpg"
+    },
+    {
+     "nombre": "Ana Gasteyer",
+     "foto": "https://image.tmdb.org/t/p/w185/p4OQPL9Ety0jxq8k8SqFoBPZsrn.jpg"
+    },
+    {
+     "nombre": "Hope Davis",
+     "foto": "https://image.tmdb.org/t/p/w185/t2cuZK3D4x2j2DaDbD5lu0SM2Lv.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=JvFfs0KuWC4",
+   "temporadas_det": []
+  },
+  {
    "id": "27782446",
    "titulo": "Delirio",
    "tipo": "s",
@@ -6335,52 +7227,6 @@
      ]
     }
    ]
-  },
-  {
-   "id": "28678138",
-   "titulo": "Hasta que el infierno nos separe",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "upcoming",
-   "fecha": "2027-01-06",
-   "genero": "Romance",
-   "generos": [
-    "Romance",
-    "Comedia"
-   ],
-   "imdb": null,
-   "rt": null,
-   "duracion": "1 h 41 min",
-   "sinopsis": "En esta comedia romántica, Naomi y Nick parecen la pareja perfecta. Pero, a medida que se acerca la boda, ambos recurren a bromas, sabotajes y juegos psicológicos para conseguir que el otro rompa el compromiso. Sin embargo, cuanto más se recrudece su guerra particular, más chispas saltan entre ellos y poco a poco vuelven a encontrarse.",
-   "poster": "https://image.tmdb.org/t/p/w342/p9V2fdB0nxkmooPe3XJ12THYKwf.jpg",
-   "reparto": [
-    {
-     "nombre": "Penn Badgley",
-     "foto": "https://image.tmdb.org/t/p/w185/3ekfkoj3YmRlCtez4OOZoVPiO7a.jpg"
-    },
-    {
-     "nombre": "Meghann Fahy",
-     "foto": "https://image.tmdb.org/t/p/w185/vn1JwgdLoFerqqgzcg61tgCJ0ZE.jpg"
-    },
-    {
-     "nombre": "Justin Long",
-     "foto": "https://image.tmdb.org/t/p/w185/7TGXeHw4o86IBm6xknQotpludXK.jpg"
-    },
-    {
-     "nombre": "Natalie Morales",
-     "foto": "https://image.tmdb.org/t/p/w185/4azsKjgJ18l0EiJBwtuHklnKH1t.jpg"
-    },
-    {
-     "nombre": "Ana Gasteyer",
-     "foto": "https://image.tmdb.org/t/p/w185/p4OQPL9Ety0jxq8k8SqFoBPZsrn.jpg"
-    },
-    {
-     "nombre": "Hope Davis",
-     "foto": "https://image.tmdb.org/t/p/w185/t2cuZK3D4x2j2DaDbD5lu0SM2Lv.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=JvFfs0KuWC4",
-   "temporadas_det": []
   },
   {
    "id": "28678011",
@@ -6837,6 +7683,389 @@
        "n": 4,
        "t": "Episodio 4",
        "f": "2027-01-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "14626085",
+   "titulo": "Cambio de marcha",
+   "tipo": "s",
+   "plataforma": "netflix",
+   "estado": "upcoming",
+   "fecha": "2027-01-08",
+   "genero": "Comedia",
+   "generos": [
+    "Comedia"
+   ],
+   "imdb": 6.4,
+   "rt": null,
+   "duracion": "3 temporadas, 24 episodios",
+   "sinopsis": "Matt es un testarudo y viudo dueño de un taller de restauración de autos clásicos. Cuando la hija separada de Matt, Riley, y sus hijos adolescentes se mudan a su casa, comienza la verdadera restauración.",
+   "poster": "https://image.tmdb.org/t/p/w342/vDfb3BPT6IXA0mBaUEhobMYwEiz.jpg",
+   "reparto": [
+    {
+     "nombre": "Tim Allen",
+     "foto": null
+    },
+    {
+     "nombre": "Kat Dennings",
+     "foto": null
+    },
+    {
+     "nombre": "Seann William Scott",
+     "foto": null
+    },
+    {
+     "nombre": "Daryl Mitchell",
+     "foto": null
+    },
+    {
+     "nombre": "Maxwell Simkins",
+     "foto": null
+    },
+    {
+     "nombre": "Barrett Margolis",
+     "foto": null
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=jig01vfQ7gw",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "La restauración",
+       "f": "2025-01-08"
+      },
+      {
+       "n": 2,
+       "t": "Las instalaciones",
+       "f": "2025-01-15"
+      },
+      {
+       "n": 3,
+       "t": "El trabajo",
+       "f": "2025-01-22"
+      },
+      {
+       "n": 4,
+       "t": "El duelo",
+       "f": "2025-01-29"
+      },
+      {
+       "n": 5,
+       "t": "Jimmy",
+       "f": "2025-02-05"
+      },
+      {
+       "n": 6,
+       "t": "San Valentín",
+       "f": "2025-02-12"
+      },
+      {
+       "n": 7,
+       "t": "El picnic",
+       "f": "2025-02-26"
+      },
+      {
+       "n": 8,
+       "t": "El trabajo",
+       "f": "2025-03-05"
+      },
+      {
+       "n": 9,
+       "t": "Las golosinas",
+       "f": "2025-03-12"
+      },
+      {
+       "n": 10,
+       "t": "El beso",
+       "f": "2025-03-19"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2025-10-01"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2025-10-08"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2025-10-15"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2025-10-22"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2025-10-29"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2025-11-05"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2025-12-03"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2025-12-10"
+      },
+      {
+       "n": 9,
+       "t": "Episodio 9",
+       "f": "2026-01-07"
+      },
+      {
+       "n": 10,
+       "t": "Episodio 10",
+       "f": "2026-01-14"
+      },
+      {
+       "n": 11,
+       "t": "Episodio 11",
+       "f": "2026-01-21"
+      },
+      {
+       "n": 12,
+       "t": "Episodio 12",
+       "f": "2026-01-28"
+      },
+      {
+       "n": 13,
+       "t": "Episodio 13",
+       "f": "2026-02-04"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2027-01-06"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "28673754",
+   "titulo": "La casa de papá",
+   "tipo": "s",
+   "plataforma": "netflix",
+   "estado": "upcoming",
+   "fecha": "2027-01-08",
+   "genero": "Animación",
+   "generos": [
+    "Animación",
+    "Comedia"
+   ],
+   "imdb": null,
+   "rt": null,
+   "duracion": "1 temporada, 8 episodios",
+   "sinopsis": "",
+   "poster": "https://image.tmdb.org/t/p/w342/oyZIOyaOSjH5am5Qy7dpD2LrJ0g.jpg",
+   "reparto": [
+    {
+     "nombre": "Michael Cusack",
+     "foto": "https://image.tmdb.org/t/p/w185/fBP86WH5BBYrZh4k5ZUjN1GRObU.jpg"
+    },
+    {
+     "nombre": "Dario Russo",
+     "foto": "https://image.tmdb.org/t/p/w185/gXzhCnKoy2488bWuVoj5ICqrEFF.jpg"
+    },
+    {
+     "nombre": "David Ashby",
+     "foto": "https://image.tmdb.org/t/p/w185/uBDEYAkmniXqtwOyUw0UDeRMTdZ.jpg"
+    },
+    {
+     "nombre": "Felicity Ward",
+     "foto": "https://image.tmdb.org/t/p/w185/blpxuRsREa72pTmigzJM2w4wvyV.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=WEFmvuKflno",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Episodio 1",
+       "f": "2027-01-08"
+      },
+      {
+       "n": 2,
+       "t": "Episodio 2",
+       "f": "2027-01-08"
+      },
+      {
+       "n": 3,
+       "t": "Episodio 3",
+       "f": "2027-01-08"
+      },
+      {
+       "n": 4,
+       "t": "Episodio 4",
+       "f": "2027-01-08"
+      },
+      {
+       "n": 5,
+       "t": "Episodio 5",
+       "f": "2027-01-08"
+      },
+      {
+       "n": 6,
+       "t": "Episodio 6",
+       "f": "2027-01-08"
+      },
+      {
+       "n": 7,
+       "t": "Episodio 7",
+       "f": "2027-01-08"
+      },
+      {
+       "n": 8,
+       "t": "Episodio 8",
+       "f": "2027-01-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "44945",
+   "titulo": "La Ruta",
+   "tipo": "s",
+   "plataforma": "netflix",
+   "estado": "upcoming",
+   "fecha": "2027-01-08",
+   "genero": "Drama",
+   "generos": [
+    "Drama"
+   ],
+   "imdb": 5.4,
+   "rt": null,
+   "duracion": "2 temporadas, 14 episodios",
+   "sinopsis": "'La Ruta' es el viaje de un grupo de amigos de El Perelló, desde su despedida en una masificada Ruta Destroy, en 1993, hasta el día que entraron en Barraca por primera vez, en 1981, cuando tanto ellos como \"la fiesta\" aún conservaban su inocencia. 'La Ruta' cuenta los más de diez años que Valencia se pasó bailando, unos años que todos querríamos vivir y que solo algunos pueden recordar.",
+   "poster": "https://image.tmdb.org/t/p/w342/mWQLl3l7KKe8G3Xrul3RJ0Qa4Ff.jpg",
+   "reparto": [
+    {
+     "nombre": "Àlex Monner",
+     "foto": "https://image.tmdb.org/t/p/w185/t6WJavNR5jXecvEj7YaOSaxmnil.jpg"
+    },
+    {
+     "nombre": "Marina Salas",
+     "foto": "https://image.tmdb.org/t/p/w185/z8gCkzgavPFd5pW2gsuKvSV5yKk.jpg"
+    },
+    {
+     "nombre": "Carla Díaz",
+     "foto": "https://image.tmdb.org/t/p/w185/3OKgH2Ab41MNbh1BN0d3FHeHx5L.jpg"
+    },
+    {
+     "nombre": "Irene Escolar",
+     "foto": "https://image.tmdb.org/t/p/w185/3u8ggZpKSQyIs56TAJoh3sSpkwU.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UcUxfZ9BBlM",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Puzzle, 93",
+       "f": "2022-11-13"
+      },
+      {
+       "n": 2,
+       "t": "N.O.D., 91",
+       "f": "2022-11-13"
+      },
+      {
+       "n": 3,
+       "t": "Actv, 89",
+       "f": "2022-11-20"
+      },
+      {
+       "n": 4,
+       "t": "Espiral, 87. Cara A",
+       "f": "2022-11-27"
+      },
+      {
+       "n": 5,
+       "t": "Espiral, 87. Cara B",
+       "f": "2022-12-04"
+      },
+      {
+       "n": 6,
+       "t": "Spook Factory, 85",
+       "f": "2022-12-11"
+      },
+      {
+       "n": 7,
+       "t": "Chocolate, 83",
+       "f": "2022-12-18"
+      },
+      {
+       "n": 8,
+       "t": "Barraca, 81",
+       "f": "2022-12-25"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Opening",
+       "f": "2025-10-26"
+      },
+      {
+       "n": 2,
+       "t": "Instant City",
+       "f": "2025-11-02"
+      },
+      {
+       "n": 3,
+       "t": "Balearic Beat",
+       "f": "2025-11-09"
+      },
+      {
+       "n": 4,
+       "t": "New Age",
+       "f": "2025-11-16"
+      },
+      {
+       "n": 5,
+       "t": "Acid Trip",
+       "f": "2025-11-23"
+      },
+      {
+       "n": 6,
+       "t": "Closing",
+       "f": "2025-11-30"
       }
      ]
     }
