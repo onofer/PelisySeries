@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T05:43:40+00:00",
+ "generado": "2026-12-30T13:55:04+00:00",
  "pais": "ES",
  "items": [
   {
@@ -48,79 +48,6 @@
        "n": 4,
        "t": "Auroras boreales",
        "f": "2022-08-26"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2439878",
-   "titulo": "Casa Grande",
-   "tipo": "s",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-30",
-   "genero": "Drama",
-   "generos": [
-    "Drama",
-    "Western"
-   ],
-   "imdb": 5.2,
-   "rt": null,
-   "duracion": "1 temporada, 5 episodios",
-   "sinopsis": "Cinco familias se enfrentan a la inquietante realidad de Estados Unidos y su atractivo para los inmigrantes, y a lo que la humanidad está dispuesta a soportar para disfrutar del sueño americano.",
-   "poster": "https://image.tmdb.org/t/p/w342/92l5jDrbPqaKdcqjf5IqDVh1bUS.jpg",
-   "reparto": [
-    {
-     "nombre": "John Pyper-Ferguson",
-     "foto": "https://image.tmdb.org/t/p/w185/2IYFYfH67yG1UGedH49BYjigMe.jpg"
-    },
-    {
-     "nombre": "Christina Moore",
-     "foto": "https://image.tmdb.org/t/p/w185/kbv3pHnb1w0JkUfiseamJ91VgMB.jpg"
-    },
-    {
-     "nombre": "Madison Lawlor",
-     "foto": "https://image.tmdb.org/t/p/w185/sXeIgJQ590hLYgnu5z6NO3sKsYw.jpg"
-    },
-    {
-     "nombre": "Daniel Edward Mora",
-     "foto": "https://image.tmdb.org/t/p/w185/gRpa5p0MgrHTwhHhpE9MLoCbszq.jpg"
-    },
-    {
-     "nombre": "Kate Mansi",
-     "foto": "https://image.tmdb.org/t/p/w185/iJiK7jC3WdVnRVvoiDw8d3giJnV.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=bYTFIyRmzbQ",
-   "temporadas_det": [
-    {
-     "n": 1,
-     "eps": [
-      {
-       "n": 1,
-       "t": "Déjame Vivir",
-       "f": "2023-05-01"
-      },
-      {
-       "n": 2,
-       "t": "El Rey",
-       "f": "2023-05-01"
-      },
-      {
-       "n": 3,
-       "t": "Tú y la mentira",
-       "f": "2023-05-01"
-      },
-      {
-       "n": 4,
-       "t": "Por tu maldito amor",
-       "f": "2023-05-01"
-      },
-      {
-       "n": 5,
-       "t": "Somos más americanos",
-       "f": "2023-05-01"
       }
      ]
     }
@@ -354,52 +281,6 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=3R4bZE1tjjk",
-   "temporadas_det": []
-  },
-  {
-   "id": "130",
-   "titulo": "Memento",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "expiring",
-   "fecha": "2026-12-30",
-   "genero": "Misterio",
-   "generos": [
-    "Misterio",
-    "Suspense"
-   ],
-   "imdb": 8.3,
-   "rt": 93,
-   "duracion": "1 h 53 min",
-   "sinopsis": "Leonard Shelby sigue la pista del hombre que violó y asesinó a su mujer. Sin embargo, la dificultad de localizar al asesino de su esposa se ve agravada por el hecho de que padece una forma rara e intratable de pérdida de memoria a corto plazo. Aunque puede recordar detalles de la vida antes de su accidente, Leonard no puede recordar qué ha pasado hace quince minutos, adónde va o por qué.",
-   "poster": "https://image.tmdb.org/t/p/w342/fKTPH2WvH8nHTXeBYBVhawtRqtR.jpg",
-   "reparto": [
-    {
-     "nombre": "Guy Pearce",
-     "foto": "https://image.tmdb.org/t/p/w185/vTqk6Nh3WgqPubkS23eOlMAwmwa.jpg"
-    },
-    {
-     "nombre": "Carrie-Anne Moss",
-     "foto": "https://image.tmdb.org/t/p/w185/9zya72vRZYBQILfetACsnmCBgdj.jpg"
-    },
-    {
-     "nombre": "Joe Pantoliano",
-     "foto": "https://image.tmdb.org/t/p/w185/3OHUI3nX4SYGGItDk3xqeIvWtIf.jpg"
-    },
-    {
-     "nombre": "Mark Boone Junior",
-     "foto": "https://image.tmdb.org/t/p/w185/zcYYnZNxOfMOLq7zL0hJheoVM2k.jpg"
-    },
-    {
-     "nombre": "Russ Fega",
-     "foto": "https://image.tmdb.org/t/p/w185/d0W7kq97Ul8Iz5LZIVNDKxSly8M.jpg"
-    },
-    {
-     "nombre": "Jorja Fox",
-     "foto": "https://image.tmdb.org/t/p/w185/5qOuCQamD2SzA90cffcCBbLvIAu.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Wyc9TpJxf4A",
    "temporadas_det": []
   },
   {
@@ -2669,6 +2550,79 @@
    "temporadas_det": []
   },
   {
+   "id": "2439878",
+   "titulo": "Casa Grande",
+   "tipo": "s",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-30",
+   "genero": "Drama",
+   "generos": [
+    "Drama",
+    "Western"
+   ],
+   "imdb": 5.2,
+   "rt": null,
+   "duracion": "1 temporada, 5 episodios",
+   "sinopsis": "Cinco familias se enfrentan a la inquietante realidad de Estados Unidos y su atractivo para los inmigrantes, y a lo que la humanidad está dispuesta a soportar para disfrutar del sueño americano.",
+   "poster": "https://image.tmdb.org/t/p/w342/92l5jDrbPqaKdcqjf5IqDVh1bUS.jpg",
+   "reparto": [
+    {
+     "nombre": "John Pyper-Ferguson",
+     "foto": "https://image.tmdb.org/t/p/w185/2IYFYfH67yG1UGedH49BYjigMe.jpg"
+    },
+    {
+     "nombre": "Christina Moore",
+     "foto": "https://image.tmdb.org/t/p/w185/kbv3pHnb1w0JkUfiseamJ91VgMB.jpg"
+    },
+    {
+     "nombre": "Madison Lawlor",
+     "foto": "https://image.tmdb.org/t/p/w185/sXeIgJQ590hLYgnu5z6NO3sKsYw.jpg"
+    },
+    {
+     "nombre": "Daniel Edward Mora",
+     "foto": "https://image.tmdb.org/t/p/w185/gRpa5p0MgrHTwhHhpE9MLoCbszq.jpg"
+    },
+    {
+     "nombre": "Kate Mansi",
+     "foto": "https://image.tmdb.org/t/p/w185/iJiK7jC3WdVnRVvoiDw8d3giJnV.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=bYTFIyRmzbQ",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Déjame Vivir",
+       "f": "2023-05-01"
+      },
+      {
+       "n": 2,
+       "t": "El Rey",
+       "f": "2023-05-01"
+      },
+      {
+       "n": 3,
+       "t": "Tú y la mentira",
+       "f": "2023-05-01"
+      },
+      {
+       "n": 4,
+       "t": "Por tu maldito amor",
+       "f": "2023-05-01"
+      },
+      {
+       "n": 5,
+       "t": "Somos más americanos",
+       "f": "2023-05-01"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "132520",
    "titulo": "Ali & Cavett: The Tale of the Tapes",
    "tipo": "p",
@@ -3051,6 +3005,52 @@
    "temporadas_det": []
   },
   {
+   "id": "130",
+   "titulo": "Memento",
+   "tipo": "p",
+   "plataforma": "prime",
+   "estado": "expiring",
+   "fecha": "2026-12-30",
+   "genero": "Misterio",
+   "generos": [
+    "Misterio",
+    "Suspense"
+   ],
+   "imdb": 8.3,
+   "rt": 93,
+   "duracion": "1 h 53 min",
+   "sinopsis": "Leonard Shelby sigue la pista del hombre que violó y asesinó a su mujer. Sin embargo, la dificultad de localizar al asesino de su esposa se ve agravada por el hecho de que padece una forma rara e intratable de pérdida de memoria a corto plazo. Aunque puede recordar detalles de la vida antes de su accidente, Leonard no puede recordar qué ha pasado hace quince minutos, adónde va o por qué.",
+   "poster": "https://image.tmdb.org/t/p/w342/fKTPH2WvH8nHTXeBYBVhawtRqtR.jpg",
+   "reparto": [
+    {
+     "nombre": "Guy Pearce",
+     "foto": "https://image.tmdb.org/t/p/w185/vTqk6Nh3WgqPubkS23eOlMAwmwa.jpg"
+    },
+    {
+     "nombre": "Carrie-Anne Moss",
+     "foto": "https://image.tmdb.org/t/p/w185/9zya72vRZYBQILfetACsnmCBgdj.jpg"
+    },
+    {
+     "nombre": "Joe Pantoliano",
+     "foto": "https://image.tmdb.org/t/p/w185/3OHUI3nX4SYGGItDk3xqeIvWtIf.jpg"
+    },
+    {
+     "nombre": "Mark Boone Junior",
+     "foto": "https://image.tmdb.org/t/p/w185/zcYYnZNxOfMOLq7zL0hJheoVM2k.jpg"
+    },
+    {
+     "nombre": "Russ Fega",
+     "foto": "https://image.tmdb.org/t/p/w185/d0W7kq97Ul8Iz5LZIVNDKxSly8M.jpg"
+    },
+    {
+     "nombre": "Jorja Fox",
+     "foto": "https://image.tmdb.org/t/p/w185/5qOuCQamD2SzA90cffcCBbLvIAu.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=Wyc9TpJxf4A",
+   "temporadas_det": []
+  },
+  {
    "id": "109988",
    "titulo": "تسليم أهالي",
    "tipo": "p",
@@ -3415,53 +3415,6 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=yHyzU7YMMIU",
-   "temporadas_det": []
-  },
-  {
-   "id": "13123",
-   "titulo": "Gente inteligente",
-   "tipo": "p",
-   "plataforma": "prime",
-   "estado": "new",
-   "fecha": "2026-12-29",
-   "genero": "Comedia",
-   "generos": [
-    "Comedia",
-    "Drama",
-    "Romance"
-   ],
-   "imdb": 6.0,
-   "rt": 50,
-   "duracion": "1 h 35 min",
-   "sinopsis": "Lawrence Wetherhold (Dennis Quaid) es un respetado profesor de literatura, pero en su vida privada no todo funciona tan bien. Viudo, con un hijo totalmente perturbado y una hija introvertida (Ellen Page), todo puede empeorar cuando se enamora de una de sus antiguas alumnas, la doctora Janet Hartigan (Sarah Jessica Parker), y su hermano adoptivo (Thomas Haden Church) se presenta en su casa por sorpresa, sin dinero, y sin lugar donde alojarse. (FILMAFFINITY)",
-   "poster": "https://image.tmdb.org/t/p/w342/7Gk78vFVynnzQAhYcmJszk12rGN.jpg",
-   "reparto": [
-    {
-     "nombre": "Dennis Quaid",
-     "foto": "https://image.tmdb.org/t/p/w185/lMaDAJHzsKH7U3dln2B3kY3rOhE.jpg"
-    },
-    {
-     "nombre": "Sarah Jessica Parker",
-     "foto": "https://image.tmdb.org/t/p/w185/tEhHY7Uyn8VktwLhawBRuR0tdaJ.jpg"
-    },
-    {
-     "nombre": "Thomas Haden Church",
-     "foto": "https://image.tmdb.org/t/p/w185/74NK9HCYvNafMggSp1PAK5Nwkpe.jpg"
-    },
-    {
-     "nombre": "Elliot Page",
-     "foto": "https://image.tmdb.org/t/p/w185/nXO8DE4biVXY4UDYP0NdIY1zvXS.jpg"
-    },
-    {
-     "nombre": "Ashton Holmes",
-     "foto": "https://image.tmdb.org/t/p/w185/lJlIrsFSPilYbd4jIVa2hiCphP7.jpg"
-    },
-    {
-     "nombre": "Christine Lahti",
-     "foto": "https://image.tmdb.org/t/p/w185/qD52Z8GfBqm08QjvJnYESzYFPzf.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=be0bBWnUrnY",
    "temporadas_det": []
   },
   {
@@ -4207,145 +4160,6 @@
     }
    ],
    "trailer": "https://www.youtube.com/watch?v=bt7G9Akn7WQ",
-   "temporadas_det": []
-  },
-  {
-   "id": "49584",
-   "titulo": "Repentance",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-30",
-   "genero": "Terror",
-   "generos": [
-    "Terror",
-    "Suspense"
-   ],
-   "imdb": 4.8,
-   "rt": null,
-   "duracion": "1 h 30 min",
-   "sinopsis": "Thomas es un orientador, algo similar a un psicólogo que ayuda a sus pacientes a llevar sus miedos, sus inseguridades y a tener una vida mejor. Uno de esos pacientes es Ángel, el cual está profundamente trastornado.  Ángel profundiza en lo que su orientador le enseña, o al menos eso cree su mente enferma, que por supuesto no funciona nada bien y que lo confunde todo. Por eso, cree que tiene que enseñar lo que Thomas le ha enseñado contra él.  Lo peor no es que lo use contra Thomas, sino que también lo hace contra su familia. Ángel está loco, pero es inteligente y sabe usar lo que Thomas le ha enseñado. Esto lo usa para que salgan a la luz todos los pecados de juventud de Thomas, el cual tiene muchos como cualquier otra persona.  ¿Qué pasará al final con Thomas y su familia? Lo cierto es que corren peligro, pues Ángel puede llegar a matarlos en cualquier momento.",
-   "poster": "https://image.tmdb.org/t/p/w342/iAjeuoQeBKkZOUwsWzlHGdJcIWL.jpg",
-   "reparto": [
-    {
-     "nombre": "Forest Whitaker",
-     "foto": "https://image.tmdb.org/t/p/w185/4w7l5JUwnwFNBy7J93ZwYN1nihm.jpg"
-    },
-    {
-     "nombre": "Anthony Mackie",
-     "foto": "https://image.tmdb.org/t/p/w185/vecvTm7SimizluJkyIwBxeLbvRm.jpg"
-    },
-    {
-     "nombre": "Sanaa Lathan",
-     "foto": "https://image.tmdb.org/t/p/w185/t08niOXSbsqPUoUn8NwbjPtycFs.jpg"
-    },
-    {
-     "nombre": "Nicole Ari Parker",
-     "foto": "https://image.tmdb.org/t/p/w185/uy630vFQOKWpuEDFF2DuCQ1Oiez.jpg"
-    },
-    {
-     "nombre": "Mike Epps",
-     "foto": "https://image.tmdb.org/t/p/w185/kDI4E3ALm2rVkF38GwhWwXmDq0a.jpg"
-    },
-    {
-     "nombre": "Ariana Neal",
-     "foto": "https://image.tmdb.org/t/p/w185/ewm9byOrir9ssi7K95Ti3hcTopz.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=300JHUrEhN4",
-   "temporadas_det": []
-  },
-  {
-   "id": "14625214",
-   "titulo": "Pitufos",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-30",
-   "genero": "Animación",
-   "generos": [
-    "Animación",
-    "Familia",
-    "Fantasía"
-   ],
-   "imdb": 4.6,
-   "rt": null,
-   "duracion": "1 h 29 min",
-   "sinopsis": "Película musical de animación centrada en las icónicas creaciones de Peyo. Cuando Papá Pitufo es secuestrado de forma misteriosa por los malvados brujos Razamel y Gargamel, Pitufina lleva a los Pitufos a una misión al mundo real para salvarle. Con la ayuda de nuevos amigos, los Pitufos deberán descubrir qué define su destino para salvar el universo.",
-   "poster": "https://image.tmdb.org/t/p/w342/zBdQclxQnEDOhDOjkKgKPW6jEHh.jpg",
-   "reparto": [
-    {
-     "nombre": "Rihanna",
-     "foto": "https://image.tmdb.org/t/p/w185/feEyYnFaLsqHUnBNPlkkrqs9TeM.jpg"
-    },
-    {
-     "nombre": "James Corden",
-     "foto": "https://image.tmdb.org/t/p/w185/xGB0gfZ48M27gQjjL7inJIh1Pqj.jpg"
-    },
-    {
-     "nombre": "Nick Offerman",
-     "foto": "https://image.tmdb.org/t/p/w185/f6z3mPVtaF40ewfdmZydprAjmYd.jpg"
-    },
-    {
-     "nombre": "JP Karliak",
-     "foto": "https://image.tmdb.org/t/p/w185/7Rc3n8KmKUaztqfsIpddO1a2ggn.jpg"
-    },
-    {
-     "nombre": "Dan Levy",
-     "foto": "https://image.tmdb.org/t/p/w185/2O9KqgCLHHMw5xmUpNexfWr2QVA.jpg"
-    },
-    {
-     "nombre": "Amy Sedaris",
-     "foto": "https://image.tmdb.org/t/p/w185/AjVjRYI1PaC11i4FqGSK1TkwOmq.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=jYtjerVhaSA",
-   "temporadas_det": []
-  },
-  {
-   "id": "5072",
-   "titulo": "El informe Pelícano",
-   "tipo": "p",
-   "plataforma": "netflix",
-   "estado": "upcoming",
-   "fecha": "2026-12-30",
-   "genero": "Suspense",
-   "generos": [
-    "Suspense",
-    "Drama"
-   ],
-   "imdb": 6.6,
-   "rt": null,
-   "duracion": "2 h 25 min",
-   "sinopsis": "Darby Shaw, una estudiante de Derecho, escribe un informe en el que analiza las posibles razones del reciente asesinato de dos jueces del Tribunal Supremo. Su informe, en principio descabellado, parece que toca material \"sensible\", pues pronto será objeto de una implacable persecución, de la que saldrá con vida gracias a la ayuda de un periodista que también quiere descubrir quiénes están detrás de esos asesinatos.",
-   "poster": "https://image.tmdb.org/t/p/w342/jZmGx7EST8HglBHeumXYqhNtrTo.jpg",
-   "reparto": [
-    {
-     "nombre": "Julia Roberts",
-     "foto": "https://image.tmdb.org/t/p/w185/fQacAdIa1WUNChQ6FgEko13eqOA.jpg"
-    },
-    {
-     "nombre": "Denzel Washington",
-     "foto": "https://image.tmdb.org/t/p/w185/jj2Gcobpopokal0YstuCQW0ldJ4.jpg"
-    },
-    {
-     "nombre": "Sam Shepard",
-     "foto": "https://image.tmdb.org/t/p/w185/mVR3Le1rSGIbQmld3Ve42RVFcyI.jpg"
-    },
-    {
-     "nombre": "John Heard",
-     "foto": "https://image.tmdb.org/t/p/w185/zjhcxrCFK4q0C1gtVmeN8FeqCw0.jpg"
-    },
-    {
-     "nombre": "Tony Goldwyn",
-     "foto": "https://image.tmdb.org/t/p/w185/A3hXimbzDtFxQ1PXNo8gG7RZeN4.jpg"
-    },
-    {
-     "nombre": "James B. Sikking",
-     "foto": "https://image.tmdb.org/t/p/w185/vovQGuc3Lcw6h7xECd2OhBCx78q.jpg"
-    }
-   ],
-   "trailer": "https://www.youtube.com/watch?v=stABLuz3uds",
    "temporadas_det": []
   },
   {
@@ -6344,6 +6158,218 @@
      ]
     }
    ]
+  },
+  {
+   "id": "44945",
+   "titulo": "La Ruta",
+   "tipo": "s",
+   "plataforma": "netflix",
+   "estado": "upcoming",
+   "fecha": "2027-01-08",
+   "genero": "Drama",
+   "generos": [
+    "Drama"
+   ],
+   "imdb": 5.4,
+   "rt": null,
+   "duracion": "2 temporadas, 14 episodios",
+   "sinopsis": "'La Ruta' es el viaje de un grupo de amigos de El Perelló, desde su despedida en una masificada Ruta Destroy, en 1993, hasta el día que entraron en Barraca por primera vez, en 1981, cuando tanto ellos como \"la fiesta\" aún conservaban su inocencia. 'La Ruta' cuenta los más de diez años que Valencia se pasó bailando, unos años que todos querríamos vivir y que solo algunos pueden recordar.",
+   "poster": "https://image.tmdb.org/t/p/w342/mWQLl3l7KKe8G3Xrul3RJ0Qa4Ff.jpg",
+   "reparto": [
+    {
+     "nombre": "Àlex Monner",
+     "foto": "https://image.tmdb.org/t/p/w185/t6WJavNR5jXecvEj7YaOSaxmnil.jpg"
+    },
+    {
+     "nombre": "Marina Salas",
+     "foto": "https://image.tmdb.org/t/p/w185/z8gCkzgavPFd5pW2gsuKvSV5yKk.jpg"
+    },
+    {
+     "nombre": "Carla Díaz",
+     "foto": "https://image.tmdb.org/t/p/w185/3OKgH2Ab41MNbh1BN0d3FHeHx5L.jpg"
+    },
+    {
+     "nombre": "Irene Escolar",
+     "foto": "https://image.tmdb.org/t/p/w185/3u8ggZpKSQyIs56TAJoh3sSpkwU.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=UcUxfZ9BBlM",
+   "temporadas_det": [
+    {
+     "n": 1,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Puzzle, 93",
+       "f": "2022-11-13"
+      },
+      {
+       "n": 2,
+       "t": "N.O.D., 91",
+       "f": "2022-11-13"
+      },
+      {
+       "n": 3,
+       "t": "Actv, 89",
+       "f": "2022-11-20"
+      },
+      {
+       "n": 4,
+       "t": "Espiral, 87. Cara A",
+       "f": "2022-11-27"
+      },
+      {
+       "n": 5,
+       "t": "Espiral, 87. Cara B",
+       "f": "2022-12-04"
+      },
+      {
+       "n": 6,
+       "t": "Spook Factory, 85",
+       "f": "2022-12-11"
+      },
+      {
+       "n": 7,
+       "t": "Chocolate, 83",
+       "f": "2022-12-18"
+      },
+      {
+       "n": 8,
+       "t": "Barraca, 81",
+       "f": "2022-12-25"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "eps": [
+      {
+       "n": 1,
+       "t": "Opening",
+       "f": "2025-10-26"
+      },
+      {
+       "n": 2,
+       "t": "Instant City",
+       "f": "2025-11-02"
+      },
+      {
+       "n": 3,
+       "t": "Balearic Beat",
+       "f": "2025-11-09"
+      },
+      {
+       "n": 4,
+       "t": "New Age",
+       "f": "2025-11-16"
+      },
+      {
+       "n": 5,
+       "t": "Acid Trip",
+       "f": "2025-11-23"
+      },
+      {
+       "n": 6,
+       "t": "Closing",
+       "f": "2025-11-30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "14625786",
+   "titulo": "28 años después",
+   "tipo": "p",
+   "plataforma": "netflix",
+   "estado": "upcoming",
+   "fecha": "2027-01-09",
+   "genero": "Terror",
+   "generos": [
+    "Terror",
+    "Suspense",
+    "Ciencia ficción"
+   ],
+   "imdb": 6.5,
+   "rt": null,
+   "duracion": "1 h 55 min",
+   "sinopsis": "Casi 30 años después de que el virus de la rabia asolara Inglaterra el joven Spike y su padre abandonan la seguridad de su fortaleza en una remota isla donde viven protegidos de los infectados, y emprenden un peligroso viaje de iniciación.",
+   "poster": "https://image.tmdb.org/t/p/w342/rlqdMZRPK8IELWcI5cJXLoA18XW.jpg",
+   "reparto": [
+    {
+     "nombre": "Aaron Taylor-Johnson",
+     "foto": "https://image.tmdb.org/t/p/w185/pFtHhih2XEaFaD3qOFyQW6q83br.jpg"
+    },
+    {
+     "nombre": "Alfie Williams",
+     "foto": "https://image.tmdb.org/t/p/w185/3F46vn64Ya20rwtvTFVnqAK2LuI.jpg"
+    },
+    {
+     "nombre": "Ralph Fiennes",
+     "foto": "https://image.tmdb.org/t/p/w185/tJr9GcmGNHhLVVEH3i7QYbj6hBi.jpg"
+    },
+    {
+     "nombre": "Jodie Comer",
+     "foto": "https://image.tmdb.org/t/p/w185/AfsBpnfw0E2h8NZK4zkFcOjYlEb.jpg"
+    },
+    {
+     "nombre": "Jack O'Connell",
+     "foto": "https://image.tmdb.org/t/p/w185/tCzR4clrIkbkijuJBYsNoEuwRDa.jpg"
+    },
+    {
+     "nombre": "Chi Lewis-Parry",
+     "foto": "https://image.tmdb.org/t/p/w185/jAMu6BW9lDBVkawwB7VIi8CLai5.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=d-4F7jJUoOE",
+   "temporadas_det": []
+  },
+  {
+   "id": "14625393",
+   "titulo": "M3GAN 2.0",
+   "tipo": "p",
+   "plataforma": "hbo",
+   "estado": "upcoming",
+   "fecha": "2027-01-09",
+   "genero": "Acción",
+   "generos": [
+    "Acción",
+    "Ciencia ficción",
+    "Suspense"
+   ],
+   "imdb": 6.2,
+   "rt": null,
+   "duracion": "2 h 00 min",
+   "sinopsis": "Con el futuro de la existencia humana en juego, Gemma se da cuenta de que la única opción es resucitar a M3GAN y darle unas cuantas mejoras, haciéndola más rápida, más fuerte y más letal.",
+   "poster": "https://image.tmdb.org/t/p/w342/zgsdwQ6XciR0IzgeRXyKzVhzVzP.jpg",
+   "reparto": [
+    {
+     "nombre": "Allison Williams",
+     "foto": "https://image.tmdb.org/t/p/w185/4mk6qOcb4o0lMcR336WnwIz9anx.jpg"
+    },
+    {
+     "nombre": "Amie Donald",
+     "foto": "https://image.tmdb.org/t/p/w185/dHnCD1oGVFEtnjskNQYO6sB5uSS.jpg"
+    },
+    {
+     "nombre": "Violet McGraw",
+     "foto": "https://image.tmdb.org/t/p/w185/dvErrHU0FVNP5GFkxJxZbNayC1x.jpg"
+    },
+    {
+     "nombre": "Jenna Davis",
+     "foto": "https://image.tmdb.org/t/p/w185/bSHWvv84aAxDl3MlM4dhGTtNId5.jpg"
+    },
+    {
+     "nombre": "Brian Jordan Alvarez",
+     "foto": "https://image.tmdb.org/t/p/w185/fKOHVfG2TCmzcRdJhjkUgL2LJcz.jpg"
+    },
+    {
+     "nombre": "Jen Van Epps",
+     "foto": "https://image.tmdb.org/t/p/w185/pI18BVf1c6frUMoXj2bV82NEiLE.jpg"
+    }
+   ],
+   "trailer": "https://www.youtube.com/watch?v=P9Ku1BE3sDQ",
+   "temporadas_det": []
   }
  ]
 }
